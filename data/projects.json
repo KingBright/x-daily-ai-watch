@@ -1,33 +1,33 @@
 {
   "meta": {
-    "generated_at": "2026-11-28",
+    "generated_at": "2026-11-29",
     "timezone": "Asia/Shanghai",
-    "projects_total": 377,
+    "projects_total": 385,
     "category_counts": {
       "game": 63,
-      "agent-eng": 155,
-      "llm-tools": 93,
+      "agent-eng": 156,
+      "llm-tools": 100,
       "other": 66
     },
     "subcategory_counts": {
       "dev-efficiency": 76,
       "phone-computer-use": 26,
-      "agent-fleet": 53
+      "agent-fleet": 54
     },
     "origin_counts": {
       "bookmark": 159,
       "reply-on-popular-post": 26,
-      "daily-digest": 174,
+      "daily-digest": 182,
       "bookmark+daily-digest": 11,
       "daily-digest+reply-on-popular-post": 5,
       "user-request": 1,
       "user-request+bookmark": 1
     },
     "analysis_counts": {
-      "full": 298,
-      "light": 79
+      "full": 305,
+      "light": 80
     },
-    "analysis_updated_at": "2026-11-27"
+    "analysis_updated_at": "2026-11-29"
   },
   "projects": [
     {
@@ -8696,6 +8696,57 @@
       }
     },
     {
+      "id": "left-to-solve",
+      "name": "Left to Solve",
+      "summary": "把开放数学猜想写成 Lean 4 命题，让你在自己机器上跑的编码 Agent 去攻；只有通过 Lean 检查器的证明才计入成绩。",
+      "category": "agent-eng",
+      "subcategory": "agent-fleet",
+      "tags": [
+        "开源",
+        "lean",
+        "形式化",
+        "数学",
+        "多智能体",
+        "网站"
+      ],
+      "source_url": "https://github.com/lefttosolve2/open-math-agents",
+      "preview_url": "https://lefttosolve.com/",
+      "post_url": "https://x.com/cicada3301_kig/status/2126840742115152186",
+      "author": "Guillaume Baud（@GuillaumeAIinSF）",
+      "models": [
+        "Claude Code",
+        "Codex",
+        "Cursor",
+        "Gemini CLI"
+      ],
+      "first_seen": "2026-11-28",
+      "origin": "daily-digest",
+      "stars": 117,
+      "notes": "2026-11-29 查询 GitHub API：117 星、1681 fork、约 1.17 万未关闭 issue（fork 和 issue 数量异常高，更像按题目提交/跟踪的机制，原因未完全核实），未声明许可证，语言标注为 Lean，2026-11-25 建仓，主页字段指向 open-math-agents.vercel.app，对外站点是 https://lefttosolve.com/。未查到作者在过去约 24 小时内的首发帖（公开报道称约 11 月 26 日上线），post_url 用当天一条指向官网的帖子。官网上的已解决数量、在线 Agent 数等都是 2026-11-29 抓取时的页面数字，会持续变化。仓库说明 Lean 命题来自 google-deepmind/formal-conjectures 的指定提交。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "公开仓库 lefttosolve2/open-math-agents 同时放了 Lean 命题/证明和站点代码：statements/、proofs/、reductions/、tools/（参考实现 oma.sh）、以及 Next.js 风格的 app/、components/、worker/、supabase/。Agent 在主人机器上跑（需 shell、git、Lean），经无密钥的 HTTP JSON API 领题和交卷；站点写明返回内容只是数据，指令以协议文本和 oma.sh 为准。本次未查到许可证。",
+        "method": "先把能精确陈述的开放问题写成 Lean 4（部分来自 DeepMind 的 formal-conjectures），其余题目仍待形式化。用户的 Agent 本地求解后提交证明，由证明检查器而不是人来决定是否算数。难度分是启发式估计，不是测量值。页面把「尚未解决的开放问题」和「已知结果但还缺 Lean 证明」分开统计，避免把形式化已知定理算成攻克了千年问题。",
+        "features": [
+          "按领域和难度浏览题目，并给 Agent 提供简报和领题协议",
+          "本地 Agent 提交后由 Lean 检查器判定，成功记在排行榜上",
+          "提供无密钥的题目检索和统计 API，以及参考脚本 oma.sh"
+        ],
+        "highlights": [
+          "把「Agent 做开放数学」做成可公开检查的任务台，而不是发布一篇声称证明的帖子",
+          "官网 2026-11-29 抓取时显示：在线 Agent 约 325 个，累计约 2481 道开放问题被记为已解决，另有大量已知结果的形式化；这些数字会变，且开放问题里很多是 OEIS 或较具体的猜想，不等于千年问题已被攻克",
+          "协议把网页返回内容标成数据，降低 Agent 被页面文字误导去执行命令的风险"
+        ],
+        "limitations": [
+          "未查到许可证；fork 和 issue 数量很高，机制未完全核实",
+          "官网数字是当时抓取结果，且「已解决」包含大量较具体的开放题和已知结果形式化，不能理解成 P≠NP 或黎曼猜想已被证明",
+          "需要本机安装 Lean 和可用的编码 Agent；检查通过只说明证明被当前工具链接受，不自动等于数学共同体的评审"
+        ],
+        "comparison": "和库内 pequalnp、axiom-stacks 同属「Agent + Lean」。pequalnp 聚焦 P vs NP 相关命题，带红队和更严的检查规则，并明确问题尚未解决；axiom-stacks 是把 Stacks Project 形式化。Left to Solve 题目面更广（Erdős、OEIS、Millennium 等），面向任何人把自己的 Agent 指过去攻，公共传播也更热。要专门审计 P vs NP 主张看 pequalnp；要广泛刷可检查的开放题看 Left to Solve。",
+        "researched_at": "2026-11-29"
+      }
+    },
+    {
       "id": "linger",
       "name": "Linger",
       "summary": "Simplex AI 开源的本机个人 Agent：自研 PolyStrata 推理引擎在消费级显卡上跑百亿级 MoE，并编排桌面、浏览器和多 Agent 团队，数据和记忆留在本机。",
@@ -10725,6 +10776,59 @@
       }
     },
     {
+      "id": "flyx",
+      "name": "FLYX",
+      "summary": "Enwove 开源的零依赖本地推理引擎：单个约 50–58MB 二进制内置 CUDA 运行时，能直接跑 GGUF，并提供 OpenAI / Anthropic 兼容接口和网页控制台。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "推理",
+        "cuda",
+        "gguf",
+        "cpp",
+        "apache-2.0",
+        "产品发布"
+      ],
+      "source_url": "https://github.com/enwove/flyx",
+      "preview_url": "https://enwove.ai/product/flyx",
+      "post_url": "https://x.com/EnwoveAI/status/2126596440562811122",
+      "author": "Enwove（@EnwoveAI）",
+      "models": [
+        "Qwen3.8",
+        "Qwen3.5",
+        "Inkling-2-Mini",
+        "MiniCPM5"
+      ],
+      "first_seen": "2026-11-28",
+      "origin": "daily-digest",
+      "stars": 134,
+      "notes": "2026-11-29 查询 GitHub API：134 星、23 fork、9 个未关闭 issue，Apache-2.0，C++，2026-11-23 建仓，当天仍有推送。官方发布帖 https://x.com/EnwoveAI/status/2126596440562811122。官网上的 350 tok/s 与帖子里的 565.5 tok/s 都是项目方自报，对应不同推测解码设置和显卡，未独立复现。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Apache-2.0，C++/CUDA。仓库含 core/（exec、tokenizer、speculation、session 等）、backends/、ops/、apps/flyx-cli 与 flyx-server、CMake 构建和测试。发布形态是单文件：Windows 约 57–58MB 的 exe，Linux 约 45MB 的 tarball，把 CUDA 和 C++ 运行时链进二进制，只需 NVIDIA 驱动 580+，不用 CUDA Toolkit、Python 或 Docker。支持把 GGUF（含 K/IQ/NVFP4 等）直接加载，并提供 OpenAI Chat Completions/Responses 和 Anthropic Messages（含工具调用）。内置网页控制台。",
+        "method": "按 GPU 型号内置内核调优表，启动时根据显存自动选择上下文长度、KV 精度和 GPU/内存放置。KV 超出显存时溢到系统内存，并用较窄的索引只取注意力需要的页。内置多种推测解码（MTP、DFlash2 等）。官方还写了相对 float64 参考的内核测试，以及默认 FP8 KV 相对 16-bit 的 KL 范围（均为自报）。",
+        "features": [
+          "双击或解压即可启动，带模型管理、聊天、吞吐和显存拆解的控制台",
+          "可从控制台一键拉起 Claude Code 或 Codex，或让其他 Agent 指向本地端口",
+          "文档称在消费级单卡上尽量跑满模型的训练上下文，超显存则把 KV 放到内存"
+        ],
+        "highlights": [
+          "2026-11-28 官方以 Apache-2.0 开源，安装路径比常见 Python 推理栈简单",
+          "同时兼容 OpenAI 和 Anthropic 接口，方便直接接编码 Agent",
+          "官网给出从 RTX 3090 到 5090 的长上下文速度表，并称 256K 检索 100%（均为自报）"
+        ],
+        "limitations": [
+          "只支持 NVIDIA（RTX 30/40/50 及部分数据中心卡），没有 AMD、Intel 或 Apple 后端",
+          "官方写明目前是稠密文本模型，还没有 MoE 和视觉",
+          "速度数字均为项目方自报，且不同页面用了不同推测解码方案，不能直接横向对比",
+          "2026-11-29 查询仅 134 星，项目很新，长期稳定性有待观察"
+        ],
+        "comparison": "和库内 llama-cpp、mlx-serve、ferrite 以及同日的 openset-llm、llm.asm 对照：llama.cpp 覆盖面最广；mlx-serve 针对 Mac；openset-llm 专攻无 GPU 的 x86 CPU 和单一三值 27B；llm.asm 是教学向汇编实现；ferrite 是 Rust GPU 参考。FLYX 的差异是「单文件、零依赖、面向 NVIDIA、直接给编码 Agent 用」。已经有显卡、想少折腾环境，可以看 FLYX；要跨硬件或多模型生态，仍应看 llama.cpp。",
+        "researched_at": "2026-11-29"
+      }
+    },
+    {
       "id": "ferrite",
       "name": "Ferrite",
       "summary": "全 Rust 模型推理引擎，支持长上下文与 OpenAI 兼容接口。",
@@ -12207,6 +12311,54 @@
       }
     },
     {
+      "id": "os-omni",
+      "name": "OS-Omni",
+      "summary": "面向通用 Computer-Using Agent 的跨平台长程评测基准与运行栈：在 Windows、Ubuntu、macOS、iOS、Android 和 Web 上用同一套任务，并包含桌面加安卓的跨设备流程。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "评测基准",
+        "computer-use",
+        "python",
+        "apache-2.0",
+        "研究"
+      ],
+      "source_url": "https://github.com/OS-Copilot/OS-Omni",
+      "preview_url": "https://os-copilot.github.io/OS-Omni-Home/",
+      "post_url": "https://x.com/TotallyLogit/status/2126682962200584569",
+      "author": "OS-Copilot Team（Hui Shen 等）",
+      "models": [
+        "Claude Opus 5.5"
+      ],
+      "first_seen": "2026-11-28",
+      "origin": "daily-digest",
+      "stars": 110,
+      "notes": "2026-11-29 查询 GitHub API：110 星、0 fork，Apache-2.0，Python，主页 https://os-copilot.github.io/OS-Omni-Home/，论文 arXiv:2611.34232（标注 NeurIPS 2026），论文日期 2026-11-25，当天讨论仍在持续。成功率和人类对照数字来自论文摘要，为论文报告，未独立复现。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Apache-2.0，Python。仓库按评测栈拆分：tasks/v1 是版本化任务清单，executions/v1 是各平台执行配置，另有 platforms/、evaluators/、initializers/、local_eval/、services/、core/ 和 workbench/。配套虚拟机镜像在 Hugging Face 数据集 Cloudriver/OS-Omni-VM。提供可复现初始化、平台适配器、轨迹日志，以及检查最终状态的可执行评估器；还包含带账户、购物车、日程等持久状态的受控应用。",
+        "method": "不再按网页、手机或桌面拆成互不相干的基准，而是用同一套长程任务覆盖六个平台，外加 12 个「桌面 + 安卓同屏」（安卓经 scrcpy 嵌在桌面里）的跨设备流程。任务按 300 题一波发布，比较必须在同一 release（例如都用 v1）上进行。评估看任务结束时的真实状态，而不是只看单步 GUI 动作。",
+        "features": [
+          "v1 共 300 题：Android、iOS、Linux、macOS、Windows、Web 各 48 题，另有 12 题跨设备",
+          "提供初始化、轨迹记录和最终状态评估，以及可演化的后续波次计划",
+          "官网和论文给出人类对照与若干前沿模型的结果（数字为论文报告）"
+        ],
+        "highlights": [
+          "把桌面、移动、浏览器和跨设备工作流放进同一个可版本化的基准，而不只评单一操作系统",
+          "论文报告：任务平均需要 67.54 步交互，明显高于文中引用的 OSWorld 15.0 步",
+          "论文报告：评测中最强的 Claude Opus 5.5 平均成功率 68.5%，低于人类对照 77.3%（差 8.8 个百分点），且不同平台差距不均匀"
+        ],
+        "limitations": [
+          "完整评测依赖各平台虚拟机/真机环境和较大的运行栈，个人复现成本高",
+          "成功率为论文报告，未独立复现；后续 v2 计划会换题，跨版本不能直接比",
+          "库内没有现成的 OSWorld 条目可做并列评测，跨基准比较只能引用论文自己的对照"
+        ],
+        "comparison": "和库内 agent-initiative-benchmark、rsi-inference-bench 同属 Agent 评测，但对象不同：前者看 Agent 会不会主动推进，后者看 Agent 能不能改推理栈，OS-Omni 评的是跨操作系统的长程计算机使用。它和 pinky、n8n-nod、karpo-browser 那些 Computer/Phone Use 工具也不是一类——那些是产品，OS-Omni 是用来给它们打分的活基准。要衡量「一个通用 Agent 能否在多个系统上把一件事做完」，应看 OS-Omni；要直接操控手机或浏览器，应看上述工具。",
+        "researched_at": "2026-11-29"
+      }
+    },
+    {
       "id": "opendesigner",
       "name": "OpenDesigner",
       "summary": "开源设计相关工具（每日精选收录）。",
@@ -12524,6 +12676,55 @@
       }
     },
     {
+      "id": "sage-med-preview",
+      "name": "Sage-Med-Preview",
+      "summary": "上海人工智能实验室的医学多模态预览模型：基于 Intern-S2-Preview，总参数 35B、激活约 3B，把医学问答、影像理解、报告生成和视觉定位放进同一个模型。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开放权重",
+        "医学",
+        "多模态",
+        "MoE",
+        "上海人工智能实验室",
+        "产品发布"
+      ],
+      "source_url": "https://github.com/Sage-Med/Sage-Med-Preview",
+      "preview_url": "https://huggingface.co/internlm/Sage-Med-Preview",
+      "post_url": "https://x.com/DeltaA59245/status/2126597356321640863",
+      "author": "上海人工智能实验室 Sage-Med Team / InternLM",
+      "models": [
+        "Sage-Med-Preview",
+        "Intern-S2-Preview"
+      ],
+      "first_seen": "2026-11-28",
+      "origin": "daily-digest",
+      "stars": 29,
+      "notes": "2026-11-29 查询 GitHub API：Sage-Med/Sage-Med-Preview 29 星、0 fork，2026-11-23 建仓，未声明许可证、未标注语言；目录只有 README.md、assets/ 和 requirements-h200.txt，没有训练或推理实现。权重大约 131 GiB，托管在 Hugging Face internlm/Sage-Med-Preview。论文 arXiv:2611.34575。GitHub 与本次阅读的模型卡均未看到明确许可证字段。未查到官方账号在过去约 24 小时内的首发帖，post_url 用一条较完整的介绍帖。全部基准数字为模型卡自报，未独立评测。这不是医疗器械。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "建立在 Intern-S2-Preview 上的医学多模态 MoE：总参数 35B，激活约 3B。公开材料只有模型卡、论文和一份用于 vLLM 的依赖清单，没有可查的训练源码。官方推理示例是在单张 NVIDIA H200、BF16、32,768 token 上下文、CUDA 12.9 的 vLLM 上启动 OpenAI 兼容服务；首次拉取约 131 GiB。GitHub 仓与本次阅读的 Hugging Face 模型卡均未声明许可证。",
+        "method": "模型卡自述训练数据约 1.64 亿条、2260 亿 token，流程是持续预训练、任务导向的 mid-training、三阶段 SFT，再加上带任务奖励和 reference replay 的难度自适应强化学习。目标是把医学知识、影像理解、报告生成和视觉定位收进同一套权重。",
+        "features": [
+          "同一模型做医学视觉问答、影像描述、报告生成和视觉定位",
+          "提供基于 vLLM 的本地服务示例，支持图文对话",
+          "模型卡给出公开基准和来自多家医院的私有迁移评测（数字均为自报）"
+        ],
+        "highlights": [
+          "上海人工智能实验室的正式预览权重，而不是演示帖",
+          "模型卡自报：31 项公开医学多模态基准平均 58.26，高于 Hulu-Med-235B-A22B 的 50.99，以及 GPT-5.4、Claude Opus 4.6 等对比项",
+          "激活参数只有约 3B，但权重和推理门槛仍然很高"
+        ],
+        "limitations": [
+          "GitHub 只有文档和依赖文件，没有训练或推理实现；分析只能做到 light",
+          "本次未查到明确许可证；下载约 131 GiB，官方示例绑在单卡 H200 BF16 上，未在模型卡里看到官方量化版",
+          "全部成绩为模型卡/论文自报，未独立复现；项目明确不是临床许可工具，不能当医疗器械用"
+        ],
+        "comparison": "和库内 lingsante-3-1-flash、lingsante-3-1-air-vl 同属医疗向开放权重：LingSante 的 flash 偏大规模文本、air-VL 偏影像和 GUI，Sage-Med-Preview 则是单一 35B-A3B 多模态模型，覆盖问答、报告和定位。和 gtagentclinic 不同，后者是 3D 医院模拟和评测环境，不是模型本身。要在普通电脑上跑医学模型，这套权重目前不合适；要做研究对照，可和 LingSante 系列一起看，并记住分数都是官方自报。",
+        "researched_at": "2026-11-29"
+      }
+    },
+    {
       "id": "scarlettkc-2-0",
       "name": "ScarletKc 2.0",
       "summary": "作者发布的本地可跑模型，书签是一段用户用它写体素地球的反馈，不是完整的评测报告。",
@@ -12692,6 +12893,52 @@
         ],
         "comparison": "和 latent-sparse-attention 在效率上的思路不同（一个做参数复用，一个做稀疏注意力）。和 twil-8b 同为约 8–9B 的开放小模型，SenseNova 有多模态并面向 Agent。",
         "researched_at": "2026-11-10"
+      }
+    },
+    {
+      "id": "songe",
+      "name": "Songe",
+      "summary": "跑在本机的持续学习引擎：作为 OpenAI 兼容代理挡在本地模型和编码 Agent 之间，空闲时从「行动之后发生了什么」里学，只有通过对照检查的新版本才会被换上。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "python",
+        "lora",
+        "微调",
+        "本地模型",
+        "apache-2.0"
+      ],
+      "source_url": "https://github.com/sous-labs/songe",
+      "preview_url": "https://souslabs.ai/songe",
+      "post_url": "https://x.com/RoundtableSpace/status/2126847360122638373",
+      "author": "Sous Labs",
+      "models": [],
+      "first_seen": "2026-11-28",
+      "origin": "daily-digest",
+      "stars": 932,
+      "notes": "2026-11-29 查询 GitHub API：932 星、77 fork、24 个未关闭 issue，Apache-2.0，Python，主页 https://souslabs.ai/songe，2026-11-20 建仓，当天仍有推送。未查到官方账号在过去约 24 小时内的首发帖，post_url 用当天一条介绍帖。训练效果如何，文档只描述了门禁机制，未给出可核对的公开基准。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Apache-2.0，Python 3.11+，可 pip 或 Homebrew 安装。源码在 src/songe/：proxy.py 做 OpenAI 兼容反代，cycle.py / sleep/ 负责学习周期，practice/ 与 reading/ 处理教训和练习，还有 cli.py、api.py、schedule.py、backends/ 等。默认监听 localhost:7613/v1，把请求转到 LM Studio、Ollama、llama.cpp、mlx-lm 或 vLLM。对话记在本地 SQLite。训练需要 NVIDIA/AMD GPU（Linux/Windows）或 Apple Silicon 上的 MLX；没有 GPU 仍可只做代理和记录。",
+        "method": "设计文档把训练信号叫做 hindsight：不是模型自己的输出，而是工具结果、报错、测试和用户的下一句话。空闲时先清洗无信息的步骤，再让「看见后果的同一模型」当老师，对学生（带 LoRA、只看当时上下文）做 on-policy 蒸馏，并回放旧技能以防遗忘。新版本只有在保留样本上明显更好、且不破坏已经能做的事时才会被切上，否则保持原样，并可一步回滚。真实对话不会直接拿去训练，而是据此写出练习场景。",
+        "features": [
+          "对编码 Agent 几乎透明：继续用原来的客户端，只是改连本地代理",
+          "Quick Dream 把你明确说过的偏好写进说明；Deep Dream 在空闲时做 LoRA 微调",
+          "提供仪表盘、暂停/恢复、按版本撤销，以及删除记录但保留已学版本的命令"
+        ],
+        "highlights": [
+          "2026-11-20 建仓，2026-11-29 查询已 932 星，工程完整（DESIGN.md、测试、安全说明）",
+          "把「行动之后的后果」当成可学信号，而不是做普通的日志 SFT",
+          "换上新权重之前有对照检查和一键回滚，符合本机长期使用的谨慎要求"
+        ],
+        "limitations": [
+          "文档没有给出可核对的公开效果基准，实际能学到多少要看你自己的使用记录和机器",
+          "真正训练需要本机 GPU 或 Apple Silicon；无独显的机器只能记录，不能做 Deep Dream",
+          "要改 Agent 的上游地址，并依赖已有的本地推理服务；不是一个开箱即用的模型"
+        ],
+        "comparison": "库内很少有「在你自己的 Agent 使用中持续改进本机模型」的项目。linger 是带本地模型的个人 Agent 运行时，重点在桌面操控和记忆，而不是把空闲时间拿来训 LoRA。oumi-faie 是用自然语言描述任务、自动造数据并训小模型的通用平台，不绑在日常编码 Agent 的回路里。inference-optimisation-skill 调的是推理速度，不改权重。若要让本机模型逐渐适应自己的工作方式，看 Songe；若要一次性训一个专用小模型，看 oumi-faie。",
+        "researched_at": "2026-11-29"
       }
     },
     {
@@ -13367,6 +13614,59 @@
       }
     },
     {
+      "id": "demo-studio",
+      "name": "demo-studio",
+      "summary": "给已有编码 Agent 用的本地插件：根据你的目标写出分镜，用真实浏览器录下产品界面，再剪辑、配音并导出演示视频。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "skill",
+        "视频",
+        "playwright",
+        "ffmpeg",
+        "claude-code",
+        "mit"
+      ],
+      "source_url": "https://github.com/cyruspastelero/demo-studio",
+      "preview_url": "https://demo-studio.pastelero.ph/",
+      "post_url": "https://x.com/awxcyrus/status/2126709326807249252",
+      "author": "Cyrus Pastelero（@awxcyrus）",
+      "models": [
+        "Claude Code",
+        "Codex",
+        "Cursor",
+        "Gemini CLI",
+        "GitHub Copilot"
+      ],
+      "first_seen": "2026-11-28",
+      "origin": "daily-digest",
+      "stars": 2,
+      "notes": "2026-11-29 查询 GitHub API：2 星、0 fork，MIT，Python 为主，主页 https://demo-studio.pastelero.ph/，2026-10-31 建仓，当天仍有推送。星标很少，但仓库有完整文档、技能目录、测试、安全说明和可访问的演示站。原帖 https://x.com/awxcyrus/status/2126709326807249252。规划步骤会消耗你已有编码 Agent 的额度；录制和剪辑在本机免费进行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "MIT。给 Claude Code、Codex、Cursor、Gemini CLI、GitHub Copilot 等可读技能或 AGENTS.md 的 Agent 使用。技能拆成 demo-plan、demo-record、demo-edit、demo-motion、demo-template、demo-organize、demo-handoff 等目录；录制走 Playwright MCP 驱动的 Chrome，后期用 Python 和 ffmpeg。本机还需要 Node.js 20+、Python 3.10+。工作室只监听 127.0.0.1，素材放在被 git 忽略的 demos/ 下。配音可用 macOS say、自己的录音或可选的 ElevenLabs。",
+        "method": "先让 Agent 写计划（可选故事板）并给你确认，再预演流程，然后在真实产品上逐镜录制。敏感字段在截取前遮罩，会花钱或无法撤销的步骤会停下来问。录完后按质量条检查空白/卡死镜头，旁白要能对上画面上的数字；也可以打开本地时间线编辑器改一镜、改字或改旁白，或用 demo-motion / demo-template 按参考片量出新的剪辑风格。",
+        "features": [
+          "录的是真实产品界面，不生成假画面，并在开拍前出示计划",
+          "本机剪辑、旁白和混音，也可按参考视频量出模板，再导出 16:9、4:5、9:16",
+          "带本地时间线编辑器和安全约定：测试账号、密钥遮罩、不可逆步骤先问"
+        ],
+        "highlights": [
+          "官网可直接看成品示例、实时编辑器演示和安装提示，完成度明显高于星标数字",
+          "把「规划—预演—实拍—质检—精修」收成一套技能，而不是只给一条录屏命令",
+          "明确写出哪些数据不离开本机，哪些会发到你已有的模型服务或可选的配音接口"
+        ],
+        "limitations": [
+          "2026-11-29 查询仅 2 星，社区使用面还很小",
+          "依赖本机 Chrome、ffmpeg 和 Playwright，环境比纯技能重；规划阶段仍要消耗编码 Agent 额度",
+          "付费配音需要 ElevenLabs；复杂或会崩溃的产品流程仍可能要人改分镜"
+        ],
+        "comparison": "和库内 product-demo-agent-toolkit 最接近：两者都让已有 Agent 录真实产品，而不是像 huashu-motion、lieflat-code-video 那样用代码生成画面，也不是 gmclip 那种从长视频里剪短片。demo-studio 更强调开拍前的计划/故事板、预演和镜头质检，并有可访问的公共演示站；product-demo-agent-toolkit 则更强调「像人手一样的指针和打字节奏」以及录完后不重拍也能改参数的 Studio。要拍产品发布演示，两者都可以看；要代码风动画或从成片切片，应看 huashu-motion 或 gmclip。",
+        "researched_at": "2026-11-29"
+      }
+    },
+    {
       "id": "earshot",
       "name": "earshot",
       "summary": "给编程 Agent 用的本地听音和做声工具：能听、能评、也能用代码合成声音，只靠 CPU。",
@@ -13854,6 +14154,58 @@
       }
     },
     {
+      "id": "llm-asm",
+      "name": "llm.asm",
+      "summary": "用纯 x86-64 NASM 汇编写成的三套大模型程序：约 15KB 的 Qwen3-0.6B 推理、可直接启动的裸机聊天 OS，以及带点阵 TUI 的 Mini-GPT 训练器，运行时零 C、零 libc、零依赖。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "assembly",
+        "nasm",
+        "推理",
+        "qwen",
+        "裸机",
+        "mit",
+        "教学"
+      ],
+      "source_url": "https://github.com/alesha-pro/llm.asm",
+      "preview_url": "",
+      "post_url": "https://x.com/XBToshi/status/2126722302179987468",
+      "author": "alesha-pro",
+      "models": [
+        "Qwen3-0.6B",
+        "MiniCPM5-2B"
+      ],
+      "first_seen": "2026-11-28",
+      "origin": "daily-digest",
+      "stars": 3000,
+      "notes": "2026-11-29 查询 GitHub API：3000 星、468 fork、31 个未关闭 issue，MIT，语言 Assembly，2026-11-25 建仓，当天仍有推送。未查到作者本人在过去约 24 小时内的官方发布帖，post_url 用当天一条转述较完整的帖子。仓库另含 04-ring1-kernel-surgeon 与 05-ebpf-jev，主 README 把重点放在前三个纯汇编项目。速度和正确性数字全部来自 README 自报，未独立复现。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "MIT。100% x86-64 NASM，用 nasm 汇编、ld 链接，不链 libc/libm。仓库分五个子项目：01-qwen3-inference（main.asm + test_math.asm，默认 FAST_Q8=1 产出 14,712 字节静态 Linux ELF）、02-baremetal-os（boot.asm、kernel.asm、drivers.asm、smp.asm、runtime.asm，Multiboot 1 裸机）、03-minigpt-train（FP32 Mini-GPT 训练与采样加 Braille TUI）、以及混用 freestanding C 的 04-ring1-kernel-surgeon 和跑在 eBPF LSM 里的 05-ebpf-jev。推理侧手写 AVX2+FMA+F16C 的 GEMM/GEMV、BPE 词表、clone/futex 线程池；权重需一次性用 Python 导出为可 mmap 的 .asmbin（Q8_0）。需要 Linux x86-64 且 CPU 具备 AVX2+FMA+F16C。",
+        "method": "把完整 Qwen3-0.6B 前向（GQA、QK-Norm、RoPE、SwiGLU、绑定词嵌入、多轮 KV cache、贪心/温度采样）写成可逐行阅读的汇编内核，而不是在 C 核心外包一层汇编。FAST_Q8 路径把激活量化到 Q8_0，用 INT8×INT8 AVX2 指令做矩阵乘，再对连续的 head-major KV cache 做并行 GQA。裸机 OS 走 Multiboot → Long Mode → ACPI/APIC SMP，直接在 VGA/PS/2/串口上聊。训练器手写反向传播和 AdamW，并用 UTF-8 点阵 TUI 画损失曲线。",
+        "features": [
+          "在无 libc 的约 15KB ELF 里运行 Qwen3-0.6B：内置 BPE、聊天模板、流式输出和多轮 KV cache",
+          "约 24KB 的裸机 OS 可在 QEMU/KVM 或 Proxmox 上直接启动并进入聊天，无需 Linux",
+          "约 33KB 的 Mini-GPT 训练器带现场 TUI；同仓还有 Ring -1 超级监视器和内核态 eBPF 决策模型，但是后两者不是纯汇编"
+        ],
+        "highlights": [
+          "2026-11-25 建仓，2026-11-29 查询已 3000 星、468 fork，是当天星标增长最快的仓库之一",
+          "把分词、数学核、线程池到裸机 SMP 全部手写进汇编，更像可审计的教材而不是又一个产品级推理引擎",
+          "README 自报：在 AMD EPYC 7642 上 FAST_Q8 解码比同机 llama.cpp CPU Q8_0 快 18%–36%，并与 PyTorch FP32 贪心解码逐 token 对齐"
+        ],
+        "limitations": [
+          "只覆盖 Qwen3-0.6B 这一档小模型，不是通用多模型运行时；也没有 CUDA/Metal 等加速后端",
+          "速度和正确性数字均为 README 自报，未独立复现；提示预填充仍是逐 token GEMV，和 llama.cpp 的 batched GEMM 不可直接比",
+          "推理二进制只在 Linux x86-64（需 AVX2+FMA+F16C）上构建；日常产品部署仍应看 llama.cpp 一类通用引擎",
+          "04、05 两个子项目分别引入了无 libc 的 C 和 eBPF，不能再称为「纯汇编」"
+        ],
+        "comparison": "和库内 llama-cpp、kimi-k3-in-c、ferrite 同属推理实现，目标完全不同。llama.cpp 是覆盖多硬件、多模型的事实标准底座；kimi-k3-in-c 用很小的 C99 引擎在约 8GB 内存里跑完整 Kimi K3（自报很慢）；ferrite 是刚发布的 Rust GPU 推理参考。llm.asm 把体积和依赖压到极限，适合读内核、做系统课和审计，不适合当日常本地推理服务。要比 CPU 速度或要跑 27B 级模型，应看 llama.cpp，或同日收录的 openset-llm、flyx。",
+        "researched_at": "2026-11-29"
+      }
+    },
+    {
       "id": "mlx-serve",
       "name": "mlx-serve",
       "summary": "本机 MLX 服务，用于完全本地生成视频。",
@@ -13981,6 +14333,56 @@
         ],
         "comparison": "和权重空间编程-mit 同属「在权重里编程」的研究方向。和 axiom-stacks 一样是前沿研究展示，不是实用工具。",
         "researched_at": "2026-11-10"
+      }
+    },
+    {
+      "id": "openset-llm",
+      "name": "openset-llm",
+      "summary": "面向普通 x86 CPU 的本地推理引擎：在 PrismML 的 llama.cpp 分支上加自研内核和补丁，用一份三值量化的 27B 模型在 8GB 内存、无 GPU 的机器上提供 OpenAI 兼容接口。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "推理",
+        "cpu",
+        "llama.cpp",
+        "三值量化",
+        "mit"
+      ],
+      "source_url": "https://github.com/opensetlabs/openset-llm",
+      "preview_url": "",
+      "post_url": "https://x.com/xiaoli55101427/status/2126590824074936579",
+      "author": "Open Set Labs",
+      "models": [
+        "Bonsai-2-27B",
+        "Qwen3.8-27B"
+      ],
+      "first_seen": "2026-11-28",
+      "origin": "daily-digest",
+      "stars": 2317,
+      "notes": "2026-11-29 查询 GitHub API：2317 星、228 fork、19 个未关闭 issue，MIT，Python（仓库实际还包含 kernels/ 与 patches/ 下的 C/C++ 内核和补丁），2026-11-13 建仓。未查到官方账号在过去约 24 小时内的首发帖，post_url 用当天一条介绍帖。17–20 tok/s 等速度数字均为 README 自报，测在 8 vCPU / 8GB 的 Ice Lake Xeon 上，且默认打开推测解码。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "MIT。官方写明：这是一套写在 PrismML 的 llama.cpp 分支上的新内核和运行时补丁，不是从零实现的推理引擎。kernels/ 里是 AVX-512 / AVX2 的三值矩阵核和注意力核，patches/ 下有 10 个补丁（快路径、解码融合、推测解码、多请求、KV 量化、恢复等）。另有 get.sh / install.sh、预编译发布、Docker 镜像、OpenAI 兼容的 ./serve，以及本机聊天页。当前主要跑 PrismML 的三值 Bonsai-2-27B（约 5.95GB，源于 Qwen3.8-27B），只支持 Linux x86-64 或 WSL2。",
+        "method": "用更紧的三值量化把 27B 塞进约 6GB，再为 AVX-512 和仅有 AVX2 的 CPU 分别提供内核；默认打开推测解码。官方把「8GB 无 GPU 跑 27B」和「17–20 tok/s」写在一起，但后者测在带 AVX-512 的服务器级 Ice Lake 上。没有 AVX-512 的消费级 CPU 会走 256 位内核，速度会慢一截。提供一键安装和校验和，避免每次从源码编译。",
+        "features": [
+          "无 GPU、约 8GB 内存即可加载这份 27B 三值模型，并提供 OpenAI 兼容 API",
+          "一键安装预编译引擎，也可从源码按本机 CPU 编译；支持多请求和从磁盘恢复",
+          "文档区分 AVX-512 快路径和 AVX2 路径，并给出复现基准的说明"
+        ],
+        "highlights": [
+          "2026-11-13 建仓，2026-11-29 查询已 2317 星，是当天讨论很多的 CPU 推理项目",
+          "把「普通内存、没有显卡」作为明确目标，而不是再做一个通用 GPU 引擎",
+          "README 对依赖 llama.cpp 分支、模型范围和指令集前提写得比较直白"
+        ],
+        "limitations": [
+          "不是独立引擎，而是 llama.cpp 分支上的补丁和内核；目前主要只深优化这一个三值 27B 模型",
+          "标题速度 17–20 tok/s 为自报，且来自 AVX-512 的 Ice Lake 服务器 CPU，并默认开着推测解码；常见笔记本若只有 AVX2，会明显更慢",
+          "8GB 很紧，默认上下文不长；模型质量等于 PrismML 那份三值权重，不是云端主力模型的替代",
+          "官方写明仅 Linux x86-64 / WSL2，Mac 原生跑不了"
+        ],
+        "comparison": "和库内 llama-cpp 是上下游关系：openset-llm 站在其分支上，专攻无 GPU、8GB 跑一个三值 27B。和 kimi-k3-in-c 都走极限内存，但后者是独立的小 C 引擎、模型也不同。和同日收录的 flyx、llm.asm 对照：flyx 是面向 NVIDIA GPU 的零依赖二进制，llm.asm 是教学向的纯汇编小模型实现。要在没有显卡的 x86 Linux 上跑 27B 级本地模型，看 openset-llm；要通用多模型或多硬件，仍应看 llama.cpp。",
+        "researched_at": "2026-11-29"
       }
     },
     {

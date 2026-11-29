@@ -2,7 +2,7 @@
 
 按子类对库内项目做横向对比，比较技术路线、核心能力、成熟度、开源情况和适用场景。每个项目的详细分析见 `projects.json` 里的 `analysis` 字段。
 
-- 更新：2026-11-27（Asia/Shanghai）；2026-11-18（Asia/Shanghai）；2026-11-17（美西）全量书签补录条目的星标在 2026-11-17（美西时间）查询；2026-11-16 每周书签新条目的星标在 2026-11-15（美西时间）查询；2026-11-15 新条目的星标在 2026-11-14（美西时间）查询；2026-11-14 新条目的星标在 2026-11-13（美西时间）查询；既有条目的星标多在 2026-11-09 至 11-10 查询，本批新条目的星标在 2026-11-12 查询，数字会变化
+- 更新：2026-11-29（Asia/Shanghai）；2026-11-27（Asia/Shanghai）；2026-11-18（Asia/Shanghai）；2026-11-17（美西）全量书签补录条目的星标在 2026-11-17（美西时间）查询；2026-11-16 每周书签新条目的星标在 2026-11-15（美西时间）查询；2026-11-15 新条目的星标在 2026-11-14（美西时间）查询；2026-11-14 新条目的星标在 2026-11-13（美西时间）查询；既有条目的星标多在 2026-11-09 至 11-10 查询，本批新条目的星标在 2026-11-12 查询，数字会变化
 - 「自报」表示数字来自项目方的 README 或博客，未经独立验证；light 表示只有页面或帖子，没有可查的源码
 - 各类项目数量不在本文写死，以 `projects.json` 的 `projects` 数组为准（「项目库」Page 会实时计算）
 
@@ -299,6 +299,7 @@
 
 | 项目 id | 技术路线 | 核心能力 | 成熟度 | 开源 | 适用场景 |
 | --- | --- | --- | --- | --- | --- |
+| left-to-solve | Lean 4 命题库 + 本机 Agent 领题协议 + 检查器，站点与工具同仓 | 开放数学题由 Lean 判定是否算数，不靠人工改卷 | ★117，fork/issue 很多；许可证未查到；官网数字会变 | 未查到许可证 | 把自己的编码 Agent 指向可检查的开放数学题 |
 | icons8-hub | 自托管 Python 调度器，浏览器/Telegram 入口，执行器占独立 worktree | 把一个目标拆到多路 Claude Code 或 Codex，只把决定送回来 | ★62，2026-11-19 建仓，实验性，无逐步确认 | Apache-2.0 | 要在自己的机器上并行推进一个大目标 |
 | andon | Go + Docker cell + 文件看板，镜像预装 Claude Code、Codex 和 herdr | 单人软件工厂：领 issue、独立审查、门禁合并，安灯只在必须叫人时亮 | ★222，v0.0.x，作者声明不稳定、暂不接受 PR | Apache-2.0 | 一个人要把本机 Agent 收成可离开座位的流水线 |
 | cospan | JavaScript 插件，跨 Antigravity / Codex / Claude Code / DeepSeek Harness 的异步委托协议 | 按「模型 × 宿主」在后台派活，宿主不阻塞自己的上下文 | ★78，2026-11-15 建仓；无独立预览页 | MIT | 要让一个已在跑的宿主去调用另一个宿主 |
@@ -341,6 +342,8 @@
 | grokbot-deskpet | Tauri 桌面宠物 + 加密 ntfy 通道，专看 Grok Bot 状态 | 一眼看出哪个 Bot 在思考、工作或等你 | ★0，macOS，非官方且未签名 | Apache-2.0 | 只想在桌面上盯 Grok Bot，不负责批准操作 |
 | linger | TypeScript 本机个人 Agent + 自研 PolyStrata MoE 推理，Cua/Playwright 操控桌面和浏览器 | 本地或已有订阅上跑 Another Me：记忆 wiki、主动提醒、team.md 多 Agent | ★1540，2026-11-19 开源；速度与「接近 Claude」为自报 | Apache-2.0 加托管/品牌附加条款 | 要在自己电脑上跑带本地大模型的个人 Agent 团队 |
 | mastra-factory | 薄 TypeScript 模板 + npm 包 @mastra/factory，Postgres，可选 Slack；默认可走 Mastra 平台 | 把 GitHub/Linear/Jira 的 issue 变成可审批的计划、实现和 PR | 模板仓 ★52；238/630 周 PR 数为团队自报 | 声明 Apache-2.0（根目录未见 LICENSE 文件） | 已在用 Mastra、想从看板或 Slack 开软件工厂的团队 |
+2026-11-29 每日精选补入 Left to Solve：面向更广的开放数学题（Erdős、OEIS、Millennium 等），用 Lean 检查器计分；和 pequalnp 一样不能把「已解决」理解成千年问题已被攻克，题目面更宽、公共传播也更热。
+
 2026-11-27 每日精选补入 pequalnp：Brilliant 的公开 Agent 军团攻击 P vs NP 相关命题，和 axiom-stacks 形式化 Stacks Project 是同一类「Agent + Lean」，但这里有在线任务台和红队，并且明确问题仍未解决。
 
 | unified-dev | 原生 macOS 26/Swift 6.2 应用，每个任务一个 git worktree；MCP 回桥 | 并排跑 Claude Code/Codex/Grok，互不抢分支，可看 diff 和花费 | 仅 Apple silicon；Cursor/OpenCode 尚无 runner；星标本次未查到 | AGPL-3.0 | 要在 Mac 上给每个 Agent 独立 worktree，而不是共享同一工作区 |
@@ -397,6 +400,13 @@
 
 | 项目 id | 技术路线 | 核心能力 | 成熟度 | 开源 | 适用场景 |
 | --- | --- | --- | --- | --- | --- |
+| llm-asm | 纯 x86-64 NASM 汇编：Qwen3-0.6B 推理、裸机 OS、Mini-GPT 训练器 | 约 15KB 无依赖推理 ELF，可直接启动的聊天 OS | ★3000，2026-11-25 建仓；速度为自报 | MIT | 读内核、教学和审计，不是日常推理服务 |
+| sage-med-preview | Intern-S2 上的 35B-A3B 医学多模态预览权重，vLLM 示例 | 医学问答、影像、报告和定位（成绩为自报） | light；GitHub 仅文档，需约 131GiB / H200 | 未查到许可证 | 研究对照，不是临床工具，也跑不了普通电脑 |
+| os-omni | 跨平台 Computer-Use 评测栈，任务按 300 题一波发布 | Windows/Linux/macOS/iOS/Android/Web 加跨设备流程 | ★110，Apache-2.0；论文报告 Opus 5.5 低于人类对照 | Apache-2.0 | 衡量通用 Agent 能否在多个系统上把长任务做完 |
+| songe | 本机 OpenAI 兼容代理 + 空闲时 on-policy LoRA 蒸馏 | 从行动后果里学，通过检查才换权重，可回滚 | ★932，2026-11-20 建仓；效果无公开基准 | Apache-2.0 | 让本机模型逐渐适应自己的 Agent 工作方式 |
+| demo-studio | 编码 Agent 技能 + Playwright 实拍 + ffmpeg 剪辑 | 计划、预演、录真实产品、配音和本地精修 | ★2，但有可访问演示站和完整文档 | MIT | 用已有 Agent 拍产品演示视频 |
+| openset-llm | PrismML llama.cpp 分支上的 CPU 内核和补丁，三值 27B | 无 GPU、8GB 内存提供 OpenAI 兼容接口（速度为自报） | ★2317；快路径需 AVX-512 | MIT | 没有显卡的 x86 Linux 上跑这一档 27B 本地模型 |
+| flyx | 单文件 C++/CUDA 引擎，内置运行时和网页控制台 | 直接跑 GGUF，兼容 OpenAI/Anthropic，可拉起编码 Agent | ★134，2026-11-23 建仓；速度为自报；仅 NVIDIA | Apache-2.0 | 已有 NVIDIA 显卡、想少装环境就跑本地模型 |
 | inkworks-skill | 给编码 Agent 的 three.js 技能：解析运动学 + 工程图风格 kit，无模型文件 | 可单步、拖动和环绕观察的机械原理页，两种版式，可本地录演示 | ★539，2026-11-25 建仓；需本地预览 | MIT | 要用 Agent 做能逐步看懂的 3D 原理页 |
 | ming-image-0-2-design | 6B DiT 设计文生图，与 0.1 共用推理代码，MIT 权重 | UI/海报/主图/空间效果图，可读文字和构图（榜单为自报） | ★240（推理仓）；0.2 权重 2026-11-26 发布，推荐 80GB 显存 | MIT | 要开源权重做设计类出图 |
 | lingbot-navi | 空间记忆编码器 + 视觉语言解码器 + flow matching 轨迹解码，Apache-2.0 | 跨任务 3D 记忆、语言找物和路径规划 | ★5，2026-11-26 首发；评测为 36 回合子集自报 | Apache-2.0 | 要研究「记住场景再导航」的具身模型 |
@@ -494,6 +504,8 @@
 | glm-5-4 | 约 750B 底座上 28 层循环 2 次的 Loop Transformer，1M 上下文 | 编程套餐旗舰，官方定位 Generalized Coding（视频/游戏/CAD 等） | light，闭源服务；权重和 API 尚未开放；数字为官方自报 | 未开放权重 | 要在 Claude Code 等工具里试用智谱循环旗舰，且能接受暂无权重 |
 
 ### 分析
+2026-11-29 每日精选补入 llm.asm、Sage-Med-Preview、OS-Omni、Songe、demo-studio、openset-llm 和 FLYX。llm.asm 把小模型推理压到纯汇编和裸机，和 llama.cpp 不是同一类日常引擎；openset-llm 是 llama.cpp 分支上专攻无 GPU、8GB 跑三值 27B 的补丁，标题速度绑定 AVX-512 且为自报；FLYX 则是面向 NVIDIA 的单文件 GPU 引擎。Songe 补上「在本机 Agent 使用中持续改进本地模型」这一层，效果还没有公开基准。demo-studio 和已有的 product-demo-agent-toolkit 一样录真实产品，但更强调计划、预演和镜头质检。Sage-Med-Preview 是实验室医学多模态权重，成绩为自报，和 LingSante 系列对照时要注意它几乎没有可查源码。OS-Omni 是跨平台 Computer-Use 评测，和库内那些操控工具不是一类。
+
 2026-11-27 补入 inkworks-skill：它不是游戏工作室，而是用解析运动学做可逐步检查的 3D 原理页，和 sprite-stacking、3d-os-scenario-skills 那些资产/特效技能不在同一条线上。
 
 可以分成 7 组：模型（表中前几行）、推理和效率（kimi-k3-in-c、ferrite、mlx-serve、latent-sparse-attention、xerj-query-1）、权重和训练（nesformer、权重空间编程-mit、oumi-faie）、评测（rsi-inference-bench、science-s-last-exam、vybbench）、学习和科研（deeptutor 到 archimedes-reynolds）、内容创作（视频、动效、设计、写作），以及语音（cicada-知了、hy-simulmt、argument-cat、phonic-1）。

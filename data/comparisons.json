@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-27",
+  "updated_at": "2026-11-29",
   "sections": [
     {
       "key": "game",
@@ -1247,6 +1247,14 @@
       "scope": "agent-eng/agent-fleet",
       "rows": [
         {
+          "id": "left-to-solve",
+          "tech": "Lean 4 命题库 + 本机 Agent 领题协议 + 检查器，站点与工具同仓",
+          "capability": "开放数学题由 Lean 判定是否算数，不靠人工改卷",
+          "maturity": "★117，fork/issue 很多；许可证未查到；官网数字会变",
+          "license": "未查到许可证",
+          "use_case": "把自己的编码 Agent 指向可检查的开放数学题"
+        },
+        {
           "id": "icons8-hub",
           "tech": "自托管 Python 调度器，浏览器/Telegram 入口，执行器占独立 worktree",
           "capability": "把一个目标拆到多路 Claude Code 或 Codex，只把决定送回来",
@@ -1584,6 +1592,7 @@
         }
       ],
       "prose": [
+        "2026-11-29 每日精选补入 Left to Solve：面向更广的开放数学题（Erdős、OEIS、Millennium 等），用 Lean 检查器计分；和 pequalnp 一样不能把「已解决」理解成千年问题已被攻克，题目面更宽、公共传播也更热。",
         "2026-11-27 每日精选补入 pequalnp：Brilliant 的公开 Agent 军团攻击 P vs NP 相关命题，和 axiom-stacks 形式化 Stacks Project 是同一类「Agent + Lean」，但这里有在线任务台和红队，并且明确问题仍未解决。",
         "2026-11-27 补入 icons8-hub、andon、cospan，以及评论区发现的 ccc。Hub 把一个目标拆到多路 worktree 上的 Claude Code / Codex；Andon 是单人 Docker 工厂，管 issue 到合并的纪律；Cospan 则让宿主之间异步互派，自己不当控制面。CCC 把同一类「只把决定送给你」的思路用在产品值班和缺陷队列上，许可证是 FSL 而不是一经发布的 MIT。",
         "这一类有三种形态：编程 Agent 控制台（t3-code、coincide、tastecode，以及后来的 recalc 表格工作台、crommacode 游戏化桌面、herdr 终端复用器、agent-teams-ai 看板式自治团队），管的是本机的 CLI Agent；通用 Bot 平台（openmausbot、open-duet-anil-matcha、openduet-copilotkit、rerun），对标 Grok Bot 这类托管 Bot；团队模板和胶水层（bot-teams、hypergrok-trading-desk、relay、the-office-agents）；面向公司组织的商业平台则有后来见到的 agent-ceo。",
@@ -1610,6 +1619,62 @@
       "title": "大模型工具",
       "scope": "category=llm-tools",
       "rows": [
+        {
+          "id": "llm-asm",
+          "tech": "纯 x86-64 NASM 汇编：Qwen3-0.6B 推理、裸机 OS、Mini-GPT 训练器",
+          "capability": "约 15KB 无依赖推理 ELF，可直接启动的聊天 OS",
+          "maturity": "★3000，2026-11-25 建仓；速度为自报",
+          "license": "MIT",
+          "use_case": "读内核、教学和审计，不是日常推理服务"
+        },
+        {
+          "id": "sage-med-preview",
+          "tech": "Intern-S2 上的 35B-A3B 医学多模态预览权重，vLLM 示例",
+          "capability": "医学问答、影像、报告和定位（成绩为自报）",
+          "maturity": "light；GitHub 仅文档，需约 131GiB / H200",
+          "license": "未查到许可证",
+          "use_case": "研究对照，不是临床工具，也跑不了普通电脑"
+        },
+        {
+          "id": "os-omni",
+          "tech": "跨平台 Computer-Use 评测栈，任务按 300 题一波发布",
+          "capability": "Windows/Linux/macOS/iOS/Android/Web 加跨设备流程",
+          "maturity": "★110，Apache-2.0；论文报告 Opus 5.5 低于人类对照",
+          "license": "Apache-2.0",
+          "use_case": "衡量通用 Agent 能否在多个系统上把长任务做完"
+        },
+        {
+          "id": "songe",
+          "tech": "本机 OpenAI 兼容代理 + 空闲时 on-policy LoRA 蒸馏",
+          "capability": "从行动后果里学，通过检查才换权重，可回滚",
+          "maturity": "★932，2026-11-20 建仓；效果无公开基准",
+          "license": "Apache-2.0",
+          "use_case": "让本机模型逐渐适应自己的 Agent 工作方式"
+        },
+        {
+          "id": "demo-studio",
+          "tech": "编码 Agent 技能 + Playwright 实拍 + ffmpeg 剪辑",
+          "capability": "计划、预演、录真实产品、配音和本地精修",
+          "maturity": "★2，但有可访问演示站和完整文档",
+          "license": "MIT",
+          "use_case": "用已有 Agent 拍产品演示视频"
+        },
+        {
+          "id": "openset-llm",
+          "tech": "PrismML llama.cpp 分支上的 CPU 内核和补丁，三值 27B",
+          "capability": "无 GPU、8GB 内存提供 OpenAI 兼容接口（速度为自报）",
+          "maturity": "★2317；快路径需 AVX-512",
+          "license": "MIT",
+          "use_case": "没有显卡的 x86 Linux 上跑这一档 27B 本地模型"
+        },
+        {
+          "id": "flyx",
+          "tech": "单文件 C++/CUDA 引擎，内置运行时和网页控制台",
+          "capability": "直接跑 GGUF，兼容 OpenAI/Anthropic，可拉起编码 Agent",
+          "maturity": "★134，2026-11-23 建仓；速度为自报；仅 NVIDIA",
+          "license": "Apache-2.0",
+          "use_case": "已有 NVIDIA 显卡、想少装环境就跑本地模型"
+        },
         {
           "id": "inkworks-skill",
           "tech": "给编码 Agent 的 three.js 技能：解析运动学 + 工程图风格 kit，无模型文件",
@@ -2285,6 +2350,7 @@
       ],
       "prose": [
         "2026-11-27 每日精选补入 ming-image-0-2-design、lingbot-navi、cloudflare-search-for-agents、inference-proofs 和 posts-design-mcp。前两者是蚂蚁系的开源模型（设计出图与带空间记忆的导航）；Cloudflare 把站内 Agent 搜索做成托管开关；Inference Proofs 比较的是可验证推理成本而不是智能；posts.design 把真实品牌发布图库接到 Agent 技能上。",
+        "2026-11-29 每日精选补入 llm.asm、Sage-Med-Preview、OS-Omni、Songe、demo-studio、openset-llm 和 FLYX。llm.asm 把小模型推理压到纯汇编和裸机，和 llama.cpp 不是同一类日常引擎；openset-llm 是 llama.cpp 分支上专攻无 GPU、8GB 跑三值 27B 的补丁，标题速度绑定 AVX-512 且为自报；FLYX 则是面向 NVIDIA 的单文件 GPU 引擎。Songe 补上「在本机 Agent 使用中持续改进本地模型」这一层，效果还没有公开基准。demo-studio 和已有的 product-demo-agent-toolkit 一样录真实产品，但更强调计划、预演和镜头质检。Sage-Med-Preview 是实验室医学多模态权重，成绩为自报，和 LingSante 系列对照时要注意它几乎没有可查源码。OS-Omni 是跨平台 Computer-Use 评测，和库内那些操控工具不是一类。",
         "2026-11-27 补入 inkworks-skill：它不是游戏工作室，而是用解析运动学做可逐步检查的 3D 原理页，和 sprite-stacking、3d-os-scenario-skills 那些资产/特效技能不在同一条线上。",
         "可以分成 7 组：模型（表中前几行）、推理和效率（kimi-k3-in-c、ferrite、mlx-serve、latent-sparse-attention、xerj-query-1）、权重和训练（nesformer、权重空间编程-mit、oumi-faie）、评测（rsi-inference-bench、science-s-last-exam、vybbench）、学习和科研（deeptutor 到 archimedes-reynolds）、内容创作（视频、动效、设计、写作），以及语音（cicada-知了、hy-simulmt、argument-cat、phonic-1）。",
         "结论 1：模型组全部是 light 分析，因为只有官方博客或 API，没有可验证的代码。开放权重小模型（twil-8b、sensenova-loop-9b-preview）适合本地实验；大模型（mistral-large-4、longcat-2-5）的价值更多在于部署选项。基准数据都是厂商自报。",
