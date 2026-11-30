@@ -1,33 +1,33 @@
 {
   "meta": {
-    "generated_at": "2026-11-29",
+    "generated_at": "2026-11-30",
     "timezone": "Asia/Shanghai",
-    "projects_total": 385,
+    "projects_total": 393,
     "category_counts": {
       "game": 63,
-      "agent-eng": 156,
+      "agent-eng": 164,
       "llm-tools": 100,
       "other": 66
     },
     "subcategory_counts": {
-      "dev-efficiency": 76,
-      "phone-computer-use": 26,
-      "agent-fleet": 54
+      "dev-efficiency": 82,
+      "phone-computer-use": 27,
+      "agent-fleet": 55
     },
     "origin_counts": {
       "bookmark": 159,
       "reply-on-popular-post": 26,
-      "daily-digest": 182,
+      "daily-digest": 190,
       "bookmark+daily-digest": 11,
       "daily-digest+reply-on-popular-post": 5,
       "user-request": 1,
       "user-request+bookmark": 1
     },
     "analysis_counts": {
-      "full": 305,
+      "full": 313,
       "light": 80
     },
-    "analysis_updated_at": "2026-11-29"
+    "analysis_updated_at": "2026-11-30"
   },
   "projects": [
     {
@@ -3687,6 +3687,56 @@
       }
     },
     {
+      "id": "herd-sdlc",
+      "name": "Herd",
+      "summary": "Claude Code 插件：你给出目标和可运行的成功标准，它按红灯先行、先写测试再实现、再自我攻击的顺序推进，只有检查通过才允许收工，并交出带证据的拉取请求。",
+      "category": "agent-eng",
+      "subcategory": "dev-efficiency",
+      "tags": [
+        "开源",
+        "python",
+        "claude-code",
+        "plugin",
+        "tdd",
+        "证据",
+        "apache-2.0"
+      ],
+      "source_url": "https://github.com/Beovulfo/herd-sdlc",
+      "preview_url": "https://github.com/Beovulfo/herd-sdlc/wiki/Quickstart",
+      "post_url": "https://x.com/AlmagroDS/status/2126996351712158085",
+      "author": "Beovulfo（@AlmagroDS）",
+      "models": [
+        "Claude Sonnet 5.5",
+        "Claude Haiku 5.5"
+      ],
+      "first_seen": "2026-11-29",
+      "origin": "daily-digest",
+      "stars": 2,
+      "notes": "2026-11-30 查询 GitHub API：2 星、2 fork，Apache-2.0，语言 Python，2026-11-22 建仓，2026-11-29 仍有推送。README 中的基准（Herd 在 6/6 次运行上全部正确、每次 0.48 美元等）为项目自报，测量日期写的是 2026-11-29，未独立复现。仓库含 plugin/、.claude-plugin/、docs/、tests/ 和 herd.toml，未找到 pyproject.toml，CLI 被说明为仅用 Python 标准库。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Apache-2.0。Claude Code 插件加一个 Python 3.11+、据 README 只依赖标准库的小型 CLI。仓库里有 plugin/、.claude-plugin/、docs/、examples/、tests/ 和供本仓库自用的 herd.toml。默认设计模型是 sonnet、实现模型是 haiku，可在配置里改成包含该名字的模型 id。可选 git worktree（herd/<slug> 分支）以便并行任务；默认会用 gh 打开以证据为正文的拉取请求，也可在 herd.toml 关闭。风险地板可按路径把 migrations/auth/billing 等标为高风险。",
+        "method": "你写出目标和每条带检查命令的标准（退出码 0 为通过，标准原文不会被改弱）。流程是：规划若干攻击 → 红灯先行（代码出现前检查必须失败）→ 先写测试再实现 → 尝试攻破自己的工作 → herd verify。失败回到构建；通过后 herd done 收集输出、提交 SHA 和时间戳等证据。Stop gate 拦住在检查通过前宣布完成。手写用例可用 --cases 核对完整输出。高风险路径在构建前会多一次人的确认，并且不走「quick fix」捷径。",
+        "features": [
+          "用 /herd:run 给出目标，Agent 按红灯、测试、攻击和验证的顺序自动推进",
+          "只有可运行检查全部通过才允许结束，并输出可审的证据（默认可写成 PR 描述）",
+          "可按路径设风险地板，可用独立 worktree 并行任务，也可用 herd.toml 换设计/实现模型"
+        ],
+        "highlights": [
+          "把「证明做完」做成收工条件，而不是靠 Agent 口头说完成，和只用提示词约束的流程不同",
+          "README 用同一套基准对比「带 Herd 的 Sonnet+Haiku」和「不用插件的 Sonnet/Haiku/Opus」，数据需按自报理解",
+          "插件可安装，有 CI 徽章、wiki 和演示动画，文档把步骤画成了流程图"
+        ],
+        "limitations": [
+          "只针对 Claude Code，并需要本机 Python 3.11+ 和 git；打开 PR 还要 GitHub 远程和 gh",
+          "基准数字为项目自报（6/6、0.48 美元等），样本很小，未独立复现，不能当成通用质量证明",
+          "2026-11-30 查询仅 2 星；检查是你提供的 shell 命令，标准写偏了，闸门也会跟着偏"
+        ],
+        "comparison": "和 Popcorn、Ratchet、agentest 都在解决「Agent 自称做完但其实没有」。Popcorn 强制通用阶段和人的批准，不规定必须红灯先行；Ratchet 强制的是技能里的命令规则，不负责把一个目标做成带证据的 PR。agentest 是事后对着轨迹做离线规则审计。Herd 更像自动驾驶的 TDD 加攻击加收工闸门，流程更死、也更窄。若已经在 Claude Code 里把目标和检查写清楚、希望它自己跑到能证明为止，用 Herd；若只是不想让它跳过你们的工作流，用 Popcorn。",
+        "researched_at": "2026-11-30"
+      }
+    },
+    {
       "id": "clickhouse-loom",
       "name": "Loom（ClickHouse）",
       "summary": "ClickHouse 开源的自托管 MCP 服务：为 Claude Code、Codex、Cursor 等编码 Agent 提供共享长期记忆、带引用的文档检索，以及挂在文件和符号上的代码索引。",
@@ -3736,6 +3786,55 @@
         ],
         "comparison": "和 tokeneconomizer、omnigraph、elephant-goldfish-model、vercel-eve 都处理 Agent 记忆或上下文，但分工不同。TokenEconomizer 做仓库精简和按需加载以省 token；Omnigraph 是带分支合并的多 Agent 图数据库；EGM 用无记忆子 Agent 做设计评审；eve 用约定目录持久化 Agent。Loom 把共享记忆、文档检索和代码索引做成可接多种编码 Agent 的自托管 MCP。要给 Claude Code/Codex/Cursor 补跨会话团队记忆和代码定位，看 Loom；只想压缩当前仓库上下文，看 TokenEconomizer；要图结构的共享状态，看 Omnigraph。",
         "researched_at": "2026-11-22"
+      }
+    },
+    {
+      "id": "mcp-shelf",
+      "name": "MCP Shelf",
+      "summary": "轻量自托管 MCP 网关和工作台：上游 MCP 服务器只配置一次，各编码 Agent 只接入 Shelf，用三条元工具按需发现和调用已批准的工具。",
+      "category": "agent-eng",
+      "subcategory": "dev-efficiency",
+      "tags": [
+        "开源",
+        "mcp",
+        "javascript",
+        "网关",
+        "自托管",
+        "claude-code",
+        "codex",
+        "antigravity",
+        "mit"
+      ],
+      "source_url": "https://github.com/zhangtyzzz/mcp-shelf",
+      "preview_url": "",
+      "post_url": "https://x.com/Tian_yi_/status/2126870193607778692",
+      "author": "zhangtyzzz（@Tian_yi_）",
+      "models": [],
+      "first_seen": "2026-11-29",
+      "origin": "daily-digest",
+      "stars": 0,
+      "notes": "2026-11-30 查询 GitHub API：0 星，MIT，语言 JavaScript，默认分支 master，包版本 0.9.1，2026-11-27 建仓，2026-11-29 仍有推送。需要 Node.js 22+。提供 Dockerfile / docker-compose、英文和中文 README、src/ 与零构建 ESM 的 ui/。本地工作台默认在 127.0.0.1:8787。无独立官网，preview_url 留空。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "MIT。Node.js 22+ 的零构建 ESM 网关，入口是 src/main.mjs，命令为 mcp-shelf。运行时依赖只有 @modelcontextprotocol/sdk 1.32.2 和 ajv 8.20.0；测试用 Node 内置 test 和 playwright-core。仓库含 ui/ 工作台、docs/、Dockerfile 和 docker-compose。本地模式在回环地址提供工作台；远程模式可用 Docker 放在 Caddy 等反向代理后面。Agent 经 Streamable HTTP 接入，可用 OAuth 2.1 或 Bearer。默认拒绝，工具需在目录里批准后才对外暴露。",
+        "method": "各宿主不再各自维护一份上游 MCP 列表，而是只注册 Shelf。它向客户端暴露三条元工具：list_mcps 列出已启用连接和批准工具概要，search_tool 按关键词或 tool_id 取回 schema，call_tool 在本地 JSON Schema 校验后按 server/tool 去调用上游。initialize.instructions 和元工具描述里会注入服务器摘要，避免模型不知道有哪些服务器。工具定义变更可通过已认证的 SSE（GET /mcp 或带 profile 的路径）发 notifications/tools/list_changed。工作台和支持 --json 的 CLI 都能添加连接、拉取并批准工具、配置访问 profile，以及导出导入。",
+        "features": [
+          "一次配置上游 MCP，在 Claude Code、Codex、Antigravity、Grok Build 等客户端之间共享",
+          "默认只暴露三条元工具，按需搜索和调用，以减少把全部工具 schema 塞进上下文",
+          "工作台批准工具、实时试用和活动日志；可用 Docker 自托管，也可用 CLI 让 Agent 自己完成部署和备份"
+        ],
+        "highlights": [
+          "针对「每个 Agent 复制一份 MCP 配置、上下文被巨型 schema 撑爆」这两个具体问题，而不是再做一个通用代理",
+          "依赖很少，UI 零构建，同时有中英文文档、架构图、Docker 和测试脚本",
+          "默认拒绝加 schema 校验，并把治理放在工作台和 profile 上"
+        ],
+        "limitations": [
+          "2026-11-30 查询仍是 0 星的新项目，生产稳定性未独立验证",
+          "客户端必须改成只连 Shelf，并最好能处理 tools/list_changed；仍缓存整份工具表、不听通知的宿主，收益会变小",
+          "OAuth 和远程部署的信任边界需要按文档自行核对，本次未做渗透或兼容性实测"
+        ],
+        "comparison": "库内几乎没有同类的「一次配置、按需发现、多 Agent 共享」MCP 工具目录。openmoat 和 panel-firewall 也是代理或闸门，但目标是安全隔离和人工批准，不是压缩工具目录。rigdepot 把技能和 MCP 配置同步到各本机工具，不在运行时做网关。若痛点是每个宿主各写一份 MCP、上下文被工具表撑满，用 MCP Shelf；若痛点是危险工具必须人批，应看 Panel 或 OpenMoat。",
+        "researched_at": "2026-11-30"
       }
     },
     {
@@ -4506,6 +4605,104 @@
       }
     },
     {
+      "id": "popcorn",
+      "name": "Popcorn",
+      "summary": "用一份 YAML 工作流强制编码 Agent 走完 Plan → Build → Test → Review 等阶段：靠 hook 卡住跳步、未通过门禁或未经你批准的推送，而不是再写一成长提示词。",
+      "category": "agent-eng",
+      "subcategory": "dev-efficiency",
+      "tags": [
+        "开源",
+        "typescript",
+        "claude-code",
+        "plugin",
+        "hook",
+        "工作流",
+        "yaml",
+        "mit"
+      ],
+      "source_url": "https://github.com/l0ger/popcorn",
+      "preview_url": "https://popcorn.build",
+      "post_url": "https://x.com/MehdiGeran/status/2126954841201316228",
+      "author": "l0ger（@MehdiGeran）",
+      "models": [],
+      "first_seen": "2026-11-29",
+      "origin": "daily-digest",
+      "stars": 2,
+      "notes": "2026-11-30 查询 GitHub API：2 星、0 fork，MIT，语言 TypeScript，包名 popcorn-workflows，版本 0.1.0，2026-11-24 建仓，2026-11-26 最后推送。官网 popcorn.build。README 写明目前是 Claude Code 插件，GitHub Copilot 支持在路线图上。仓库自带 vitest 与 e2e 脚本。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "MIT。TypeScript（Node 20+）单体仓：src/ 下的 CLI 用 esbuild 打进 plugin/dist/popcorn.mjs，另有 .claude-plugin/、tests/（vitest）和文档。依赖是 yaml、ajv 和 picomatch，无其它运行时框架。工作流写在项目的 .popcorn/workflow.yaml，经 Claude Code hook 在阶段门禁、路径白名单、命令拒绝和审批上强制执行。内置产品经理、架构、实现、测试以及代码/质量/安全评审等 Agent，可用项目里的 .claude/agents/*.md 覆盖。使用项目已有的 .mcp.json，并可按阶段限制允许的 MCP 服务器。",
+        "method": "核心判断是：提示词和 CLAUDE.md 只是建议，阶段顺序必须由引擎保证。Agent 一次只做一个阶段，门禁命令（如 npm test）通过才能结束该阶段；通过结果按工作区状态缓存，失败总会重跑。需要人批准的阶段只能由你输入 popcorn approve，Agent 没有批准命令。git push、合并等受守护命令在批准或评审通过前会被拒绝；阶段还可限制可编辑路径。评审 Agent 必须提交符合 JSON Schema 的裁决，高严重度发现会打回 Build。没有正在进行的 run 时，Popcorn 保持隐形，以免干扰日常编辑。",
+        "features": [
+          "用 YAML 定义阶段、门禁命令、审批、可编辑路径、允许的命令和 MCP，改文件即改流程",
+          "阻止跳过测试、未经批准的 push，以及 Agent 改写自己的规则；评审结果可回到 GitHub PR",
+          "附带可覆盖的内置角色 Agent，并复用仓库已有的 MCP 配置"
+        ],
+        "highlights": [
+          "把「不要跳步」做成 hook 级保证，而不是再加一段提示词，定位清楚",
+          "安全模型写明：只有人能批准，Agent 不能批准自己；无 run 时不加干预",
+          "有官网、类型检查和 vitest，仓库结构完整，尽管星标还很少"
+        ],
+        "limitations": [
+          "目前只作为 Claude Code 插件运行，Copilot 仍在路线图，不能当成跨宿主方案",
+          "2026-11-30 查询仅 2 星，最后推送在 2026-11-26，实际约束力取决于 hook 是否被正确安装",
+          "门禁是 shell 命令通过与否，不能替代对业务正确性的独立验证"
+        ],
+        "comparison": "和 Ratchet、Herd、tagteam 都强化「Agent 不能只靠自觉」。Ratchet 强制的是技能文档里的命令/写入规则；Popcorn 强制的是整条开发阶段和人的批准。Herd 是「先给目标，再以可运行检查和证据收尾」的自动驾驶插件，流程更固定。tagteam 解决的是换 Agent 时的交接。和 ai-werk-skills、superpowers 相比，后两者主要是技能和方法论，Popcorn 把流程写进 YAML 并用 hook 卡住。只要 Claude Code、并且希望测试和评审不能被跳过，用 Popcorn；只要跨宿主拦住 npm 或受保护路径，用 Ratchet。",
+        "researched_at": "2026-11-30"
+      }
+    },
+    {
+      "id": "ratchet",
+      "name": "Ratchet",
+      "summary": "把 CLAUDE.md、AGENTS.md 和 SKILL.md 里的护栏编成确定性规则：先 lint 技能文本，再在编码 Agent 的 hook 里于工具调用前拦截，并给出可执行的修正命令。",
+      "category": "agent-eng",
+      "subcategory": "dev-efficiency",
+      "tags": [
+        "开源",
+        "rust",
+        "cli",
+        "hook",
+        "skill",
+        "agents.md",
+        "claude-code",
+        "codex",
+        "cursor",
+        "mit"
+      ],
+      "source_url": "https://github.com/itsthecsguy/ratchet",
+      "preview_url": "",
+      "post_url": "https://x.com/thecsguy/status/2127081261240136018",
+      "author": "itsthecsguy（@thecsguy）",
+      "models": [],
+      "first_seen": "2026-11-29",
+      "origin": "daily-digest",
+      "stars": 100,
+      "notes": "2026-11-30 查询 GitHub API：100 星、3 fork，MIT，语言 Rust，2026-11-28 建仓，2026-11-29 仍有推送。作者同日发帖宣布开源。README 所写 lint 约 36 ms、hook 约 1.8 ms 为自报；评论区有用户自报在 Linux 上 lint 102 个 SKILL.md 用了 18 ms、PreToolUse 冷启动 p50 为 3.1 ms，未独立复现。作者在评论中说明 hook 默认 fail-open，以免出错或超时把会话卡死，fail-open 会记入 ratchet doctor。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "MIT。Rust 工作区，二进制约 5 MB，crates 分为 ratchet-core（无 IO 的纯逻辑）、ratchet-shell（shell 词法）、ratchet-syntax（技能块与 checks.yaml 解析）、ratchet-io（git、状态和 hook 配置）、ratchet-hook、ratchet-modeltest 和 ratchet-cli。全部 crate 使用 #![forbid(unsafe_code)]。不接 API Key，默认离线。ratchet setup 把规则编译进各 harness 的原生 hook（PreToolUse / PostToolUse / Stop），并写入 .git/info/exclude；也支持 Git pre-commit 和 CI。文档写明支持 9 种编码 Agent 宿主，架构说明里点名 Claude Code、Antigravity、Codex、Cursor、Gemini、Amp、Copilot、OpenCode，以及自定义 cmd: 和 .ratchet/models.yaml。",
+        "method": "强制执行不经过大模型。规则写在指导文档的 typed rule 块里，也可放进 .ratchet/checks.yaml。Agent 发起 Bash 等工具调用时，宿主在执行前把 JSON 交给短生命周期的 ratchet 进程：它确定性分析命令（含 sh -c、管道、环境前缀），匹配 deny/use/fix，再把拒绝和可执行的修正命令交回模型。规则有 shadow / warn / ask / enforce 四档；一次性放行用 ratchet approve，不必关闭整条规则。ratchet lint 则检查技能文本里未落地的断言、过期路径、坏链和跨文件/lockfile 矛盾。",
+        "features": [
+          "把已有 CLAUDE.md / AGENTS.md / SKILL.md 编成可 lint、可强制执行的规则，并给出具体 fix 命令",
+          "在工具调用前拦截禁用命令、受保护写入、diff 模式和跳过测试，也可在 Stop 时检查",
+          "一次安装可同步到多种编码宿主，并可用于 pre-commit 和 CI；ratchet test --models 可对宿主做夹具测试"
+        ],
+        "highlights": [
+          "2026-11-28 建仓，次日开源；2026-11-30 查询已 100 星。原帖互动明显高于同日其他项目展示",
+          "执行路径明确不调用 LLM，架构把纯逻辑和 IO 分开，并禁止 unsafe",
+          "和只写在 Markdown 里的「请遵守」不同，它把规则推进 hook，失败时还告诉 Agent 该改成什么"
+        ],
+        "limitations": [
+          "拦截能力取决于宿主是否提供可靠的 PreToolUse 等 hook，以及规则能否被写成确定性匹配；语义层面的判断仍留在散文里",
+          "作者说明 hook 默认 fail-open，出错或超时不会阻断会话，因此不能把它当成绝对安全边界",
+          "lint/hook 耗时和「9 种宿主」覆盖度为项目自报，未独立复现；项目仍很新，接口可能还会变"
+        ],
+        "comparison": "和 openmoat、panel-firewall、landmine、stroq 同属确定性闸门，但对象不同：Ratchet 专门把写在技能/AGENTS.md 里的规则变成调用前检查，并返回可执行修正。openmoat 偏沙箱和敏感文件隔离，panel-firewall 偏 MCP 工具审批与回执，landmine 提醒当前依赖里的已知漏洞，stroq 偏事后审计会话。和 popcorn、tagteam 可叠加：前者强制阶段工作流，后者做跨 Agent 交接和路径约束。和 agents-md 不同，后者只是一份文档。",
+        "researched_at": "2026-11-30"
+      }
+    },
+    {
       "id": "refactoring-ui-skill",
       "name": "Refactoring UI Skill",
       "summary": "把《Refactoring UI》拆成 151 条可追溯规则的 Claude 技能，给 AI 写的界面做约束和诊断走查。",
@@ -4955,6 +5152,53 @@
         ],
         "comparison": "和 unslop 都在去 AI 味：unslop 改已有界面，stageshow 从零做展示素材。和 huashu-motion、motion-graphics-music-video-skill（大模型工具类）在动效上有交集。",
         "researched_at": "2026-11-10"
+      }
+    },
+    {
+      "id": "stepfork",
+      "name": "Stepfork",
+      "summary": "本地优先的 Python 工具：把一次 Agent 运行录成 .sftrace，冻结重放工具和模型调用，对比行为差异，并导出可回归的 pytest 测试。",
+      "category": "agent-eng",
+      "subcategory": "dev-efficiency",
+      "tags": [
+        "开源",
+        "python",
+        "pytest",
+        "评测",
+        "回放",
+        "langchain",
+        "apache-2.0"
+      ],
+      "source_url": "https://github.com/utsab345/stepfork",
+      "preview_url": "https://utsab345.github.io/stepfork/",
+      "post_url": "",
+      "author": "utsab345",
+      "models": [],
+      "first_seen": "2026-11-29",
+      "origin": "daily-digest",
+      "stars": 4,
+      "notes": "2026-11-30 查询 GitHub API：4 星、2 fork，Apache-2.0，语言 Python，2026-10-07 建仓，2026-11-29 仍有推送。文档站与 PyPI 上的当前版本为 0.3.0。当天的公开报道把它和其他开源 Agent 工具一起介绍。未查到作者在 X 上的首发帖，故 post_url 留空。项目自称 experimental。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Apache-2.0。Python 3.11–3.13 工具包，包名 stepfork，可用 pip 安装。仓库含 src/、tests/、examples/、docs/（MkDocs）、pyproject.toml 和较长的 CHANGELOG、PRODUCT_ROADMAP。核心产物是带规范 JSON 和 SHA-256 完整性校验的 .sftrace v0.1 包。可选适配 OpenAI Python SDK 和 LangGraph 的非流式调用，并能为 RAG 记录检索证据与节点上下文。文档强调轨迹的录制、回放、对比和导出都在本地进行，不把 trace 传到远程服务。",
+        "method": "先把失败或待回归的运行录下来（含被插桩的工具调用、LLM 请求、最终输出，运行抛错也可以录）。冻结回放时，已记录的工具和模型调用不会再执行真实函数体，而是用记录作答，从而可重复。然后对比错误版本和修正版本在等价依赖调用上的行为，再导出一条 pytest：在错误代码上应失败，在修正后应通过。另有本地命名基线和 CI 门。文档也写了尽力的密钥脱敏，以及这些检查的边界。",
+        "features": [
+          "把一次 Agent 运行录成可携带的 .sftrace，并可做完整性校验",
+          "冻结回放已插桩的工具和模型调用，对比修正前后的行为差异",
+          "导出可放进 CI 的 pytest，并提供离线示例和可选的 LangGraph / OpenAI 适配"
+        ],
+        "highlights": [
+          "专门针对「Agent 行为回归难以写成单元测试」这件小事，产品文档和版本说明比较完整",
+          "本地优先：回放和导出不把轨迹上传；格式和完整性校验写得清楚",
+          "v0.3.0 补了 RAG 证据和节点上下文，说明它不只是玩具录制器"
+        ],
+        "limitations": [
+          "文档写明项目仍是 experimental；只有被插桩的依赖才会被冻结，Agent 自己在插桩边界外发起的网络请求仍可能发生",
+          "2026-11-30 查询仅 4 星，可选适配目前是非流式的 OpenAI SDK 与 LangGraph，不是所有 Agent 框架的即插即用",
+          "未查到作者当天的 X 原帖；脱敏是尽力而为，不能当成完善的密钥保险"
+        ],
+        "comparison": "库内几乎没有同类的「录制 Agent 运行 → 冻结回放 → 导出 pytest」工具。agentest 是对已有 OpenTelemetry 轨迹做离线规则检查，不负责重放和生成回归测试。Herd、Popcorn 在开发过程中拦未完成的工作，不保存一次失败运行以便日后对照。若要把某次错误订票或错误退款变成可重复的测试，用 Stepfork；若要当场挡住「没跑测试就说做完」，用 Herd 或 Popcorn。",
+        "researched_at": "2026-11-30"
       }
     },
     {
@@ -6365,6 +6609,54 @@
       }
     },
     {
+      "id": "tagteam",
+      "name": "tagteam",
+      "summary": "在编码 Agent 中途额度用尽或退出时，保存一份带 git 状态校验的交接单，并拉起下一个已配置的 Agent，从下一步继续；也可在会话中拦住对受保护路径的编辑。",
+      "category": "agent-eng",
+      "subcategory": "dev-efficiency",
+      "tags": [
+        "开源",
+        "javascript",
+        "cli",
+        "mcp",
+        "handoff",
+        "claude-code",
+        "codex",
+        "apache-2.0"
+      ],
+      "source_url": "https://github.com/MHRabea/tagteam",
+      "preview_url": "https://www.npmjs.com/package/tagteam-ai",
+      "post_url": "https://x.com/Mhmd9925/status/2126964806364311750",
+      "author": "MHRabea（@Mhmd9925）",
+      "models": [],
+      "first_seen": "2026-11-29",
+      "origin": "daily-digest",
+      "stars": 1,
+      "notes": "2026-11-30 查询 GitHub API：1 星、1 fork，Apache-2.0，语言 JavaScript，npm 包名 tagteam-ai，2026-11-25 建仓，2026-11-29 仍有推送。可用 npm、Homebrew 或 Scoop 安装。README 演示了真实的 Claude Code 与 Codex 接力，并有 CI 徽章。作者强调不代管或切换各家订阅登录，只用用户自己的密钥。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Apache-2.0。Node.js 20+ 的 CLI 和 MCP 服务器（npm 包 tagteam-ai），仓库含 src/、templates/、test/、docs/、GitHub Action 和 Homebrew/Scoop 配方。tagteam install <agent> 会把 hook 和 MCP 写进仓库：Claude Code 写入 .claude/settings.local.json 与 .mcp.json；Gemini CLI、Antigravity 也有对应文件；Codex 主要靠规则文件、MCP/CLI 和 CI。交接单包含任务、已完成项、下一步、约束和测试状态，并盖上 git 状态。也可用 tagteam constraint 为路径加编辑护栏。",
+        "method": "用 tagteam 代替直接启动 claude 等命令。会话因额度、崩溃或主动退出而结束时，会尽量保存交接：优先让当前 Agent 写，不行就用你配置的其他 profile 里较便宜的模型根据脱敏记录和 diff 写，再不行也至少保存 git 状态和最近消息。下一任 Agent 启动时读到这份交接，若中间有新的提交或编辑，会先收到漂移警告。--auto-switch 可在遇到用量上限时自动切到链上的下一个 profile。约束在会话 hook 里拒绝匹配路径的 Edit/Write，交接时再次标记，也可在 CI 和 PR 上强制。",
+        "features": [
+          "把未完成任务保存成带 git 校验的交接单，并启动下一个已配置 Agent 从下一步继续",
+          "额度用尽时可按 profile 链自动切换；交接缺失或下一步写得含糊时会提示补全",
+          "可用约束保护指定路径，在会话中拦截、在交接时提醒，并可选在 CI 中失败"
+        ],
+        "highlights": [
+          "直接对准「20 美元 Claude 套餐中途用尽」这种常见中断，而不是再做一款新的编码 Agent",
+          "交接有 git 状态和漂移警告，比只贴一段聊天摘要更可验证",
+          "同时提供 hook 护栏和 MCP 工具，安装方式覆盖 npm / brew / scoop"
+        ],
+        "limitations": [
+          "2026-11-30 查询仅 1 星，自动摘要交接的质量和各宿主 hook 的完整度未独立验证",
+          "它对 Codex 等宿主的护栏能力弱于 Claude Code（文档表格显示部分能力只在 CI/状态层）",
+          "切换的是你已经付费的其他提供商，不能凭空增加额度；密钥和登录仍要自己管理"
+        ],
+        "comparison": "和 usage-wizard、relay、cospan 都涉及跨会话或跨 Agent 的上下文。usage-wizard 是 Mac 菜单栏，提示该何时新开 Claude Code 对话并用两步交接带走结论，不负责启动另一个提供商。relay 是在不同 CLI Agent 之间搬家上下文的零依赖工具。cospan 让一个宿主在后台异步调用另一个宿主，自己不必停下来。tagteam 的重点是额度用尽或退出后的可验证交接，外加路径约束。和 Ratchet 也可一起用：Ratchet 管技能规则，tagteam 管换人和护栏路径。",
+        "researched_at": "2026-11-30"
+      }
+    },
+    {
       "id": "unslop",
       "name": "unslop",
       "summary": "给 Claude Code/Codex 的设计技能，专门压掉常见 AI 味视觉。",
@@ -7280,6 +7572,57 @@
         ],
         "comparison": "和 hermes-voice（语音交互 Agent）同涉语音，但 hermes-voice 面向与用户本人对话，Smitline 让 Agent 代表用户对外打电话和开会；库内此前没有电话/会议型 Agent 工具。",
         "researched_at": "2026-11-13"
+      }
+    },
+    {
+      "id": "webbrain",
+      "name": "WebBrain",
+      "summary": "装在 Chrome、Firefox 和 Edge 侧边栏里的开源浏览器 Agent：可以问答当前页面，也可以点击、输入、填表并跑多步工作流，模型可选用本地 llama.cpp / Ollama 或云端接口。",
+      "category": "agent-eng",
+      "subcategory": "phone-computer-use",
+      "tags": [
+        "开源",
+        "浏览器",
+        "chrome",
+        "firefox",
+        "javascript",
+        "mcp",
+        "本地模型",
+        "ollama",
+        "gpl-3"
+      ],
+      "source_url": "https://github.com/webbrain-one/webbrain",
+      "preview_url": "https://webbrain.one",
+      "post_url": "https://x.com/betterhn20/status/2126916237867319341",
+      "author": "webbrain-one",
+      "models": [
+        "WebBrain Compass 1.0"
+      ],
+      "first_seen": "2026-11-29",
+      "origin": "daily-digest",
+      "stars": 1787,
+      "notes": "2026-11-30 查询 GitHub API：1787 星、242 fork，许可证 SPDX 为 NOASSERTION，README 写明 GPL-3.0-or-later，语言 JavaScript，2026-04-06 建仓，2026-11-29 仍有推送。当天出现 Show HN（https://news.ycombinator.com/item?id=50684551）及多条转述，强调本地大模型支持。未查到官方账号在过去约 24 小时内的首发帖，post_url 用一条 Show HN 聚合帖。Chrome / Firefox / Edge 扩展商店均有上架。默认托管模型 WebBrain Compass 1.0 的数据路径未在本次通读中逐项核实。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "GPL-3.0-or-later。JavaScript 单体仓库：Chrome/Firefox 扩展源码在 src/，另有 mcp-server、webbrain-systray（Companion 桌面端）、LM Studio 插件和文档站。侧边栏 UI 经 runtime 消息与后台 service worker 通信；后台里是 agent 循环、工具、规划器、权限闸和按站点适配。页面操作走无障碍树（accessibility-tree）和内容脚本，Chromium 上另有 CDP 与 offscreen。模型层接本地 OpenAI 兼容服务（llama.cpp、Ollama、vLLM、LM Studio 等）和大量云端卡；README 自述 Chromium 上有 151 张内置提供商卡（Firefox 150），并有 WebGPU / 本地 ONNX 等选项。默认模型是无需密钥的 WebBrain Compass 1.0。",
+        "method": "三种模式控制权限：Ask 只读，Act 可点击、输入、导航、上传下载和填表，Dev 再加源码、样式、控制台和可逆编辑。默认自动选模式，也可用 /ask、/act、/dev 指定。Act/Dev 可先生成结构化计划，经批准后钉在草稿再执行工具。动作主要依据无障碍树而不是易碎选择器；在支持视觉的模型上可走「Tesla」模式，按截图坐标点击，并只发送变化区域。多步循环有步数上限（文档写默认 130、最高 195，均为项目说明），到限可按 Continue。成功的运行可存成可复用工作流，也支持 /schedule 和 /watch。",
+        "features": [
+          "在已打开的标签旁边用侧边栏问答页面，或自动完成点击、填表、上传下载等多步任务",
+          "可接本地模型或云端 API，并提供 MCP，以便 Claude Code、Codex、Cursor 等把浏览器任务交给它",
+          "带计划批准、按站点权限、工作流保存、定时与页面监视；另有 Companion 桌面端方便管理本地模型"
+        ],
+        "highlights": [
+          "2026-11-30 查询已 1787 星、242 fork，扩展已上架三大商店，文档和架构说明完整",
+          "把本地 LLM 当作一等支持，而不只是再包一层云端浏览器 Agent",
+          "权限模型清楚：Ask/Act/Dev 分离，重要动作前有站点权限提示，并可用计划批准再执行"
+        ],
+        "limitations": [
+          "许可证是 GPL-3.0-or-later，接入闭源产品前需要自行评估传染性",
+          "仓库从 2026-04 就存在，当天新闻主要是 Show HN 和本地模型能力的集中展示，不是从零发布",
+          "默认 Compass 以及可选的验证码求解等能力会把数据送到何处，本次未逐项核对；Firefox 临时加载会在退出后消失，正式安装需商店签名"
+        ],
+        "comparison": "和 opencode-browse、tencent-browserskill 都做浏览器操控，但后两者是让编程 Agent 通过扩展或 CLI 操作你已登录的浏览器；WebBrain 本身就是浏览器里的侧边栏 Agent，并可直接接本地模型。karpo-browser 是库/CLI/MCP，把点击交给一次前向的决策模型，面向开发者集成。moli、obscura 是无头浏览引擎，不是用户侧扩展。若要在自己正在看的页面上问、填、跑流程，并尽量把数据留在本机，看 WebBrain；若要让 Claude Code 接管已有标签，应看 opencode-browse 或 BrowserSkill。",
+        "researched_at": "2026-11-30"
       }
     },
     {
@@ -8538,6 +8881,55 @@
         ],
         "comparison": "和 dusk bot、OpenMausBot 最近：都想在自己的机器上养一队常驻机器人并沿用已有模型订阅。Eta 是 MIT 的单体 Bun 宿主加 Web，默认自研循环，也可选接 Claude Code 等；dusk bot 是非商用许可的桌面产品；OpenMausBot 更成熟，强调给每个 bot 云桌面或本地 VM。和 AgentRun 都支持 Claude Code、Codex、OpenCode、pi，但 AgentRun 包在现成 CLI 外面做学习、断点恢复和统一控制台；Eta 先有自己的会话与任务板，外部运行时是可选缝。和 LoopForge 都有审批和多 Agent 分工，但 LoopForge 是团队交付平台（SOP、Docker 沙箱、成本记账），Eta 是个人工作台，隔离弱得多，不能当成它的替代。AutoSwarm 是研究型上下文打通框架，和 Eta 这种带 UI 的产品工作台不是一类。若你要的是可检查、可带走的个人多 Agent 小队，值得在常开的机器上试用 eta-host；若你要的是可恢复的 CLI 编排或带沙箱的团队 SOP，应继续用 AgentRun 或 LoopForge，而不是用 Eta 替换它们。",
         "researched_at": "2026-11-18"
+      }
+    },
+    {
+      "id": "forgebraid",
+      "name": "ForgeBraid",
+      "summary": "跨 Linux、macOS 和 Windows 的开源桌面应用与 CLI：把本地仓库树和 Claude Code、Codex、Antigravity 的会话、记忆、指令文件放在一起管理，移动或重命名项目前会给出可回滚的计划。",
+      "category": "agent-eng",
+      "subcategory": "agent-fleet",
+      "tags": [
+        "开源",
+        "rust",
+        "桌面应用",
+        "cli",
+        "iced",
+        "claude-code",
+        "codex",
+        "antigravity",
+        "mit"
+      ],
+      "source_url": "https://github.com/ilyakubryakov/forgebraid",
+      "preview_url": "https://github.com/ilyakubryakov/forgebraid/releases/latest",
+      "post_url": "https://x.com/k3lmiir_0x/status/2127138160593305974",
+      "author": "Ilya Kubryakov（ilyakubryakov / @k3lmiir_0x）",
+      "models": [],
+      "first_seen": "2026-11-29",
+      "origin": "daily-digest",
+      "stars": 0,
+      "notes": "2026-11-30 查询 GitHub API：0 星、0 fork，MIT，语言 Rust，2026-11-29 建仓并推送。作者 Cargo.toml 写明版本 1.0.0。macOS/Windows 上查看正在运行的 Agent 进程，README 写明检查是部分的，因为系统会隐藏部分进程。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "MIT。Rust 2024 工作区：forgebraid-core（rusqlite 捆绑 SQLite、toml_edit、trash、zstd、sha2）、forgebraid-cli（命令名 fbraid）和 forgebraid-gui（二进制名 forgebraid）。桌面界面用 iced 0.14，文件对话框用 rfd；Linux 托盘用 ksni，macOS/Windows 用 tray-icon。扫描项目根目录，识别仓库、嵌套仓库、链接 worktree，以及带构建或 Agent 文件的普通文件夹。",
+        "method": "把「项目」当作主对象：树里显示分支、未提交改动、领先/落后提交，以及远程类型（作者把指向自己主机的远程标为个人，本地路径为 local，其余为工作远程，向工作远程推送会先确认）。对 Claude Code、Codex 和 Antigravity，它汇总指令文件（AGENTS.md / CLAUDE.md / GEMINI.md）是否漂移、历史和当前会话、Claude Code 的项目记忆，并可用开始/继续/恢复在终端里打开宿主。移动或重命名先生成可读计划（将改哪些文件、哪些 Agent 数据目录会跟着走、哪些它不会碰），写入日志和备份后再执行，verify 检查 git 与引用，rollback 可恢复。删除走系统回收站，并先列出将丢失的未提交改动、孤立提交和仍在使用该目录的进程。",
+        "features": [
+          "在一棵树里查看所有仓库的 git 状态、远程归属和 Agent 相关文件，并按脏、超前、工作远程、Agent 等过滤",
+          "查看并继续 Claude Code / Codex / Antigravity 的会话与记忆，可把最近提交或未提交 diff 交给第二个 Agent 交叉审查",
+          "移动、重命名和删除都先出计划，移动可回滚，删除进回收站；应用也可把自身源码当作一个项目来重建并重启"
+        ],
+        "highlights": [
+          "同日建仓并发帖，README 对「搬家会拆掉 Agent 数据」这个问题写得很具体，而不是再做一个会话调度器",
+          "桌面端和 CLI 分开，核心状态用 SQLite，移动计划带日志和备份，工程结构清楚",
+          "把个人远程和工作远程分开，并向工作远程推送时先确认，适合同时有公司和自己的仓库的人"
+        ],
+        "limitations": [
+          "2026-11-30 查询仍是 0 星的首日项目，成熟度和测试覆盖未独立验证",
+          "一等支持目前是 Claude Code、Codex 和 Antigravity；其他宿主未在 README 中列为同等支持",
+          "macOS/Windows 上检测正在运行的会话是部分的；移动计划不会改它声明不会碰的外部引用，仍需人工检查"
+        ],
+        "comparison": "和 icons8-hub、paradev、coincide、herdr 都围绕多个编码 Agent，但 ForgeBraid 不是调度器：它不管并行派活，而是把仓库树和各 Agent 的会话、记忆、指令文件放在一起，并安全地搬家。sessionly、swarmy 是花费或现场状态的观测层，不管理目录。若要把一个目标拆到多路 worktree，用 Hub 或 paradev；若只是并排切换已有会话，用 coincide；若要在本机管很多仓库、搬家时不拆掉 Agent 数据，用 ForgeBraid。",
+        "researched_at": "2026-11-30"
       }
     },
     {

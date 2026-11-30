@@ -122,6 +122,12 @@
 
 | 项目 id | 技术路线 | 核心能力 | 成熟度 | 开源 | 适用场景 |
 | --- | --- | --- | --- | --- | --- |
+| ratchet | 约 5 MB 的 Rust 二进制，把技能/AGENTS.md 编成规则，经各宿主 hook 在调用前拦截 | lint 技能文本，拦截禁用命令和受保护写入，并返回可执行 fix | ★100，2026-11-28 建仓，次日开源；耗时为自报；hook 默认 fail-open | MIT | 要把写在技能里的规则真正执行，而不是再拜托模型遵守 |
+| popcorn | TypeScript Claude Code 插件，YAML 工作流 + hook 门禁 | 强制阶段顺序、测试门禁和需你批准的推送，Agent 不能自我批准 | ★2，2026-11-24 建仓；目前只接 Claude Code | MIT | 已经用 Claude Code，不想让它跳过测试、评审或直接推 main |
+| herd-sdlc | Claude Code 插件 + 标准库 Python CLI，红灯先行和收工闸门 | 给出目标后自动规划、构建、攻击并在检查通过后交证据/PR | ★2；6/6、0.48 美元等基准为自报 | Apache-2.0 | 目标和检查写得清，希望 Agent 证明做完再收工 |
+| stepfork | Python 工具包，本地 .sftrace 录制、冻结回放和 pytest 导出 | 把一次失败的 Agent 运行变成可回归的测试 | ★4，v0.3.0，仍标 experimental | Apache-2.0 | 要把某次错误行为订成可重复的回归测试 |
+| mcp-shelf | Node 22 零构建 MCP 网关 + Web 工作台，Docker 可自托管 | 上游只配一次，客户端只用三条元工具按需发现和调用已批准工具 | ★0，2026-11-27 建仓，版本 0.9.1 | MIT | 多个编码 Agent 共享 MCP，并减少巨型工具表占用上下文 |
+| tagteam | Node CLI + hook/MCP，交接单带 git 状态校验 | 额度用尽或退出后交给下一个已配置 Agent，并可拦住受保护路径 | ★1，npm 包 tagteam-ai | Apache-2.0 | Claude 套餐中途用尽时，要把任务交给 Codex 等并带着可验证上下文 |
 | pax | Python TUI，建在 Pydantic AI Harness 的 Coder 上，连编码 Agent 也是插件 | 终端里改代码、跑命令，可接自己的 agent，可开沙箱和 MCP | 单体仓 ★21433；Pax 本身是 beta，通往 1.0 | MIT | 要一个可拆开的官方终端编码 Agent，或把已有 Pydantic AI agent 接到 TUI |
 | sessionly | 本机 Rust CLI + SQLite 总账，可选 TypeScript 仪表盘和服务器 | 统一五家编码 Agent 的花费，并追踪行是否还留在文件和 PR 里 | ★189；演示数据为作者自有仓库，不是基准 | Apache-2.0（ee/ 另有商业许可） | 要跨工具比较花费和「代码留下多少」 |
 | swarmy | 只读 Rust 终端仪表盘，读取 Claude Code / Antigravity / Codex 已有日志 | 实时看会话、子 Agent、花费和周额度，不启动也不控制 Agent | ★95，2026-11-22 建仓 | MIT OR Apache-2.0 | 要在本机并排观察多个宿主的现场状态和额度 |
@@ -202,6 +208,8 @@
 | ai-werk-skills | 23 个 Markdown Agent Skills + 仓库内带 TTL 的大脑 | 把编码 Agent 编成五阶段软件交付线 | 2026-11-20 建仓，★0，2026-11-24 宣布开源 | Apache-2.0 | 已有编码宿主、想用纯技能而不是再上一套控制台 |
 
 ### 分析
+2026-11-30 每日精选补入 ratchet、popcorn、herd-sdlc、stepfork、mcp-shelf 和 tagteam。Ratchet 是当天最受关注的项目：它把技能和 AGENTS.md 写成确定性 hook，执行时不调用模型，也明确默认 fail-open。Popcorn 和 Herd 都在 Claude Code 里强化流程，前者管 YAML 阶段和批准，后者管红灯先行与收工证据（基准为自报）。Stepfork 补上了库内几乎没有的「录制并导出 pytest」层。MCP Shelf 是共享 MCP 目录的网关，和 OpenMoat / Panel 的安全闸门不是同一件事。tagteam 对准额度用尽后的可验证交接。
+
 2026-11-27 补入 pax、sessionly 和 swarmy。Pax 是 Pydantic 官方终端编码 Agent，连 Agent 本身都可以换成插件，默认无沙箱无审批，基准数字为官方自报单次运行。sessionly 和 swarmy 都观测本机编码 Agent，但一个是花费与行存活的总账，一个是只读的实时仪表盘，可以一起用，谁也代替不了调度器。
 
 这一类可以按作用分成五层：方法论和技能层（superpowers、pstack、elephant-goldfish-model、unslop、stageshow、agents-md）；理解和审计层（understand-anything、security-audit-skill、stroq、landmine）；安全和成本层（openmoat、tokeneconomizer、agav、playbasis-agent-hub）；运行时和自治层（borg、oar-kanso、agent-autoloop、dsh-superagent-prototype、octopus-si-os、exact，以及后来补入的 kwwk、minimax-code、optiq-code）；生态和目录层（Grok Bot 相关项目、xai-plugin-marketplace）。
@@ -245,6 +253,7 @@
 | pinky | Go 桌面应用（GPU 自绘），go-ios 加安卓 helper，MCP | 任意 Agent 操控 iPhone 或安卓，付款前停下等人确认，带录屏 | ★1.5k | Apache-2.0 | 需要安全护栏的 Phone Use |
 | poki | iPhone 端 UI Automation 加 Mac 端 MCP | 在 Mac 上让 Agent 操作真实 iPhone，0.4.0 起支持后台任务 | ★1.4k（2026-11-15） | AGPL-3.0 | iOS 自动化 |
 | opencode-browse | Chromium 扩展加 MCP，用 Playwright | 接管已登录的标签页，登录和付款交还给人 | ★427 | MIT | 在真实浏览器会话里跑 Agent |
+| webbrain | Chrome/Firefox/Edge 侧边栏扩展，无障碍树 + 可选视觉坐标，可接本地或云端模型 | 问答当前页面，或点击、填表并跑多步工作流；也可经 MCP 把任务交给它 | ★1787，2026-04 建仓，当天 Show HN 强调本地 LLM；GPL | GPL-3.0-or-later | 要在自己正在看的浏览器里用 Agent，并尽量接本地模型 |
 | pointer | Chrome 扩展加本地 bridge，MCP 和 hook | 点选元素，把结构、样式和截图交给 Agent | ★1，刚发布 | MIT | 前端改 UI 时精确指代 |
 | redraft | Chrome 扩展加本地 Claude Code bridge | 多 Agent 现场改网页版式 | ★5 | MIT | 网页设计探索 |
 | windows-terminal | QEMU 加终端图形协议，MCP 提供 9 个工具 | 隔离的真实 Windows 11 虚拟机 | ★5 | MIT | 安全地做 Windows Computer Use |
@@ -292,6 +301,8 @@
 
 2026-11-23 每日精选补入 nosis：可换前端的本机个人 Agent 运行时，桌面控制和分档权限写得很细，并一等接入飞书。和 replit-amuse、n8n-nod 同属本机助手，但更像运行时而不是成品助手；当天没有作者原帖，星标也更少。
 
+2026-11-30 每日精选补入 webbrain：已有一定星标的浏览器侧边栏 Agent，当天因 Show HN 和本地 LLM 支持被集中讨论。它和 opencode-browse、tencent-browserskill 不同，后两者是让编程 Agent 操控已登录浏览器；WebBrain 本身就是扩展里的 Agent。许可证是 GPL-3.0-or-later。
+
 2026-11-25 每日精选补入评论区发现的 easi-run：自托管真实 Chrome 会话，强调人工接管和会话交接，和 tencent-browserskill（本机已登录浏览器）、moli / obscura（自研无头引擎）不互相替代；许可证是 AGPL-3.0。
 ## Agent 军团管理
 
@@ -301,6 +312,7 @@
 | --- | --- | --- | --- | --- | --- |
 | left-to-solve | Lean 4 命题库 + 本机 Agent 领题协议 + 检查器，站点与工具同仓 | 开放数学题由 Lean 判定是否算数，不靠人工改卷 | ★117，fork/issue 很多；许可证未查到；官网数字会变 | 未查到许可证 | 把自己的编码 Agent 指向可检查的开放数学题 |
 | icons8-hub | 自托管 Python 调度器，浏览器/Telegram 入口，执行器占独立 worktree | 把一个目标拆到多路 Claude Code 或 Codex，只把决定送回来 | ★62，2026-11-19 建仓，实验性，无逐步确认 | Apache-2.0 | 要在自己的机器上并行推进一个大目标 |
+| forgebraid | Rust + iced 桌面应用和 fbraid CLI，本机 SQLite；管理仓库树和 Agent 数据 | 查看各仓库的 git/远程/会话/记忆，移动或重命名前给出可回滚计划 | ★0，2026-11-29 首发；macOS/Windows 进程检测为部分 | MIT | 本机仓库很多，搬家时不想拆掉 Claude Code/Codex/Antigravity 的数据 |
 | andon | Go + Docker cell + 文件看板，镜像预装 Claude Code、Codex 和 herdr | 单人软件工厂：领 issue、独立审查、门禁合并，安灯只在必须叫人时亮 | ★222，v0.0.x，作者声明不稳定、暂不接受 PR | Apache-2.0 | 一个人要把本机 Agent 收成可离开座位的流水线 |
 | cospan | JavaScript 插件，跨 Antigravity / Codex / Claude Code / DeepSeek Harness 的异步委托协议 | 按「模型 × 宿主」在后台派活，宿主不阻塞自己的上下文 | ★78，2026-11-15 建仓；无独立预览页 | MIT | 要让一个已在跑的宿主去调用另一个宿主 |
 | ccc | 本机 Python 值班台，FSL-1.1-MIT，缺陷进 WatchTower 队列后再交给编码 Agent | 监控和客户报障由 Agent 修，只有真正要拍板的问题发到手机或邮箱 | ★221；On-call 为预览；评论区发现 | FSL-1.1-MIT（两年后转 MIT） | 已经有真实用户、想让编码 Agent 为产品值班 |
@@ -357,6 +369,8 @@
 | paradev | TypeScript/Electron 多端控制面，默认每任务一个 git worktree | 并行跑已登录的 Claude Code/Codex 等，带手机端、自建 Linux 主机和自动化 | ★1.6 万，MIT（博客记 2026-11-04 改许可）；当天补了 Linux 下载 | MIT | 要产品化的多端控制面，并且接受 Electron 体量 |
 | prism-agent | TypeScript 常驻 Agent，SQLite 单运行时，Slack/Teams，Vercel AI SDK | 目标跨会话推进，heartbeat 与日程，编码可交给 Claude Code/Codex | ★18，2026-11-24 开源，企业向 | Apache-2.0 | 要在公司已治理渠道里放一个可锁定身份的常驻助手 |
 | open-agent | FastAPI + Next.js 本机工作流平台，聊天用类型化工具改画布 | n8n 风格节点与版本化回滚，可离线接本地模型 | ★1，体量不小但仍早期；测试数为自报与仓库统计 | MIT | 想在本机用聊天加画布做自动化，并能接受早期项目风险 |
+
+2026-11-30 每日精选补入 forgebraid：桌面端项目树加 Agent 资料中心，重点是看清仓库和会话/记忆，并安全搬家，而不是并行调度。和 icons8-hub、paradev、coincide 不互相替代；和 sessionly、swarmy 也不是同一层。
 
 ### 分析
 2026-11-27 补入 icons8-hub、andon、cospan，以及评论区发现的 ccc。Hub 把一个目标拆到多路 worktree 上的 Claude Code / Codex；Andon 是单人 Docker 工厂，管 issue 到合并的纪律；Cospan 则让宿主之间异步互派，自己不当控制面。CCC 把同一类「只把决定送给你」的思路用在产品值班和缺陷队列上，许可证是 FSL 而不是一经发布的 MIT。

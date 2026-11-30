@@ -535,6 +535,54 @@
       "scope": "agent-eng/dev-efficiency",
       "rows": [
         {
+          "id": "ratchet",
+          "tech": "约 5 MB 的 Rust 二进制，把技能/AGENTS.md 编成规则，经各宿主 hook 在调用前拦截",
+          "capability": "lint 技能文本，拦截禁用命令和受保护写入，并返回可执行 fix",
+          "maturity": "★100，2026-11-28 建仓，次日开源；耗时为自报；hook 默认 fail-open",
+          "license": "MIT",
+          "use_case": "要把写在技能里的规则真正执行，而不是再拜托模型遵守"
+        },
+        {
+          "id": "popcorn",
+          "tech": "TypeScript Claude Code 插件，YAML 工作流 + hook 门禁",
+          "capability": "强制阶段顺序、测试门禁和需你批准的推送，Agent 不能自我批准",
+          "maturity": "★2，2026-11-24 建仓；目前只接 Claude Code",
+          "license": "MIT",
+          "use_case": "已经用 Claude Code，不想让它跳过测试、评审或直接推 main"
+        },
+        {
+          "id": "herd-sdlc",
+          "tech": "Claude Code 插件 + 标准库 Python CLI，红灯先行和收工闸门",
+          "capability": "给出目标后自动规划、构建、攻击并在检查通过后交证据/PR",
+          "maturity": "★2；6/6、0.48 美元等基准为自报",
+          "license": "Apache-2.0",
+          "use_case": "目标和检查写得清，希望 Agent 证明做完再收工"
+        },
+        {
+          "id": "stepfork",
+          "tech": "Python 工具包，本地 .sftrace 录制、冻结回放和 pytest 导出",
+          "capability": "把一次失败的 Agent 运行变成可回归的测试",
+          "maturity": "★4，v0.3.0，仍标 experimental",
+          "license": "Apache-2.0",
+          "use_case": "要把某次错误行为订成可重复的回归测试"
+        },
+        {
+          "id": "mcp-shelf",
+          "tech": "Node 22 零构建 MCP 网关 + Web 工作台，Docker 可自托管",
+          "capability": "上游只配一次，客户端只用三条元工具按需发现和调用已批准工具",
+          "maturity": "★0，2026-11-27 建仓，版本 0.9.1",
+          "license": "MIT",
+          "use_case": "多个编码 Agent 共享 MCP，并减少巨型工具表占用上下文"
+        },
+        {
+          "id": "tagteam",
+          "tech": "Node CLI + hook/MCP，交接单带 git 状态校验",
+          "capability": "额度用尽或退出后交给下一个已配置 Agent，并可拦住受保护路径",
+          "maturity": "★1，npm 包 tagteam-ai",
+          "license": "Apache-2.0",
+          "use_case": "Claude 套餐中途用尽时，要把任务交给 Codex 等并带着可验证上下文"
+        },
+        {
           "id": "pax",
           "tech": "Python TUI，建在 Pydantic AI Harness 的 Coder 上，连编码 Agent 也是插件",
           "capability": "终端里改代码、跑命令，可接自己的 agent，可开沙箱和 MCP",
@@ -1033,6 +1081,7 @@
       ],
       "prose": [
         "2026-11-27 每日精选补入 rigdepot 和 panel-firewall。前者做团队级技能和 MCP 同步，和 vercel-eve 的「单项目约定目录」不同；后者是运行时确定性防火墙，裁决不用模型，目前仍是早期沙箱软件，数字为自报。",
+        "2026-11-30 每日精选补入 ratchet、popcorn、herd-sdlc、stepfork、mcp-shelf 和 tagteam。Ratchet 是当天最受关注的项目：它把技能和 AGENTS.md 写成确定性 hook，执行时不调用模型，也明确默认 fail-open。Popcorn 和 Herd 都在 Claude Code 里强化流程，前者管 YAML 阶段和批准，后者管红灯先行与收工证据（基准为自报）。Stepfork 补上了库内几乎没有的「录制并导出 pytest」层。MCP Shelf 是共享 MCP 目录的网关，和 OpenMoat / Panel 的安全闸门不是同一件事。tagteam 对准额度用尽后的可验证交接。",
         "2026-11-27 补入 pax、sessionly 和 swarmy。Pax 是 Pydantic 官方终端编码 Agent，连 Agent 本身都可以换成插件，默认无沙箱无审批，基准数字为官方自报单次运行。sessionly 和 swarmy 都观测本机编码 Agent，但一个是花费与行存活的总账，一个是只读的实时仪表盘，可以一起用，谁也代替不了调度器。",
         "这一类可以按作用分成五层：方法论和技能层（superpowers、pstack、elephant-goldfish-model、unslop、stageshow、agents-md）；理解和审计层（understand-anything、security-audit-skill、stroq、landmine）；安全和成本层（openmoat、tokeneconomizer、agav、playbasis-agent-hub）；运行时和自治层（borg、oar-kanso、agent-autoloop、dsh-superagent-prototype、octopus-si-os、exact，以及后来补入的 kwwk、minimax-code、optiq-code）；生态和目录层（Grok Bot 相关项目、xai-plugin-marketplace）。",
         "结论 1：技能（SKILL.md）已经成为研发效率工具的主流载体。星标最高的几个（superpowers 31.5 万、understand-anything 9.2 万、security-audit-skill 6.8 万）都是技能或插件，而且同时适配多种 harness，技能本身几乎不绑定具体 Agent。",
@@ -1096,6 +1145,14 @@
           "maturity": "★427",
           "license": "MIT",
           "use_case": "在真实浏览器会话里跑 Agent"
+        },
+        {
+          "id": "webbrain",
+          "tech": "Chrome/Firefox/Edge 侧边栏扩展，无障碍树 + 可选视觉坐标，可接本地或云端模型",
+          "capability": "问答当前页面，或点击、填表并跑多步工作流；也可经 MCP 把任务交给它",
+          "maturity": "★1787，2026-04 建仓，当天 Show HN 强调本地 LLM；GPL",
+          "license": "GPL-3.0-or-later",
+          "use_case": "要在自己正在看的浏览器里用 Agent，并尽量接本地模型"
         },
         {
           "id": "pointer",
@@ -1238,6 +1295,7 @@
         "2026-11-21 补入三条不同方向：karpo-browser 把逐步网页动作交给决策模型，和 opencode-browse / tencent-browserskill 的「通用大模型直接点选」不同，基准为自报；pocket-dev 让人用手机接着指挥本机编码 Agent，和 coucou 同属监视/接续层，但提供终端和 Git；phil 是轻量的电脑控安卓实现，护栏完整度仍不如 pinky。",
         "2026-11-22 每日精选补入 replit-amuse：Replit 开源的本机个人助手，核心是可旁观的实时浏览器和发送/付款审批卡，默认只接 OpenAI、不做 MCP。和 n8n-nod、Linger 同属本机助手，但产品范围更窄、安全边界写得更具体；没有公开托管演示。",
         "2026-11-23 每日精选补入 nosis：可换前端的本机个人 Agent 运行时，桌面控制和分档权限写得很细，并一等接入飞书。和 replit-amuse、n8n-nod 同属本机助手，但更像运行时而不是成品助手；当天没有作者原帖，星标也更少。",
+        "2026-11-30 每日精选补入 webbrain：已有一定星标的浏览器侧边栏 Agent，当天因 Show HN 和本地 LLM 支持被集中讨论。它和 opencode-browse、tencent-browserskill 不同，后两者是让编程 Agent 操控已登录浏览器；WebBrain 本身就是扩展里的 Agent。许可证是 GPL-3.0-or-later。",
         "2026-11-25 每日精选补入评论区发现的 easi-run：自托管真实 Chrome 会话，强调人工接管和会话交接，和 tencent-browserskill（本机已登录浏览器）、moli / obscura（自研无头引擎）不互相替代；许可证是 AGPL-3.0。"
       ]
     },
@@ -1261,6 +1319,14 @@
           "maturity": "★62，2026-11-19 建仓，实验性，无逐步确认",
           "license": "Apache-2.0",
           "use_case": "要在自己的机器上并行推进一个大目标"
+        },
+        {
+          "id": "forgebraid",
+          "tech": "Rust + iced 桌面应用和 fbraid CLI，本机 SQLite；管理仓库树和 Agent 数据",
+          "capability": "查看各仓库的 git/远程/会话/记忆，移动或重命名前给出可回滚计划",
+          "maturity": "★0，2026-11-29 首发；macOS/Windows 进程检测为部分",
+          "license": "MIT",
+          "use_case": "本机仓库很多，搬家时不想拆掉 Claude Code/Codex/Antigravity 的数据"
         },
         {
           "id": "andon",
@@ -1594,6 +1660,7 @@
       "prose": [
         "2026-11-29 每日精选补入 Left to Solve：面向更广的开放数学题（Erdős、OEIS、Millennium 等），用 Lean 检查器计分；和 pequalnp 一样不能把「已解决」理解成千年问题已被攻克，题目面更宽、公共传播也更热。",
         "2026-11-27 每日精选补入 pequalnp：Brilliant 的公开 Agent 军团攻击 P vs NP 相关命题，和 axiom-stacks 形式化 Stacks Project 是同一类「Agent + Lean」，但这里有在线任务台和红队，并且明确问题仍未解决。",
+        "2026-11-30 每日精选补入 forgebraid：桌面端项目树加 Agent 资料中心，重点是看清仓库和会话/记忆，并安全搬家，而不是并行调度。和 icons8-hub、paradev、coincide 不互相替代；和 sessionly、swarmy 也不是同一层。",
         "2026-11-27 补入 icons8-hub、andon、cospan，以及评论区发现的 ccc。Hub 把一个目标拆到多路 worktree 上的 Claude Code / Codex；Andon 是单人 Docker 工厂，管 issue 到合并的纪律；Cospan 则让宿主之间异步互派，自己不当控制面。CCC 把同一类「只把决定送给你」的思路用在产品值班和缺陷队列上，许可证是 FSL 而不是一经发布的 MIT。",
         "这一类有三种形态：编程 Agent 控制台（t3-code、coincide、tastecode，以及后来的 recalc 表格工作台、crommacode 游戏化桌面、herdr 终端复用器、agent-teams-ai 看板式自治团队），管的是本机的 CLI Agent；通用 Bot 平台（openmausbot、open-duet-anil-matcha、openduet-copilotkit、rerun），对标 Grok Bot 这类托管 Bot；团队模板和胶水层（bot-teams、hypergrok-trading-desk、relay、the-office-agents）；面向公司组织的商业平台则有后来见到的 agent-ceo。",
         "结论 1：控制台方向 t3-code 仍然体量最大（既有记录约 5.4 万星），coincide、tastecode 做原生性能和创意场景上的差异化。recalc 把控制台收成一张可公式化验收的表，crommacode 把观察做成游戏并加 worktree 蜂群，但后者暂不开放源码。除 crommacode 外，这类方案大多仍选择驱动本机已登录的 CLI，沿用用户已有的订阅。",
