@@ -1,11 +1,75 @@
 {
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "sections": [
     {
       "key": "game",
       "title": "游戏",
       "scope": "category=game",
       "rows": [
+        {
+          "id": "cloud-pass",
+          "tech": "Three.js 演示 + MengTo/Skills 里的鱼眼/视差/粒子技能",
+          "capability": "无尽摩托车骑行，手法可安装为技能",
+          "maturity": "★8685（整个技能仓库，2026-11-30）；演示可在线玩",
+          "license": "MIT",
+          "use_case": "学滚动视差和鱼眼氛围，或看设计向技能库"
+        },
+        {
+          "id": "amsterdam-racer",
+          "tech": "作者自述 Gemini 4 Neon swarm + Blender + three.js，无源码",
+          "capability": "活动向浏览器赛车小品",
+          "maturity": "light，预览可用",
+          "license": "未查到",
+          "use_case": "打开玩一下活动演示"
+        },
+        {
+          "id": "cinderwatch",
+          "tech": "单文件 HTML 的 3D 等距塔防",
+          "capability": "打开后 AI 指挥官自玩，可接手；多种塔和头目",
+          "maturity": "★352，2026-11-24 建仓；可在线玩",
+          "license": "MIT",
+          "use_case": "要开源、可直接玩的网页塔防小品"
+        },
+        {
+          "id": "image-to-pixel",
+          "tech": "WebGL 2 + ShaderMate，也可走 CPU/Node",
+          "capability": "图片/视频转像素画，导出精灵表和图块",
+          "maturity": "★574，2023 年起维护",
+          "license": "MIT",
+          "use_case": "做像素风格游戏素材"
+        },
+        {
+          "id": "shadermate",
+          "tech": "零依赖 JS，把 ShaderToy 风格 GLSL 挂到 canvas",
+          "capability": "多通道着色器、React 绑定和示例站",
+          "maturity": "★22，文档站可用",
+          "license": "MIT",
+          "use_case": "把现成着色器嵌进网页"
+        },
+        {
+          "id": "lato-2",
+          "tech": "V-Flow 出点 + T-Flow 出拓扑，PyTorch/CUDA",
+          "capability": "按顶点预算生成轻量网格，图或网格输入",
+          "maturity": "★560；约 8GB 显存和指标为自报",
+          "license": "MIT",
+          "use_case": "要可控面数的低模，而不是高密度 3DGS"
+        },
+        {
+          "id": "shopify-bfcm-globe",
+          "tech": "闭源 WebGPU + HDR 节日页",
+          "capability": "黑五地球放进滑板场，可和朋友玩",
+          "maturity": "light，季节性页面",
+          "license": "未公开",
+          "use_case": "打开看年度数据可视化，不适合当教材"
+        },
+        {
+          "id": "gamefactory-3a",
+          "tech": "编码 Agent 技能 + 多引擎资产管线",
+          "capability": "把需求推向 UE/Unity/Godot/Blender/three.js",
+          "maturity": "★1440；演示仍混用现成资产",
+          "license": "Apache-2.0",
+          "use_case": "引擎侧资产和运动管线（评论区发现）"
+        },
         {
           "id": "opengame",
           "tech": "给已有编码 Agent 的 TypeScript 工作室：技能 + MCP + Three.js 模板库",
@@ -534,6 +598,46 @@
       "title": "研发效率",
       "scope": "agent-eng/dev-efficiency",
       "rows": [
+        {
+          "id": "nonhuman",
+          "tech": "约 700 token 的编码技能 + SWE-Bench Pro 持出记账",
+          "capability": "少说话、少调用，但保留安全检查，对比有无技能的账单",
+          "maturity": "★99，2026-11-24 建仓；降幅为自测",
+          "license": "MIT",
+          "use_case": "想在同等成功率下压编码账单"
+        },
+        {
+          "id": "hard-labor",
+          "tech": "网站清单 + Node 技能，派 X 上 AI 垃圾号 review 公开 PR",
+          "capability": "挑号、指路、对照 diff 验货；技能不打开浏览器",
+          "maturity": "无公开仓库；名单产能仍早期",
+          "license": "未查到源码许可",
+          "use_case": "给公开仓库找辅助意见，不能代替正式审查"
+        },
+        {
+          "id": "gemini-demolab",
+          "tech": "Gemini 团队官方技能库：deep-research 与前端设计",
+          "capability": "并行检索出引用报告；按 Gemini 4 习惯做网页界面",
+          "maturity": "badge 约 3.1k（2026-11-30）；偏好率为自报",
+          "license": "未在 README 摘到 SPDX，以仓库为准",
+          "use_case": "用 Gemini 4 做研究或落地页时的官方技能"
+        },
+        {
+          "id": "deep-research-optimized",
+          "tech": "DemoLab deep-research 的社区分叉",
+          "capability": "压缩子 Agent 输出、核验链接、摘录绑定、反证轨道",
+          "maturity": "★7，2026-11-28 建仓",
+          "license": "Apache-2.0",
+          "use_case": "更担心假链接和一边倒结论时的加严版"
+        },
+        {
+          "id": "noslopslides",
+          "tech": "写给 Agent 的幻灯片叙事和去套话技能",
+          "capability": "先问清故事和受众，再减少 AI 味版式",
+          "maturity": "light，指南和仓库都可打开",
+          "license": "开源（本轮未核 SPDX）",
+          "use_case": "让编码 Agent 做 Deck 时少套话"
+        },
         {
           "id": "ratchet",
           "tech": "约 5 MB 的 Rust 二进制，把技能/AGENTS.md 编成规则，经各宿主 hook 在调用前拦截",
@@ -1305,6 +1409,14 @@
       "scope": "agent-eng/agent-fleet",
       "rows": [
         {
+          "id": "mingle",
+          "tech": "本机桌面应用/CLI，把已有编码 Agent 接到聊天软件和 GitHub",
+          "capability": "多应用一份记忆，无云端中转，数据留在本机",
+          "maturity": "★204，早期；飞书已在真实租户验证",
+          "license": "MIT",
+          "use_case": "把 Claude Code/Codex 请进现有飞书或微信群"
+        },
+        {
           "id": "left-to-solve",
           "tech": "Lean 4 命题库 + 本机 Agent 领题协议 + 检查器，站点与工具同仓",
           "capability": "开放数学题由 Lean 判定是否算数，不靠人工改卷",
@@ -1686,6 +1798,30 @@
       "title": "大模型工具",
       "scope": "category=llm-tools",
       "rows": [
+        {
+          "id": "mood-recognition",
+          "tech": "Libraries.dev 的设备端小模型，React 接入",
+          "capability": "从指针和点击判断沮丧/困惑/迷路，不离页、不走 LLM",
+          "maturity": "产品 Beta；仓库整体 ★5223",
+          "license": "仓库 MIT；模型分发未完全等同开源",
+          "use_case": "给自适应界面加本地「用户是否卡住」信号"
+        },
+        {
+          "id": "penna",
+          "tech": "浏览器 CPU 上约 6M 参数的笔迹续写演示（作者自述）",
+          "capability": "预测下一笔，页面可互动",
+          "maturity": "light，无源码",
+          "license": "未查到",
+          "use_case": "打开看设备端笔迹模型"
+        },
+        {
+          "id": "manju-laoli-skill",
+          "tech": "总控 + 子技能 + 机检脚本的短剧/漫剧提示词套装",
+          "capability": "把需求变成可投喂 Seedance 的分镜稿并做规则检查",
+          "maturity": "★3409；测试版，整合了其他开源内容",
+          "license": "MIT",
+          "use_case": "做中文 AIGC 短剧分镜和投喂"
+        },
         {
           "id": "llm-asm",
           "tech": "纯 x86-64 NASM 汇编：Qwen3-0.6B 推理、裸机 OS、Mini-GPT 训练器",
@@ -2454,7 +2590,8 @@
         "素材与演示合集：3dgarden（免费网页优化 GLB）、phc-pixel-heat-city（制作中的等距像素城市包）、waggles（three.js 演示合集）",
         "效率工具：duodesk、theysay、quairone、terminus-notes、gr8r-studio、wowtype（Linux 拼音输入法）、mole（Mac/PC 清理 CLI，7.5 万星）、cassotis-ime（跨平台开源拼音输入法「言泉」）、harper（离线英文语法检查）、phonebox（安卓旧机当桌面副屏）、kiri（Rust 容器运行时，Docker API 兼容）、jiff（Rust 1.0 日期时间库）、bootvine（Linux 启动进度树）",
         "本地笔记：quiet-md（Rust + GPUI 原生笔记，文件就是本地文件夹，可导入 Obsidian）",
-        "纯代码短片：aero-scarborough-fair（零依赖歌声物理建模 + Canvas 水彩短片）"
+        "纯代码短片：aero-scarborough-fair（零依赖歌声物理建模 + Canvas 水彩短片）",
+        "how-its-wired、lexifina、nospeaker 是本周书签新增的 other：分别是家庭用电启蒙页、法律形式化仓库、以及把 Mac 触控板当扬声器的演示，彼此不可比，只和各自邻近条目对照（教育页、Lean 项目、硬件恶作剧）。"
       ]
     }
   ]

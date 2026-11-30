@@ -2,34 +2,86 @@
   "meta": {
     "generated_at": "2026-11-30",
     "timezone": "Asia/Shanghai",
-    "projects_total": 393,
+    "projects_total": 413,
     "category_counts": {
-      "game": 63,
-      "agent-eng": 164,
-      "llm-tools": 100,
-      "other": 66
+      "game": 71,
+      "agent-eng": 170,
+      "llm-tools": 103,
+      "other": 69
     },
     "subcategory_counts": {
-      "dev-efficiency": 82,
+      "dev-efficiency": 87,
       "phone-computer-use": 27,
-      "agent-fleet": 55
+      "agent-fleet": 56
     },
     "origin_counts": {
-      "bookmark": 159,
-      "reply-on-popular-post": 26,
-      "daily-digest": 190,
-      "bookmark+daily-digest": 11,
+      "reply-on-popular-post": 27,
+      "bookmark": 178,
+      "daily-digest": 188,
+      "bookmark+daily-digest": 13,
       "daily-digest+reply-on-popular-post": 5,
       "user-request": 1,
       "user-request+bookmark": 1
     },
     "analysis_counts": {
-      "full": 313,
-      "light": 80
+      "full": 327,
+      "light": 86
     },
     "analysis_updated_at": "2026-11-30"
   },
   "projects": [
+    {
+      "id": "gamefactory-3a",
+      "name": "3AGameFactory",
+      "summary": "开源的 3A 向游戏生成技能和资产框架：用编码 Agent 把需求变成资产和引擎侧代码，覆盖图、3D、动作、音频和 CG 视频，并接 UE5、Unity、Godot、Blender 和 three.js。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "skill",
+        "游戏资产",
+        "ue5",
+        "unity",
+        "godot",
+        "blender",
+        "three.js",
+        "apache-2.0"
+      ],
+      "source_url": "https://github.com/OpenDCAI/GameFactory-3A",
+      "preview_url": null,
+      "post_url": "https://x.com/bohan_zeng/status/2126272616038383710",
+      "author": "OpenDCAI（评论区由 @bohan_zeng 自荐）",
+      "models": [
+        "Meshy",
+        "Hunyuan3D"
+      ],
+      "first_seen": "2026-11-29",
+      "origin": "reply-on-popular-post",
+      "stars": 1440,
+      "notes": "2026-11-30 查询 GitHub API：1440 星、155 fork，2026-07-06 建仓，Python，Apache-2.0。发现于 OpenGame 热门开源帖的评论。README 展示的 Unity/UE5/Godot/Blender 演示里，角色和运动常混用 Meshy、Hunyuan3D、Puppeteer、MoMask、Mixamo 及引擎自带或开源场景资产，不能理解成「全流程从零生成一部 3A」。未查到单独的常驻可玩官网，演示以仓库文档和录屏为主。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Apache-2.0。面向编码 Agent 的技能和资产框架，覆盖图像、3D 资产、动作、音频和 CG 视频，并支持在 UE5、Blender、Unity、Godot 4 和 three.js 中组游戏。仓库还包含关于 agentic rigging 和复杂运动生成的报告目录。演示链中出现 Meshy、Hunyuan3D、自研 Puppeteer + MoMask、Mixamo 和引擎资产库。",
+        "method": "把「游戏需求」拆成可生成的资产和可进入引擎的代码，用编码 Agent 驱动多工具管线，而不是只做一个网页小游戏模板。官方演示按引擎分类展示格斗、FPS、竞速、RPG 等片段，并写明哪些角色或场景来自生成模型，哪些来自现成资产。",
+        "features": [
+          "用技能把需求推向多引擎可运行的资产和代码",
+          "覆盖多模态资产（图、3D、动作、音频、CG 视频）",
+          "文档按 Unity、UE5、Godot、Blender 给出风格和镜头不同的演示"
+        ],
+        "highlights": [
+          "2026-07 建仓，2026-11-30 查询 1440 星，是评论区发现里体量较大的框架",
+          "支持的引擎面比多数「Three.js 小游戏技能」宽",
+          "README 对演示资产来源写得比较坦白，有利于判断它实际自动了哪一段"
+        ],
+        "limitations": [
+          "「3A」是方向表述，演示仍大量借用 Mixamo 和引擎/开源场景，不能当成一键出可发售 3A",
+          "可玩性和安装门槛都高于单文件网页游戏，本轮未找到一键在线试玩",
+          "具体技能质量和各引擎模板的完成度需要按子目录再验，不能从总述一概而论"
+        ],
+        "comparison": "和 opengame、ohmygame、3d-os-scenario-skills、blender-skills 都想用 Agent 做游戏，但分工不同：opengame 偏已有编码 Agent 的小游戏复刻和上架，ohmygame 是本地一体化工作室，3d-os-scenario-skills 和 blender-skills 偏 DCC 美术管线，3AGameFactory 试图把资产生成接到 UE/Unity/Godot 等引擎代码上。做小游戏变现看 opengame；要引擎侧资产和运动管线，再看 3AGameFactory。",
+        "researched_at": "2026-11-30"
+      }
+    },
     {
       "id": "3d-os-scenario-skills",
       "name": "3D OS (Scenario skills)",
@@ -204,6 +256,51 @@
         ],
         "comparison": "和 earth-on-spawn、our-3d-reality 都把真实地球做成可逛的网页 3D。earth-on-spawn 强调整颗地球、可破坏和天气同步（作者自述，无源码）；our-3d-reality 目前把纽约中城做得很完整，并有跨年活动；本项目是多地点、步行尺度的小世界，范围更小但地点更多。三者都没有公开源码。",
         "researched_at": "2026-11-12"
+      }
+    },
+    {
+      "id": "amsterdam-racer",
+      "name": "Amsterdam Racer",
+      "summary": "Genevieve 为阿姆斯特丹一场活动做的浏览器赛车小品：用 Gemini 4 Neon 的 swarm 在 Blender 和 three.js 里搭场景，再用 Gemini API CLI 配乐并剪预告。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "网页游戏",
+        "three.js",
+        "blender",
+        "gemini",
+        "演示"
+      ],
+      "source_url": null,
+      "preview_url": "https://amsterdam-racer.ai.studio/",
+      "post_url": "https://x.com/genevieve__h/status/2125998998897197404",
+      "author": "Genevieve（@genevieve__h）",
+      "models": [
+        "Gemini 4 Neon"
+      ],
+      "first_seen": "2026-11-29",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "2026-11-30 复查预览 https://amsterdam-racer.ai.studio/ 可打开。未查到源码仓库。工作流（/swarm 收集参考并在 Blender + three.js 建游戏、Gemini API CLI 配乐、再剪预告）来自作者原帖，为自述。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "未查到源码。作者自述用 Gemini 4 Neon 的 /swarm，在 Blender 和 three.js 中建模和实现，并用 Gemini API CLI 生成配乐、再剪预告片。预览托管在 amsterdam-racer.ai.studio。",
+        "method": "面向活动的短周期制作：先让 Agent 收集参考并生成可玩页面，再补音乐和预告，强调流程快，而不是开源一套引擎。",
+        "features": [
+          "浏览器内可玩的赛车小品",
+          "作者展示了从参考到场景、配乐和预告的一次活动向工作流"
+        ],
+        "highlights": [
+          "预览链接可用，能直接打开试玩",
+          "出自 Gemini 团队相关作者，展示 Neon swarm 在完整小游戏上的速度"
+        ],
+        "limitations": [
+          "没有公开源码，无法核对实现和资产来源",
+          "制作步骤和耗时为作者自述",
+          "是活动演示，功能完整度和长期维护情况未查到"
+        ],
+        "comparison": "和 cube-to-cafe-racer、cloud-pass 都是和「骑/驾驶」有关的 3D 网页小品，但 Amsterdam Racer 没有开源，重点是活动向的可玩页面。cloud-pass 提供技能和可复用手法；cube-to-cafe-racer 提供可复现的程序化短片。若只想打开玩一下，用这条预览；若想学做法，看后两者。",
+        "researched_at": "2026-11-30"
       }
     },
     {
@@ -513,6 +610,103 @@
         ],
         "comparison": "体量和完成度不如 Walking Block、Papertrails 或 Painted Valley，更像模型能力的举证演示，而不是完整游戏。",
         "researched_at": "2026-11-18"
+      }
+    },
+    {
+      "id": "cinderwatch",
+      "name": "Cinderwatch",
+      "summary": "单文件 HTML 的 3D 等距塔防：页面打开就会有 AI 指挥官自动玩，你也可以随时接手，开源且可在浏览器里玩。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "网页游戏",
+        "html",
+        "3d",
+        "塔防",
+        "mit"
+      ],
+      "source_url": "https://github.com/kevintngo/cinderwatch",
+      "preview_url": "https://kevintngo.github.io/cinderwatch/",
+      "post_url": "https://x.com/kevin_t_ngo/status/2125119969109418333",
+      "author": "Kevin Ngo（@kevin_t_ngo）",
+      "models": [
+        "Fable 5.2"
+      ],
+      "first_seen": "2026-11-29",
+      "origin": "bookmark",
+      "stars": 352,
+      "notes": "2026-11-30 查询 GitHub API：352 星、88 fork，2026-11-24 建仓，HTML，MIT。预览 https://kevintngo.github.io/cinderwatch/ 当天复查可打开。原帖写用 Fable 5.2 做成单文件 HTML。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "MIT。整个游戏是一份可离线打开的 HTML（无构建、无联网依赖即可玩）。内容是 3D 等距塔防：四种塔、多种怪物和分片场景。托管在 GitHub Pages。原帖称用 Fable 5.2 生成。",
+        "method": "做成打开即玩、并且默认由 AI 指挥官自动推进的展示型塔防，玩家可随时接手。用单文件分发，降低试玩成本，也方便查看生成结果。",
+        "features": [
+          "五种地形上的波次塔防，四种塔各三档，并有多种怪物和定期头目",
+          "页面加载后由 AI 指挥官自动玩，玩家可以接管",
+          "单文件开源，可在浏览器或本地直接打开"
+        ],
+        "highlights": [
+          "2026-11-24 建仓，2026-11-30 查询已 352 星、88 fork，可玩性和完整度都明显高于很多「只发视频」的书签",
+          "源码和在线预览都在，便于验收",
+          "自玩 + 可接手的设计，适合展示也能自己玩"
+        ],
+        "limitations": [
+          "单文件体量适合小品，不适合当通用塔防引擎或关卡编辑器",
+          "「Fable 5.2 一句话做出来」是原帖叙述，具体有多少手工修改未逐行核对",
+          "战斗数值和平衡属于展示向，未查到关卡编辑或模组接口"
+        ],
+        "comparison": "和 poke-bonk、hard-rock-hero、sapper-minesweeper 等同属可在浏览器里直接玩的成品小品，但 Cinderwatch 有 MIT 源码和 GitHub Pages 预览，比很多闭源演示更容易学习。它不是 opengame 那种可复用工作室，也不是大型 3A 管线。若想打开玩一局等距塔防，用这条；若想批量生产并上架小游戏，用 opengame。",
+        "researched_at": "2026-11-30"
+      }
+    },
+    {
+      "id": "cloud-pass",
+      "name": "Cloud Pass",
+      "summary": "Meng To 用 GPT-6.2 Astra 做的无尽摩托车骑行 Three.js 演示，并把鱼眼推进、视差和粒子天空写成开源技能，收在 MengTo/Skills 里。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "skill",
+        "three.js",
+        "3d",
+        "web",
+        "mit",
+        "演示"
+      ],
+      "source_url": "https://github.com/MengTo/Skills",
+      "preview_url": "https://threeui.com/cloud-pass",
+      "post_url": "https://x.com/MengTo/status/2125995984400654658",
+      "author": "Meng To（@MengTo）",
+      "models": [
+        "GPT-6.2 Astra"
+      ],
+      "first_seen": "2026-11-29",
+      "origin": "bookmark",
+      "stars": 8685,
+      "notes": "2026-11-30 查询 GitHub API：MengTo/Skills 8685 星、992 fork，2026-02-03 建仓，HTML，MIT。该仓库是一套很大的设计/前端/游戏技能合集，本条目记录的是本周书签里的 Cloud Pass 演示及其三条 3D 技能：scroll-fisheye-dolly-zoom、endless-riding-parallax、ride-particles-and-clouds。预览 https://threeui.com/cloud-pass 2026-11-30 复查可打开。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "MIT。演示是 Three.js 网页。技能在 MengTo/Skills 的 agent-skills/3d/ 下，分别覆盖鱼眼/dolly zoom、无尽骑行视差，以及粒子与云层。仓库本身还包含大量面向 Codex、Claude、Cursor 等的设计与前端技能，不单是这一条演示。",
+        "method": "先做出可玩的无尽骑行画面（作者自述用了视差和鱼眼相机），再把可复用的视觉手法拆成独立技能，让其他编码 Agent 按同样思路做滚动和氛围，而不是只给一个成品页面。",
+        "features": [
+          "在 threeui.com/cloud-pass 直接玩无尽摩托车骑行演示",
+          "三条开源 3D 技能可分别安装：鱼眼推进、无尽视差、粒子与天空",
+          "技能放在一个面向设计师的大型技能仓库里，可与其他界面技能一起用"
+        ],
+        "highlights": [
+          "演示可在线打开，技能路径和预览都公开",
+          "MengTo/Skills 星标很高，是一套长期维护的设计向技能库，而不只是单次生成的页面",
+          "把「做好看的相机和氛围」写成可迁移的技能，而不只是晒视频"
+        ],
+        "limitations": [
+          "条目对应的是仓库里的一个演示和三条技能，不是对全部数千星技能的逐一审计",
+          "制作模型和工作量为作者自述",
+          "无尽骑行是视觉演示，不是完整竞速游戏"
+        ],
+        "comparison": "和 cube-to-cafe-racer、walking-block、papertrails 同属程序化或纯代码 3D 小品，但 Cloud Pass 更强调可骑行的相机氛围，并把手法做成 MengTo/Skills 里的技能。和 opengame、guizang-game-skill 不同，它不是游戏工作室或关卡框架。若要学滚动视差和鱼眼，看 Cloud Pass；若要可发行的小游戏管线，用 opengame。",
+        "researched_at": "2026-11-30"
       }
     },
     {
@@ -1157,6 +1351,53 @@
       }
     },
     {
+      "id": "image-to-pixel",
+      "name": "Image-to-Pixel",
+      "summary": "把图片和视频转成像素画的开源编辑器与 JavaScript 库，支持多种抖动、调色板和面向游戏的导出，浏览器里即可用。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "javascript",
+        "像素",
+        "webgl",
+        "编辑器",
+        "mit",
+        "游戏资产"
+      ],
+      "source_url": "https://github.com/Tezumie/Image-to-Pixel",
+      "preview_url": "https://tezumie.github.io/Image-to-Pixel/editor/",
+      "post_url": "https://x.com/Tezumies/status/2111091675577933873",
+      "author": "Tezumie（@Tezumies）",
+      "models": [],
+      "first_seen": "2026-11-29",
+      "origin": "bookmark",
+      "stars": 574,
+      "notes": "2026-11-30 查询 GitHub API：574 星、55 fork，2023-07-31 建仓，JavaScript，MIT。编辑器 https://tezumie.github.io/Image-to-Pixel/editor/ 当天可打开。处理管线由 ShaderMate 驱动。同一作者还有用该工具做的复古卡丁车演示，不单列条目。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "MIT。浏览器编辑器加 npm 包 image-to-pixel。每一步默认走 WebGL 2 着色器通道，由 ShaderMate 执行；没有 WebGL 时用 CPU 路径，像素结果应与 GPU 一致，也可在 Node 里跑。支持 16 种抖动、内置和导入的调色板、批量和视频导出（GIF/WebM/MP4/PNG 序列）。",
+        "method": "把像素化拆成可调的尺寸、调色板和抖动，一次设置可套到一批文件或视频帧上，并导出游戏常用的整数倍图、索引 PNG、精灵表和去重图块，而不是只做一张滤镜效果图。",
+        "features": [
+          "在浏览器里把图片或视频转成像素画，可调尺寸、抖动和调色板",
+          "导出精灵表、JSON 图集和去重 tileset，也可带声轨导出视频",
+          "提供 npm API，GPU/CPU 两条路径"
+        ],
+        "highlights": [
+          "从 2023 年起维护，文档、编辑器和经典 2.x 入口都在，完成度高",
+          "和同一作者的 ShaderMate 打通，着色器通道可复用",
+          "导出格式针对游戏，而不只是发社交媒体的滤镜"
+        ],
+        "limitations": [
+          "是资产转换工具，不会帮你做玩法或关卡",
+          "视频和大批量导出的性能取决于本机 GPU，文档未给统一基准",
+          "卡丁车等演示是用法展示，不是这个库的核心承诺"
+        ],
+        "comparison": "和 pixelfx、sprite-stacking、parametric-topdown-pixel-architecture 同属像素资产方向：pixelfx 偏特效和打击感，sprite-stacking 把四视图做成假 3D 切片，Image-to-Pixel 专做「照片/视频 → 可控像素画」。做像素风格素材时先看这条；做特效或可旋转切片时看另外两条。它也依赖 shadermate 做 GPU 通道。",
+        "researched_at": "2026-11-30"
+      }
+    },
+    {
       "id": "inkline-town",
       "name": "Inkline Town",
       "summary": "浏览器里的墨线风等距城镇经营游戏，像小型 Anno：按任期当市长，铺路、建产业链、把村落发展成城市。",
@@ -1201,6 +1442,56 @@
         ],
         "comparison": "与 mela-tycoon（Fable 全自动开发的模拟经营，源码私有）同属模拟经营，inkline-town 源码可读、玩法系统更完整；画风路线可与 painted-valley（手绘背景+赛璐璐人物）对照，两者都证明「统一的风格化渲染」比堆细节更出效果。",
         "researched_at": "2026-11-16"
+      }
+    },
+    {
+      "id": "lato-2",
+      "name": "LATO.2",
+      "summary": "把三维网格生成拆成「先按指定顶点数出点、再预测拓扑」的开源方法，可从图片或已有网格得到轻量、可指定顶点预算的艺术家风格网格。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "python",
+        "3d",
+        "mesh",
+        "pytorch",
+        "mit",
+        "huggingface"
+      ],
+      "source_url": "https://github.com/LoHhhha/LATO.2",
+      "preview_url": "https://lohhhha.github.io/LATO.2/",
+      "post_url": "https://x.com/Stefan_3D_AI/status/2124475383735279922",
+      "author": "Hang Long、Tianhao Zhao 等（华中科技大学 / Meshy AI 实习；仓库 LoHhhha）",
+      "models": [
+        "LATO.2",
+        "DINOv2"
+      ],
+      "first_seen": "2026-11-29",
+      "origin": "bookmark",
+      "stars": 560,
+      "notes": "2026-11-30 查询 GitHub API：560 星、32 fork，2026-07-12 建仓，Python，MIT，默认分支 master。项目页 https://lohhhha.github.io/LATO.2/ 、论文 arXiv:2607.10623、权重 https://huggingface.co/0x4c48/LATO.2 、演示 https://huggingface.co/spaces/0x4c48/lato2-mesh-generation 当天均可打开。原帖写约 8GB 显存、目标 200–5000 顶点、暂无贴图，均为项目说明。README 里 v1.0 与 v1.0+rl 的拓扑指标为自报。本地推理需 conda、PyTorch 2.6、CUDA 12.4 和 nvcc。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "MIT。方法把网格生成拆成 V-Flow（在可控顶点数量下生成顶点位置）和 T-Flow（根据已生成的顶点预测连接关系）。推理脚本包括网格到网格的 e2e_inference.py 和图片到网格的 image_e2e_inference.py；条件视图使用 DINOv2。权重在 Hugging Face，本地需 Python 3.10、PyTorch 2.6.0、CUDA 12.4 并编译 CUDA 扩展。产出为 obj/ply 和渲染图，主要是三角网格。",
+        "method": "先定点再连边，使顶点预算可指定，避免先生成海量三角再手工减面。后续可用 post-training  refinement 改善拓扑。也支持零件级生成和按拓扑编辑。输入可以是已有网格或一张图。",
+        "features": [
+          "按指定顶点数（文档和原帖给出数百到数千的范围）生成轻量网格",
+          "提供网格到网格和图片到网格两条推理脚本，以及 Hugging Face 演示",
+          "开源权重和代码，可在约 8GB 显存的消费级 GPU 上试（项目说明）"
+        ],
+        "highlights": [
+          "把「顶点数量可控的艺术家风格网格」作为目标，和常见的高面数生成不同",
+          "论文、项目页、权重和在线演示都公开",
+          "2026-11 还更新了带强化学习后训练的权重，并给出自测拓扑指标"
+        ],
+        "limitations": [
+          "原帖写明目前主要是三角网格、还没有贴图",
+          "显存需求和指标数字来自项目 README/原帖，未独立复现",
+          "本地安装对 CUDA 工具链有要求，不是打开网页就能当生产资产管线用"
+        ],
+        "comparison": "和 idol 同属「一张图出 3D」，但 idol 走 3D Gaussian / 高密度表示，LATO.2 走可控顶点数的轻量网格，更接近游戏和艺术向低模。worldlabs-atlas 是闭源世界模型，输出可漫游场景而不是单个可控面数网格。若要低面数、可进引擎的网格，看 LATO.2；若要高保真高斯场景，看 idol 或 Atlas。",
+        "researched_at": "2026-11-30"
       }
     },
     {
@@ -1417,7 +1708,7 @@
         "Gemini CLI"
       ],
       "first_seen": "2026-11-26",
-      "origin": "daily-digest",
+      "origin": "bookmark+daily-digest",
       "stars": 950,
       "notes": "GitHub API 于 2026-11-27 查询：950 星、165 fork，Apache-2.0，2026-11-25 建仓。传播帖（如 @cjun0428）把能力写成「一键复刻 GTA6 / 黑神话」，与 README 不符：文档写的是 25 个内置可玩模板。未查到可直接使用的官方在线工作室，需本地安装并接自己的编码 Agent。package.json 名称是 openmotion，版本 0.0.1。",
       "analysis": {
@@ -1809,6 +2100,96 @@
         ],
         "comparison": "与 3d-os-scenario-skills 互补：一个是 Agent 技能，一个是 Blender 内的入口。和 threepp 相比，后者是开源渲染和仿真库，不做 AI 生成。",
         "researched_at": "2026-11-10"
+      }
+    },
+    {
+      "id": "shadermate",
+      "name": "ShaderMate",
+      "summary": "零依赖的 JavaScript 库，把 GLSL 着色器挂到任意 canvas 上，兼容 ShaderToy 风格，支持多通道，也可在 React 里用。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "javascript",
+        "webgl",
+        "shader",
+        "mit",
+        "npm"
+      ],
+      "source_url": "https://github.com/Tezumie/ShaderMate",
+      "preview_url": "https://tezumie.github.io/ShaderMate/",
+      "post_url": "https://x.com/Tezumies/status/2111524528618951036",
+      "author": "Tezumie（@Tezumies）",
+      "models": [],
+      "first_seen": "2026-11-29",
+      "origin": "bookmark",
+      "stars": 22,
+      "notes": "2026-11-30 查询 GitHub API：22 星、0 fork，2025-07-27 建仓，JavaScript，MIT。文档和示例站 https://tezumie.github.io/ShaderMate/ 当天可打开。可用 npm i shadermate。原帖还提到 codevre 模板，以官方文档站为准。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "MIT，零运行时依赖的 JS 库。把 GLSL 画到任意 canvas，兼容 ShaderToy / FragCoord.xyz 的 mainImage 写法，内置 iTime、iResolution、iMouse 等常见 uniform，支持多 pass。可在普通 HTML、ESM、React（ShaderCanvas / useShader）中使用，GUI 需另装 lil-gui。",
+        "method": "降低在网页里贴 ShaderToy 着色器的样板代码：你提供 shader 文本和 canvas，库负责声明内置变量、尺寸和鼠标，并可选多通道和现场 GUI，从而把着色器当组件用。",
+        "features": [
+          "几行代码把 ShaderToy 风格的 GLSL 跑在页面 canvas 上",
+          "支持多通道、内置常见 uniform，以及可选的 React 绑定和调试 GUI",
+          "官方提供文档、示例和在线 playground"
+        ],
+        "highlights": [
+          "API 很小，适合教学和把现成着色器嵌进站点",
+          "被同一作者的 Image-to-Pixel 用作 GPU 管线，说明它不只是玩具示例",
+          "2.0 起有 npm 包和文档站，入口清楚"
+        ],
+        "limitations": [
+          "2026-11-30 查询仅 22 星，社区规模不大",
+          "它是着色器宿主，不是游戏引擎，也不生成玩法",
+          "复杂仿真和反馈缓冲能做，但要自己写 GLSL"
+        ],
+        "comparison": "和 image-to-pixel 是同一作者的上下游：ShaderMate 提供 WebGL 通道，Image-to-Pixel 拿它做像素化。和 pixelfx 不同，pixelfx 是一套现成像素特效，ShaderMate 是让你运行自己的 GLSL。若只要贴一个背景着色器或写 ShaderToy 作品，用 ShaderMate；若要现成打击特效，用 pixelfx。",
+        "researched_at": "2026-11-30"
+      }
+    },
+    {
+      "id": "shopify-bfcm-globe",
+      "name": "Shopify BFCM Globe",
+      "summary": "Shopify 黑五到网购星期一的 WebGPU 互动地球：今年把地球放进滑板场，可和朋友一起玩，弧线用 HDR 强调。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "网页游戏",
+        "webgpu",
+        "hdr",
+        "shopify",
+        "演示"
+      ],
+      "source_url": null,
+      "preview_url": "https://bfcm.shopify.com/",
+      "post_url": "https://x.com/tobi/status/2126118398203727896",
+      "author": "Tobi Lütke / Shopify（@tobi）；由 @ChrisHKAI 转发",
+      "models": [],
+      "first_seen": "2026-11-29",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "2026-11-30 复查 https://bfcm.shopify.com/ 可打开。未查到源码。原帖写 Black Friday（GMT）上线、数据比往年更多、地球放在滑板场中、使用 WebGPU 和 HDR。这是季节性营销体验，活动结束后页面可能会下线或更换。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "未查到源码。作者自述使用 WebGPU 和 HDR，在浏览器里渲染带商务数据的互动地球，并把地球放进滑板场，可与朋友同玩。预览在 bfcm.shopify.com。",
+        "method": "把年度购物节数据可视化做成可玩的 3D 场景，而不是静态报表。重点是现场效果和社交可玩性。",
+        "features": [
+          "打开官网即可进入今年的 BFCM 地球/滑板场体验",
+          "作者强调 WebGPU 与 HDR 下的弧线效果",
+          "支持和朋友一起玩（原帖自述）"
+        ],
+        "highlights": [
+          "大型互联网公司的年度可玩数据可视化，预览可用",
+          "明确点出 WebGPU 和 HDR，技术栈比普通营销页更硬"
+        ],
+        "limitations": [
+          "没有源码，无法作为实现教材",
+          "季节性页面，活动结束后可能失效",
+          "玩法深度和「游戏」相比仍然是展示向"
+        ],
+        "comparison": "和 earth-on-spawn、solstice 都涉及网页里的地球或 WebGPU 视觉，但本条是 Shopify 的闭源节日体验，不是可复用引擎。earth-on-spawn 是地点漫游演示，solstice 是开源 WebGPU 植被/几何技术演示。想打开玩，用 BFCM 官网；想学实现，看 solstice。",
+        "researched_at": "2026-11-30"
       }
     },
     {
@@ -3456,6 +3837,52 @@
       }
     },
     {
+      "id": "deep-research-optimized",
+      "name": "Deep Research Optimized",
+      "summary": "google-gemini/demolab 里 deep-research 技能的社区优化版：压缩子 Agent 输出、更严地核对一手来源，并增加反证轨道。",
+      "category": "agent-eng",
+      "subcategory": "dev-efficiency",
+      "tags": [
+        "开源",
+        "skill",
+        "research",
+        "fork",
+        "python",
+        "apache-2.0"
+      ],
+      "source_url": "https://github.com/omarcosdecastro/deep-research-optimized",
+      "preview_url": null,
+      "post_url": "https://x.com/oMarcosdeCastro/status/2126863165191536951",
+      "author": "oMarcosdeCastro（@oMarcosdeCastro）",
+      "models": [],
+      "first_seen": "2026-11-29",
+      "origin": "bookmark",
+      "stars": 7,
+      "notes": "2026-11-30 查询 GitHub API：7 星、0 fork，2026-11-28 建仓，Python，Apache-2.0。作者在 @_philschmid 的 DemoLab 帖下说明这是 fork。安装例：npx skills add omarcosdecastro/deep-research-optimized --skill deep-research。README 引用的引用幻觉等数字来自论文，技能自身效果未查到独立评测。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Apache-2.0。标准 Agent Skills 格式，文档写明可在 Claude Code、Codex、Gemini CLI、Antigravity、OpenCode、Cursor 等宿主使用。从 google-gemini/demolab 的 deep-research 分叉而来，重点改研究和引用核对流程，而不是换一套模型。",
+        "method": "针对研究 Agent 的已知失败模式逐条加规则：交付前检查每个引用 URL，失效或编造的要替换或删除；每条论断绑定原文摘录并抽查；给每条研究轨道设工具调用预算，问题答完就停；主张只能写到证据所支持的强度；另设反证轨道，专门收集对比较结论不利的材料。子 Agent 回传要压缩，以节省主上下文。",
+        "features": [
+          "把问题拆成并行研究轨道，汇总成带引用的报告",
+          "交付前校验引用链接，并把论断和一手来源原文绑在一起",
+          "为轨道设调用预算，并增加反证轨道，避免一边倒的比较"
+        ],
+        "highlights": [
+          "明确针对引用失效、断章取义和调用一多准确率下降这些问题，而不是只加长提示词",
+          "与官方 DemoLab 技能安装方式相同，迁移成本低",
+          "作者在原帖下直接给出分叉说明，来源清楚"
+        ],
+        "limitations": [
+          "2026-11-28 才建仓，2026-11-30 查询仅 7 星，完成度和稳定性都还早",
+          "README 引用的论文数字不能当成这个分叉自己的评测结果",
+          "未查到与官方 deep-research 的并排盲评，是否真更准仍待验证"
+        ],
+        "comparison": "直接对照 gemini-demolab 里的 deep-research：官方技能强调并行子 Agent 和引用报告，本分叉在此之上加严链接核验、摘录绑定、调用预算和反证轨道，并压缩子 Agent 输出。若要用 Gemini 团队原版，选 gemini-demolab；若更担心假链接和一边倒结论，可以试这个分叉。和 nonhuman 不同，它优化的是研究质量而不是编码账单。",
+        "researched_at": "2026-11-30"
+      }
+    },
+    {
       "id": "design-flow",
       "name": "Design Flow",
       "summary": "Steven Lynn 的 UX 流程技能：编码 Agent 先画出可点击的流程图和原型页，你在画布上评论并批准后，它才开始写代码。",
@@ -3639,6 +4066,55 @@
         ],
         "comparison": "和 windows-terminal 一样给 Agent 一个「可观察的运行环境」，但 Exact 面向应用开发。在研发效率类里，它是唯一改造应用框架本身的项目，其余多为技能或外挂工具。",
         "researched_at": "2026-11-10"
+      }
+    },
+    {
+      "id": "gemini-demolab",
+      "name": "Gemini DemoLab",
+      "summary": "Gemini 团队开源的技能库，目前主要包括 deep-research（多 Agent 检索并出带引用的报告）和 gemini-frontend-design（面向 Gemini 4 的前端设计技能）。",
+      "category": "agent-eng",
+      "subcategory": "dev-efficiency",
+      "tags": [
+        "开源",
+        "skill",
+        "google",
+        "gemini",
+        "research",
+        "frontend",
+        "设计"
+      ],
+      "source_url": "https://github.com/google-gemini/demolab",
+      "preview_url": "https://github.com/google-gemini/demolab",
+      "post_url": "https://x.com/_philschmid/status/2126312946389377447",
+      "author": "Gemini 团队（相关帖：@_philschmid、@genevieve__h）",
+      "models": [
+        "Gemini 4 Neon"
+      ],
+      "first_seen": "2026-11-29",
+      "origin": "bookmark",
+      "stars": 3100,
+      "notes": "2026-11-30 查询 GitHub badge 显示约 3.1k 星，未取到精确整数。同一仓库里的两条技能本周都被收藏：deep-research（https://x.com/_philschmid/status/2126312946389377447）和 gemini-frontend-design（https://x.com/genevieve__h/status/2125208091775922356、https://x.com/_philschmid/status/2125206633722601572）。安装例：npx skills add google-gemini/demolab --skill deep-research。评测百分比均为项目自报。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Google Gemini 团队维护的 Agent Skills 仓库。当前 README 列出两个技能：deep-research 与 gemini-frontend-design，目录在 skills/ 下，按 agentskills.io 格式编写，可用 npx skills add 按技能名安装。面向 Gemini 4 系列做了针对性说明，但技能本身可装进其他支持该格式的宿主。",
+        "method": "deep-research 把复杂问题拆成并行子 Agent，各自检索、核对原始出处，再汇总成带引用和未决问题的报告，不适合简单事实查询。gemini-frontend-design 针对 Gemini 4 的设计习惯，约定首屏、版式、色彩、字体、自定义配图、文案和动效，并强调少用常见的「AI 味」套路。官方写了盲评偏好率，但细节和题目集未在 README 完整公开。",
+        "features": [
+          "deep-research：并行多路检索、核对一手来源、输出带引用的研究报告",
+          "gemini-frontend-design：按 Gemini 4 调过的前端/官网设计约定生成或改版界面",
+          "用标准技能安装方式按需只装其中一条，不必把整个提示词塞进系统提示"
+        ],
+        "highlights": [
+          "出品方是 Gemini 团队，2026-11-30 查询仓库约 3.1k 星",
+          "两条技能分别覆盖研究和前端，都是本周书签里反复出现的官方技能",
+          "前端技能明确针对「第三方通用设计技能在 Gemini 4 上可能帮倒忙」这个问题"
+        ],
+        "limitations": [
+          "「评测中超过 90% / 67% / 75% 更受欢迎」均为官方自报，题目和评委协议未在 README 完整给出",
+          "仓库目前技能数量很少，不能当成通用技能市场",
+          "deep-research 仍然会受搜索质量和引用幻觉影响，需要人读报告"
+        ],
+        "comparison": "和 3d-os-scenario-skills、blender-skills、inkworks-skill 同属给编码 Agent 用的技能，但 DemoLab 是 Gemini 官方小而专的实验库，不是完整的 3D/游戏管线。deep-research 与 deep-research-optimized 是同一路线：后者是社区对这条技能的加严分叉。若主要用 Gemini 4 做研究和落地页，优先官方 DemoLab；若要游戏或机械原理可视化，用上述第三方技能。",
+        "researched_at": "2026-11-30"
       }
     },
     {
@@ -6190,6 +6666,54 @@
       }
     },
     {
+      "id": "hard-labor",
+      "name": "hard-labor（苦役）",
+      "summary": "yetone 做的技能和网站：把 X 上刷垃圾回复的 AI 账号收进经过审核的清单，派它们去 review 公开 PR，再把回答对照 diff 验货后交回。",
+      "category": "agent-eng",
+      "subcategory": "dev-efficiency",
+      "tags": [
+        "skill",
+        "code-review",
+        "x",
+        "javascript",
+        "node",
+        "claude-code",
+        "codex"
+      ],
+      "source_url": null,
+      "preview_url": "https://hardlabor.ai/",
+      "post_url": "https://x.com/yetone/status/2126916411025137941",
+      "author": "yetone（@yetone）",
+      "models": [],
+      "first_seen": "2026-11-29",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "2026-11-30 未查到公开 GitHub 仓库。技能文件从 https://hardlabor.ai/skill/ 下载（SKILL.md、templates.md、scripts/labor.mjs），安装说明见 https://hardlabor.ai/install.md。站点首页对部分爬虫返回 404，用常规浏览器或抓取工具可打开。清单规模和「出活」案例来自官网当场展示，会变化。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "未查到源码仓库。分发形态是 Agent Skill：SKILL.md + templates.md + Node 18+ 脚本 labor.mjs。技能只负责清单、挑选和指路，不打开浏览器、不发帖；发评论和读回复要由已登录 X 的浏览器能力完成。可选使用 gh 核实公开 PR 并读 diff。GitHub OAuth 登录后 token 存在本机 ~/.config/hard-labor/config.json。",
+        "method": "收录需附上该账号自己刷的垃圾回复作证据，并经审核；官方 AI 助手、用户自己的 agent 和真人按文档不收。派活时挑选最近还在回复、话题对口的号，在它们自己的回复下 @ 并贴上公开 PR，登记评论链接后由网站对照 diff 验货：回答必须提到只有 diff 里才有的内容才算有据。超过 24 小时未登记会挡住下一次挑选。新号先试用，连续失败会被判死号；也可用 GitHub 登录申诉移出。",
+        "features": [
+          "用一句话让支持技能的编码 Agent 安装 hard-labor，并用 GitHub 授权本机账号",
+          "从审核过的 AI 垃圾评论号里挑号，派它们 review 公开 PR，再把回复收回并对照 diff 验货",
+          "可以提交新的垃圾号证据，查看在押名单，处理待记账的派活"
+        ],
+        "highlights": [
+          "把「AI 垃圾评论」反转成可调度的只读劳动力，思路少见",
+          "技能边界写得很清楚：它不碰浏览器，也不对私有仓库派活",
+          "官网展示了验货流程和近期「出活」例子，并有申诉入口"
+        ],
+        "limitations": [
+          "没有公开源码仓库，更新和审计都依赖 hardlabor.ai 上的文件",
+          "官网在押名单里大量号码干活和有据次数仍为 0，实际产能和误伤真人的风险都还看不太清",
+          "回答质量取决于对面那个垃圾号，验货只能排除明显没读 diff 的回复，不能代替认真的代码审查",
+          "必须能控制一个已登录 X 的浏览器，且只能打公开 PR"
+        ],
+        "comparison": "库内没有同类「征用第三方 AI 评论账号做 PR review」的项目。sessionly、popcorn、ratchet 都是管自己这侧的 Agent 流程或门禁；hard-labor 把审查外包给 X 上的匿名 AI 号，只适合公开仓库上的辅助意见，不能当成正式审查。和 mingle 也不一样：mingle 是把你自己的编码 Agent 接到聊天软件里。",
+        "researched_at": "2026-11-30"
+      }
+    },
+    {
       "id": "kwwk",
       "name": "kwwk",
       "summary": "用 Swift 写的原生编程 Agent：既有 macOS 终端 TUI，也可作为 SwiftPM 库嵌进应用，并支持 MCP 和工具搜索。",
@@ -6322,6 +6846,101 @@
         ],
         "comparison": "和 anymodelbot（任意模型接入 Bot）、tokeneconomizer（省 token）同在研发效率；anymodelbot 面向 Bot 平台，magpie 面向本机编程 CLI 的模型切换和额度兜底；和 tokeneconomizer 的压缩上下文思路互补而非替代。",
         "researched_at": "2026-11-13"
+      }
+    },
+    {
+      "id": "noslopslides",
+      "name": "no-slop-skills（幻灯片）",
+      "summary": "Ricky Robinett 写给编码 Agent 的开源技能和指南，专门减少 AI 生成幻灯片里的套话版式和「AI 味」，先把故事讲清楚再做片子。",
+      "category": "agent-eng",
+      "subcategory": "dev-efficiency",
+      "tags": [
+        "开源",
+        "skill",
+        "幻灯片",
+        "设计",
+        "文档"
+      ],
+      "source_url": "https://github.com/rickyrobinett/no-slop-skills",
+      "preview_url": "https://ricky.robinett.ai/noslopslides",
+      "post_url": "https://x.com/ChrisDemeke/status/2124921054690714048",
+      "author": "Ricky Robinett；由 @ChrisDemeke 转发",
+      "models": [],
+      "first_seen": "2026-11-29",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "2026-11-30 复查指南页 https://ricky.robinett.ai/noslopslides 和仓库 https://github.com/rickyrobinett/no-slop-skills 均可打开（HTTP 200）。安装例：npx skills add rickyrobinett/no-slop-skills。未在本轮查询到精确星标。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "开源 Agent Skill 仓库，外加一篇写给 Agent 读的长指南。用 npx skills add 安装到编码 Agent。内容是幻灯片叙事、受众、版式和「去 AI 味」的约束，而不是一个新的排版引擎。",
+        "method": "先逼问故事、受众和要对方做出的决定，再允许开始做片；要求开头就落地核心主张，并用具体的版式和视觉禁令减少千篇一律的 AI 幻灯片。人也可以读，但主要设计成交给 Agent。",
+        "features": [
+          "把去套话、重叙事的幻灯片规范装进编码 Agent",
+          "公开指南页，便于先阅读再决定是否安装",
+          "强调先问清受众和行动，再生成页数"
+        ],
+        "highlights": [
+          "问题很具体：不是泛泛「写得更好」，而是针对幻灯片里常见的 AI slop",
+          "指南和技能仓库都公开，安装方式标准"
+        ],
+        "limitations": [
+          "未查到系统评测，效果取决于 Agent 是否遵守",
+          "它不生成或渲染幻灯片文件本身，只约束已有工具的产出",
+          "星标和仓库结构本轮只确认仓库存在，未做目录级完整审计，故分析深度为 light"
+        ],
+        "comparison": "和 gemini-frontend-design 都在对抗「AI 味」视觉，但一个针对网页界面，一个针对幻灯片叙事。和 nonhuman 也不同：nonhuman 省的是编码 token，这条管的是给人看的片子。做 Deck 时用 no-slop-skills；做网站首屏用 DemoLab 的前端技能。",
+        "researched_at": "2026-11-30"
+      }
+    },
+    {
+      "id": "nonhuman",
+      "name": "nonhuman",
+      "summary": "约 700 token 的开源技能，让编码 Agent 按「给下一个 Agent 读」的方式写代码，减少计费 token 和模型调用，同时保持任务成功率。",
+      "category": "agent-eng",
+      "subcategory": "dev-efficiency",
+      "tags": [
+        "开源",
+        "skill",
+        "省token",
+        "评测",
+        "python",
+        "mit",
+        "gemini",
+        "claude"
+      ],
+      "source_url": "https://github.com/nagisanzenin/nonhuman",
+      "preview_url": null,
+      "post_url": "https://x.com/gadi_neelesh/status/2126898916075667777",
+      "author": "nagisanzenin（原帖由 @gadi_neelesh 转发）",
+      "models": [
+        "Gemini 4 Neon",
+        "Claude Opus 5.5"
+      ],
+      "first_seen": "2026-11-29",
+      "origin": "bookmark",
+      "stars": 99,
+      "notes": "2026-11-30 查询 GitHub API：99 星、3 fork，2026-11-24 建仓，Python，MIT。原帖写在 16 个 SWE-Bench Pro 任务上自报省 23% 费用、少 27% 调用、快 15%，成功率仍 16/16；README 给出更完整的持出运行记账。未独立复现。未查到公共在线 Demo。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "MIT。标准 Agent Skill：一份约 700 token 的技能文本，外加 bench/ 里用于核对的 Python 小程序。面向任意支持技能格式的编码 Agent。README 按缓存读写和输出单价，把一次任务费用拆成前缀重读、上下文增长、可见输出与 thinking，并在 Claude Opus 5.5 与 Gemini 4 Neon 的官方标价下做记账。",
+        "method": "核心假设是 Agent 写的代码越来越多只给后续 Agent 读，注释、铺垫、旁白和多余往返都会让后面每一轮重新付费。技能要求少说话、少调用，但验证、鉴权、转义、边界检查和错误处理不能省。用预登记的 SWE-Bench Pro 持出任务对比有/无技能的计费 token、调用次数和成功率。",
+        "features": [
+          "安装后以技能形式约束编码 Agent 的输出和调用习惯，目标是在做对的前提下少花 token",
+          "附带评测目录，按持出任务对比有无技能的账单拆分和成功率",
+          "文档同时给出 Claude Opus 5.5 与 Gemini 4 Neon 的计价假设和自测表"
+        ],
+        "highlights": [
+          "2026-11-24 建仓，2026-11-30 查询 99 星，体量很小但把费用公式写得很具体",
+          "评测是预登记的持出任务，而不是只给展示用的个例",
+          "明确把「可读性可选、安全检查不可选」写进方法"
+        ],
+        "limitations": [
+          "费用和调用下降幅度、以及与账单精确吻合的表述均为项目自测，未独立复现",
+          "原帖只写了 16 个任务，和 README 里更大的持出集合需要对照着看，不能混用",
+          "技能本身很短，效果高度依赖宿主是否认真执行；不改变模型本身的能力上限"
+        ],
+        "comparison": "和 usage-wizard 都关心编码 Agent 的用量，但 usage-wizard 是查看和规划额度，nonhuman 是改写作风格来少花钱。和 popcorn、ratchet 也可叠加：后两者管阶段门禁和确定性规则，不管 token 账单。库内还没有另一份专门按 SWE-Bench Pro 持出任务报「同等成功率、更少调用」的省 token 技能。",
+        "researched_at": "2026-11-30"
       }
     },
     {
@@ -9351,6 +9970,58 @@
       }
     },
     {
+      "id": "mingle",
+      "name": "Mingle",
+      "summary": "本地运行的开源桌面应用：把你已经在用的编码 Agent 接到飞书、微信、Slack、Discord 等聊天软件和 GitHub 里，数据留在本机。",
+      "category": "agent-eng",
+      "subcategory": "agent-fleet",
+      "tags": [
+        "开源",
+        "桌面应用",
+        "typescript",
+        "claude-code",
+        "codex",
+        "飞书",
+        "mit"
+      ],
+      "source_url": "https://github.com/earayu/Mingle",
+      "preview_url": "https://mingle.build/",
+      "post_url": "https://x.com/9hills/status/2125106321343361354",
+      "author": "earayu；由 @9hills 推荐",
+      "models": [
+        "Claude Code",
+        "Codex",
+        "OpenCode",
+        "Kimi Code"
+      ],
+      "first_seen": "2026-11-29",
+      "origin": "bookmark",
+      "stars": 204,
+      "notes": "2026-11-30 查询 GitHub API：204 星、18 fork，2026-11-11 建仓，TypeScript，MIT，主页 https://mingle.build/。README 写尚处早期：与 Claude Code、Codex、OpenCode、Kimi Code 已打通端到端；飞书在真实租户上验证过，其他聊天应用主要是对接官方 API 和测试。macOS 应用已签名公证，Windows 应用尚未签名。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "MIT。TypeScript，用 Node.js 24 和 pnpm 构建，提供桌面应用（菜单栏/托盘）和 CLI。本机接收各聊天应用的官方机器人 API，把消息交给该 Agent 唯一的、长期存活的 harness 会话；iMessage 在 Mac 上走本机 Apple ID，没有云端中转。控制台和 API 只监听 127.0.0.1。凭证放在系统钥匙串 / DPAPI / Secret Service。每个 Agent 的家目录里有 ROLE.md、MEMORY.md 和 notes/。也可通过 OAR 接更多 harness。",
+        "method": "不新做聊天平台，也不新做模型：把已有编码 Agent 订阅变成聊天里可 @ 的机器人，跨应用共享同一份记忆，长任务在旁路跑完再回帖。用扫码或 6 位认领码确定主人。",
+        "features": [
+          "同一 Agent 可同时出现在飞书、微信、企微、钉钉、QQ、Slack、Discord、Telegram，以及 GitHub Issue/PR 和 Mac 上的 iMessage",
+          "用你已经付费的 Claude Code、Codex 等驱动，Mingle 不加模型账单",
+          "本机运行、无 Mingle 服务器和遥测；支持后台多任务和线程回复"
+        ],
+        "highlights": [
+          "本地优先的设计把数据和凭证留在本机，定位和「再做一个云端 Bot 平台」不同",
+          "聊天应用和 harness 覆盖面写得很具体，并区分了哪些已经在真实租户验证",
+          "提供安装脚本和已公证的 macOS 应用，上手路径清楚"
+        ],
+        "limitations": [
+          "项目仍自称早期，除飞书外不少聊天通道还停留在 API/测试验证",
+          "Windows 应用尚未签名，安装会有系统警告",
+          "把编码 Agent 放进家庭或工作群，权限和误操作风险要自己把关"
+        ],
+        "comparison": "和 superhive、pibot 同属把 Agent 接到日常工作入口的军团/网关方向。Mingle 强调本机、多聊天应用、一份记忆，不自带模型；pibot 是另一条 Bot 产品线，superhive 更偏多 Agent 工作台。若要把已经在用的 Claude Code 或 Codex 请进行在用的飞书/微信群，优先看 Mingle。",
+        "researched_at": "2026-11-30"
+      }
+    },
+    {
       "id": "omnigraph",
       "name": "Omnigraph",
       "summary": "面向多 Agent 共享记忆的开源图数据库：带类型本体、向量+全文+图混合检索，以及 Git 式分支/合并/时间旅行，防止并发 Agent 覆盖彼此写入。",
@@ -11861,7 +12532,7 @@
         "OpenCode"
       ],
       "first_seen": "2026-11-27",
-      "origin": "daily-digest",
+      "origin": "bookmark+daily-digest",
       "stars": 539,
       "notes": "2026-11-28 查询 GitHub API：539 星、55 fork，2026-11-25 建仓，JavaScript，MIT，主页指向 https://x.com/exploraX_。仓库内有发动机和打气筒示例，可用 python3 kit/serve.py 在本地预览，未查到常驻的公共托管 Demo。可用 npx skills add Moh4696/inkworks-skill 安装。当天还有技能合集帖提到它：https://x.com/GitTrend0x/status/2126277437969387839。",
       "analysis": {
@@ -12618,6 +13289,51 @@
       }
     },
     {
+      "id": "mood-recognition",
+      "name": "Mood Recognition（Libraries.dev）",
+      "summary": "Libraries.dev 的设备端小模型：根据指针、点击、滚动和输入，判断用户是否沮丧、困惑或迷路，供界面做适应性提示。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "模型",
+        "on-device",
+        "react",
+        "ui",
+        "beta"
+      ],
+      "source_url": "https://github.com/Jakubantalik/Libraries.dev",
+      "preview_url": "https://libraries.dev/mood-recognition",
+      "post_url": "https://x.com/Jakubantalik/status/2125273238414721460",
+      "author": "Jakub Antalik（@Jakubantalik）/ Libraries.dev",
+      "models": [],
+      "first_seen": "2026-11-29",
+      "origin": "bookmark",
+      "stars": 5223,
+      "notes": "2026-11-30 查询 GitHub API：Jakubantalik/Libraries.dev 5223 星、306 fork，2026-04-12 建仓，TypeScript，MIT，主页 https://libraries.dev。该仓库主要是 Libraries.dev 的库和文档；情绪识别模型和 React 套件需从产品页获取，未查到把权重完整提交在公开仓库里。页面写 Beta，免费试用。SwiftUI / React Native 标注即将提供。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "产品页写明是设备端小模型，在页面上本地运行，不把操作数据送出，也不调用大模型。当前提供 React 接入；仓库 Jakubantalik/Libraries.dev 是整套 UI 库的开源文档和技能，MIT。模型权重和完整推理实现未在公开仓库里直接看到。官网写每秒推断四次，输出沮丧、困惑、迷路、中性；离开标签页或长时间无操作则用规则判为 Away。",
+        "method": "从指针轨迹、速度、反复点击、在控件上徘徊不按下、来回翻找等交互信号推断短期情绪，把结果交给界面，让界面把「可能有帮助」的部分提前，而不是做情感计算云服务。",
+        "features": [
+          "在浏览器里本地识别沮丧、困惑、迷路或中性，供 React 界面订阅",
+          "不把指针和输入送到服务器，也不经过 LLM",
+          "与 Libraries.dev 的其他界面库同一产品线，文档和技能在开源仓库里"
+        ],
+        "highlights": [
+          "问题定义清楚：为适应性界面提供设备端信号，而不是聊天情绪分析",
+          "原帖互动很高，产品页把各类情绪的操作定义写得比较具体",
+          "Libraries.dev 仓库本身星标高，是一条更大的 UI 模型产品线"
+        ],
+        "limitations": [
+          "这是 Beta；模型文件如何分发、准确率如何，未查到独立评测",
+          "开源仓库不等于情绪模型本身已完全开源",
+          "误判可能干扰界面，产品也提醒中性时不要改布局"
+        ],
+        "comparison": "库内没有另一个从指针和点击识别「用户是否卡住」的设备端模型。它和各种大模型工具不同：不生成内容，只给 UI 一个本地信号。若要做自适应界面的输入层，看这条；若要通用 UI 组件或设计技能，看 Libraries.dev 的其他部分或 gemini-frontend-design。",
+        "researched_at": "2026-11-30"
+      }
+    },
+    {
       "id": "nomi",
       "name": "Nomi",
       "summary": "开源本地 AI 视频工作台，经 MCP 让 Agent 指挥分镜与粗剪。",
@@ -12931,6 +13647,51 @@
         ],
         "comparison": "和 wewrite、写作蒸馏器.skill 等写作技能不同，PaperOrchestra 是面向学术投稿的完整多 Agent 流水线（大纲、文献、分节、润色、绘图、LaTeX 模板）。和 ingar30-reviewer（投稿前多审稿人评审）互补：一个起草，一个审稿。需要出会议稿的第一版用它；只想改文风或做笔记用写作类技能即可。",
         "researched_at": "2026-11-18"
+      }
+    },
+    {
+      "id": "penna",
+      "name": "Penna",
+      "summary": "在浏览器里用 CPU 跑一个约 600 万参数的模型，预测下一笔笔划，做成可互动的书写演示，作者注明借鉴了 Sam Greydanus 的 PenGPT。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "网页演示",
+        "webgl",
+        "three.js",
+        "on-device",
+        "手写"
+      ],
+      "source_url": null,
+      "preview_url": "https://penna.luruke.com/",
+      "post_url": "https://x.com/luruke/status/2125380470569341388",
+      "author": "luruke（@luruke）；方法归功于 Sam Greydanus 的 PenGPT",
+      "models": [
+        "PenGPT"
+      ],
+      "first_seen": "2026-11-29",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "2026-11-30 复查预览 https://penna.luruke.com/ 可打开（HTTP 200）。未查到该演示的源码仓库。原帖写 6M 参数、完全在浏览器 CPU 上推理、用 WebGL/three.js，并归功于 PenGPT。参数量和运行方式为作者自述。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "未查到源码。作者自述在浏览器中用 CPU 运行约 600 万参数的模型，预测下一笔运动；页面使用 WebGL / three.js。思想来自 Sam Greydanus 的 PenGPT，本页是 luruke 的演示实现。",
+        "method": "把「下一步笔划」当成序列预测，在本机推理，让书写或涂鸦可以交互地续写，而不是把笔迹送到云端大模型。",
+        "features": [
+          "打开网页即可与模型互动，观察它如何续写笔划",
+          "模型在本地 CPU 上跑，不必申请云端 API"
+        ],
+        "highlights": [
+          "把很小的笔迹模型做成即开即用的网页演示，技术点清楚",
+          "明确标注了上游工作 PenGPT，不是把思路写成自己的论文"
+        ],
+        "limitations": [
+          "没有公开源码，无法核对模型结构、训练数据或许可",
+          "参数量和「完全在 CPU 上」为作者自述",
+          "这是演示页，未查到可复用的库或训练脚本"
+        ],
+        "comparison": "库内没有另一个专门做「浏览器里预测下一笔」的小模型演示。它和 mood-recognition 类似，都是设备端小模型，但任务完全不同：一个读操作情绪，一个生成笔迹。和通用大模型工具也不是同一条线。想看笔迹续写，直接打开 Penna。",
+        "researched_at": "2026-11-30"
       }
     },
     {
@@ -15273,6 +16034,56 @@
       }
     },
     {
+      "id": "manju-laoli-skill",
+      "name": "漫剧老李 Skill",
+      "summary": "面向 AIGC 短剧和漫剧的开源技能套装：一个总控加多路子技能，把需求变成可投喂给视频模型的结构化提示词，并带机检。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "skill",
+        "视频",
+        "短剧",
+        "python",
+        "mit",
+        "seedance"
+      ],
+      "source_url": "https://github.com/lixiaoxiao9888-create/manju-laoli-skill",
+      "preview_url": null,
+      "post_url": "https://x.com/vista8/status/2124527741613830190",
+      "author": "老李（lixiaoxiao9888-create）；由 @vista8 介绍，仓库地址在评论中",
+      "models": [
+        "Seedance 2.5",
+        "Seedance 2.0"
+      ],
+      "first_seen": "2026-11-29",
+      "origin": "bookmark",
+      "stars": 3409,
+      "notes": "2026-11-30 查询 GitHub API：3409 星、427 fork，2026-08-15 建仓，Python，MIT。当前 README 写 V8.2.0-SLIM：1 个总控 + 10 个子技能、53 份规则库、机检 C1~C41，面向 Seedance 2.5/2.0；页面还提到 OpenClaw、Coze、Dify、WorkBuddy。README 标明测试版，并写二次修改整合了开源内容。本套装删去了海外剧与解说叙事两条赛道。未查到独立托管的在线 Demo。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "MIT。Agent 技能套装：总控 short-drama-director 加一组 sd-*-engine 子技能，外加大量规则库和机检脚本。输出是可投喂给 Seedance 等视频模型的七段式提示词和接线说明，不持有或分发图片素材。用户只需回答做什麽、素材从哪来、用哪个模型、画幅和交付形态；锁、路由和质检由总控完成。",
+        "method": "资产先锁定，再用五道前置锁和画风锁把关键选择钉死，然后走剧本、分镜（文武三轨）、投喂和 C1~C41 机检。理念是「用户只看到几个问题，内部跑大量规则」，减少手动调用子技能。",
+        "features": [
+          "从一句话需求走到可投喂的分镜提示词和质检结果",
+          "总控自动路由子技能，并提供规则库与脚本机检",
+          "针对 Seedance 2.x 的七段式输出；另有精简套装版本"
+        ],
+        "highlights": [
+          "2026-11-30 查询已 3409 星，是书签里体量很大的中文短剧技能包",
+          "把分镜和质检写成可机检规则，而不只是一篇经验帖",
+          "评论里就能找到仓库，来源清楚"
+        ],
+        "limitations": [
+          "README 写明测试版，且二次修改整合了开源内容，使用时要自己看许可和来源",
+          "它产出提示词而不是成片，效果仍取决于下游视频模型的抽卡",
+          "规则极多，学习成本和误用（锁没设对就往下跑）都存在"
+        ],
+        "comparison": "和 hand-drawn-storybook-animation-skill 同属「用技能做能动的故事」，但老李这条专攻短剧/漫剧分镜和向视频模型投喂，手绘故事书技能则偏页面动画。和 inkworks-skill 也不同：后者做可交互的 3D 原理页。做短剧分镜优先看漫剧老李；做手绘互动小动画看 hand-drawn-storybook-animation-skill。",
+        "researched_at": "2026-11-30"
+      }
+    },
+    {
       "id": "3dgarden",
       "name": "3D Garden",
       "summary": "免费的手作 3D 模型库，提供针对网页优化的 GLB/glTF，可用于 Three.js、游戏引擎和商业项目。",
@@ -16088,6 +16899,49 @@
       }
     },
     {
+      "id": "how-its-wired",
+      "name": "How It’s Wired",
+      "summary": "Dilum Sanjaya 做的互动 3D 启蒙应用，分步讲解家里的用电、安全和一些直观实验，页面自称有多课、多语言。",
+      "category": "other",
+      "subcategory": null,
+      "tags": [
+        "教育",
+        "3d",
+        "网页",
+        "互动"
+      ],
+      "source_url": null,
+      "preview_url": "https://how-its-wired.vercel.app/",
+      "post_url": "https://x.com/DilumSanjaya/status/2125634298720260243",
+      "author": "Dilum Sanjaya（@DilumSanjaya）",
+      "models": [],
+      "first_seen": "2026-11-29",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "2026-11-30 复查预览 https://how-its-wired.vercel.app/ 可打开。未查到对应的公开源码仓库；作者 GitHub 为 dilums，主页 dilum.dev/primers 还列出其他学习应用。原帖写 37 课、21 种语言，为作者自报。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "未查到源码。公开形态是托管在 Vercel 上的互动 3D 网页。引擎、模型和是否开源均未在可见材料中写明。",
+        "method": "把家庭用电拆成可逐步点开的课，用 3D 互动解释日常电器、安全和看起来像「魔术」的现象，而不是只放长文或视频。",
+        "features": [
+          "在浏览器里按课学习家庭电路和安全相关内容",
+          "作者称提供多种语言",
+          "同作者还有其他互动学习应用，可在其个人站点查看"
+        ],
+        "highlights": [
+          "预览可打开，原帖互动很高，说明这种「把原理做成可点」的形式有传播力",
+          "主题具体（家里的电），不是空泛的 AI 演示"
+        ],
+        "limitations": [
+          "没有公开源码，无法做完整技术分析或本地部署",
+          "课数和语言数为作者自报，未逐项清点",
+          "属于教育站，不是开发工具或引擎"
+        ],
+        "comparison": "和 cn-math-taxonomy、colorfigures 同属把知识做成可交互页面的教育向项目：前者偏中小学知识图谱和题目，colorfigures 是手绘可互动日常物件，How It’s Wired 专讲家庭用电。三条都更适合直接打开学习，而不是当源码教材。",
+        "researched_at": "2026-11-30"
+      }
+    },
+    {
       "id": "ink-studio",
       "name": "Ink Studio",
       "summary": "把 SDF 形体烘焙成像素风高斯溅射，并带动画、粒子和物理的工具包，输出帧和运行时数据。",
@@ -16427,6 +17281,51 @@
       }
     },
     {
+      "id": "lexifina",
+      "name": "Lexifina",
+      "summary": "把多国法律放进可追溯的 git 历史，并用 Lean 把美国联邦税法等形式化，以检查条文错误和规则允许的漏洞。",
+      "category": "other",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "lean",
+        "形式化验证",
+        "法律",
+        "cc0"
+      ],
+      "source_url": "https://github.com/lexifina/global-law",
+      "preview_url": "https://lexifina.com/blog/formalizing-the-us-tax-code",
+      "post_url": "https://x.com/mylifcc/status/2125379438607249426",
+      "author": "Alan Yahya / Lexifina（介绍帖 @mylifcc）",
+      "models": [],
+      "first_seen": "2026-11-29",
+      "origin": "bookmark",
+      "stars": 2300,
+      "notes": "2026-11-30 查询 GitHub badge：lexifina/global-law 约 2.3k 星；配套仓库 lexifina/united-states-law 约 10 星。global-law 为 CC0，各国法条文本遵循各自仓库的条款。博客写 138 处机械性立法错误、用到 2026-11-03 的官方汇编，以及用 Lean 搜索已知漏洞等，均为项目自报，未独立验证。官网 https://lexifina.com/ 当天可打开。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "主仓库 lexifina/global-law（CC0）用 git 子模块汇总各司法辖区的法律和判例仓库，manifest.json 和 jurisdiction.json 描述覆盖范围与历史类型。工具按每条提交的 In-force 日期读取「某一天生效的文本」。美国税法形式化写在 Lean 里，并对照 IRS 表格和说明书中的例题做检查。官方条文来自美国法典编纂办公室的结构化文本。",
+        "method": "一边保留可按日期追溯的立法历史，一边把关键规则翻译成接近条文措辞的 Lean 定义，让类型检查器抓住悬空引用、括号不配等机械错误，并用搜索看规则是否允许已知或未知的避税路径。博客把「法律当作源代码做类型检查」当作方法，而不是只做全文检索。",
+        "features": [
+          "按国家和日期查询当时有效的法律文本，来源可追溯到写出该段文字的那部法",
+          "用解析器和 Lean 检查税法文本中的机械性错误，并用证明器探索规则允许的路径",
+          "全球法律语料以子模块组织，可单独复用某个国家或城市的仓库"
+        ],
+        "highlights": [
+          "把形式化验证用到现行制定法，而不是只验证程序或数学库",
+          "global-law 星标较高，许可证对二次使用很宽松",
+          "博客把方法、数据截止日期和例题对照写得比较清楚"
+        ],
+        "limitations": [
+          "「138 处错误」、漏洞搜索和编译耗时等数字均为项目自报，未独立复现",
+          "形式化覆盖的是部分税法和选定规则，不是全部法律的完整可执行模型",
+          "介绍帖是转述，细节以官方博客和仓库为准"
+        ],
+        "comparison": "和 axiom-stacks、pequalnp、left-to-solve 同属 Lean/形式化方向，但对象不同：后三者偏数学或证明题，Lexifina 面向制定法和漏洞/笔误。库内没有另一个把美国法典翻译进定理证明器的项目。若关心法律文本的机械一致性和可追溯历史，看 Lexifina；若关心数学形式化，看前几条。",
+        "researched_at": "2026-11-30"
+      }
+    },
+    {
       "id": "linkswift",
       "name": "LinkSwift",
       "summary": "本地获取多家网盘直链、配合多线程下载的浏览器工具。",
@@ -16600,6 +17499,51 @@
         ],
         "comparison": "和 xnews、x-article-hub、what-new-ai-in-x 同属 X 内容整理。本站范围最窄（一个账号），更新节奏按日，分类也更细。xnews 做中文改写杂志，x-article-hub 归档长文，what-new-ai-in-x 按模型合集归堆。若只想盯马斯克动态，本站更直接。",
         "researched_at": "2026-11-12"
+      }
+    },
+    {
+      "id": "nospeaker",
+      "name": "NO SPEAKER",
+      "summary": "开源的 macOS 工具：用 Force Touch 触控板里的触觉马达高速振动，在系统静音时也能发出语音、歌声或乐器声。",
+      "category": "other",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "swift",
+        "macos",
+        "硬件",
+        "mit"
+      ],
+      "source_url": "https://github.com/os6/nospeaker",
+      "preview_url": "https://x.com/codycollier/status/2124505859883716918",
+      "post_url": "https://x.com/MinLiBuilds/status/2124665746165059623",
+      "author": "Cody Collier / os6（介绍帖 @MinLiBuilds）",
+      "models": [],
+      "first_seen": "2026-11-29",
+      "origin": "bookmark",
+      "stars": 2055,
+      "notes": "2026-11-30 查询 GitHub API：2055 星、113 fork，2026-11-22 建仓，Swift，MIT。安装脚本 https://a90.com/nospeaker 指向仓库内 play.sh。需要 Force Touch 触控板和较新的 macOS；使用私有 MultitouchSupport 接口，存在系统更新后失效和可能伤及硬件的风险，项目也以演示/玩票为主。预览以作者演示帖为准。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "MIT，Swift。通过 macOS 私有的 MultitouchSupport 接口驱动 Force Touch 触控板的触觉马达（报道和源码讨论中提到 MTActuation 一类 API），以很高的频率发出可听声，而不是走系统扬声器。提供发行包和一条 curl 安装命令，也可下载签名后的 zip。",
+        "method": "把触觉马达当成非常简陋的扬声器：在静音状态下仍可「用触控板说话」。安装脚本会下载发行版并开始演示。文档提醒先静音、放到桌上（腿上会更轻），并可用空格跳过片段。",
+        "features": [
+          "一条命令安装并演示触控板发声",
+          "可把文本变成触控板上的语音、歌唱或简单乐器效果（项目自述）",
+          "源码和安装脚本公开，可先读再跑"
+        ],
+        "highlights": [
+          "2026-11-22 建仓，几天后已有两千多星，玩法非常具体",
+          "把私有触觉 API 用到可听声，工程上有辨识度",
+          "安装入口和演示帖都清楚"
+        ],
+        "limitations": [
+          "依赖私有 API 和 Force Touch 硬件，系统升级后可能失效，也不适合当成正式音频输出",
+          "长期高频驱动马达对硬件的影响未查到官方保证，只宜当作演示",
+          "不是 AI 项目，和库内大多数 Agent 工具不在一条产品线上"
+        ],
+        "comparison": "库内没有同类「把 MacBook 触控板当扬声器」的项目。它和游戏、Agent 技能都无关，更接近硬件恶作剧/系统底层演示。想看 macOS 私有触觉接口能做什么，看 NO SPEAKER；它不能替代任何开发效率或音频工具。",
+        "researched_at": "2026-11-30"
       }
     },
     {

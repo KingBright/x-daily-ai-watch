@@ -2,7 +2,7 @@
 
 按子类对库内项目做横向对比，比较技术路线、核心能力、成熟度、开源情况和适用场景。每个项目的详细分析见 `projects.json` 里的 `analysis` 字段。
 
-- 更新：2026-11-29（Asia/Shanghai）；2026-11-27（Asia/Shanghai）；2026-11-18（Asia/Shanghai）；2026-11-17（美西）全量书签补录条目的星标在 2026-11-17（美西时间）查询；2026-11-16 每周书签新条目的星标在 2026-11-15（美西时间）查询；2026-11-15 新条目的星标在 2026-11-14（美西时间）查询；2026-11-14 新条目的星标在 2026-11-13（美西时间）查询；既有条目的星标多在 2026-11-09 至 11-10 查询，本批新条目的星标在 2026-11-12 查询，数字会变化
+- 更新：2026-11-30（Asia/Shanghai）；2026-11-29（Asia/Shanghai）；2026-11-27（Asia/Shanghai）；2026-11-18（Asia/Shanghai）；2026-11-17（美西）全量书签补录条目的星标在 2026-11-17（美西时间）查询；2026-11-16 每周书签新条目的星标在 2026-11-15（美西时间）查询；2026-11-15 新条目的星标在 2026-11-14（美西时间）查询；2026-11-14 新条目的星标在 2026-11-13（美西时间）查询；既有条目的星标多在 2026-11-09 至 11-10 查询，本批新条目的星标在 2026-11-12 查询，数字会变化
 - 「自报」表示数字来自项目方的 README 或博客，未经独立验证；light 表示只有页面或帖子，没有可查的源码
 - 各类项目数量不在本文写死，以 `projects.json` 的 `projects` 数组为准（「项目库」Page 会实时计算）
 
@@ -21,6 +21,14 @@
 
 | 项目 id | 技术路线 | 核心能力 | 成熟度 | 开源 | 适用场景 |
 | --- | --- | --- | --- | --- | --- |
+| cloud-pass | Three.js 演示 + MengTo/Skills 里的鱼眼/视差/粒子技能 | 无尽摩托车骑行，手法可安装为技能 | ★8685（整个技能仓库，2026-11-30）；演示可在线玩 | MIT | 学滚动视差和鱼眼氛围，或看设计向技能库 |
+| amsterdam-racer | 作者自述 Gemini 4 Neon swarm + Blender + three.js，无源码 | 活动向浏览器赛车小品 | light，预览可用 | 未查到 | 打开玩一下活动演示 |
+| cinderwatch | 单文件 HTML 的 3D 等距塔防 | 打开后 AI 指挥官自玩，可接手；多种塔和头目 | ★352，2026-11-24 建仓；可在线玩 | MIT | 要开源、可直接玩的网页塔防小品 |
+| image-to-pixel | WebGL 2 + ShaderMate，也可走 CPU/Node | 图片/视频转像素画，导出精灵表和图块 | ★574，2023 年起维护 | MIT | 做像素风格游戏素材 |
+| shadermate | 零依赖 JS，把 ShaderToy 风格 GLSL 挂到 canvas | 多通道着色器、React 绑定和示例站 | ★22，文档站可用 | MIT | 把现成着色器嵌进网页 |
+| lato-2 | V-Flow 出点 + T-Flow 出拓扑，PyTorch/CUDA | 按顶点预算生成轻量网格，图或网格输入 | ★560；约 8GB 显存和指标为自报 | MIT | 要可控面数的低模，而不是高密度 3DGS |
+| shopify-bfcm-globe | 闭源 WebGPU + HDR 节日页 | 黑五地球放进滑板场，可和朋友玩 | light，季节性页面 | 未公开 | 打开看年度数据可视化，不适合当教材 |
+| gamefactory-3a | 编码 Agent 技能 + 多引擎资产管线 | 把需求推向 UE/Unity/Godot/Blender/three.js | ★1440；演示仍混用现成资产 | Apache-2.0 | 引擎侧资产和运动管线（评论区发现） |
 | opengame | 给已有编码 Agent 的 TypeScript 工作室：技能 + MCP + Three.js 模板库 | 25 个可玩模板 remix、无头试玩、竖屏广告和上架路径 | ★950，2026-11-25 建仓；传播文案有夸大 | Apache-2.0 | 要用现成 Claude Code/Codex/DeepSeek 做小游戏 remix 和发行 |
 | 3d-os-scenario-skills | Agent 技能加 Scenario MCP，驱动 Blender、Maya、UE、Unity 等 DCC 和引擎 | 从概念图到引擎落地的多部门美术流水线 | ★3.6k，2026-08 创建，活跃 | MIT | AI 辅助游戏美术和资产生产 |
 | scenario-blender-plugin | Blender 5 Python 扩展，内置本地 MCP | 在 Blender 里一站式调用多模态生成模型 | ★968，有 425 个测试文件和模糊测试 | GPL-3.0 | Blender 用户的 AI 资产工作流 |
@@ -122,6 +130,11 @@
 
 | 项目 id | 技术路线 | 核心能力 | 成熟度 | 开源 | 适用场景 |
 | --- | --- | --- | --- | --- | --- |
+| nonhuman | 约 700 token 的编码技能 + SWE-Bench Pro 持出记账 | 少说话、少调用，但保留安全检查，对比有无技能的账单 | ★99，2026-11-24 建仓；降幅为自测 | MIT | 想在同等成功率下压编码账单 |
+| hard-labor | 网站清单 + Node 技能，派 X 上 AI 垃圾号 review 公开 PR | 挑号、指路、对照 diff 验货；技能不打开浏览器 | 无公开仓库；名单产能仍早期 | 未查到源码许可 | 给公开仓库找辅助意见，不能代替正式审查 |
+| gemini-demolab | Gemini 团队官方技能库：deep-research 与前端设计 | 并行检索出引用报告；按 Gemini 4 习惯做网页界面 | badge 约 3.1k（2026-11-30）；偏好率为自报 | 未在 README 摘到 SPDX，以仓库为准 | 用 Gemini 4 做研究或落地页时的官方技能 |
+| deep-research-optimized | DemoLab deep-research 的社区分叉 | 压缩子 Agent 输出、核验链接、摘录绑定、反证轨道 | ★7，2026-11-28 建仓 | Apache-2.0 | 更担心假链接和一边倒结论时的加严版 |
+| noslopslides | 写给 Agent 的幻灯片叙事和去套话技能 | 先问清故事和受众，再减少 AI 味版式 | light，指南和仓库都可打开 | 开源（本轮未核 SPDX） | 让编码 Agent 做 Deck 时少套话 |
 | ratchet | 约 5 MB 的 Rust 二进制，把技能/AGENTS.md 编成规则，经各宿主 hook 在调用前拦截 | lint 技能文本，拦截禁用命令和受保护写入，并返回可执行 fix | ★100，2026-11-28 建仓，次日开源；耗时为自报；hook 默认 fail-open | MIT | 要把写在技能里的规则真正执行，而不是再拜托模型遵守 |
 | popcorn | TypeScript Claude Code 插件，YAML 工作流 + hook 门禁 | 强制阶段顺序、测试门禁和需你批准的推送，Agent 不能自我批准 | ★2，2026-11-24 建仓；目前只接 Claude Code | MIT | 已经用 Claude Code，不想让它跳过测试、评审或直接推 main |
 | herd-sdlc | Claude Code 插件 + 标准库 Python CLI，红灯先行和收工闸门 | 给出目标后自动规划、构建、攻击并在检查通过后交证据/PR | ★2；6/6、0.48 美元等基准为自报 | Apache-2.0 | 目标和检查写得清，希望 Agent 证明做完再收工 |
@@ -310,6 +323,7 @@
 
 | 项目 id | 技术路线 | 核心能力 | 成熟度 | 开源 | 适用场景 |
 | --- | --- | --- | --- | --- | --- |
+| mingle | 本机桌面应用/CLI，把已有编码 Agent 接到聊天软件和 GitHub | 多应用一份记忆，无云端中转，数据留在本机 | ★204，早期；飞书已在真实租户验证 | MIT | 把 Claude Code/Codex 请进现有飞书或微信群 |
 | left-to-solve | Lean 4 命题库 + 本机 Agent 领题协议 + 检查器，站点与工具同仓 | 开放数学题由 Lean 判定是否算数，不靠人工改卷 | ★117，fork/issue 很多；许可证未查到；官网数字会变 | 未查到许可证 | 把自己的编码 Agent 指向可检查的开放数学题 |
 | icons8-hub | 自托管 Python 调度器，浏览器/Telegram 入口，执行器占独立 worktree | 把一个目标拆到多路 Claude Code 或 Codex，只把决定送回来 | ★62，2026-11-19 建仓，实验性，无逐步确认 | Apache-2.0 | 要在自己的机器上并行推进一个大目标 |
 | forgebraid | Rust + iced 桌面应用和 fbraid CLI，本机 SQLite；管理仓库树和 Agent 数据 | 查看各仓库的 git/远程/会话/记忆，移动或重命名前给出可回滚计划 | ★0，2026-11-29 首发；macOS/Windows 进程检测为部分 | MIT | 本机仓库很多，搬家时不想拆掉 Claude Code/Codex/Antigravity 的数据 |
@@ -414,6 +428,9 @@
 
 | 项目 id | 技术路线 | 核心能力 | 成熟度 | 开源 | 适用场景 |
 | --- | --- | --- | --- | --- | --- |
+| mood-recognition | Libraries.dev 的设备端小模型，React 接入 | 从指针和点击判断沮丧/困惑/迷路，不离页、不走 LLM | 产品 Beta；仓库整体 ★5223 | 仓库 MIT；模型分发未完全等同开源 | 给自适应界面加本地「用户是否卡住」信号 |
+| penna | 浏览器 CPU 上约 6M 参数的笔迹续写演示（作者自述） | 预测下一笔，页面可互动 | light，无源码 | 未查到 | 打开看设备端笔迹模型 |
+| manju-laoli-skill | 总控 + 子技能 + 机检脚本的短剧/漫剧提示词套装 | 把需求变成可投喂 Seedance 的分镜稿并做规则检查 | ★3409；测试版，整合了其他开源内容 | MIT | 做中文 AIGC 短剧分镜和投喂 |
 | llm-asm | 纯 x86-64 NASM 汇编：Qwen3-0.6B 推理、裸机 OS、Mini-GPT 训练器 | 约 15KB 无依赖推理 ELF，可直接启动的聊天 OS | ★3000，2026-11-25 建仓；速度为自报 | MIT | 读内核、教学和审计，不是日常推理服务 |
 | sage-med-preview | Intern-S2 上的 35B-A3B 医学多模态预览权重，vLLM 示例 | 医学问答、影像、报告和定位（成绩为自报） | light；GitHub 仅文档，需约 131GiB / H200 | 未查到许可证 | 研究对照，不是临床工具，也跑不了普通电脑 |
 | os-omni | 跨平台 Computer-Use 评测栈，任务按 300 题一波发布 | Windows/Linux/macOS/iOS/Android/Web 加跨设备流程 | ★110，Apache-2.0；论文报告 Opus 5.5 低于人类对照 | Apache-2.0 | 衡量通用 Agent 能否在多个系统上把长任务做完 |
@@ -568,3 +585,4 @@
 - 效率工具：duodesk、theysay、quairone、terminus-notes、gr8r-studio、wowtype（Linux 拼音输入法）、mole（Mac/PC 清理 CLI，7.5 万星）、cassotis-ime（跨平台开源拼音输入法「言泉」）、harper（离线英文语法检查）、phonebox（安卓旧机当桌面副屏）、kiri（Rust 容器运行时，Docker API 兼容）、jiff（Rust 1.0 日期时间库）、bootvine（Linux 启动进度树）
 - 本地笔记：quiet-md（Rust + GPUI 原生笔记，文件就是本地文件夹，可导入 Obsidian）
 - 纯代码短片：aero-scarborough-fair（零依赖歌声物理建模 + Canvas 水彩短片）
+- how-its-wired、lexifina、nospeaker 是本周书签新增的 other：分别是家庭用电启蒙页、法律形式化仓库、以及把 Mac 触控板当扬声器的演示，彼此不可比，只和各自邻近条目对照（教育页、Lean 项目、硬件恶作剧）。
