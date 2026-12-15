@@ -2,7 +2,7 @@
 
 按子类对库内项目做横向对比，比较技术路线、核心能力、成熟度、开源情况和适用场景。每个项目的详细分析见 `projects.json` 里的 `analysis` 字段。
 
-- 更新：2026-11-30（Asia/Shanghai）；2026-11-29（Asia/Shanghai）；2026-11-27（Asia/Shanghai）；2026-11-18（Asia/Shanghai）；2026-11-17（美西）全量书签补录条目的星标在 2026-11-17（美西时间）查询；2026-11-16 每周书签新条目的星标在 2026-11-15（美西时间）查询；2026-11-15 新条目的星标在 2026-11-14（美西时间）查询；2026-11-14 新条目的星标在 2026-11-13（美西时间）查询；既有条目的星标多在 2026-11-09 至 11-10 查询，本批新条目的星标在 2026-11-12 查询，数字会变化
+- 更新：2026-12-15（Asia/Shanghai）；2026-11-30（Asia/Shanghai）；2026-11-29（Asia/Shanghai）；2026-11-27（Asia/Shanghai）；2026-11-18（Asia/Shanghai）；2026-11-17（美西）全量书签补录条目的星标在 2026-11-17（美西时间）查询；2026-11-16 每周书签新条目的星标在 2026-11-15（美西时间）查询；2026-11-15 新条目的星标在 2026-11-14（美西时间）查询；2026-11-14 新条目的星标在 2026-11-13（美西时间）查询；既有条目的星标多在 2026-11-09 至 11-10 查询，本批新条目的星标在 2026-11-12 查询，数字会变化
 - 「自报」表示数字来自项目方的 README 或博客，未经独立验证；light 表示只有页面或帖子，没有可查的源码
 - 各类项目数量不在本文写死，以 `projects.json` 的 `projects` 数组为准（「项目库」Page 会实时计算）
 
@@ -219,6 +219,10 @@
 | shirudo | C + eBPF，签名 upatch，TPM 测量；OpenAI 与 Cisco 联合开源 | Agent 起草热补丁，人批准后在不停机的 Linux 服务上挡住漏洞路径 | ★1737，pre-release，需定制内核和 TPM | BSD-2-Clause | 漏洞已公开、正式补丁未上时的虚拟补丁，不能替代真正的补丁 |
 | agent-memory | 本机 Bun/TypeScript MCP：混合检索、知识图谱、代码图谱和 Web UI | 跨 Claude Code/Cursor 的本机记忆和会话交接 | 2026-11-24 建仓，★0；延迟和内存为自报 | MIT | 只要本机共享记忆、不要上图数据库或独立服务 |
 | ai-werk-skills | 23 个 Markdown Agent Skills + 仓库内带 TTL 的大脑 | 把编码 Agent 编成五阶段软件交付线 | 2026-11-20 建仓，★0，2026-11-24 宣布开源 | Apache-2.0 | 已有编码宿主、想用纯技能而不是再上一套控制台 |
+| freehand | Python 极简 harness：约 200 字运行描述 + 单个 bash 工具 + 模型自管上下文 | 让前沿模型自行决定策略、超时和记忆；终端、网页、桌面界面 | ★11,819，Alpha，无沙箱；基准为自报 | MIT | 用前沿模型、想要少预设的编码 harness |
+| nanolize | Python 重写框架 + 功能图 + 冻结行为检查，插件/MCP | 让编码 Agent 把整库重写成更小的 nano 版本，保留选定功能 | ★1,264；23 库 1,318 项检查全过为自报 | Apache-2.0 | 给臃肿仓库瘦身，降低 Agent 读写代码的 token |
+| geminidock | Python + Swift 辅助功能 API，stdio MCP | 把 macOS Gemini 应用变成后台 CLI/MCP 子 Agent | ★777，仅 Apple Silicon + macOS 15+ | MIT | 让 Codex、Claude Code、Cursor 调用 Gemini 订阅 |
+| habit | Python CLI，轨迹审计 → 封存孪生沙箱 → 五段验证器 | 把生产轨迹和人工纠正变成可训练的离线环境，对接 TRL/Harbor | ★1，2026-12-14 建仓；效果为自报 | Apache-2.0 | 想用生产日志训练更便宜的小模型 Agent |
 
 ### 分析
 2026-11-30 每日精选补入 ratchet、popcorn、herd-sdlc、stepfork、mcp-shelf 和 tagteam。Ratchet 是当天最受关注的项目：它把技能和 AGENTS.md 写成确定性 hook，执行时不调用模型，也明确默认 fail-open。Popcorn 和 Herd 都在 Claude Code 里强化流程，前者管 YAML 阶段和批准，后者管红灯先行与收工证据（基准为自报）。Stepfork 补上了库内几乎没有的「录制并导出 pytest」层。MCP Shelf 是共享 MCP 目录的网关，和 OpenMoat / Panel 的安全闸门不是同一件事。tagteam 对准额度用尽后的可验证交接。
@@ -255,6 +259,8 @@
 2026-11-24 每日精选补入三项偏本机观测和连接的工具：AI Hub Bar 是覆盖多家服务额度和会话的原生 Mac 菜单栏应用，完成度明显高于 0 星这个数字；Usage Wizard 更窄，只解决 Claude Code 的上下文体积、缓存窗口和交接；WA MCP 补上库内此前缺少的 WhatsApp 本地 MCP，默认加密且默认不发送，但发布组织名需要使用者自己判断。
 
 2026-11-25 每日精选补入 mirage、shirudo、agent-memory 和 ai-werk-skills。Mirage 给出一种新的本机/嵌入式终端抽象：统一 VFS 加按需路由计算，和再起一台沙箱不是同一条路，官方内存和数据源数字为自报，版本仍标 experimental。Shirudo 是 OpenAI 与 Cisco 的 eBPF 热补丁平台，库内此前没有同类，但 pre-release，生产还要定制内核和 TPM。agent-memory 是当天新建的本机 MCP 记忆层，和 clickhouse-loom、omnigraph、tokeneconomizer 对照更轻、完全本机，星标为 0，性能数字为自报。AI Werk Skills 把软件工厂写成 23 个可移植 Markdown 技能加带 TTL 的大脑，和 mastra-factory / tencent-loopforge 的运行时工厂不同，也还没有外部验证。
+
+2026-12-15 每日精选补入 freehand、nanolize、geminidock 和 habit。Freehand 是微软的极简 harness，主张把决策留给前沿模型，和比较 harness 的 frontier-harness-eval 互补，但没有沙箱。nanolize 是 NVIDIA 的整库重写瘦身工具，和 nonhuman 这类约束输出习惯的技能不同，它直接减少代码量。GeminiDock 通过 macOS 辅助功能 API 把 Gemini 桌面应用变成子 Agent，和走接口的 magpie 路线不同，但依赖应用界面。Habit 把生产轨迹变成训练沙箱，和用于回归测试的 stepfork 用途不同。以上项目的基准和效果数字均为自报。
 ## Phone/Computer Use
 
 范围：agent-eng/phone-computer-use
@@ -289,6 +295,8 @@
 | phil | Python + ADB/uiautomator2，OpenAI 兼容接口 | 电脑用自然语言逐步操作已调试的安卓真机 | 当天开源，★0；有 pytest | MIT | 要从电脑控制安卓，并能换任意兼容 API 的模型 |
 | nosis | Python 运行时：Core / Runtime / Bridge，TUI、GUI 与飞书共用协议 | 分档权限、沙箱 Shell、可确认的桌面操控，会话存 JSONL | ★65，当天无作者原帖 | MIT | 要可换前端、可接飞书的本机个人 Agent 运行时 |
 | easi-run | 自托管真实 Chrome：Rust 控制器 + 自研合成器，MCP/REST | 隔离会话、人工接管登录/验证码，会话 ID 可交还给下一个 Agent | ★125，评论区发现；AGPL | AGPL-3.0 | 要在自己的 Linux 服务器上给 Agent 真 Chrome，而不是无头仿真引擎 |
+| skydive | 闭源，ChatGPT macOS 桌面应用，GPT-6 系列，实时屏幕视频 + 语音 | 语音或文字高速操控 Mac 应用，屏幕叠加标注 | 产品发布；速度倍数为官方自报 | 闭源 | 订阅 Pro / Business Premium、想用语音高速操作电脑 |
+| freefall | Python + ScreenCaptureKit，规划模型 + 快速决策模型 + 安全闸，MCP | 开源语音加屏幕 Agent，边说边做，可换任意模型 | ★4，2026-12-15（UTC）建仓，早期 | MIT | 想要开源、可换模型的 Skydive 类工具 |
 
 ### 分析
 
@@ -317,6 +325,8 @@
 2026-11-30 每日精选补入 webbrain：已有一定星标的浏览器侧边栏 Agent，当天因 Show HN 和本地 LLM 支持被集中讨论。它和 opencode-browse、tencent-browserskill 不同，后两者是让编程 Agent 操控已登录浏览器；WebBrain 本身就是扩展里的 Agent。许可证是 GPL-3.0-or-later。
 
 2026-11-25 每日精选补入评论区发现的 easi-run：自托管真实 Chrome 会话，强调人工接管和会话交接，和 tencent-browserskill（本机已登录浏览器）、moli / obscura（自研无头引擎）不互相替代；许可证是 AGPL-3.0。
+
+2026-12-15 每日精选补入 skydive 和 freefall。Skydive 是 OpenAI 的闭源高速电脑操控产品，主打实时屏幕视频加语音；Freefall 是在 Skydive 发布帖评论区出现的开源 macOS 对应实现，可换任意模型，默认 Dry-run。两者把这一类从浏览器和手机扩展到「语音实时驱动的桌面操控」，此前桌面方向只有 windows-terminal、poinky 和 nosis。
 ## Agent 军团管理
 
 范围：agent-eng/agent-fleet
@@ -383,6 +393,8 @@
 | paradev | TypeScript/Electron 多端控制面，默认每任务一个 git worktree | 并行跑已登录的 Claude Code/Codex 等，带手机端、自建 Linux 主机和自动化 | ★1.6 万，MIT（博客记 2026-11-04 改许可）；当天补了 Linux 下载 | MIT | 要产品化的多端控制面，并且接受 Electron 体量 |
 | prism-agent | TypeScript 常驻 Agent，SQLite 单运行时，Slack/Teams，Vercel AI SDK | 目标跨会话推进，heartbeat 与日程，编码可交给 Claude Code/Codex | ★18，2026-11-24 开源，企业向 | Apache-2.0 | 要在公司已治理渠道里放一个可锁定身份的常驻助手 |
 | open-agent | FastAPI + Next.js 本机工作流平台，聊天用类型化工具改画布 | n8n 风格节点与版本化回滚，可离线接本地模型 | ★1，体量不小但仍早期；测试数为自报与仓库统计 | MIT | 想在本机用聊天加画布做自动化，并能接受早期项目风险 |
+| omega | TypeScript 运行时（Node 22.18+），持久化工作流、运行时日志、Omega Memory，Studio 与 CLI | 长期运行、崩溃可恢复、带长期记忆的多 Agent 团队 | ★363，v1.0.1；基准为内部密封评测自报 | Apache-2.0 | 构建要跑数小时到数天的多 Agent 系统 |
+| sleepytoken | Rust CLI，读取笔记和 Agent 会话，多 Agent 并行与接力 | 夜间用掉即将重置的剩余订阅额度，自动选题并实现 | ★1,575，2026-12-08 建仓 | MIT | 想利用闲置编码 Agent 额度 |
 
 2026-11-30 每日精选补入 forgebraid：桌面端项目树加 Agent 资料中心，重点是看清仓库和会话/记忆，并安全搬家，而不是并行调度。和 icons8-hub、paradev、coincide 不互相替代；和 sessionly、swarmy 也不是同一层。
 
@@ -422,6 +434,8 @@
 2026-11-24 每日精选补入 SuperHive、Beluga 和 SpecWithCode。SuperHive 把控制台做成可自托管的共享房间，人可以从浏览器或飞书/微信加入，AGPL 对对外提供网络服务有要求；Beluga 与 unified-dev 一样用 worktree 隔离任务，但跨平台，并且能在批准后让 Agent 去朋友的电脑上办事；SpecWithCode 星标还很少，但把「额度用尽换提供方继续」和 git 里的规格/证据做成了差异点。t3-code 仍是体量最大的本机控制面。
 
 2026-11-25 每日精选补入 paradev、prism-agent 和 open-agent。Paradev 是体量最大的新入库控制面之一（查询时约 1.6 万星），与 t3-code、unified-dev、beluga、superhive 对照更完整（多端、worktree、自建主机），但 MIT 变更的博客日期是 2026-11-04，当天主要是再次宣布并加上 Linux 下载。Prism Agent 是 Mirantis 的企业向常驻助手，渠道限于 Web/终端/Slack/Teams，更靠近 argo / linger 这一侧而不是 CLI 控制台；刚开源，星标很少。Open-Agent 是本机 n8n 风格工作流加聊天控制面，仓库和测试量不小，但几乎还没有社区使用，宣传文档可能超前。t3-code 仍是本机多 CLI 控制面的体量基准。
+
+2026-12-15 每日精选补入 omega 和 sleepytoken。Omega 是 Future AGI 开源的长期运行多 Agent 框架，自带持久化、记忆和终端 Agent，和 loopx、vercel-eve 同属长程 Agent 运行时；原帖的「exactly-once」说法与仓库文档不一致，基准为内部自报。sleepytoken 以剩余订阅额度为预算，夜间从个人笔记选题并交给多个编码 Agent，和 andon、agent-autoloop 的无人值守运行相比更偏「利用闲置额度」。
 ## 大模型工具
 
 范围：category=llm-tools
@@ -533,6 +547,9 @@
 | tunelm | LFM3-1.7B + LoRA SFT + GRPO，输出可执行 Strudel | 把音乐描述变成可在浏览器里播放和编辑的乐谱代码 | ★0；有在线演示和 HF 权重；评测为自报 | 文档自称 AGPL-3.0-or-later | 要「描述→可编辑乐曲代码」的小模型 |
 | tufazip | 163M Transformer + 算术编码，压缩时在线学习 | enwik9 无损压到含解码器约 105.39 MB（自报） | 研究提交；双 B200、压缩/解压各约一周 | MIT | 研究「预测即压缩」，不是日常 zip |
 | glm-5-4 | 约 750B 底座上 28 层循环 2 次的 Loop Transformer，1M 上下文 | 编程套餐旗舰，官方定位 Generalized Coding（视频/游戏/CAD 等） | light，闭源服务；权重和 API 尚未开放；数字为官方自报 | 未开放权重 | 要在 Claude Code 等工具里试用智谱循环旗舰，且能接受暂无权重 |
+| deepseek-v4-1-flash-1214 | 开放权重模型，MIT，1M 上下文，并行工具调用 | 更强的 Agent 能力和更短的端到端任务时间 | Hugging Face / ModelScope 发布；基准为官方自报 | MIT（权重） | 需要便宜、开放的 Agent 模型 |
+| mini-frontier-lab | Python，Harbor 任务，Daytona/Modal 沙箱，29 个训练任务 | 评测 Agent 能否完成真实规模的 LLM 训练与优化工作 | ★120，多数任务需 8 张 H100/H200 | MIT | 研究 Agent 自动化 AI 研究的能力 |
+| amphionlive | TypeScript/Rust harness + 开源全双工语音模型（0.6B–9B）+ 55.8k 小时数据 | 用语音和编码 Agent 边说边做、随时打断 | ★300 | Apache-2.0 | 给 Claude Code、Codex 等加本地语音交互 |
 
 ### 分析
 2026-11-29 每日精选补入 llm.asm、Sage-Med-Preview、OS-Omni、Songe、demo-studio、openset-llm 和 FLYX。llm.asm 把小模型推理压到纯汇编和裸机，和 llama.cpp 不是同一类日常引擎；openset-llm 是 llama.cpp 分支上专攻无 GPU、8GB 跑三值 27B 的补丁，标题速度绑定 AVX-512 且为自报；FLYX 则是面向 NVIDIA 的单文件 GPU 引擎。Songe 补上「在本机 Agent 使用中持续改进本地模型」这一层，效果还没有公开基准。demo-studio 和已有的 product-demo-agent-toolkit 一样录真实产品，但更强调计划、预演和镜头质检。Sage-Med-Preview 是实验室医学多模态权重，成绩为自报，和 LingSante 系列对照时要注意它几乎没有可查源码。OS-Omni 是跨平台 Computer-Use 评测，和库内那些操控工具不是一类。
@@ -570,6 +587,8 @@
 2026-11-23 每周书签补入 tunelm 和 tufazip。TuneLM 把自然语言音乐描述变成可执行的 Strudel 代码，补上库内「代码做声音」里缺的专用微调模型，训练和听感数字为自报。tufazip 是以 Transformer 为唯一预测器的无损文本压缩研究记录，压缩率可核对，但耗时和硬件决定了它不是实用工具。
 2026-11-24 每日精选补入 GLM-5.4：智谱把 Loop Transformer 做成约 750B 的旗舰编程模型，和 inkling-2-mini 这类可本机跑的小循环模型不在同一档；当天只对 Coding Plan 等产品开放，权重和 API 尚未放出，对标 2T–3T 与速度数字均为官方自报，官方也承认容易陷入过长思考。
 
+2026-12-15 每日精选补入 deepseek-v4-1-flash-1214、mini-frontier-lab 和 amphionlive。DeepSeek-V4.1-Flash-1214 是当天开放权重的 Flash 档升级，重点是 Agent 和并行工具调用，基准为官方自报。Mini-Frontier-Lab 评测 Agent 做模型训练研究的能力，是库内评测类里的新方向。AmphionLive 把开源全双工语音模型和编码 Agent 结合起来，和 smitline、poinky 等语音入口相比自带模型和训练数据。
+
 ## 其他（未做对比）
 
 `other` 类是教育站、效率工具、内容聚合等杂项，彼此关联很弱，所以不做整体对比；每个项目的 `analysis.comparison` 里有点对点的参照。其中可以对照着看的有：
@@ -586,3 +605,5 @@
 - 本地笔记：quiet-md（Rust + GPUI 原生笔记，文件就是本地文件夹，可导入 Obsidian）
 - 纯代码短片：aero-scarborough-fair（零依赖歌声物理建模 + Canvas 水彩短片）
 - how-its-wired、lexifina、nospeaker 是本周书签新增的 other：分别是家庭用电启蒙页、法律形式化仓库、以及把 Mac 触控板当扬声器的演示，彼此不可比，只和各自邻近条目对照（教育页、Lean 项目、硬件恶作剧）。
+
+- 机器人与仿真：inspatio-r2s2r（2026-12-15 每日精选新增，InSpatio 开源的真实—仿真—真实操作流水线，用仿真示范训练策略并部署到双臂真机）可与 openrocode（机械臂的「三维电脑操控」套件）和 lingbot-navi（场景导航模型）对照，三者分别对应训练数据生成、操作接口和导航。

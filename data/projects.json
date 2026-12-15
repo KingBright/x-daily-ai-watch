@@ -1,33 +1,33 @@
 {
   "meta": {
-    "generated_at": "2026-11-30",
+    "generated_at": "2026-12-15",
     "timezone": "Asia/Shanghai",
-    "projects_total": 413,
+    "projects_total": 425,
     "category_counts": {
       "game": 71,
-      "agent-eng": 170,
-      "llm-tools": 103,
-      "other": 69
+      "agent-eng": 178,
+      "llm-tools": 106,
+      "other": 70
     },
     "subcategory_counts": {
-      "dev-efficiency": 87,
-      "phone-computer-use": 27,
-      "agent-fleet": 56
+      "dev-efficiency": 91,
+      "phone-computer-use": 29,
+      "agent-fleet": 58
     },
     "origin_counts": {
-      "reply-on-popular-post": 27,
+      "reply-on-popular-post": 28,
       "bookmark": 178,
-      "daily-digest": 188,
+      "daily-digest": 199,
       "bookmark+daily-digest": 13,
       "daily-digest+reply-on-popular-post": 5,
       "user-request": 1,
       "user-request+bookmark": 1
     },
     "analysis_counts": {
-      "full": 327,
-      "light": 86
+      "full": 337,
+      "light": 88
     },
-    "analysis_updated_at": "2026-11-30"
+    "analysis_updated_at": "2026-12-15"
   },
   "projects": [
     {
@@ -4069,6 +4069,57 @@
       }
     },
     {
+      "id": "freehand",
+      "name": "Freehand（Microsoft）",
+      "summary": "微软开源的极简编码 Agent harness：只给前沿模型约 200 字的运行描述、一个 bash 工具和可自行编辑的上下文，让模型自己决定策略、超时和记忆。",
+      "category": "agent-eng",
+      "subcategory": "dev-efficiency",
+      "tags": [
+        "开源",
+        "python",
+        "mit",
+        "harness",
+        "编码agent",
+        "microsoft",
+        "cli"
+      ],
+      "source_url": "https://github.com/microsoft/FreeHand",
+      "preview_url": "https://microsoft.github.io/FreeHand/",
+      "post_url": "https://x.com/0xfuckpoverty/status/2132544239007662338",
+      "author": "Microsoft（原帖由 @0xfuckpoverty 介绍）",
+      "models": [
+        "GPT-6 Astra",
+        "Claude Opus 5.5",
+        "Gemini 4 Carbon"
+      ],
+      "first_seen": "2026-12-14",
+      "origin": "daily-digest",
+      "stars": 11819,
+      "notes": "2026-12-15 查询 GitHub API：11,819 星、931 fork，2026-11-17 建仓，Python，MIT，最新版本 v0.1.5（2026-12-10 发布）。论文 arXiv:2612.02442。项目页可打开。仓库不是当天新建，本次因当天 X 上的介绍帖收录。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "MIT，Python 3.10+，支持 macOS 和 Linux（Windows 原生版待推出）。核心代码在 src/freehand/，运行循环在 runtime/（agent.py、compaction.py、providers.py 等）。src/freehand/prompt.md 是给模型的全部运行描述，约 200 字，只声明一个 bash 工具。提供终端界面、浏览器界面（freehand web）、桌面应用（beta）和 ACP 接口。实现部分改编自 pi。",
+        "method": "以「苦涩的教训」为依据：预设流程帮弱模型，却限制前沿模型。框架只提供 shell、模型可编辑的上下文文件和每轮追加的计量行（上下文大小、token、费用、耗时）；命令超时、是否后台运行、保留哪些上下文都由模型决定。自动压缩默认关闭，只在上下文装不下时兜底总结。",
+        "features": [
+          "终端、网页和桌面三种界面共用会话，支持中断、恢复、逐轮撤销、切换模型和导出 HTML",
+          "可用 ChatGPT 账号、OpenAI/Anthropic API key、Bedrock，Copilot 为实验性",
+          "上下文是一个文件，模型可以删减或重组，也可以把图片加入上下文"
+        ],
+        "highlights": [
+          "README 称在 11 种设置（五个基准 × 三个前沿模型）中得分最高、费用最低（自报），例如 Terminal-Bench 4 上 Claude Opus 5.5 为 61.9%，Claude Code 为 54.9%",
+          "约 1.18 万星，微软 AgentOpt 系列之一，有论文和多语言 README",
+          "把「harness 应该做多薄」这个问题用可复现的对照实验摆出来"
+        ],
+        "limitations": [
+          "Alpha 阶段，没有沙箱也没有审批提示：模型命令以你的权限运行，官方建议在容器或虚拟机里处理不可信代码",
+          "换成较弱模型时结果反转，例如 Terminal-Bench 4 上 GPT-6 Sol 用 Codex 得 34.9%，用 Freehand 得 29.2%（自报）",
+          "基准为项目方自报，未独立复现"
+        ],
+        "comparison": "和 frontier-harness-eval 正好互补：后者比较同一模型在不同 harness 下的表现，Freehand 则给出一个「几乎不设规则」的 harness 并和主流 harness 对照。和 pax、minimax-code、kwwk 这类自带完整工具和流程的终端编码 Agent 相比，Freehand 刻意只留一个 bash 工具。和 nonhuman（约束 Agent 少说话省 token 的技能）目标不同，但都关心 token 开销。",
+        "researched_at": "2026-12-15"
+      }
+    },
+    {
       "id": "gemini-demolab",
       "name": "Gemini DemoLab",
       "summary": "Gemini 团队开源的技能库，目前主要包括 deep-research（多 Agent 检索并出带引用的报告）和 gemini-frontend-design（面向 Gemini 4 的前端设计技能）。",
@@ -4118,6 +4169,58 @@
       }
     },
     {
+      "id": "geminidock",
+      "name": "GeminiDock",
+      "summary": "把 macOS 上的 Gemini 桌面应用（任务模式）变成后台运行、不弹窗的命令行和 MCP 子 Agent，供 Codex、Claude Code、Cursor、Antigravity 等调用。",
+      "category": "agent-eng",
+      "subcategory": "dev-efficiency",
+      "tags": [
+        "开源",
+        "python",
+        "swift",
+        "mit",
+        "mcp",
+        "gemini",
+        "macos",
+        "子agent"
+      ],
+      "source_url": "https://github.com/hejingzhouai/geminidock",
+      "preview_url": "",
+      "post_url": "https://x.com/RoundtableSpace/status/2132313379221930453",
+      "author": "hejingzhouai（原帖由 @RoundtableSpace 介绍）",
+      "models": [
+        "Gemini",
+        "Codex",
+        "Claude Code"
+      ],
+      "first_seen": "2026-12-14",
+      "origin": "daily-digest",
+      "stars": 777,
+      "notes": "2026-12-15 查询 GitHub API：777 星、101 fork，2026-12-12 建仓，Python，MIT。仅支持 Apple Silicon 且 macOS 15 以上。2026-12-14 发布 1.2.0 和 1.3.0。未查到在线演示。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "MIT，Python 3.9+（零依赖）加本地编译的 Swift 辅助程序 ax_helper.swift。通过 macOS 辅助功能 API（AXUIElement）向本机已登录的 Gemini.app 后台会话提交提示，并轮询项目目录中的 result.md。提供 stdio MCP 服务 mcp_server.py，以及 gemini-app-run 命令行。",
+        "method": "预先准备若干可复用的后台会话槽位，宿主 Agent 通过 MCP 的 dispatch、followup、status 把编码、测试、文档或仓库调研任务交给 Gemini 应用，再取回结果。README 强调不拦截流量、不提取 cookie 或 token、不做反向代理。",
+        "features": [
+          "把 Gemini 桌面应用变成可被其他编码 Agent 调用的后台子 Agent",
+          "MCP 支持非阻塞派发和按任务 ID 查询状态（1.3.0）",
+          "可选接入 Google 官方 colab-mcp，把 GPU/TPU 任务交给 Colab"
+        ],
+        "highlights": [
+          "约 777 星，建仓两天左右，当天连续发布两个版本",
+          "直接复用 Gemini 订阅，不需要额外 API 费用（评论区也提到这一点）",
+          "有 macOS CI、doctor 诊断脚本和多账号隔离"
+        ],
+        "limitations": [
+          "依赖 Gemini 应用界面的辅助功能结构，应用更新可能导致失效；评论区也有人担心权限边界",
+          "仅支持 Apple Silicon 和 macOS 15+；任务模式不能调整思考强度，README 建议大范围重构仍交给主 Agent",
+          "借助桌面应用自动化，是否符合厂商条款存在不确定性，README 也提示自行判断"
+        ],
+        "comparison": "和 magpie（本地网关，让编程 Agent 换用其他模型）目的相近，都是让一个 Agent 用上另一个模型，但 magpie 走接口，GeminiDock 走桌面应用自动化。和 cospan（多个编码 Agent 之间后台互相派活）相比，GeminiDock 只把 Gemini 应用当作子 Agent。",
+        "researched_at": "2026-12-15"
+      }
+    },
+    {
       "id": "genex-desktop",
       "name": "Genex",
       "summary": "用 AI 在 Unreal、Unity、Godot 或网页里做游戏的开源桌面应用：Agent 负责搭引擎、构建并试玩。",
@@ -4160,6 +4263,56 @@
         ],
         "comparison": "和 GodotPrompter、Blender Agent Skills、3D OS 都服务游戏制作，但 Genex 是跨引擎的桌面交付环（构建+试玩），而不是单一编辑器插件。和 LoopForge 同属交付，只是领域换成游戏。",
         "researched_at": "2026-11-18"
+      }
+    },
+    {
+      "id": "habit",
+      "name": "Habit（Retriever AI）",
+      "summary": "Retriever AI 于 12 月 14 日开源的 Python 工具：把生产环境里 Agent 的运行轨迹和人工纠正编译成不含个人信息、可复制的离线沙箱，用分段验证器打分，用来训练更便宜的小模型习惯。",
+      "category": "agent-eng",
+      "subcategory": "dev-efficiency",
+      "tags": [
+        "开源",
+        "python",
+        "apache-2.0",
+        "agent训练",
+        "评测",
+        "轨迹",
+        "强化学习",
+        "沙箱"
+      ],
+      "source_url": "https://github.com/rtrvr-ai/habit",
+      "preview_url": "https://rtrvr.ai/habit",
+      "post_url": "https://x.com/b_kalisetty/status/2132597835824861482",
+      "author": "Retriever AI（rtrvr.ai；原帖由 @b_kalisetty 发布）",
+      "models": [
+        "9B 模型"
+      ],
+      "first_seen": "2026-12-14",
+      "origin": "daily-digest",
+      "stars": 1,
+      "notes": "2026-12-15 查询 GitHub API：1 星、0 fork，2026-12-14 08:42 UTC 建仓，Python，LICENSE 为 Apache-2.0。PyPI 包名 rtrvr-habit。产品页可打开。原帖附带的 X 文章称 9B Agent 从 0/12 提升到与大 44 倍的模型相当，费用 0.13 美元对 2.92 美元（自报）。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Apache-2.0，Python，命令行 habit / rtrvr-habit。src/habit 下有 ingest.py、audit.py、compiler.py、twin.py、verifier.py、spectrum.py、trl_env.py、harbor.py、proxy.py 等。对接 OpenEnv、Harbor 和 Hugging Face TRL 的 GRPOTrainer。",
+        "method": "导入 ATIF、OpenTelemetry、OpenAI/Anthropic、LangSmith、MCP、HAR 等格式的轨迹，审计并写入 SQLite 以便按失败类型查询；把失败或被人工纠正的运行编译成「孪生」沙箱，并把任务公开部分和封存的验证器分开以防作弊。验证器分五段（精确匹配、距离、程序化、相似度、原子评分表），并由硬性安全门槛一票否决。之后用 habit calibrate 判断哪些任务适合训练，再训练或压缩到小模型。",
+        "features": [
+          "uvx rtrvr-habit demo 可离线跑通从轨迹到沙箱的完整示例",
+          "审计生产轨迹、聚类失败原因，并导出 Harbor 任务",
+          "通过本地代理 habit proxy 采集 Claude Code、Codex CLI 等黑盒 Agent 的轨迹"
+        ],
+        "highlights": [
+          "把「人工在生产中纠正 Agent」沉淀成可训练的数据，切入点清楚",
+          "防作弊设计较细：封存验证器、十类作弊探测、区分基础设施故障和推理失败",
+          "当天新建并开源"
+        ],
+        "limitations": [
+          "刚发布，仅 1 星，缺少外部使用反馈",
+          "费用下降和成功率提升为项目方自报，未独立复现",
+          "README 中大量安全合规术语（如后量子基线）与核心功能关系不大，需要自行判断实际作用"
+        ],
+        "comparison": "和 stepfork（把一次 Agent 运行录成轨迹、冻结重放并导出 pytest）都处理 Agent 轨迹，但 stepfork 用于回归测试，Habit 用于生成训练沙箱和奖励。和 nvidia-skillevaluator（评测技能效果）相比，Habit 更偏训练闭环。",
+        "researched_at": "2026-12-15"
       }
     },
     {
@@ -6849,6 +7002,58 @@
       }
     },
     {
+      "id": "nanolize",
+      "name": "nanolize（NVIDIA）",
+      "summary": "NVIDIA 开源的重写框架：让已有的编码 Agent 把整个仓库重写成更小的「nano」版本，同时保留选定的功能和冻结的行为检查。",
+      "category": "agent-eng",
+      "subcategory": "dev-efficiency",
+      "tags": [
+        "开源",
+        "python",
+        "apache-2.0",
+        "nvidia",
+        "重构",
+        "编码agent",
+        "插件",
+        "mcp"
+      ],
+      "source_url": "https://github.com/NVlabs/nanolize",
+      "preview_url": "https://nvlabs.github.io/nanolize/",
+      "post_url": "https://x.com/agentic_devv/status/2132339862149660733",
+      "author": "NVIDIA Research（NVlabs；原帖由 @agentic_devv 介绍）",
+      "models": [
+        "Claude Code",
+        "Codex",
+        "Gemini"
+      ],
+      "first_seen": "2026-12-14",
+      "origin": "daily-digest",
+      "stars": 1264,
+      "notes": "2026-12-15 查询 GitHub API：1,264 星、77 fork，2026-12-04 建仓，Python，Apache-2.0。项目页可打开。23 个重写结果发布在 github.com/nanolize 组织下。仓库不是当天新建，本次因当天 X 上的介绍帖收录。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Apache-2.0，Python 3.11+，需要 Git 和已登录的编码 Agent；Claude Code 和 Gemini 运行方式还需要 bubblewrap。以插件形式接入 Claude Code、Codex、Gemini（Antigravity CLI），也可作为 MCP 服务运行。文档在 docs/，包括 graph-rewrite.md、reliable-workflows.md 等。体积用固定版本的 tiktoken（cl100k_base）统计。",
+        "method": "先从仓库建立功能图，用户在本地页面上选择要保留的能力和目标体积，然后在独立的编写工作区按选定的功能契约重新实现。行为用冻结的检查验证，失败时按修复预算返工。所有工作留在 nanolize-runs/ 的独立分支，不改动原检出。",
+        "features": [
+          "一条命令启动重写，可交互选择保留哪些能力，也可用 scope=all unattended=on 无人值守运行",
+          "可设定源码加配置的 token 目标比例，默认内部目标是保留 50%",
+          "发布 23 个重写后的示例仓库，并在项目页提供并排演示"
+        ],
+        "highlights": [
+          "README 称 23 个仓库共 1,318 项冻结行为检查全部通过；9 个完整 Python 仓库平均减少 45.3% 源码与配置 token，14 个多语言仓库平均减少 58.8%（自报）",
+          "覆盖 Python、C、C++、Rust、Go、JavaScript、TypeScript 等多种语言",
+          "NVIDIA 出品，约 1,264 星"
+        ],
+        "limitations": [
+          "标记为 Selected 的结果只保留部分功能，缩减比例不能直接和完整重写相比",
+          "冻结检查只能覆盖已有测试涉及的行为，重写后的可维护性需要人工评估",
+          "有帖子提到一次重写约 127 美元（转述，未核实）；体积和通过率为项目方自报"
+        ],
+        "comparison": "库内 dev-efficiency 里与「让 Agent 少花 token」相关的有 nonhuman（约束 Agent 输出习惯）和 tokeneconomizer，但它们不改代码库本身。nanolize 直接重写仓库以减少代码量，属于新的一类。和 ponytail 这类防止过度设计的技能相比，它是事后瘦身工具。",
+        "researched_at": "2026-12-15"
+      }
+    },
+    {
       "id": "noslopslides",
       "name": "no-slop-skills（幻灯片）",
       "summary": "Ricky Robinett 写给编码 Agent 的开源技能和指南，专门减少 AI 生成幻灯片里的套话版式和「AI 味」，先把故事讲清楚再做片子。",
@@ -7549,6 +7754,57 @@
       }
     },
     {
+      "id": "freefall",
+      "name": "Freefall",
+      "summary": "在 OpenAI Skydive 发布帖评论区出现的开源 macOS 语音加屏幕 Agent：实时看屏幕、听语音，在你说完之前就开始操作，可换任意模型。",
+      "category": "agent-eng",
+      "subcategory": "phone-computer-use",
+      "tags": [
+        "开源",
+        "python",
+        "mit",
+        "computer-use",
+        "语音",
+        "macos",
+        "mcp"
+      ],
+      "source_url": "https://github.com/walidboulanouar/freefall",
+      "preview_url": "",
+      "post_url": "https://x.com/WalidBou07/status/2132640406093418861",
+      "author": "Walid（walidboulanouar / @WalidBou07）",
+      "models": [
+        "GPT-6.3 Astra",
+        "Claude Fable 5.2",
+        "任意模型"
+      ],
+      "first_seen": "2026-12-14",
+      "origin": "reply-on-popular-post",
+      "stars": 4,
+      "notes": "在 OpenAI Skydive 发布帖（https://x.com/OpenAI/status/2132557293476823050）的评论里发现。2026-12-15 查询 GitHub API：4 星，2026-12-15 00:03 UTC（美西 2026-12-14 16:03）建仓，Python，MIT。作者称用 Skydive 逆向 Skydive，30 分钟做出，并用了 GPT-6.3 Astra 和 Fable 5.2（自述）。未查到独立的在线演示页，演示为帖中视频。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "MIT，Python 3.11+，仅 macOS。原生菜单栏应用，使用 ScreenCaptureKit 截屏（只发送变化的帧）和实时麦克风。src/ 下分 capture、audio、brain、decide、safety、act、providers、mcp、server 等模块。模型适配是轻量 HTTP 客户端，支持 OpenAI、Anthropic、Gemini、OpenRouter、Ollama、LM Studio、vLLM 等。",
+        "method": "屏幕流和语音的部分转写同时输入；一个快速决策模型回答「是不是对我说的、这一步完成了吗、这个操作有风险吗、计划是否过时」等有界问题；规划模型每行输出一条命令（click、type、drag 等），每行写完立即执行，再由安全闸检查规则和风险后交给鼠标键盘执行。每个动作记录六个阶段的耗时，可用 freefall replay 查看。",
+        "features": [
+          "菜单栏应用，按住 ⌃Space 说话；三种模式：Dry-run、Background（在别的应用里操作而你的指针不动）和 Drive",
+          "命令行默认 Dry-run，需 --live 并确认才会真正操作",
+          "提供 MCP 服务，让 Claude Code、Codex、Cursor 等通过同一安全闸看屏幕、发起任务"
+        ],
+        "highlights": [
+          "Skydive 发布当天就出现的开源、可换模型的对应实现，思路相近：连续屏幕加语音、边说边做",
+          "安全设计写得具体：连按两次 Esc 停止、用户动鼠标或键盘即接管、发送删除购买等操作需确认、无遥测",
+          "内置延迟测量工具，方便比较不同模型的响应速度"
+        ],
+        "limitations": [
+          "当天刚建仓，仅 4 星，成熟度和稳定性未经验证",
+          "仅支持 macOS；README 自称「#1 open-source alternative」，属于作者自述",
+          "freefall mcp --http 没有鉴权，只能在可信机器上使用"
+        ],
+        "comparison": "直接对照同日发布的 skydive：Skydive 闭源、集成在 ChatGPT 里，Freefall 开源、可换模型。库内 karpo-browser 同样把规划交给通用模型、把快速判断交给决策模型，但只操作浏览器。和 nosis、windows-terminal 相比，Freefall 的特点是语音实时驱动和延迟测量。",
+        "researched_at": "2026-12-15"
+      }
+    },
+    {
       "id": "mika",
       "name": "Mika",
       "summary": "跑在安卓本机的 Phone Agent，无需 Root/电脑，可操作任意 App。",
@@ -8142,6 +8398,56 @@
         ],
         "comparison": "和 unslop 都在改界面风格：unslop 改源码，redraft 只改线上页面的 CSS，适合做探索。和 pointer 方向相反。",
         "researched_at": "2026-11-10"
+      }
+    },
+    {
+      "id": "skydive",
+      "name": "Skydive（ChatGPT）",
+      "summary": "OpenAI 在 ChatGPT macOS 桌面应用里推出的高速电脑操控界面：用语音或文字下指令，它实时看屏幕、点按和输入，可以在你还在说话时就开始动手，并在屏幕上叠加文字和标注。",
+      "category": "agent-eng",
+      "subcategory": "phone-computer-use",
+      "tags": [
+        "computer-use",
+        "语音",
+        "macos",
+        "闭源",
+        "openai",
+        "gpt-6",
+        "产品发布"
+      ],
+      "source_url": "",
+      "preview_url": "https://openai.com/index/meet-skydive/",
+      "post_url": "https://x.com/OpenAI/status/2132557293476823050",
+      "author": "OpenAI（@OpenAI）",
+      "models": [
+        "GPT-6"
+      ],
+      "first_seen": "2026-12-14",
+      "origin": "daily-digest",
+      "stars": null,
+      "notes": "原帖：https://x.com/OpenAI/status/2132557293476823050 （2026-12-14 19:24 UTC 发布，约 6.6 万赞）。官方介绍页 https://openai.com/index/meet-skydive/ 与文档 https://learn.chatgpt.com/docs/features/skydive 于 2026-12-15 复查可打开。闭源产品，无源码。首发范围：macOS 的 Pro 用户（EEA、英国、瑞士除外）和全球 Business Premium 用户。OSWorld 2.1 上约 2 分钟对 11 分钟的说法来自 The Verge 转述，未独立验证。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "闭源。ChatGPT macOS 桌面应用内的功能，基于 GPT-6 系列在电脑操控速度、准确性和对齐上的改进。语音模式下实时接收屏幕视频和麦克风音频；需要 macOS 的屏幕录制和辅助功能权限。提供 Default 和 Fastest 两档速度（Fastest 仅 Pro 500）。",
+        "method": "把电脑操控从「截图—推理—点击」的逐步循环改成连续的实时交互：模型持续看屏幕、听语音，在用户说完之前就执行第一步；会话中可在语音和文字之间切换。它通过屏幕覆盖层输出文字、圈画和标注与用户沟通。用户移动鼠标、在别的应用里打字即可接管，按两次 Esc、点停止按钮或用快捷键可立即退出。",
+        "features": [
+          "用语音或文字让 AI 在 Mac 上跨应用点击、输入和导航，官方称比 ChatGPT 原有电脑操控快 10 倍以上（自报）",
+          "在屏幕上叠加文字、标注和简单图形，例如圈出应该点击的位置来教你使用软件",
+          "可随时接管、暂停或停止；可调鼠标移动速度"
+        ],
+        "highlights": [
+          "当天 X 上互动最高的 AI 产品发布之一，原帖约 6.6 万赞、1,256 万次展示",
+          "把语音、实时屏幕视频和高速操作合成一种新的电脑交互方式",
+          "官方公布了各档套餐的每周可用时长（如 Pro 100 每周 5 小时、Pro 500 Fastest 每周 2.7 小时）"
+        ],
+        "limitations": [
+          "闭源，没有源码可查；只能在 macOS 桌面应用使用，Windows 尚未推出",
+          "首发不含 EEA、英国和瑞士的 Pro 用户，需要 Pro 或 Business Premium 订阅",
+          "用量按时间计，后台监听期间即使不说话也计费；速度和准确率数字为官方或媒体转述",
+          "评论区不少人质疑演示速度与日常速度、以及高速操作下的人工干预率"
+        ],
+        "comparison": "库内 phone-computer-use 里的桌面方向此前有 windows-terminal（虚拟机里的 Windows，不碰宿主鼠标）、poinky（Mac 刘海区看屏语音回答）和 nosis（本机运行时，可控制桌面），都偏本机或开源。Skydive 是闭源商业产品，重点在实时语音加高速操作。开源替代品可对照同一天在其评论区出现的 freefall。",
+        "researched_at": "2026-12-15"
       }
     },
     {
@@ -10022,6 +10328,59 @@
       }
     },
     {
+      "id": "omega",
+      "name": "Omega（Future AGI）",
+      "summary": "Future AGI 开源的 TypeScript 框架，面向要跑几天、能扛崩溃、带长期记忆的多 Agent 团队，附带记忆引擎、Studio 调试界面和终端 Agent omega chat。",
+      "category": "agent-eng",
+      "subcategory": "agent-fleet",
+      "tags": [
+        "开源",
+        "typescript",
+        "多智能体",
+        "长期运行",
+        "记忆",
+        "apache-2.0",
+        "cli",
+        "持久化工作流"
+      ],
+      "source_url": "https://github.com/future-agi/omega",
+      "preview_url": "https://docs.futureagi.com/docs/omega/",
+      "post_url": "https://x.com/itsjustnikhil/status/2132530510383788200",
+      "author": "Future AGI（Nikhil Pareek / @itsjustnikhil）",
+      "models": [
+        "Claude Opus 5.5",
+        "DeepSeek V4.1 Flash",
+        "任意模型"
+      ],
+      "first_seen": "2026-12-14",
+      "origin": "daily-digest",
+      "stars": 363,
+      "notes": "2026-12-15 查询 GitHub API：363 星、22 fork，2026-12-10 建仓，TypeScript，Apache-2.0，当前版本 1.0.1（v1.0.0 于 2026-12-09 发布）。文档站 https://docs.futureagi.com/docs/omega/ 可打开。原帖称「exactly-once execution」，但仓库的持久化文档写明副作用不是 exactly-once，需要把副作用做成幂等；部分通道投递是 at-least-once。发布帖说这是 7 连发中的第 1 个。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Apache-2.0。TypeScript 框架，要求 Node.js 22.18+；仓库是 pnpm monorepo，packages/ 下有 core、memory、agent-harness、cli、studio、agent-server、computer-use-provider、browser-tools-provider、各类实时语音与机器人适配器等。Python 通过零依赖的 omega-client 调用 omega serve，或经适配器接入 LangGraph 等已有 Python Agent。轨迹存储用原生 Rust 的 TrajectDB。开源核心与 Future AGI 托管产品分属两个仓库（docs/OPEN-CORE-BOUNDARY.md）。",
+        "method": "针对「一次问答就结束」的框架不够用的场景：把目标拆成并行任务树，交给专家 Agent，按角色路由、互相协作或辩论。持久化按工作单元分成六种机制：工作流检查点、持久运行、运行时日志（记录工具副作用，重启后重复调用直接返回记录结果）、带日志的 epoch 与 saga、工作队列、受管进程。记忆方面有零向量库、可不调用模型写入的 Omega Memory，以及运行间隙的「睡眠期」记忆整理；步骤只有在执行的检查通过后才算完成，不可逆操作可停下来等人。",
+        "features": [
+          "定义多 Agent 团队（defineCrew）、持久后台 Agent（DurableRunController）和目标驱动的自主组织，支持 webhook、Slack/WhatsApp 事件和定时触发",
+          "内置长期记忆 Omega Memory，可选 30 种存储后端；提供本地 Studio 逐步调试多 Agent 运行",
+          "终端 Agent omega chat 使用你已有的模型账号；审批、护栏、Docker/浏览器/桌面沙箱；约 400 个开源连接器和 MCP 客户端/服务端"
+        ],
+        "highlights": [
+          "当天项目类发布里互动最高：原帖 191 赞、约 15 万次展示，另有多家账号转述",
+          "把长期运行、崩溃恢复、记忆和多 Agent 团队放进同一个开源运行时，文档和 cookbook 很全",
+          "README 给出大量基准：同模型（DeepSeek V4.1 Flash 1017）下 Terminal-Bench 2.0 为 74.16%，Claude Code 为 64.04%（自报，内部密封评测）"
+        ],
+        "limitations": [
+          "几乎所有基准都是 Future AGI 内部密封评测，原始逐题结果未随仓库发布，未独立验证；评论区也有人追问对照对象",
+          "原帖的「exactly-once」说法与仓库文档不一致：文档要求副作用幂等",
+          "记忆高分依赖需手动开启的 reconstructive 模式，默认关闭",
+          "仓库很大、概念多，上手成本高；托管控制台等属于私有产品"
+        ],
+        "comparison": "和 loopx 同属长程 Agent 控制面：loopx 把目标、验收和证据做成跨会话状态层来调度外部编码 Agent，Omega 则自带运行时、记忆、团队编排和终端 Agent。和 vercel-eve（文件系统优先的持久 Agent 框架）、borg（强调取消、隔离与预算的运行框架）相比，Omega 更偏「多 Agent 团队加长期记忆」。和 mastra-factory、andon 这类软件工厂不同，它不限定在 issue 到 PR 的流程。",
+        "researched_at": "2026-12-15"
+      }
+    },
+    {
       "id": "omnigraph",
       "name": "Omnigraph",
       "summary": "面向多 Agent 共享记忆的开源图数据库：带类型本体、向量+全文+图混合检索，以及 Git 式分支/合并/时间旅行，防止并发 Agent 覆盖彼此写入。",
@@ -11372,6 +11731,60 @@
       }
     },
     {
+      "id": "sleepytoken",
+      "name": "sleepytoken",
+      "summary": "Rust 写的夜间调度工具：在你睡觉时用掉订阅里即将重置的剩余 AI 额度，从笔记、TODO 和 Agent 会话里挑出没做的想法，交给 Claude、Codex、Gemini 等编码 Agent 去做，早上给出一份报告。",
+      "category": "agent-eng",
+      "subcategory": "agent-fleet",
+      "tags": [
+        "开源",
+        "rust",
+        "mit",
+        "编码agent",
+        "夜间任务",
+        "调度",
+        "cli"
+      ],
+      "source_url": "https://github.com/erkamyaman/sleepytoken",
+      "preview_url": "",
+      "post_url": "https://x.com/onerahulkr/status/2132394168391434566",
+      "author": "erKam Yaman（erkamyaman；原帖由 @onerahulkr 介绍）",
+      "models": [
+        "Claude Code",
+        "Codex",
+        "Gemini",
+        "Grok",
+        "Cursor",
+        "Copilot"
+      ],
+      "first_seen": "2026-12-14",
+      "origin": "daily-digest",
+      "stars": 1575,
+      "notes": "2026-12-15 查询 GitHub API：1,575 星、154 fork，2026-12-08 建仓，Rust，MIT。README 特别声明本项目没有加密代币。未查到在线演示。当天另有 @bondorrrrrrrr、@Siliconbook 等帖子提到它登上 GitHub Trending。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "MIT，Rust CLI，可用 Homebrew、npm 或 cargo 安装。src/ 下有 ideas.rs、night.rs、limits.rs、usage.rs、agents.rs、report.rs、tasks.rs 等模块，分别负责想法提取、夜间循环、额度识别、Agent 接入和报告。",
+        "method": "读取 Claude、Codex、Gemini 等 Agent 会话、Markdown 笔记、代码里的 TODO 和 GitHub issue，汇总并排序反复出现的想法；由一个 Agent 选出当晚能独立在几小时内完成的任务，再逐个决策追问，答案尽量取自你的笔记，找不到依据的标为猜测，最后写成 SPEC.md。多个 Agent 并行执行；某个 Agent 到达额度上限时，另一个从 NOTES.md 接手，额度重置后再回来。",
+        "features": [
+          "sleepytoken status 查看已安装的 Agent 和剩余额度，sleepytoken ideas 查看排序后的候选想法",
+          "sleepytoken run --until 07:30 整夜运行，可指定首个提示",
+          "早上生成 REPORT.md：选了什么、为什么选、完成了什么、结果在哪里"
+        ],
+        "highlights": [
+          "把「订阅额度重置即作废」变成可执行的夜间工作流，切入点明确",
+          "约 1,575 星，建仓一周左右，登上 GitHub Trending",
+          "支持多家编码 Agent 订阅，跨 Agent 接力"
+        ],
+        "limitations": [
+          "夜间无人值守运行编码 Agent，若开启付费超额可能产生费用，README 建议先关闭",
+          "自动挑选和实现的结果质量取决于笔记内容和 Agent 本身，需要早上人工审查",
+          "部分 Agent 无法读取用量报告，只能运行到 Agent 自行停止"
+        ],
+        "comparison": "和 andon（从文件看板领 issue、只在需要人决定时通知）以及 agent-autoloop（给 CLI Agent 接定时任务和 issue）都涉及无人值守运行，但 sleepytoken 的独特之处是以「剩余额度」为预算、从个人笔记里自动选题。它不负责审查和合并。",
+        "researched_at": "2026-12-15"
+      }
+    },
+    {
       "id": "agent-initiative-benchmark",
       "name": "Agent Initiative Benchmark（Deepnote）",
       "summary": "Deepnote 开源的「主动型 Agent」基准：在合成公司 PageMantle 的 Slack 里测 12 个前沿模型何时该出手、说什么、发给谁、何时该闭嘴。",
@@ -11429,6 +11842,57 @@
         ],
         "comparison": "与库内 frontier-harness-eval（固定模型比 harness）和 tracetrial-bench（区分任务成功与 harness 合规）互补：Agent Initiative Benchmark 固定 harness 比模型，并首次把「何时沉默、发给谁」纳入评分。选主动式值守 Agent 的模型看它，选编程 Agent 外壳看 frontier-harness-eval。",
         "researched_at": "2026-11-14"
+      }
+    },
+    {
+      "id": "amphionlive",
+      "name": "AmphionLive",
+      "summary": "Amphion 团队开源的全双工语音交互 Agent：边听边说，可随时打断；能把较长的任务交给 Claude Code、Codex CLI、Pi 和 DeepSeek Harness，模型、训练数据和 harness 都已开源。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "typescript",
+        "apache-2.0",
+        "语音",
+        "全双工",
+        "编码agent",
+        "模型"
+      ],
+      "source_url": "https://github.com/AmphionTeam/AmphionLive",
+      "preview_url": "https://amphionlive.github.io",
+      "post_url": "https://x.com/KeisukeIshikawa/status/2132562527758205065",
+      "author": "Amphion Team（原帖由 @KeisukeIshikawa 介绍）",
+      "models": [
+        "AmphionLive-1.0",
+        "Qwen3",
+        "MiMo"
+      ],
+      "first_seen": "2026-12-14",
+      "origin": "daily-digest",
+      "stars": 300,
+      "notes": "2026-12-15 查询 GitHub API：300 星、24 fork，2026-11-12 建仓，TypeScript，Apache-2.0。演示站可打开。模型 AmphionLive-1.0 有 0.6B、1.7B、4B、9B 四种规模，发布在 Hugging Face；技术报告于 2026-12-09 发布。仓库不是当天新建，本次因当天 X 上的介绍帖收录。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Apache-2.0。harness 为 TypeScript/Node.js（22.19+），音频引擎用 Rust 构建；目录包括 harness/（controller、hosts、provider、audio-io）、model_serving/（NVIDIA GPU 服务）和 mac/（Apple Silicon 离线运行）。模型从公开文本 LLM（Qwen3 或 MiMo）出发，经投影对齐、ASR 训练和 LoRA 微调三阶段变成全双工模型；训练数据 EmiliaDuplex 为 55.8k 小时、十种语言的双声道对话。",
+        "method": "模型以 80 毫秒为一帧，边说边听，被打断时停下并听取用户；它能原生调用工具，把较长的工作交给后端编码 Agent。用户可以在 Agent 工作时继续说话、中途修改或取消任务，完成后听到一句话总结。",
+        "features": [
+          "为 Claude Code、Codex CLI、Pi、DeepSeek Harness 加上语音交互，也提供纯浏览器语音客户端",
+          "模型可部署在 NVIDIA GPU 服务器或 Apple Silicon Mac 上，也可改用 OpenAI 或 DashScope 的云端实时模型",
+          "一个设置页同时配置各 Agent 和语音模型"
+        ],
+        "highlights": [
+          "模型、数据集和 harness 一起开源，约 300 星",
+          "面向编码场景的全双工语音，而不仅是语音问答",
+          "给出按显存选择模型规模的部署建议"
+        ],
+        "limitations": [
+          "本地运行需要一定显存，例如 README 写明单路通话 1.7B 约需 16 GiB 可用显存",
+          "安装依赖 Node、pnpm 和 Rust，步骤较多",
+          "语音识别和打断效果未独立测试"
+        ],
+        "comparison": "库内语音相关项目有 smitline（让 Agent 打电话或参会的 MCP 服务）、cicada-知了（会议纪要与同传）和 poinky（Mac 刘海区看屏语音回答）。AmphionLive 的区别在于自带开源全双工语音模型和训练数据，并专门对接编码 Agent。",
+        "researched_at": "2026-12-15"
       }
     },
     {
@@ -11691,6 +12155,55 @@
         ],
         "comparison": "和 inkling-2-mini、gemini-4-hydrogen 同属模型发布、只能 light 分析。DaisyRose 不改 Qwen3.8-27B 的结构，只在长程 Agent 任务上做 RL；Inkling 2 Mini 是新的 looped MoE，官方更强调本机推理和少写思维链。已经在用 Qwen 推理栈的人可以直接换 DaisyRose 权重做对比；要从零在笔记本上部署开放权重编程模型，先看 Inkling 2 Mini 的第三方指数和官方硬件说明。",
         "researched_at": "2026-11-21"
+      }
+    },
+    {
+      "id": "deepseek-v4-1-flash-1214",
+      "name": "DeepSeek-V4.1-Flash-1214",
+      "summary": "DeepSeek 在 12 月 14 日发布并开放权重（MIT）的 V4.1-Flash 升级版，主打更强的 Agent 能力和并行工具调用，模型卡称整体表现接近体量大几倍的开源模型。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "模型",
+        "开放权重",
+        "mit",
+        "deepseek",
+        "agent",
+        "多模态"
+      ],
+      "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "preview_url": "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "post_url": "https://x.com/deepseek_ai/status/2132452693746864478",
+      "author": "DeepSeek（@deepseek_ai）",
+      "models": [
+        "DeepSeek-V4.1-Flash-1214"
+      ],
+      "first_seen": "2026-12-14",
+      "origin": "daily-digest",
+      "stars": null,
+      "notes": "权重发布在 Hugging Face 与 ModelScope，没有独立 GitHub 源码仓库；提示词编码工具 deepseek-recipe 在 https://github.com/deepseek-ai/deepseek-recipe。Hugging Face 页面标注 MIT，2026-12-15 复查可打开。Hugging Face API 返回的 createdAt 为 2026-12-12，公告在 2026-12-14。参数量未在模型卡中写明，未查到。原帖约 4.3 万赞。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "MIT 许可的开放权重模型，Hugging Face 标注为 image-text-to-text。模型卡提供 encoding/ 下的 Python 参考实现、仅供参考的 Jinja 聊天模板，以及 Rust 写的 deepseek-recipe 提示词工具；推荐 temperature 1.0、top_p 1.0，上下文窗口 1M token，建议最大输出不少于 256K。引用文献标题提到 KV 缓存压缩。",
+        "method": "在 V4.1-Flash 和 1017 版本基础上修补已知短板，重点用并行工具调用减少工具往返和等待时间，在输出长度相近的情况下缩短端到端任务时间。",
+        "features": [
+          "网页、App 和 API 同步上线，API 调用方式不变",
+          "开放权重，可自行部署或微调",
+          "面向编码 Agent、电脑操控等 Agent 任务"
+        ],
+        "highlights": [
+          "模型卡基准（自报）：Terminal-Bench 4.1 为 61.1（1017 版 39.2），SWE-sweep 13.1，OSWorld V2.1 离线子集 83.3",
+          "模型卡称与 GPT 6.2 Sol 在 Terminal-Bench 4.1 上接近（61.5），仍落后 Claude Opus 5.5（66.4）",
+          "当天 DeepSeek 公告帖约 4.3 万赞，是讨论度最高的开放模型发布"
+        ],
+        "limitations": [
+          "基准为 DeepSeek 自报；模型卡自己说明与领先闭源模型仍有差距，例如 THU-ResearchMath 65.7 对 GPT 6.2 Sol 的 86.2",
+          "参数量和训练细节未在模型卡写出，未查到",
+          "本地部署所需算力较大，评论区有人指出普通用户难以本地运行"
+        ],
+        "comparison": "和库内 edge0（latent-MoE 开放权重加本地推理栈）、glm-5-4（闭源编程旗舰）同属模型类。DeepSeek 这次是官方开放权重的 Flash 档升级，重点是 Agent 和速度；edge0 更强调单卡本地运行。库内还没有此前的 DeepSeek V4.1 条目。",
+        "researched_at": "2026-12-15"
       }
     },
     {
@@ -13193,6 +13706,56 @@
         ],
         "comparison": "库内尚无同定位的开源权重「视觉设计」文生图模型。lingsante-3-1-flash 和 lingsante-3-1-air-vl 是蚂蚁的医疗文本或医疗多模态模型，不是设计出图。hy-nomas、pan2 做世界或视频生成，idol 是单图转 3DGS。要开源权重做 UI、海报或主图，看 ming-image-0-2-design；要交互式三维世界续写，看 hy-nomas 或 pan2。",
         "researched_at": "2026-11-27"
+      }
+    },
+    {
+      "id": "mini-frontier-lab",
+      "name": "Mini-Frontier-Lab",
+      "summary": "Meta FAIR 等机构发布的 MIT 基准：让 AI Agent 承担 29 项真实的大模型训练工作，从预训练到强化学习、对齐和推理服务，或把一个模型从随机权重一路训练成助手，并和强参考方案的复现结果比较。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "python",
+        "mit",
+        "评测",
+        "基准",
+        "ai研究",
+        "训练",
+        "meta"
+      ],
+      "source_url": "https://github.com/facebookresearch/Mini-Frontier-Lab",
+      "preview_url": "https://mini-frontier-lab.ai/",
+      "post_url": "https://x.com/swapnil_1_618/status/2132308596499300744",
+      "author": "Meta FAIR、Meta TBD、UC Berkeley、Stanford、Princeton、UW（原帖由 @swapnil_1_618 介绍）",
+      "models": [
+        "Claude Opus 5.5"
+      ],
+      "first_seen": "2026-12-14",
+      "origin": "daily-digest",
+      "stars": 120,
+      "notes": "2026-12-15 查询 GitHub API：120 星、10 fork，2026-12-06 建仓，Python，MIT。官网可打开。论文 arXiv:2612.17333。运行需要 Daytona 或 Modal 沙箱账号，多数任务需要 8 张 H100 或 H200。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "MIT，Python。每个任务都是 Harbor 任务，命令行 mfl 是 harbor run 的薄封装；沙箱运行在 Daytona 或 Modal。源码在 src/minifrontierlab/（catalog.py、chain.py、scoring.py、harbor.py 等），任务定义在 tasks/，完整流程在 chains/full-loop。",
+        "method": "把 LLM 训练流程拆成可评分的任务：Agent 在限定 GPU 和时间（多为 8 卡、3–14 小时）内完成一项训练或优化工作，评分器把结果和该任务的 Frontier level（强参考方案的复现结果）比较。完整流程任务让一个模型依次经过五个阶段，从随机权重到成品助手。",
+        "features": [
+          "29 个任务，覆盖预训练、中期训练与 SFT、强化学习、Agent 训练、对齐与推理服务",
+          "示例命令可指定 Agent 和模型，例如 --agent claude-code --model anthropic/claude-opus-5-5；--agent oracle 运行参考解",
+          "提供无需 GPU、约一分钟的 smoke 任务用于检查环境"
+        ],
+        "highlights": [
+          "把「Agent 能否自动化 AI 研究」落到真实规模的训练任务上，而不是玩具模型",
+          "任务设计具体，例如 12 小时预训练冲刺、27B 模型百万 token 长上下文训练、763B 模型单节点近无损推理服务",
+          "多所高校与 Meta 合作，约 120 星"
+        ],
+        "limitations": [
+          "算力门槛高，多数任务需要 8 张 H100/H200 和付费沙箱",
+          "评分依赖参考方案的复现结果，结论受参考实现质量影响",
+          "各 Agent 的成绩未在本次阅读中核实，未查到"
+        ],
+        "comparison": "库内评测类有 frontier-harness-eval（比较 harness）、tracetrial-bench（可靠性）和 vybbench 等，都偏编码或应用任务。Mini-Frontier-Lab 评的是 Agent 做模型训练研究本身，是库内此前没有的方向。",
+        "researched_at": "2026-12-15"
       }
     },
     {
@@ -16939,6 +17502,56 @@
         ],
         "comparison": "和 cn-math-taxonomy、colorfigures 同属把知识做成可交互页面的教育向项目：前者偏中小学知识图谱和题目，colorfigures 是手绘可互动日常物件，How It’s Wired 专讲家庭用电。三条都更适合直接打开学习，而不是当源码教材。",
         "researched_at": "2026-11-30"
+      }
+    },
+    {
+      "id": "inspatio-r2s2r",
+      "name": "INSPATIO-R2S2R V1.0",
+      "summary": "InSpatio 开源的真实—仿真—真实机器人操作流水线：重建真实工位、在仿真中生成示范数据、训练策略，再部署到真实双臂机器人，目标任务不需要真机示范。",
+      "category": "other",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "python",
+        "apache-2.0",
+        "机器人",
+        "仿真",
+        "sim-to-real",
+        "具身智能"
+      ],
+      "source_url": "https://github.com/inspatio/InSpatio-R2S2R",
+      "preview_url": "https://r2s2r.inspatio.com/",
+      "post_url": "https://x.com/InSpatio_AI/status/2132454024905621565",
+      "author": "InSpatio（@InSpatio_AI）",
+      "models": [
+        "π0.5",
+        "Qwen4-Max"
+      ],
+      "first_seen": "2026-12-14",
+      "origin": "daily-digest",
+      "stars": 38,
+      "notes": "2026-12-15 查询 GitHub API：38 星、0 fork，2026-12-14 建仓，Python，Apache-2.0。项目页可打开。数据集和 1,218 个仿真物体在 Hugging Face（inspatio/R2S2R）和 ModelScope。INTACT 集成代码尚未发布（README 路线图）。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Apache-2.0，Python。src/r2s2r/ 下有 real2sim、collect、code_policy、train（StarVLA）、eval、deploy、hardware 等模块；仿真使用 MuJoCo，以及 Isaac Sim 6.2 / Isaac Lab 3.0；真机部署在双臂 PiPER 工位上，使用 ROS 2 Jazzy。附带 5 个 Agent 技能，例如 r2s2r-world-building 和 r2s2r-station-calibration。",
+        "method": "以真实工位为参照，自动标定机械臂底座位姿并通过手眼标定求相机外参，建立几何和物理行为一致的数字孪生；资产需通过碰撞几何、静止稳定和可抓取检查。仿真中由能读取物体位姿等特权信息的专家策略生成轨迹，再用不同材质和光照重新渲染，动作和标签不变。主训练集为 4,400 条仿真示范，覆盖 22 种商品，其中 70% 做了外观随机化。",
+        "features": [
+          "从工位重建、仿真数据生成、训练到真机部署的完整可复现流程",
+          "支持 π0.5 策略训练，以及由编码 Agent 写出的免训练 Code-as-Policy 控制器",
+          "提供桌面 MuJoCo 快速示例和资产下载校验命令"
+        ],
+        "highlights": [
+          "README 结果（自报）：π0.5 在分布内成功率 92.0%（81/88），环境变化下 88.6%，未见物体 80.0%，没有使用目标任务的真机示范",
+          "当天发布，附技术报告 PDF 和公开数据集",
+          "把编码 Agent 用于生成机器人控制器（Code-as-Policy）"
+        ],
+        "limitations": [
+          "目前只验证了双臂桌面拣放到篮筐这一类任务，复杂场景仍在研究计划中",
+          "INTACT 集成代码未发布；Isaac Sim 渲染吞吐仍待改进",
+          "成功率为项目方自报"
+        ],
+        "comparison": "库内机器人相关项目很少：openrocode 把机械臂控制做成「三维电脑操控」，lingbot-navi 是场景导航模型。INSPATIO-R2S2R 关注用仿真数据训练操作策略并迁移到真机，是库内此前没有的方向，因此归入 other。",
+        "researched_at": "2026-12-15"
       }
     },
     {
