@@ -2,7 +2,7 @@
 
 按子类对库内项目做横向对比，比较技术路线、核心能力、成熟度、开源情况和适用场景。每个项目的详细分析见 `projects.json` 里的 `analysis` 字段。
 
-- 更新：2026-12-15（Asia/Shanghai）；2026-11-30（Asia/Shanghai）；2026-11-29（Asia/Shanghai）；2026-11-27（Asia/Shanghai）；2026-11-18（Asia/Shanghai）；2026-11-17（美西）全量书签补录条目的星标在 2026-11-17（美西时间）查询；2026-11-16 每周书签新条目的星标在 2026-11-15（美西时间）查询；2026-11-15 新条目的星标在 2026-11-14（美西时间）查询；2026-11-14 新条目的星标在 2026-11-13（美西时间）查询；既有条目的星标多在 2026-11-09 至 11-10 查询，本批新条目的星标在 2026-11-12 查询，数字会变化
+- 更新：2026-12-16（Asia/Shanghai）；2026-12-15（Asia/Shanghai）；2026-11-30（Asia/Shanghai）；2026-11-29（Asia/Shanghai）；2026-11-27（Asia/Shanghai）；2026-11-18（Asia/Shanghai）；2026-11-17（美西）全量书签补录条目的星标在 2026-11-17（美西时间）查询；2026-11-16 每周书签新条目的星标在 2026-11-15（美西时间）查询；2026-11-15 新条目的星标在 2026-11-14（美西时间）查询；2026-11-14 新条目的星标在 2026-11-13（美西时间）查询；既有条目的星标多在 2026-11-09 至 11-10 查询，本批新条目的星标在 2026-11-12 查询，数字会变化
 - 「自报」表示数字来自项目方的 README 或博客，未经独立验证；light 表示只有页面或帖子，没有可查的源码
 - 各类项目数量不在本文写死，以 `projects.json` 的 `projects` 数组为准（「项目库」Page 会实时计算）
 
@@ -92,6 +92,8 @@
 | cube-to-cafe-racer | Blender 5.2 / Cycles，全部 Python 程序化，无外部模型 | 金属立方体展开成咖啡馆赛车的 45 秒短片 | ★0；成片在仓库内，音频另有许可 | MIT（代码） | 研究程序化机械变形和可重渲短片 |
 | burn-it-back | 未查到引擎，Steam 即将发售的商业单机 | 冰雪废土生存策略，夜里用火烧退会进化的活体组织 | light，计划 2027 发行，无源码 | 闭源 | 看题材和调性，尚不能试玩 |
 | duskward | 单文件 HTML 托管在 agnt.gg，无独立仓库 | 可交互的奥尼尔圆柱殖民地 | light；体积和零依赖为自述 | 未查到 | 想打开看圆柱世界，不适合当实现教材 |
+| low-sun | 原生 WebGL 2 自研引擎，120 Hz 模拟，着色器做车体变形，MIT | 四个世界自由驾驶 + 八个连锁撞车路口挑战 | ★33，2026-11-28 建仓；可在线玩 | MIT | 想玩或学习浏览器驾驶、撞车游戏的实现 |
+| starglade-astra | Three.js 打包前端 + Node WebSocket 联机服务端 | 5v5 浏览器 MOBA，200 个英雄，单机人机或 1～10 人联机 | ★94，2026-12-14 建仓；可在线玩 | 未声明许可证 | 想看 AI 做出的浏览器 MOBA 和联机部署 |
 2026-11-27 每日精选补入 opengame：它不是再做一个 Agent，而是给已有编码 Agent 配游戏工作室工具链。和 ohmygame 的一体化桌面应用不同，这里强调 25 个模板和上架路径；传播帖里的「一键复刻 GTA6 / 黑神话」与 README 不符，应按模板 remix 理解。
 
 ### 分析
@@ -123,6 +125,8 @@
 2026-11-23 每日精选补入 ohmygame：库内第一个把设计、资产画布、编码、Agent 亲自试玩和发布收成一体的开源游戏工作室，可与 genex-desktop 的跨引擎构建试玩对照。它仍是 beta，发行版默认遥测，目前没有 Linux / Intel Mac 安装包。这补上了「可复用价值在方法和工具」之外的一条产品化工作室路线。
 
 2026-11-23 每周书签补入四项：papercraft 把 Papertrails 的纸艺方法做成可安装技能，是风格化成品旁边的方法件；cube-to-cafe-racer 补上 Leon Lin 影像线里的 Blender/Cycles 机械变形短片；burn-it-back 是尚未发售的商业生存策略，只能看设定；duskward 提供圆柱殖民地的在线单文件预览，但没有独立源码，仍属 light 演示。
+
+2026-12-16 每日精选补入 low-sun 和 starglade-astra。Low Sun 与 amsterdam-racer、cloud-pass 同属浏览器驾驶或骑行展示，但有完整开源源码和自研 WebGL2 引擎，并加入撞车变形玩法。Starglade 是浏览器 5v5 MOBA，带可自托管的联机服务端，完成度较高，但未声明许可证，仓库以打包产物为主。
 
 ## 研发效率
 
@@ -223,6 +227,7 @@
 | nanolize | Python 重写框架 + 功能图 + 冻结行为检查，插件/MCP | 让编码 Agent 把整库重写成更小的 nano 版本，保留选定功能 | ★1,264；23 库 1,318 项检查全过为自报 | Apache-2.0 | 给臃肿仓库瘦身，降低 Agent 读写代码的 token |
 | geminidock | Python + Swift 辅助功能 API，stdio MCP | 把 macOS Gemini 应用变成后台 CLI/MCP 子 Agent | ★777，仅 Apple Silicon + macOS 15+ | MIT | 让 Codex、Claude Code、Cursor 调用 Gemini 订阅 |
 | habit | Python CLI，轨迹审计 → 封存孪生沙箱 → 五段验证器 | 把生产轨迹和人工纠正变成可训练的离线环境，对接 TRL/Harbor | ★1，2026-12-14 建仓；效果为自报 | Apache-2.0 | 想用生产日志训练更便宜的小模型 Agent |
+| sakana-code | Rust 核心 + CLI，控制循环、工具、中间件、界面可插件替换，支持 Wasm 插件 | 围绕 Fugu Max v2 调优的可扩展编码 Agent，可写代码、整理文档报告 | ★148，官方标注实验性；基准为官方自报 | Apache-2.0 | 想要可深度定制、默认搭配 Sakana Fugu 的编码 Agent |
 
 ### 分析
 2026-11-30 每日精选补入 ratchet、popcorn、herd-sdlc、stepfork、mcp-shelf 和 tagteam。Ratchet 是当天最受关注的项目：它把技能和 AGENTS.md 写成确定性 hook，执行时不调用模型，也明确默认 fail-open。Popcorn 和 Herd 都在 Claude Code 里强化流程，前者管 YAML 阶段和批准，后者管红灯先行与收工证据（基准为自报）。Stepfork 补上了库内几乎没有的「录制并导出 pytest」层。MCP Shelf 是共享 MCP 目录的网关，和 OpenMoat / Panel 的安全闸门不是同一件事。tagteam 对准额度用尽后的可验证交接。
@@ -261,6 +266,8 @@
 2026-11-25 每日精选补入 mirage、shirudo、agent-memory 和 ai-werk-skills。Mirage 给出一种新的本机/嵌入式终端抽象：统一 VFS 加按需路由计算，和再起一台沙箱不是同一条路，官方内存和数据源数字为自报，版本仍标 experimental。Shirudo 是 OpenAI 与 Cisco 的 eBPF 热补丁平台，库内此前没有同类，但 pre-release，生产还要定制内核和 TPM。agent-memory 是当天新建的本机 MCP 记忆层，和 clickhouse-loom、omnigraph、tokeneconomizer 对照更轻、完全本机，星标为 0，性能数字为自报。AI Werk Skills 把软件工厂写成 23 个可移植 Markdown 技能加带 TTL 的大脑，和 mastra-factory / tencent-loopforge 的运行时工厂不同，也还没有外部验证。
 
 2026-12-15 每日精选补入 freehand、nanolize、geminidock 和 habit。Freehand 是微软的极简 harness，主张把决策留给前沿模型，和比较 harness 的 frontier-harness-eval 互补，但没有沙箱。nanolize 是 NVIDIA 的整库重写瘦身工具，和 nonhuman 这类约束输出习惯的技能不同，它直接减少代码量。GeminiDock 通过 macOS 辅助功能 API 把 Gemini 桌面应用变成子 Agent，和走接口的 magpie 路线不同，但依赖应用界面。Habit 把生产轨迹变成训练沙箱，和用于回归测试的 stepfork 用途不同。以上项目的基准和效果数字均为自报。
+
+2026-12-16 每日精选补入 sakana-code。Sakana Code 是 Sakana AI 开源的编码 Agent，和极简的 freehand 相反，它把 harness 各层都做成可替换插件，并与自家编排模型 Fugu Max v2 一起调优；官方自报同一模型下平均分略高于 Codex，尚未独立复现。
 ## Phone/Computer Use
 
 范围：agent-eng/phone-computer-use
@@ -395,6 +402,7 @@
 | open-agent | FastAPI + Next.js 本机工作流平台，聊天用类型化工具改画布 | n8n 风格节点与版本化回滚，可离线接本地模型 | ★1，体量不小但仍早期；测试数为自报与仓库统计 | MIT | 想在本机用聊天加画布做自动化，并能接受早期项目风险 |
 | omega | TypeScript 运行时（Node 22.18+），持久化工作流、运行时日志、Omega Memory，Studio 与 CLI | 长期运行、崩溃可恢复、带长期记忆的多 Agent 团队 | ★363，v1.0.1；基准为内部密封评测自报 | Apache-2.0 | 构建要跑数小时到数天的多 Agent 系统 |
 | sleepytoken | Rust CLI，读取笔记和 Agent 会话，多 Agent 并行与接力 | 夜间用掉即将重置的剩余订阅额度，自动选题并实现 | ★1,575，2026-12-08 建仓 | MIT | 想利用闲置编码 Agent 额度 |
+| orbi | Python（3.14+），GitHub Issues 作为唯一状态存储，Pi 执行，systemd/launchd 调度 | Issue 打 ai-ready 标签后自动实现、开 PR，经独立审查和合并门禁后合并，发布由人决定 | ★270，2026-08-24 建仓；评论区发现 | AGPL-3.0 | 想在 GitHub 上自托管从 Issue 到合并 PR 的自动交付 |
 
 2026-11-30 每日精选补入 forgebraid：桌面端项目树加 Agent 资料中心，重点是看清仓库和会话/记忆，并安全搬家，而不是并行调度。和 icons8-hub、paradev、coincide 不互相替代；和 sessionly、swarmy 也不是同一层。
 
@@ -436,6 +444,8 @@
 2026-11-25 每日精选补入 paradev、prism-agent 和 open-agent。Paradev 是体量最大的新入库控制面之一（查询时约 1.6 万星），与 t3-code、unified-dev、beluga、superhive 对照更完整（多端、worktree、自建主机），但 MIT 变更的博客日期是 2026-11-04，当天主要是再次宣布并加上 Linux 下载。Prism Agent 是 Mirantis 的企业向常驻助手，渠道限于 Web/终端/Slack/Teams，更靠近 argo / linger 这一侧而不是 CLI 控制台；刚开源，星标很少。Open-Agent 是本机 n8n 风格工作流加聊天控制面，仓库和测试量不小，但几乎还没有社区使用，宣传文档可能超前。t3-code 仍是本机多 CLI 控制面的体量基准。
 
 2026-12-15 每日精选补入 omega 和 sleepytoken。Omega 是 Future AGI 开源的长期运行多 Agent 框架，自带持久化、记忆和终端 Agent，和 loopx、vercel-eve 同属长程 Agent 运行时；原帖的「exactly-once」说法与仓库文档不一致，基准为内部自报。sleepytoken 以剩余订阅额度为预算，夜间从个人笔记选题并交给多个编码 Agent，和 andon、agent-autoloop 的无人值守运行相比更偏「利用闲置额度」。
+
+2026-12-16 每日精选从 Sakana Code 发布帖评论区补入 orbi。Orbi 与 andon、mastra-factory 同属把 issue 自动变成 PR 的软件工厂，特点是只用 GitHub Issues 记录状态，由 Pi 执行，并把独立审查和合并门禁作为核心；要求 Python 3.14+，许可证为 AGPL-3.0。
 ## 大模型工具
 
 范围：category=llm-tools
@@ -550,6 +560,9 @@
 | deepseek-v4-1-flash-1214 | 开放权重模型，MIT，1M 上下文，并行工具调用 | 更强的 Agent 能力和更短的端到端任务时间 | Hugging Face / ModelScope 发布；基准为官方自报 | MIT（权重） | 需要便宜、开放的 Agent 模型 |
 | mini-frontier-lab | Python，Harbor 任务，Daytona/Modal 沙箱，29 个训练任务 | 评测 Agent 能否完成真实规模的 LLM 训练与优化工作 | ★120，多数任务需 8 张 H100/H200 | MIT | 研究 Agent 自动化 AI 研究的能力 |
 | amphionlive | TypeScript/Rust harness + 开源全双工语音模型（0.6B–9B）+ 55.8k 小时数据 | 用语音和编码 Agent 边说边做、随时打断 | ★300 | Apache-2.0 | 给 Claude Code、Codex 等加本地语音交互 |
+| cadground | TypeScript + Three.js + 本地 Node 服务，MCP，虚拟无人机视角 | Agent 在真实扫描中巡查、测量，重建可编辑 CAD 并与扫描对照 | ★26，2026-11-07 建仓；精度未独立验证 | GPL-3.0 | 建筑、设备和场地扫描的测量与 Scan-to-CAD |
+| pubbug | Next.js + 本地 Companion 调用 Codex/Claude Code/Antigravity，MCP，浏览器扩展 | 审查论文中的数字和源数据，程序独立重算 Agent 提出的证明，社区复核 | ★7，2026-12-13 建仓 | MIT | 投稿前自查或公开审查论文数据 |
+| llm-for-zotero | Zotero 插件，可接 API、本地模型、Codex App Server、Claude Code | 在 Zotero 阅读器里问答、带可跳转引用，Agent 模式整理全库 | ★3,763；Agent 模式为 beta | AGPL-3.0 | 在 Zotero 里用 AI 阅读和整理文献 |
 
 ### 分析
 2026-11-29 每日精选补入 llm.asm、Sage-Med-Preview、OS-Omni、Songe、demo-studio、openset-llm 和 FLYX。llm.asm 把小模型推理压到纯汇编和裸机，和 llama.cpp 不是同一类日常引擎；openset-llm 是 llama.cpp 分支上专攻无 GPU、8GB 跑三值 27B 的补丁，标题速度绑定 AVX-512 且为自报；FLYX 则是面向 NVIDIA 的单文件 GPU 引擎。Songe 补上「在本机 Agent 使用中持续改进本地模型」这一层，效果还没有公开基准。demo-studio 和已有的 product-demo-agent-toolkit 一样录真实产品，但更强调计划、预演和镜头质检。Sage-Med-Preview 是实验室医学多模态权重，成绩为自报，和 LingSante 系列对照时要注意它几乎没有可查源码。OS-Omni 是跨平台 Computer-Use 评测，和库内那些操控工具不是一类。
@@ -588,6 +601,8 @@
 2026-11-24 每日精选补入 GLM-5.4：智谱把 Loop Transformer 做成约 750B 的旗舰编程模型，和 inkling-2-mini 这类可本机跑的小循环模型不在同一档；当天只对 Coding Plan 等产品开放，权重和 API 尚未放出，对标 2T–3T 与速度数字均为官方自报，官方也承认容易陷入过长思考。
 
 2026-12-15 每日精选补入 deepseek-v4-1-flash-1214、mini-frontier-lab 和 amphionlive。DeepSeek-V4.1-Flash-1214 是当天开放权重的 Flash 档升级，重点是 Agent 和并行工具调用，基准为官方自报。Mini-Frontier-Lab 评测 Agent 做模型训练研究的能力，是库内评测类里的新方向。AmphionLive 把开源全双工语音模型和编码 Agent 结合起来，和 smitline、poinky 等语音入口相比自带模型和训练数据。
+
+2026-12-16 每日精选补入 cadground、pubbug 和 llm-for-zotero。CADground 让 Agent 驾驶虚拟无人机在真实扫描里测量和重建 CAD，和 lato-2、idol 这类三维生成工具用途不同。PubBug 专注核对论文数字和源数据，由程序重算证明，和写审稿意见的 ingar30-reviewer 互补。LLM for Zotero 嵌在 Zotero 阅读器里帮助阅读和整理文献，约 3.8k 星，但不是当天发布的新项目。
 
 ## 其他（未做对比）
 

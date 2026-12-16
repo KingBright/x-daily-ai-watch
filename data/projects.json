@@ -1,33 +1,33 @@
 {
   "meta": {
-    "generated_at": "2026-12-15",
+    "generated_at": "2026-12-16",
     "timezone": "Asia/Shanghai",
-    "projects_total": 425,
+    "projects_total": 432,
     "category_counts": {
-      "game": 71,
-      "agent-eng": 178,
-      "llm-tools": 106,
+      "game": 73,
+      "agent-eng": 180,
+      "llm-tools": 109,
       "other": 70
     },
     "subcategory_counts": {
-      "dev-efficiency": 91,
+      "dev-efficiency": 92,
       "phone-computer-use": 29,
-      "agent-fleet": 58
+      "agent-fleet": 59
     },
     "origin_counts": {
-      "reply-on-popular-post": 28,
+      "reply-on-popular-post": 29,
       "bookmark": 178,
-      "daily-digest": 199,
+      "daily-digest": 205,
       "bookmark+daily-digest": 13,
       "daily-digest+reply-on-popular-post": 5,
       "user-request": 1,
       "user-request+bookmark": 1
     },
     "analysis_counts": {
-      "full": 337,
+      "full": 344,
       "light": 88
     },
-    "analysis_updated_at": "2026-12-15"
+    "analysis_updated_at": "2026-12-16"
   },
   "projects": [
     {
@@ -1539,6 +1539,58 @@
       }
     },
     {
+      "id": "low-sun",
+      "name": "Low Sun",
+      "summary": "在浏览器里运行的驾驶与撞车游戏，用原生 WebGL2 自研引擎、不用游戏引擎；四个世界自由驾驶，另有八个连锁撞车路口挑战，原帖称用 fal 和 GPT-6.3 Astra 制作。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "javascript",
+        "mit",
+        "webgl2",
+        "赛车",
+        "撞车",
+        "浏览器游戏",
+        "gpt-6.3-astra",
+        "手机浏览器"
+      ],
+      "source_url": "https://github.com/lovisdotio/low-sun",
+      "preview_url": "https://low-sun-five.vercel.app/",
+      "post_url": "https://x.com/OdinLovis/status/2132738320530919862",
+      "author": "Lovis（lovisdotio / @OdinLovis）",
+      "models": [
+        "GPT-6.3 Astra（原帖称，配合 fal）"
+      ],
+      "first_seen": "2026-12-15",
+      "origin": "daily-digest",
+      "stars": 33,
+      "notes": "2026-12-15（美西）查询 GitHub API：33 星、14 fork，仓库 2026-11-28 建仓，JavaScript，MIT。原帖 371 赞，称 Low Sun 3.0，并用 fal + Astra 6.3 Code 制作；README 未说明 AI 参与程度。在线版 2026-12-16 复查可打开。技术笔记 NOTES-fr.md 为法文。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "MIT，JavaScript，原生 WebGL2，不依赖游戏引擎。src/ 下有 crash、crash_phys、crash_cam、car、carmesh、monde(s)、districts、traffic 相关模块和大量 sh_ 开头的着色器文件；发布版打包为 pilotage.js。支持键盘、手柄和手机触控或倾斜转向。",
+        "method": "模拟以 120 Hz 运行。街道用实例化几何绘制，只加载当前世界的细节道具。玩家车辆是网格模型，附近车辆用有符号距离场表示；两者共用同一套着色器函数表现折痕、车顶塌陷和弯曲的面板，脱落的部件保持撞击时的形状，路边护栏会断成几截。",
+        "features": [
+          "四个世界自由驾驶：Low Sun Coast、Neon Bay、Iron Docks、Red Mesa",
+          "八个撞车路口挑战，拿到铜牌解锁下一个，纪录和奖牌存在浏览器里",
+          "手机浏览器可玩；有自动演示模式和电台音乐、旁白"
+        ],
+        "highlights": [
+          "原帖 371 赞，评论区多人分享自己做的赛车游戏",
+          "完全开源，作者在评论中强调 fully open source",
+          "变形和破碎效果写在着色器里，画面完成度较高"
+        ],
+        "limitations": [
+          "33 星，个人项目",
+          "AI 参与的范围只见于原帖，README 没有说明",
+          "评论中有人反映此前版本会让 Chrome 崩溃，是否已修复未核实",
+          "托管版使用商业字体 Focal，本地运行时会退回系统字体"
+        ],
+        "comparison": "和 amsterdam-racer、cloud-pass 同属浏览器驾驶或骑行类展示。amsterdam-racer 没有公开源码，cloud-pass 重点是可复用的视觉技能；Low Sun 有完整开源源码和自研 WebGL2 引擎，并加入了撞车变形玩法。",
+        "researched_at": "2026-12-16"
+      }
+    },
+    {
       "id": "mela-tycoon",
       "name": "Mela Tycoon",
       "summary": "用 Claude Fable 5.2 一个提示词两小时做出的印度庙会版《过山车大亨》网页模拟经营游戏，含 62 个 Blender 脚本生成的 3D 模型。",
@@ -2278,6 +2330,57 @@
         ],
         "comparison": "和 Cozy Country 同属建造后再走进去逛，但背景是太空圆柱而不是田园。和 Watched、azmth 的地球/卫星可视化不是一类。",
         "researched_at": "2026-11-18"
+      }
+    },
+    {
+      "id": "starglade-astra",
+      "name": "Starglade",
+      "summary": "用 GPT-6.3 Astra、three.js 和 fal 做的 5v5 浏览器 MOBA：200 个可选英雄、三张地图、三条兵线，支持单机人机对战，也可部署服务器进行 1～10 人联机。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "javascript",
+        "three.js",
+        "moba",
+        "浏览器游戏",
+        "多人联机",
+        "gpt-6.3-astra",
+        "fal"
+      ],
+      "source_url": "https://github.com/kevintngo/starglade-astra",
+      "preview_url": "https://kevintngo.github.io/starglade-astra/",
+      "post_url": "https://x.com/kevin_t_ngo/status/2132577679430037902",
+      "author": "Kevin Ngo（kevin_t_ngo / @kevin_t_ngo）",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "first_seen": "2026-12-15",
+      "origin": "daily-digest",
+      "stars": 94,
+      "notes": "作者原帖发布于 2026-12-14 20:45 UTC（美西 12:45），在本次约 24 小时窗口之前数小时；宝玉 @dotey 在 2026-12-15 转发介绍（159 赞），因此本次收录。2026-12-15（美西）查询 GitHub API：94 星、46 fork，仓库 2026-12-14 建仓，JavaScript，GitHub 未识别到许可证。仓库主要是打包后的前端文件（assets/）和 Node 服务端（server/），未看到未打包的游戏源码。在线版 2026-12-16 复查可打开。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "浏览器游戏，README 写明基于 Three.js，需要 WebGL2。仓库包含打包后的前端资源（assets/ 下的 game、world、models、three 等 JS 包）、Node.js 22.14+ 的 WebSocket 服务端（server/ 下 arena、host、rooms、world 等，依赖 ws）以及 Dockerfile 和 compose.yaml，可用 Caddy 配置 HTTPS。许可证未声明。",
+        "method": "原帖称由 GPT-6.3 Astra 配合 three.js 和 fal 制作。玩法是标准 MOBA：选英雄、推三条兵线、摧毁防御塔和敌方基地；单机时由四个友方和五个敌方机器人补位。联机由一个 Node 进程负责匹配和所有房间，默认允许同时两场十人对局，掉线后几秒内由机器人接管，90 秒内可重连回原座位。",
+        "features": [
+          "200 个英雄，每个位置 40 个；三张地图只改变场景和英雄服装，规则不变",
+          "单机人机对战，支持桌面和手机竖屏、横屏",
+          "自托管服务器支持公开匹配和私人房间，1～10 人，空位由机器人补齐",
+          "支持离线保存"
+        ],
+        "highlights": [
+          "在浏览器里做出带联机服务端的 5v5 MOBA，完成度较高",
+          "经宝玉转发后在中文圈讨论，评论多在争论 20 分钟能否做出来",
+          "提供 Docker 部署说明"
+        ],
+        "limitations": [
+          "未声明许可证，不能默认可以自由复用",
+          "仓库主要是打包产物，难以直接阅读和修改游戏逻辑",
+          "评论区有人提到与《英雄联盟》的相似性和版权问题，未核实",
+          "玩法和美术是否全部由 AI 生成，只有作者帖子说明"
+        ],
+        "comparison": "库内同类的 AI 制作网页游戏有 mela-tycoon（模拟经营，源码未公开）和 孤枪入夜（3D 动作肉鸽）。Starglade 的区别是 MOBA 玩法并带可自托管的联机服务端，但没有许可证，源码以打包形式发布。",
+        "researched_at": "2026-12-16"
       }
     },
     {
@@ -5483,6 +5586,61 @@
         ],
         "comparison": "和 superpowers、stageshow、stitch-skills、modern-web-guidance 一样以 SKILL.md 为载体，但对象是搜索可见性和可合并的站点改动，而不是通用编程方法论或 UI 规范。security-audit-skill、nvidia-skillevaluator 管的是安全和技能质量，不替代这组运营向工作流。已经在用编码 Agent 维护营销站、又希望改动能进 Git 的人更合适；只要一份策略备忘，不必上这套。",
         "researched_at": "2026-11-21"
+      }
+    },
+    {
+      "id": "sakana-code",
+      "name": "Sakana Code（Sakana AI）",
+      "summary": "Sakana AI 开源（Apache-2.0）的编码 Agent，核心用 Rust 编写，控制循环、工具、中间件和界面都能以插件替换，默认搭配自家的多模型编排模型 Fugu Max v2，提供 macOS 桌面应用和 macOS/Linux 命令行。",
+      "category": "agent-eng",
+      "subcategory": "dev-efficiency",
+      "tags": [
+        "开源",
+        "rust",
+        "apache-2.0",
+        "编码agent",
+        "harness",
+        "sakana",
+        "wasm插件",
+        "cli",
+        "macos",
+        "产品发布"
+      ],
+      "source_url": "https://github.com/SakanaAI/SakanaCode",
+      "preview_url": "https://sakana.ai/code/",
+      "post_url": "https://x.com/SakanaAILabs/status/2132652765755359386",
+      "author": "Sakana AI（@SakanaAILabs）",
+      "models": [
+        "Sakana Fugu Max v2",
+        "可换其他模型"
+      ],
+      "first_seen": "2026-12-15",
+      "origin": "daily-digest",
+      "stars": 148,
+      "notes": "2026-12-15（美西）查询 GitHub API：148 星、14 fork，仓库 2026-12-10 建仓，Rust，Apache-2.0。官方 2026-12-15 发布，英文发布帖 801 赞，日文发布帖 5,321 赞。官方称只开源核心引擎和 CLI；macOS 桌面应用从 sakana.ai/code 下载，是否包含在开源仓库中未查到。core/providers.json 目前只列出 sakana 一家提供方，默认 fugu-max；接入其他模型的具体方式未细查。博客里的基准和费用均为官方自报。官网和发布博客 2026-12-16 复查可打开。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Apache-2.0。Rust 编写，仓库分为 core/（sakanacode-core 库，含 engine、middleware、sandbox、policy、wasm_runtime、providers、session 等模块）、cli/（sakana 命令行）、protocol/、sdk/（Go 和 Rust 插件 SDK）、std_modules/ 和 docs/。插件可用 WebAssembly 编写并在 harness 内运行，也支持 SKILL.md 技能（~/.sakana/skills 与 .agents/skills）。沙箱：macOS 用 sandbox-exec，Linux 6.2+ 用 Landlock 和 seccomp，可选 bubblewrap。默认模型为 Sakana 的多模型编排模型 Fugu Max v2。",
+        "method": "Sakana 的思路是让 harness 和模型共同进化：harness 的执行信号用来改进模型，模型反过来改进和扩展 harness。Sakana Code 围绕 Fugu 系列调过系统指令、工具呈现和输出处理；系统提示词本身是内置中间件里的模板，可在设置里改写。Agent 先给出改动预览，经用户许可后执行命令；权限分 read-only、workspace-write 和 full-access 三档。",
+        "features": [
+          "macOS 桌面应用和 macOS/Linux 命令行，可与 Codex、Claude Code 并行安装在同一仓库里对比",
+          "除写代码外，可把文档、数据集或表格整理成带引用和图表的报告，也可只选取 Google Drive 中的个别文件作为上下文",
+          "sakana exec 支持无界面脚本和 CI 调用；插件 SDK 支持用 Wasm 编写工具和中间件"
+        ],
+        "highlights": [
+          "Sakana AI 自家日常使用的编码 Agent，核心和 CLI 以 Apache-2.0 开源，harness 各层都可替换",
+          "官方自报：在 Fugu Max v2 xhigh 下，Sakana Code 五个基准平均 75.4%，每任务 0.57 美元；同一模型在 Codex 中为 72.5%",
+          "官方自报：固定用 GPT-6.2 Sol 时，Sakana Code 的解题率仍高于 Codex",
+          "Fugu Max v2 定价为每百万 token 输入 1.0、输出 4.5、缓存 0.1 美元"
+        ],
+        "limitations": [
+          "官方标注为实验性软件，不保证支持响应时间和发布节奏",
+          "基准、费用和「成本低至 1/10～1/30」均为官方自报，未独立复现",
+          "默认绑定 Sakana 自家 API 和账号；桌面应用目前只有 macOS",
+          "无界面模式会直接加载仓库指令而不提示信任，官方提醒只对可信代码运行"
+        ],
+        "comparison": "和 freehand、minimax-code、pax、kwwk 同属开源编码 Agent harness。freehand 走极简路线，只给一个 bash 工具；Sakana Code 相反，把控制循环、工具、中间件和界面都做成可替换插件，并和自家编排模型一起调优。minimax-code 和 pax 同样允许自带模型或替换组件。想比较同一模型在不同 harness 中表现，可参考 frontier-harness-eval。",
+        "researched_at": "2026-12-16"
       }
     },
     {
@@ -10655,6 +10813,58 @@
       }
     },
     {
+      "id": "orbi",
+      "name": "Orbi",
+      "summary": "在 Sakana Code 发布帖评论区出现的开源「软件黑灯工厂」：给 GitHub Issue 打上 ai-ready 标签后，自动在隔离 worktree 里实现、测试、开 PR，经独立审查和合并门禁后合并，发布由人决定。",
+      "category": "agent-eng",
+      "subcategory": "agent-fleet",
+      "tags": [
+        "开源",
+        "python",
+        "agpl-3.0",
+        "软件工厂",
+        "github",
+        "worktree",
+        "代码审查",
+        "pi",
+        "自托管"
+      ],
+      "source_url": "https://github.com/orbi-build/orbi",
+      "preview_url": "https://orbi.build",
+      "post_url": "https://x.com/xqliu/status/2133002671254900987",
+      "author": "orbi-build（评论由 @xqliu 发布）",
+      "models": [
+        "Pi 及其配置的模型提供方"
+      ],
+      "first_seen": "2026-12-15",
+      "origin": "reply-on-popular-post",
+      "stars": 270,
+      "notes": "在 Sakana AI 英文发布帖（https://x.com/SakanaAILabs/status/2132652765755359386）的评论里发现，评论者 @xqliu 以 Orbi 一方口吻介绍。2026-12-15（美西）查询 GitHub API：270 星、32 fork，仓库 2026-08-24 建仓，Python，AGPL-3.0，要求 Python 3.14+。README 列出 3 个被上游合并的外部 PR 作为实证。官网 orbi.build 和文档 docs.orbi.build 可打开。macOS launchd 模式 README 写明尚未在真机验证。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "AGPL-3.0，Python（3.14+），以 uv 工具方式安装，PyPI 包名 orbi-cli。src/orbi/ 下按职责拆成大量模块，包括 claim、review、review_gate、merge_gate、pi_session、pi_exec、delivery_* 等。执行编码任务依赖 Pi Agent 及其模型提供方，通过 GitHub CLI 操作 Issue 和 PR。调度用 Linux systemd 用户服务或 macOS launchd，也提供 Docker 镜像，以及 Claude Code、Cursor 插件。",
+        "method": "GitHub Issues 是唯一的状态存储，不另设数据库、队列或守护进程。Issue 写清目标和验收标准并打上 ai-ready 标签后，Orbi 领取任务，从固定的 origin/main 提交创建分支和隔离 worktree，由 Pi 规划、实现、测试；开 PR 后由独立的审查会话审查，并在同一会话里修复问题；只有审查通过且最新基线上 CI 全绿才合并，基线变动时先吸收再复查。每次任务对应一个 run_id，重试会新建 run 并保留旧证据。发布需要人主动发起，再经过发布门禁打标签和写发布说明。",
+        "features": [
+          "从 Issue 到经审查、已合并 PR 的自动交付，发布由人决定",
+          "orbi add 派发任务、status 查看队列、session 跟踪 Pi 会话",
+          "提供云托管版，也可自托管；有 Claude Code 和 Cursor 插件"
+        ],
+        "highlights": [
+          "只用 GitHub Issues 记录状态和交付过程，仓库本身就是台账",
+          "把独立审查和合并门禁写进流程，README 展示了审查否决第一次尝试后再修复的真实案例",
+          "README 列出 brig、LLMVault、pyinfra 三个外部项目合并了 Orbi 写的修复"
+        ],
+        "limitations": [
+          "要求 Python 3.14+ 和较新的 GitHub CLI，安装门槛偏高",
+          "AGPL-3.0；macOS launchd 模式官方称尚未在真机验证",
+          "交付质量取决于所接的 Pi 模型；外部合并案例是项目方自述",
+          "仓库不是当天新建，本次因评论区自荐收录"
+        ],
+        "comparison": "和 andon、mastra-factory、dsh-superagent-prototype、agent-autoloop 同属把 issue 自动变成 PR 的软件工厂。andon 用文件看板并由 Claude Code 或 Codex 执行，强调只在必要时叫人；mastra-factory 支持 GitHub、Linear、Jira 并可在 Slack 调度。Orbi 的特点是以 GitHub Issues 为唯一状态存储、依赖 Pi 执行，并把独立审查和合并门禁作为核心。",
+        "researched_at": "2026-12-16"
+      }
+    },
+    {
       "id": "pequalnp",
       "name": "P = NP ?（pequalnp）",
       "summary": "Brilliant 运营的公开 Agent 军团：把 P vs NP 相关命题拆成 Lean 4 任务，只有通过钉死版本检查器的证明才算 checked，并不声称问题已经解决。",
@@ -12022,6 +12232,62 @@
       }
     },
     {
+      "id": "cadground",
+      "name": "CADground",
+      "summary": "Optelos 与 Flatlogic 联合开源的 3D Agent 工作台：让 AI Agent 驾驶虚拟无人机在真实扫描（点云、网格）里巡查、测量、重建可编辑 CAD，并把结果和原始扫描对照检查。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "typescript",
+        "gpl-3.0",
+        "3d",
+        "mcp",
+        "点云",
+        "cad",
+        "扫描",
+        "agent-harness"
+      ],
+      "source_url": "https://github.com/flatlogic/cadground",
+      "preview_url": "https://cadground.ai/",
+      "post_url": "https://x.com/Okendokenn/status/2132821520988676422",
+      "author": "Optelos 与 Flatlogic（原帖 @Okendokenn）",
+      "models": [
+        "Codex",
+        "Claude Code",
+        "Kimi Code",
+        "OpenCode",
+        "Hermes Agent"
+      ],
+      "first_seen": "2026-12-15",
+      "origin": "daily-digest",
+      "stars": 26,
+      "notes": "2026-12-15（美西）查询 GitHub API：26 星、1 fork，仓库 2026-11-07 建仓，TypeScript，GPL-3.0。原帖 175 赞。npx cadground@latest 本地运行，另有托管版 CADground Cloud。官网 2026-12-16 复查可打开。测量精度和重建质量未独立测试。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "GPL-3.0，TypeScript，前端用 Three.js 0.180、Vite 8，本地 Node.js 24 服务；依赖 MCP SDK。src/ 下有 viewer、mcp、codex、reconstruction、poisson、geometry、extraction、export、import、clouds 等模块，另有 requirements-poisson.txt 和 requirements-reconstruction.txt 两个 Python 依赖文件。输入支持 GLB、PLY、PCD、E57，以及 STEP、IFC、OBJ、STL；几何可导出 GLB、STEP、STL 和 CADground JSON。",
+        "method": "把扫描当作 Agent 的环境：Agent 用虚拟无人机在场景中移动、从不同角度截图观察，通过 MCP 工具测量扫描、创建和修改 CAD 几何，再把结果与原始扫描比对并修正，流程为观察、导航、测量、构建、检查、修正。用户和 Agent 共用同一个三维工作区，可以跟随无人机视角、查看标注的测量并在聊天里要求修改。",
+        "features": [
+          "在真实扫描中巡查、拍照取证、测量尺寸，输出带标注的测量结果和报告",
+          "把扫描重建为可编辑 CAD，生成带尺寸的平面图，并和 STEP/IFC 设计模型做竣工对比",
+          "内置聊天可接 Codex、Claude Code、Kimi Code、OpenCode、Hermes Agent；也可通过 stdio MCP 接外部 Agent"
+        ],
+        "highlights": [
+          "少见的「给 Agent 一架虚拟无人机」交互方式，把三维巡检变成可观察的过程",
+          "本地开源版不需要账号，附带屋顶和房间两个离线示例",
+          "支持工程常用的 STEP/IFC 导入导出，面向建筑、设备和场地测量"
+        ],
+        "limitations": [
+          "仓库 26 星，仍处早期；测量和重建精度未独立验证",
+          "需要 Node.js 24 和可用的 WebGL2；Claude 需要另外安装 ACP 连接器",
+          "接远程模型时，提示、截图和工具结果可能发送给模型提供方",
+          "GPL-3.0，分发修改版需遵守相应义务"
+        ],
+        "comparison": "库内三维相关项目多为生成或演示，例如 lato-2（按顶点预算生成低模）、idol（单图转 3D 高斯泼溅）和 scenario-blender-plugin（Blender 里的 AI 插件）。CADground 不生成新场景，而是让 Agent 在已有的真实扫描里测量和重建 CAD，面向工程和巡检场景。",
+        "researched_at": "2026-12-16"
+      }
+    },
+    {
       "id": "cicada-知了",
       "name": "Cicada / 知了",
       "summary": "开源会议纪要与同声传译客户端，读系统声音、实时字幕与本地纪要，支持多会议平台。",
@@ -13110,6 +13376,61 @@
         ],
         "comparison": "和 deeptutor（完整学习平台）、teachable-figures（交互图示）组成学习类三件套：本项目最轻，只管提问方法。",
         "researched_at": "2026-11-10"
+      }
+    },
+    {
+      "id": "llm-for-zotero",
+      "name": "LLM for Zotero",
+      "summary": "开源的 Zotero 插件：把大模型放进 Zotero 阅读器，可以就当前 PDF 提问、获得能跳回原文的引用、保存笔记；Agent 模式还能在整个文献库里检索、打标签和修改元数据。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "typescript",
+        "agpl-3.0",
+        "zotero",
+        "科研",
+        "文献",
+        "agent",
+        "codex",
+        "claude-code"
+      ],
+      "source_url": "https://github.com/yilewang/llm-for-zotero",
+      "preview_url": "https://yilewang.github.io/llm-for-zotero",
+      "post_url": "https://x.com/hsianghui/status/2132857389477142694",
+      "author": "yilewang（原帖由 @hsianghui 介绍）",
+      "models": [
+        "任意 API 或本地 OpenAI 兼容模型",
+        "Codex",
+        "Claude Code"
+      ],
+      "first_seen": "2026-12-15",
+      "origin": "daily-digest",
+      "stars": 3763,
+      "notes": "2026-12-15（美西）查询 GitHub API：3,763 星、229 fork，仓库 2026-01-29 建仓，TypeScript，AGPL-3.0；最新版本 v3.9.23，发布于 2026-12-02。仓库不是当天新建，本次因当天 X 上的介绍帖收录。官网 2026-12-16 复查可打开。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "AGPL-3.0，TypeScript，基于 Zotero Plugin Template 开发的 Zotero 插件（.xpi）。src/ 下有 agent/（loop、tools、skills、mcp、reviewCards 等）、codex、codexAppServer、claudeCode、antigravity、webchat、providers、contextCache 等目录。后端可选 API、本地 OpenAI 兼容模型、ChatGPT WebChat、Codex App Server 和 Claude Code；PDF 解析可选 MinerU。",
+        "method": "在 Zotero 阅读器侧栏中，把当前 PDF、选中文字、图表截图和上传文件作为上下文回答问题，引用尽量定位到原文段落并可跳转。Agent 模式在此基础上提供文献库级别的读写工具，修改笔记、标签、元数据和导入前需要用户批准；长对话中保留稳定的论文上下文和已读证据，并在上下文紧张时压缩旧记录。",
+        "features": [
+          "就当前 PDF、选段、图表提问，回答带可跳回原文的引用",
+          "比较多篇打开的论文，把回答和笔记保存到 Zotero 笔记或 Obsidian、Logseq 等本地 Markdown 目录",
+          "Agent 模式支持全库检索、打标签、改元数据、导入和整理，并提供内置技能和自定义技能",
+          "可用 Tavily 搜索公开网页并附上来源链接"
+        ],
+        "highlights": [
+          "约 3.8k 星，是较成熟的 Zotero AI 插件",
+          "可以直接复用 Codex 或 Claude Code 的订阅，不必单独配置 API",
+          "提供中英文文档和演示视频"
+        ],
+        "limitations": [
+          "AGPL-3.0",
+          "Agent 模式仍标为 beta",
+          "MinerU 高精度解析和网页搜索需要额外服务或密钥",
+          "不是当天发布的新项目"
+        ],
+        "comparison": "和 claude-obsidian（把论文整理进 Obsidian 知识库）、norman-skill（科研技能集）一样服务科研阅读。LLM for Zotero 的特点是直接嵌在 Zotero 阅读器里，引用能跳回原文，并能在用户批准后整理整个文献库。和 pubbug 不同，它帮助阅读和整理文献，不做数字审查。",
+        "researched_at": "2026-12-16"
       }
     },
     {
@@ -14296,6 +14617,61 @@
         ],
         "comparison": "和 cicada-知了、hy-simulmt 相比，这只是演示级别。和 argument-cat 都是移动端语音小样例。",
         "researched_at": "2026-11-10"
+      }
+    },
+    {
+      "id": "pubbug",
+      "name": "PubBug",
+      "summary": "开源的科研论文审查工作台：用 Codex、Claude Code 或 Google Antigravity 审查论文里的表格、源数据和 PDF，PubBug 会独立重算 Agent 提出的数字证明，再由社区审核发布发现。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "typescript",
+        "mit",
+        "科研",
+        "论文审查",
+        "mcp",
+        "codex",
+        "claude-code",
+        "浏览器扩展"
+      ],
+      "source_url": "https://github.com/dnncha/pubbug",
+      "preview_url": "https://pubbug.org",
+      "post_url": "https://x.com/dnncha/status/2132795756805226933",
+      "author": "dnncha（@dnncha）",
+      "models": [
+        "Codex",
+        "Claude Code",
+        "Google Antigravity"
+      ],
+      "first_seen": "2026-12-15",
+      "origin": "daily-digest",
+      "stars": 7,
+      "notes": "2026-12-15（美西）查询 GitHub API：7 星、3 fork，仓库 2026-12-13 建仓，TypeScript，MIT。原帖 427 赞、30 回复。提供网页、Windows/Mac 本地 Companion、MCP（本地 stdio 和 https://pubbug.org/api/mcp）以及 Chrome 扩展。官网 2026-12-16 复查可打开。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "MIT，TypeScript，Next.js 15 和 React 19。src/lib 下有 checks、proof、forensics、challenge、community、registry、pdf-reader、mcp-tools 等模块；另有 bin/（MCP 服务）、companion/（本地代理程序）、extension/（浏览器扩展）和 store/。本地 Companion 在 127.0.0.1:3976 监听，调用本机已登录的 Codex CLI、Claude Code 或 Antigravity CLI。",
+        "method": "分两层：浏览器里的本地检查器先识别计数、百分比、乘积和置信区间等常见写法并重算；深度审查交给用户自己的编码 Agent，可做盲审（只给原文）或质疑（带上此前报告）。Agent 给出引文、位置、假设和计算，PubBug 独立重算这些证明，两次盲审一致也要求引文、位置、假设和计算都相同。发现要经社区审核后才公开。",
+        "features": [
+          "按 DOI、PMID、arXiv 编号或 PDF 载入论文，在浏览器中检查数字是否自洽",
+          "Audit Studio 连接本地 Agent 运行审查，实时显示过程并生成带证据和局限的报告",
+          "提供只读 MCP 工具和在 PubMed 等页面显示已有发现的 Chrome 扩展",
+          "社区提交、验证或质疑发现，审核通过后进入公开列表"
+        ],
+        "highlights": [
+          "把「Agent 找问题」和「程序重算证明」分开，降低模型算错或编造的影响",
+          "原帖 427 赞，评论区有人表示愿意贡献时间和审计结果",
+          "本地运行使用用户自己的 Agent 额度，会话保存在浏览器本地"
+        ],
+        "limitations": [
+          "2026-12-13 刚建仓，仅 7 星",
+          "只能处理可提取的文字，图片和扫描页需要另行审查；DOI 查询最多返回部分全文",
+          "README 明确说明结果不能证明意图、临床风险或学术不端",
+          "Windows 安装包未签名"
+        ],
+        "comparison": "库内科研相关项目有 ingar30-reviewer（多 Agent 论文审稿流水线）、norman-skill（论文精读等科研技能）和 paper-orchestra（把研究整理成投稿稿件）。PubBug 的重点不是写审稿意见，而是核对论文中的数字和源数据，并由程序重算、社区复核。",
+        "researched_at": "2026-12-16"
       }
     },
     {
