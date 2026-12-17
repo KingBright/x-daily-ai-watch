@@ -1,33 +1,33 @@
 {
   "meta": {
-    "generated_at": "2026-12-16",
+    "generated_at": "2026-12-17",
     "timezone": "Asia/Shanghai",
-    "projects_total": 432,
+    "projects_total": 443,
     "category_counts": {
-      "game": 73,
-      "agent-eng": 180,
-      "llm-tools": 109,
+      "game": 78,
+      "agent-eng": 185,
+      "llm-tools": 110,
       "other": 70
     },
     "subcategory_counts": {
       "dev-efficiency": 92,
-      "phone-computer-use": 29,
+      "phone-computer-use": 34,
       "agent-fleet": 59
     },
     "origin_counts": {
-      "reply-on-popular-post": 29,
-      "bookmark": 178,
-      "daily-digest": 205,
-      "bookmark+daily-digest": 13,
+      "reply-on-popular-post": 30,
+      "bookmark": 177,
+      "daily-digest": 215,
+      "bookmark+daily-digest": 14,
       "daily-digest+reply-on-popular-post": 5,
       "user-request": 1,
       "user-request+bookmark": 1
     },
     "analysis_counts": {
-      "full": 344,
-      "light": 88
+      "full": 354,
+      "light": 89
     },
-    "analysis_updated_at": "2026-12-16"
+    "analysis_updated_at": "2026-12-17"
   },
   "projects": [
     {
@@ -304,6 +304,61 @@
       }
     },
     {
+      "id": "anyone3d",
+      "name": "Anyone3D",
+      "summary": "Codex Agent 技能：把一张人像照片做成 Blender 里可编辑的 3D 头部，先用 GPT Image 生成表情参考图，再拟合网格、分离嘴唇、建口腔，交付带表情形态键的 .blend。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "python",
+        "mit",
+        "blender",
+        "skill",
+        "codex",
+        "3d",
+        "数字人",
+        "角色"
+      ],
+      "source_url": "https://github.com/CharlieDreemur/Anyone3D",
+      "preview_url": "https://github.com/CharlieDreemur/Anyone3D/releases/tag/sam-showcase-v2",
+      "post_url": null,
+      "author": "CharlieDreemur",
+      "models": [
+        "GPT-6.3 Astra",
+        "GPT Image",
+        "Tripo（可选）"
+      ],
+      "first_seen": "2026-12-16",
+      "origin": "daily-digest",
+      "stars": 217,
+      "notes": "仓库 2025-12-15 11:50 UTC（美西 12-15 03:50）建仓，早于本次窗口；窗口内有多条中文推荐帖（如 https://x.com/x_sanjin/status/2133117426225017084 ，52 赞；https://x.com/Xzhoushuren/status/2133166196061278687）。2026-12-16（美西）查询 GitHub API：217 星，MIT。预览为 Release 中的示例 .blend 和 README 中的演示视频。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "MIT，Python 3.10+（测试环境 Python 3.13、Pillow 12.2），Blender（测试 5.2.5，示例场景提供 4.5 LTS 和 5.2 LTS 版本）。根目录 SKILL.md，scripts/ 下有 sheet、marks、fit、head、oral、surface、tripo、studio 等脚本，tests/ 有离线冒烟测试，references/ 有提示词、Tripo 和拟合说明。默认装到 Codex 技能目录，其他支持 SKILL.md 的 Agent 也可用。",
+        "method": "Agent 把人像交给 GPT Image，生成微笑、闭嘴、张嘴三张同角度正面表情图，切分后交给用户确认；以闭嘴图为静止姿态，起始网格推荐用 Tripo 图生 3D，也可用自带 GLB 或本地近似。随后在参考图和网格上标注眼、鼻、唇、下巴，Blender 对齐网格、分离嘴唇并建牙齿、牙龈和舌头，逐轮对照三张表情和 35°、90° 侧面轮廓修正。",
+        "features": [
+          "一张人像生成带表情形态键的 Blender 头部",
+          "表情参考图需用户确认后才继续",
+          "交付 Head.blend，示例中有 smile 和 jawOpen 两个形态键；Sam V2 展示场景另有 Smile、Open、Blink、Frown、Sad 五个滑块",
+          "提供无需图片、密钥和网络的离线冒烟测试"
+        ],
+        "highlights": [
+          "输出是真实几何和可编辑形态键，不是贴图或视频",
+          "人工确认点和审批写进流程，Tripo 上传和可能的收费需单独确认",
+          "示例 Sam 场景可直接下载，README 称测试了七种表情组合且没有三角形翻转",
+          "建仓后一天约 217 星，中文社区推荐较多"
+        ],
+        "limitations": [
+          "依赖 GPT Image，推荐路线还依赖 Tripo，可能产生费用",
+          "表情控制较基础，示例只有少量形态键，未见完整面部绑定或口型方案",
+          "效果数字和「解决数字人」的说法来自作者自述"
+        ],
+        "comparison": "和 blender-anything 同属 Blender 方向的 Agent 技能，但 Anyone3D 做的是单张人像到可动表情的头部，blender-anything 做的是视频到场景重建。和 3d-os-scenario-skills、scenario-blender-plugin 这类通用 Blender 资产流水线相比，Anyone3D 只聚焦角色头部，流程更专门。",
+        "researched_at": "2026-12-17"
+      }
+    },
+    {
       "id": "athenaion",
       "name": "Athenaion",
       "summary": "纯代码搭建的大型古希腊三维世界，不使用外部 3D 资产，可用编码 Agent 继续扩展。",
@@ -433,6 +488,60 @@
         ],
         "comparison": "同类代码生成 3D 展示有 portals（开源，规模大得多）和 moss-keeper（单文件、开源）；BEE-X9 只能看成品。",
         "researched_at": "2026-11-10"
+      }
+    },
+    {
+      "id": "blender-anything",
+      "name": "BLENDER-ANYTHING",
+      "summary": "Claude Code 插件形式的 Agent 技能：给一段手机拍摄的真实场所视频，Agent 解算相机轨迹、按已知尺寸换算成真实大小，在 Blender 里重建可编辑场景并匹配光照，同时标明哪些尺寸是测出来的、哪些是猜的。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "python",
+        "mit",
+        "blender",
+        "skill",
+        "claude-code",
+        "三维重建",
+        "摄影测量",
+        "3d"
+      ],
+      "source_url": "https://github.com/TiElixir/blender-anything",
+      "preview_url": "",
+      "post_url": "https://x.com/TiElixir/status/2133186611454378370",
+      "author": "TiElixir（@TiElixir）",
+      "models": [
+        "Claude Opus 5.5"
+      ],
+      "first_seen": "2026-12-16",
+      "origin": "daily-digest",
+      "stars": 262,
+      "notes": "2026-12-16（美西）查询 GitHub API：262 星，2026-12-16 12:56 UTC（美西 04:56）建仓，Python，MIT。README 写明目前只在 Claude Code + Claude Opus 5.5 上试过。精度数字来自 README 自报。未查到独立在线演示页，演示为 README 动图和原帖视频。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "MIT，Python 3.10+，需要 Blender 5 和 ffmpeg，Python 依赖 numpy、scipy、pillow。以 Claude Code 插件市场方式安装，其他读取 SKILL.md 的 Agent 可直接使用 skills/blender-anything。技能目录下有 scripts/（frames、solve_scene、measure、flatten、scan、realityscan、fit_look、compare）和 scripts/blender/（kit、render_views、snapshot、convert_scan），另有 references/ 文档、evals/ 评测用例和 tests/。",
+        "method": "流程为：抽帧观察 → 在各帧标注角点、螺丝、瓷砖缝等特征 → 联合求解相机和墙面、地面、物体 → 用 Python 脚本按测量结果在 Blender 建模 → 拟合手机的曝光和镜头光晕并校正颜色 → 把渲染和原片并排比较、修正并重复。尺度来自一个已知尺寸（地砖、砖块、门高），可选扫地机器人地图、手机 LiDAR 或 RealityScan 模型做校验或补尺度。每个物体标注为测得、估计或猜测。",
+        "features": [
+          "从手机视频重建可选择、可编辑、可重新打光的 Blender 场景",
+          "输出解算出的相机轨迹，场景里的相机沿拍摄路径运动",
+          "可结合扫地机器人户型图、LiDAR 扫描或摄影测量模型校验",
+          "脚本也可脱离 Agent 单独使用"
+        ],
+        "highlights": [
+          "强调「先测量、标明猜测」，交付物附带证据清单",
+          "自报：两个合成测试场景 24 个相机全部解出，典型位置误差 0.8 cm 和 1.6 cm；真实 33 秒房间视频 38 帧中解出 32 帧，房间尺寸与手工精细解算相差约 5%",
+          "README 思路受 REA（Reverse Engineer Anything）启发",
+          "建仓当天约 260 星"
+        ],
+        "limitations": [
+          "不是一键完成：Agent 需要多轮标注、读误差报告，精细房间可能要一小时以上",
+          "树木、地形、水面、人群、镜子和玻璃墙效果差",
+          "README 说明演示房间经过多轮人工修正",
+          "目前只在 Claude Code 上验证过"
+        ],
+        "comparison": "和 cadground 同属「从真实扫描或影像重建可编辑三维场景并核对」的方向：cadground 面向点云和网格扫描，由 Agent 驾驶虚拟无人机测量；BLENDER-ANYTHING 从普通手机视频出发，输出 Blender 场景。和 blender-skills、scenario-blender-plugin 相比，它专注视频到场景的测量式重建，而不是通用 Blender 工作流或生成模型入口。",
+        "researched_at": "2026-12-17"
       }
     },
     {
@@ -1932,6 +2041,62 @@
       }
     },
     {
+      "id": "physika",
+      "name": "Physika",
+      "summary": "Voyager 的 Ravi Parikh 开源的、面向 AI Agent 的物理引擎：基于 Jolt 刚体求解器，为 Blender 提供替代内置 Bullet 烘焙的插件，支持按材料做断裂、碎片和尘土，Agent 可用 Python 或无界面命令行烘焙并读 JSON 报告。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "物理引擎",
+        "blender",
+        "jolt",
+        "c++",
+        "python",
+        "破坏",
+        "agent-friendly",
+        "usd",
+        "产品发布"
+      ],
+      "source_url": "https://github.com/voyager-so/physika",
+      "preview_url": "",
+      "post_url": "https://x.com/ravisparikh/status/2133273784983355654",
+      "author": "Ravi Parikh（Voyager，@ravisparikh）",
+      "models": [
+        "GPT-6.3 Astra（作者自述用于写 Blender 场景）"
+      ],
+      "first_seen": "2026-12-16",
+      "origin": "daily-digest",
+      "stars": 74,
+      "notes": "2026-12-16（美西）查询 GitHub API：74 星，仓库 2026-12-16 06:51 UTC（美西 2026-12-15 22:51）建仓，Python（引擎为 C++），GitHub 许可证字段为 NOASSERTION；仓库 LICENSE 写明 engine/ 与 python/ 为 MIT 或 Apache-2.0 双许可，Blender 插件为 GPL-3.0-or-later。发布帖 856 赞、43 回复。性能和正确性数字均为项目方自报基准。未查到独立在线演示页，演示为帖中视频和仓库 examples/。PyPI 包名 physika。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "C++ 引擎（engine/ 下有 core、solvers/rigid、solvers/fracture、solvers/debris、solvers/dust，基于 Jolt），Python 命令行包（python/，PyPI 名 physika，可用 uvx 运行），Blender 4.5+ 插件（blender/）。引擎和命令行 MIT 或 Apache-2.0 双许可，Blender 插件 GPL-3.0-or-later。支持 Apple Silicon macOS、Linux x64、Windows x64，不需要 GPU。另有 Agent 技能 skills/physika/SKILL.md，可用 npx skills add 安装。",
+        "method": "用 Jolt 替换 Blender 内置的 Bullet 刚体求解器，网格按真实表面碰撞，不用 Blender 隐含的 4 cm 边距。破坏不靠手工调「胶水」阈值，而是计算接触、摩擦和载荷在连接处的传递，按混凝土、石、木、玻璃等材料预设生成带连接的碎块；断裂和撞击会抛出碎片和尘土。面向 Agent 的 API 只有约十个调用，错误以 JSON 返回并写明 fix 字段；Agent 烘焙后渲染静帧，看图再改场景重烘。",
+        "features": [
+          "Blender 插件里一键 Bake，作为 Blender 原生烘焙的替代",
+          "无界面命令 `uvx physika bake scene.blend --json`，返回 JSON 报告",
+          "fracture、debris、smoke 等调用按材料预设生成断裂、碎片和尘土",
+          "不用 Blender 时可用 Python 建场景并导出 USD 或 Alembic，供 Houdini、Unreal、Maya 等使用",
+          "13 个示例场景，含塔楼拆除、雪崩、多米诺、地震、超市货架等"
+        ],
+        "highlights": [
+          "自报：8 个双方都完成烘焙的场景中比 Blender 内置求解快 2.4～21.9 倍；145,408 块多米诺 2 分 14 秒，Blender 49 分 4 秒",
+          "自报：塔楼拆除场景中，Blender 在撞击前有 7,174 块掉落超过 1 米，Physika 为 0",
+          "作者说起因是 Agent 写的 Blender 拆除场景物理不真实；作者回复称自家产品 Vork 下个版本会换用 Physika",
+          "发布帖 856 赞；有用户在评论区自测 240 块石头场景，确认 Physika 撞击前不动，但小场景不快于 Blender"
+        ],
+        "limitations": [
+          "速度和正确性数字均为项目方自报，未独立复现；作者回复承认小场景可能因固定开销而不更快",
+          "README 称破坏产生的尘土在 CPU 上模拟；GPU 烟雾、火焰、液体、布料、软体、沙、雪和泥为后续工作",
+          "Blender 插件是 GPL，和引擎的宽松许可不同",
+          "仓库 2026-12-16 才建仓，仍处早期"
+        ],
+        "comparison": "库内没有同类的 Blender 物理引擎。最接近的是 three-voxel-destruction：它在浏览器里用 GPU 刚体做体素破坏演示；Physika 是面向 Blender 和离线烘焙的通用刚体加断裂引擎，并专门为 Agent 设计了 JSON 报告和技能。和 blender-skills、scenario-blender-plugin 同属 Agent 驱动 Blender 的工具，但 Physika 解决的是物理模拟而不是建模或生成。",
+        "researched_at": "2026-12-17"
+      }
+    },
+    {
       "id": "poke-bonk",
       "name": "Poke Bonk",
       "summary": "AI coding 做出的网页游戏，商业化表现很强。",
@@ -2549,6 +2714,61 @@
       }
     },
     {
+      "id": "voxagame",
+      "name": "VoxaGame",
+      "summary": "Voxa AI Labs 开源（Apache-2.0）的本地优先 AI 游戏工作室桌面应用：一句话生成可玩、可编辑的 2D/3D 游戏，按 Three.js、Phaser 2D 和可选 Godot 4 路由，每次 AI 修改先在隔离副本里自动试玩再采用。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "typescript",
+        "apache-2.0",
+        "游戏工作室",
+        "three.js",
+        "phaser",
+        "godot",
+        "mcp",
+        "桌面应用"
+      ],
+      "source_url": "https://github.com/VoxaAILabs/VoxaGame",
+      "preview_url": "https://voxa3d.ai/voxagame/",
+      "post_url": "https://x.com/Voxa3DAI/status/2133100199497396693",
+      "author": "Voxa AI Labs（@Voxa3DAI）",
+      "models": [
+        "GPT-6.3 Astra（帖中提及）",
+        "Codex CLI",
+        "Claude Code",
+        "Antigravity"
+      ],
+      "first_seen": "2026-12-16",
+      "origin": "daily-digest",
+      "stars": 24,
+      "notes": "首次介绍帖为 2026-12-15 06:30 UTC，上期未收录；窗口内 2026-12-16 07:21 UTC 再次发帖（10 赞），称「Astra 做游戏，Skydive 试玩」。2026-12-16（美西）查询 GitHub API：24 星，2026-12-10 建仓，TypeScript，Apache-2.0。官方称 86 万行以上自研代码，未核实。Skydive 试玩的具体实现未在 README 中查到。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "TypeScript，pnpm workspace，Apache-2.0。packages/ 下有 agent、core、engines（three-3d、phaser-2d、godot-4）、game-sdk、playtest、protocol、studio-host、three-runtime 等；apps/ 下有 desktop、workbench；另有 cli/ 和 website/。需要 Node.js 22.19+ 和 pnpm 10，支持 macOS 和 Windows。可接 Codex CLI、Claude Code、Antigravity（ACP）、自带 API 密钥或 Ollama/LM Studio，并提供 16 个工具的本地 MCP 服务。",
+        "method": "一句话描述后按目标路由到 Three.js 3D、Phaser 2D 或 Godot 4，边生成边实时预览。工作台左侧对话、右侧 60 fps 舞台，可暂停后点选编辑，拖动「手感」滑块调参。每次 AI 修改在隔离副本中构建，并自动做桌面和模拟手机试玩，通过后才提升为新版本。",
+        "features": [
+          "一句话生成可玩的 2D/3D 游戏，六个内置模板（河流渡船、霓虹赛车、卡丁车漂移、高山滑雪、像素平台、竖屏军团战役）",
+          "内置 3D 资产管线，可选接入自家 Voxa3D 做图生 3D 和自动绑定",
+          "ElevenLabs 音效音乐、Gemini TTS、离线合成和 WebGL 特效",
+          "局域网二维码手机试玩，导出网页托管、离线 HTML、itch.io 压缩包、小游戏脚手架和可玩广告"
+        ],
+        "highlights": [
+          "把生成、编辑、试玩、发布放在一个本地桌面应用里",
+          "修改先进隔离副本并自动试玩再采用，强调安全验证",
+          "可复用用户已有的编码 Agent 订阅"
+        ],
+        "limitations": [
+          "24 星，关注度低，成熟度未验证",
+          "3D 生成和音频的高级能力依赖 Voxa3D、ElevenLabs 等外部付费服务",
+          "「86 万行自研代码」和帖中 Skydive 试玩说法未核实"
+        ],
+        "comparison": "和 ohmygame 最接近：两者都是本机 AI 游戏工作室桌面应用，由 Agent 生成并试玩游戏；VoxaGame 额外提供 Three.js/Phaser/Godot 多引擎路由和隔离副本试玩，但社区规模小得多。和 opengame 相比，opengame 是给已有编码 Agent 的技能和模板工具链，VoxaGame 是独立应用。",
+        "researched_at": "2026-12-17"
+      }
+    },
+    {
       "id": "voxel-engine",
       "name": "Voxel Engine (Spawn)",
       "summary": "Fable 5.2 做出的体素破坏演示，可在浏览器里试玩，作者称能在 MacBook 上跑。",
@@ -2683,6 +2903,61 @@
         ],
         "comparison": "和 scenario-blender-plugin、3d-os-scenario-skills 同属「AI 资产流水线」，但后两者是让 Agent 驱动现有 DCC 工具，Atlas 是直接用世界模型生成整个场景；和 our-3d-reality、earth-on-spawn 这类网页 3D 成品不同，Atlas 是生产工具。想要可控的单资产选 Scenario，想要整片可漫游场景选 Atlas。",
         "researched_at": "2026-11-13"
+      }
+    },
+    {
+      "id": "broken-sky",
+      "name": "World of Oldcraft: The Broken Sky",
+      "summary": "用 AI Agent 团队在 Unreal Engine 5.9 里做出的在线 MMO：一个山谷、37 个任务、六种族五职业，有专用服务器多人、组队、公会，可在 itch.io 下载游玩，代码 MIT、美术 CC BY 4.0 开源。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "unreal",
+        "ue5",
+        "c++",
+        "mmo",
+        "多人",
+        "ai生成",
+        "游戏成品",
+        "mit"
+      ],
+      "source_url": "https://github.com/witnesstodark/broken-sky",
+      "preview_url": "https://witnesstodark.itch.io/the-broken-sky",
+      "post_url": "",
+      "author": "Stefan Vaskevich（witnesstodark）",
+      "models": [
+        "Claude Fable 5.2（README 自述）"
+      ],
+      "first_seen": "2026-12-16",
+      "origin": "daily-digest",
+      "stars": 115,
+      "notes": "通过 GitHub 新仓库搜索发现（README 链接了视频和 itch.io），在窗口内的 X 搜索结果中未找到对应的项目展示帖，post_url 留空。2026-12-16（美西）查询 GitHub API：115 星，2026-12-16 10:57 UTC（美西 02:57）建仓。token 用量和费用为作者自述。从源码构建需要 Windows、UE 5.9、Visual Studio 2022。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Unreal Engine 5.9，C++（game/Source），任务和数值在 game/Content/BrokenSky/Data，六种语言在 Loc；server/ 是账号服务和本地多人测试说明；game/Tools/ 有构建、运行和检查脚本；另有 assets/、wiki/ 和 docs/HISTORY.md。代码 MIT，自有美术、文字和声音 CC BY 4.0；Mixamo 动作和 UE 本身另按各自条款。",
+        "method": "作者 2026 年 11 月给 Claude Fable 5.2 一份需求、一台云电脑和 100 亿 token 目标，第一版做到 126.6 亿 token 后可玩但有空处；之后按「有人试玩并截图 → Agent 转成任务 → 另一 Agent 在独立副本里实现并录制前后对比 → 第二个模型审查代码和画面 → 人来决定」的循环持续改进，累计约 495 亿 token。Agent 先读 AGENTS.md。",
+        "features": [
+          "37 个任务，1～10 级，一个山谷",
+          "六种族五职业，56 件可分部位替换的武器和护甲",
+          "专用服务器多人，支持组队、聊天、公会，也可单人玩",
+          "会自己做任务、骑行的模拟冒险者 NPC",
+          "itch.io 提供可玩构建"
+        ],
+        "highlights": [
+          "完整可玩的 UE5 MMO 级项目，并且源码和资产开放",
+          "自述：累计约 495 亿 token，按 API 价格约 2.2 万美元；树从 8,339 棵增加到 26,074 棵",
+          "README 用前后对比图展示迭代过程，docs/HISTORY.md 逐版本记录",
+          "美术来自 Higgsfield 概念图、Tripo 模型和 Blender 整理"
+        ],
+        "limitations": [
+          "token 和费用为作者自述",
+          "从源码构建门槛较高，需要 Windows 和 UE 5.9",
+          "部分动作源自 Mixamo，AI 服务生成内容的再分发受服务条款限制",
+          "未在 X 上找到原帖"
+        ],
+        "comparison": "和 starglade-astra 同属 AI 做出的多人游戏并开源：Starglade 是浏览器 5v5 MOBA，Broken Sky 是 UE5 在线 MMO，体量和制作成本大得多，但需要本地安装才能玩。和 ohmygame、opengame 这类 AI 游戏工作室工具不同，Broken Sky 是用 Agent 团队长期迭代出来的成品。",
+        "researched_at": "2026-12-17"
       }
     },
     {
@@ -7912,6 +8187,64 @@
       }
     },
     {
+      "id": "deskdive",
+      "name": "DeskDive",
+      "summary": "lymvista 开源的 Skydive 替代：单个约 16 MB 的 Rust 原生程序，支持 Linux、Windows 和 macOS，可接任意模型，带点击穿透的悬浮 HUD、本地确认门和 stdio MCP 服务。",
+      "category": "agent-eng",
+      "subcategory": "phone-computer-use",
+      "tags": [
+        "开源",
+        "rust",
+        "computer-use",
+        "语音",
+        "mcp",
+        "linux",
+        "windows",
+        "macos",
+        "跨平台"
+      ],
+      "source_url": "https://github.com/lymvista/DeskDive",
+      "preview_url": "https://lymvista.github.io/DeskDive/",
+      "post_url": "https://x.com/AdityaUmale17/status/2133237363799376177",
+      "author": "lymvista",
+      "models": [
+        "DeepSeek",
+        "Gemini 4 Live",
+        "Ollama",
+        "Dexter-1-0.8B",
+        "VLX-Decide-1.0-2B"
+      ],
+      "first_seen": "2026-12-16",
+      "origin": "daily-digest",
+      "stars": 1187,
+      "notes": "窗口内多条 Skydive 开源替代盘点帖提到 DeskDive，例如 https://x.com/AdityaUmale17/status/2133237363799376177 和 @vansinhu 的盘点文章。仓库 2026-12-15 09:45 UTC 建仓。2026-12-16（美西）查询 GitHub API：1,187 星，Rust，MIT OR Apache-2.0，当前版本 v0.2.0。GitHub 搜索中另有同描述的 DeskDive/DeskDive（5 星），关系未核实。延迟数字均为 README 自报。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Rust 1.89+，MIT OR Apache-2.0 双许可。src/ 下有 audio、control、desktop、mcp、models、overlay、session 等模块，engine/ 下有可选的本地 GPU 工作进程 dexter、grounder、vlx（Python）。Linux 实时截屏基于 X11 MIT-SHM，Wayland 为可选特性。提供安装脚本、doctor 和 bench 子命令，以及 skills/deskdive/SKILL.md。",
+        "method": "把规划交给可替换的模型（DeepSeek、Gemini 4 Live、Ollama、OpenAI 兼容接口），本地 Rust 负责截屏、执行和校验；常规动作用微秒级的窗口焦点判断校验，可选本地小模型 Dexter-1-0.8B 做指针定位、VLX-Decide-1.0-2B 做动作后视觉校验。悬浮 HUD 不进入自身截屏；用户移动鼠标或按键即夺回控制，破坏性操作停在本地 Confirm 按钮前，MCP 调用无法跳过。",
+        "features": [
+          "语音或文字驱动桌面点击、输入",
+          "任意模型，含本地 Ollama 和本地 GPU 小模型",
+          "`deskdive mcp` 让 Claude Code、Codex、Cursor、OpenCode 调用",
+          "双击 Esc 或点 Stop 快速停止，破坏性操作需本地确认",
+          "Linux、Windows、macOS 预编译包"
+        ],
+        "highlights": [
+          "自报：1080p 截屏 5.74 ms（p50），停止响应 10.74 ms，Xvfb 控制循环每步 49.32 ms",
+          "跨平台、单文件、体积小，区别于只支持 macOS 的 Freefall 和 OpenDive",
+          "2026-12-16（美西）约 1.2k 星"
+        ],
+        "limitations": [
+          "性能数字为自报，测试机为 i9-14900KF + RTX 4090 的 Linux X11",
+          "Wayland 支持是可选特性，README 未给出同等实测",
+          "任务成功率等端到端能力未查到公开评测",
+          "v0.2.0，仍早期"
+        ],
+        "comparison": "和 freefall、opendive 同属 Skydive 的开源替代。Freefall 主打 macOS 和首次运行 dry-run；OpenDive 主打全本地自训练小模型；DeskDive 的区别是 Rust 单文件、跨平台，并把破坏性操作的确认放在本地界面、MCP 无法绕过。和 windows-terminal（在虚拟机里操控 Windows）不同，DeskDive 直接操作真实桌面。",
+        "researched_at": "2026-12-17"
+      }
+    },
+    {
       "id": "freefall",
       "name": "Freefall",
       "summary": "在 OpenAI Skydive 发布帖评论区出现的开源 macOS 语音加屏幕 Agent：实时看屏幕、听语音，在你说完之前就开始操作，可换任意模型。",
@@ -7937,8 +8270,8 @@
       ],
       "first_seen": "2026-12-14",
       "origin": "reply-on-popular-post",
-      "stars": 4,
-      "notes": "在 OpenAI Skydive 发布帖（https://x.com/OpenAI/status/2132557293476823050）的评论里发现。2026-12-15 查询 GitHub API：4 星，2026-12-15 00:03 UTC（美西 2026-12-14 16:03）建仓，Python，MIT。作者称用 Skydive 逆向 Skydive，30 分钟做出，并用了 GPT-6.3 Astra 和 Fable 5.2（自述）。未查到独立的在线演示页，演示为帖中视频。",
+      "stars": 18679,
+      "notes": "在 OpenAI Skydive 发布帖（https://x.com/OpenAI/status/2132557293476823050）的评论里发现。2026-12-15 查询 GitHub API：4 星，2026-12-15 00:03 UTC（美西 2026-12-14 16:03）建仓，Python，MIT。作者称用 Skydive 逆向 Skydive，30 分钟做出，并用了 GPT-6.3 Astra 和 Fable 5.2（自述）。未查到独立的在线演示页，演示为帖中视频。 2026-12-16（美西）查询 GitHub API：18,679 星。",
       "analysis": {
         "depth": "full",
         "core_tech": "MIT，Python 3.11+，仅 macOS。原生菜单栏应用，使用 ScreenCaptureKit 截屏（只发送变化的帧）和实时麦克风。src/ 下分 capture、audio、brain、decide、safety、act、providers、mcp、server 等模块。模型适配是轻量 HTTP 客户端，支持 OpenAI、Anthropic、Gemini、OpenRouter、Ollama、LM Studio、vLLM 等。",
@@ -8242,6 +8575,59 @@
         ],
         "comparison": "和 pointer、redraft 同为 Chrome 扩展：pointer 是人点选元素交给 Agent，redraft 是 Agent 改页面样式，browse 是 Agent 完整操作浏览器。和 windows-terminal 的隔离 VM 路线相反，browse 主打真实环境。",
         "researched_at": "2026-11-10"
+      }
+    },
+    {
+      "id": "opendive",
+      "name": "OpenDive",
+      "summary": "Sahil Mahendrakar 开源（MIT）的全本地 macOS 语音电脑操控 Agent，对应 OpenAI Skydive：用自训练的 29M 流式语音模型 Earlybird 和电脑操控模型 Kinglet，在用户还在说话时就开始操作。",
+      "category": "agent-eng",
+      "subcategory": "phone-computer-use",
+      "tags": [
+        "开源",
+        "python",
+        "mit",
+        "computer-use",
+        "语音",
+        "macos",
+        "本地模型",
+        "小模型"
+      ],
+      "source_url": "https://github.com/sahilmahendrakar/opendive",
+      "preview_url": "https://huggingface.co/sahilmahendrakar/Earlybird-29M",
+      "post_url": "https://x.com/sahilmdkr/status/2132995615969951816",
+      "author": "Sahil Mahendrakar（@sahilmdkr）",
+      "models": [
+        "Earlybird-29M",
+        "Kinglet（2B 动作模型 + 23M 时机模型）"
+      ],
+      "first_seen": "2026-12-16",
+      "origin": "daily-digest",
+      "stars": 33,
+      "notes": "发布帖时间 2026-12-16 00:25 UTC，比上次运行（01:18 UTC）早约 50 分钟，上期未收录；发布帖 2,818 赞、140 回复。2026-12-16（美西）查询 GitHub API：33 星，2026-12-15 23:50 UTC 建仓，Python，MIT。README 写明 Kinglet 权重尚未公开，会随训练方法说明一起发布；Earlybird 权重已在 Hugging Face 公开。87% 准确率为作者自报。作者在回复中说目前只支持 Mac，因为 Kinglet 是针对 Mac 后训练的；有评论者表示准备提交 Windows 支持的 PR。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "MIT，Python 3.11+，需要 Apple Silicon Mac。仓库分 opendive/（入口）和 fastcu/（核心：agent 循环、fastpath、ui/mac 的 macOS 无障碍操作、models、posttrain、train、rl 等），另有 tests/（二十多个测试文件）和 scripts/。依赖 PyObjC、torch、transformers、peft。语音模型 Earlybird 为 29M 参数流式识别；Kinglet 由判断「何时信息足够可以动手」的 23M 模型和决定「做什么动作」的 2B 模型组成。",
+        "method": "语音经 Earlybird 边说边出字，Kinglet 读屏幕并决定动作和时机，再通过 macOS 辅助功能执行点击、按键和应用操作，因此在句子说完前就能开始。发送、删除、在终端执行命令等不可逆操作会先询问。开放式任务可以打开转交给更强在线模型的选项，默认关闭。",
+        "features": [
+          "按住 ⌃⌥ 说话即可操作 Mac，例如打开 Spotify 播放指定专辑、调音量、打开网页",
+          "写邮件草稿、在备忘录里输入文字，文字随说话出现",
+          "记住用户告知的信息，如某人的邮箱",
+          "⌃⌥ T 改为键入指令，连按两次 Esc 停止"
+        ],
+        "highlights": [
+          "全本地运行，README 称没有任何数据离开 Mac",
+          "自报：Kinglet 在 356 条未见过屏幕的指令上端到端正确率 87%",
+          "发布帖 2,818 赞，是当天 Skydive 开源替代里讨论度最高的之一，区别在于使用自训练的小模型而不是通用大模型"
+        ],
+        "limitations": [
+          "Kinglet 权重尚未公开，目前无法完整复现电脑操控部分",
+          "研究预览，只支持 Apple Silicon Mac 和 macOS，作者在 M4 Pro + macOS 26 上测试",
+          "README 称在 Spotify、Finder、备忘录、日历、系统设置和浏览器上效果最好，复杂任务能力有限",
+          "需要麦克风、辅助功能和屏幕录制权限"
+        ],
+        "comparison": "和 skydive、freefall、deskdive、localdive 同属语音驱动的桌面操控。freefall 和 deskdive 接任意云端或本地通用模型；OpenDive 的特点是全部使用自训练的小模型在本机运行，但核心的 Kinglet 权重尚未放出。localdive 同样主打全本地，但用的是公开的小模型组合。",
+        "researched_at": "2026-12-17"
       }
     },
     {
@@ -8658,6 +9044,60 @@
       }
     },
     {
+      "id": "stardive",
+      "name": "Stardive",
+      "summary": "开源（Apache-2.0）的 iPhone 端语音 Agent，被称为「iPhone 版 Skydive」：直接在手机上运行，Soniox 流式识别语音，视觉模型输出动作，经机内 runner 点击、输入和滑动，灵动岛显示进度。",
+      "category": "agent-eng",
+      "subcategory": "phone-computer-use",
+      "tags": [
+        "开源",
+        "swift",
+        "apache-2.0",
+        "phone-use",
+        "iphone",
+        "ios",
+        "语音",
+        "实验性"
+      ],
+      "source_url": "https://github.com/DanielOu1208/stardive",
+      "preview_url": "",
+      "post_url": "https://x.com/Lovislexus/status/2133190496579448863",
+      "author": "DanielOu1208",
+      "models": [
+        "DeepSeek V4.1 Flash（默认）",
+        "GPT-6.1 Terra（备用）",
+        "Soniox（语音识别）"
+      ],
+      "first_seen": "2026-12-16",
+      "origin": "daily-digest",
+      "stars": 112,
+      "notes": "原帖取窗口内的介绍帖 https://x.com/Lovislexus/status/2133190496579448863 （7 赞），未找到作者本人的发布帖。2026-12-16（美西）查询 GitHub API：112 星，2026-12-16 10:20 UTC（美西 02:20）建仓，Swift，Apache-2.0。速度数字为 README 自报。需要 iOS 27、Xcode 27 和开发者签名自行安装。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Swift，Apache-2.0，XcodeGen 工程（project.yml）。目录：App/ 与 Widgets/（应用和实时活动）、Core/AgentLoop（回合逻辑）、Core/ActionModels（提示词、流式解析、模型预设）、Core/RunnerClient（与 runner 的加密连接）、Core/SonioxSpeech（流式语音识别）、tools/、vendor/iCTRL（OpenMinis 的机内触控 runner，Apache-2.0）。",
+        "method": "语音流式送到 Soniox，逐词返回；循环通过 runner 读取截图和带编号的屏幕元素列表，视觉模型以 `tap 12`、`type \"hello\"` 这类动作行流式作答，动作边到边执行，连续点击合并为一次请求。听到两个词就开始回合，打开应用等安全步骤立即执行，输入和风险操作等整句结束；发送、发布、付款、删除前有三秒倒计时，可在灵动岛取消。「停止」「回到主屏」等指令不等模型。",
+        "features": [
+          "语音操作 iPhone 上的应用，例如打开计算器做乘法",
+          "说话中途可以改口或打断",
+          "灵动岛显示听到的内容、当前动作和停止按钮",
+          "无需账号，自带 Soniox 和 OpenRouter 密钥，存在钥匙串"
+        ],
+        "highlights": [
+          "Agent 直接在 iPhone 上运行，不靠 Mac 远程控制或屏幕镜像",
+          "自报：模型被询问后 0.3～0.5 秒出现第一个动作；「打开计算器并计算 12×12」在说完后 1.8 秒完成（iPhone 15 Pro Max）",
+          "风险操作倒计时和可打断设计写得具体"
+        ],
+        "limitations": [
+          "实验性，需要 Mac、Xcode 27、开发者模式和自行签名安装，门槛高",
+          "runner 需从 Mac 启动，运行时机身显示「Automation Running」横幅并变暗屏幕",
+          "附近人说话也会被当成指令；锁屏场景未处理",
+          "语音发往 Soniox，语音内容、截图和屏幕文字经 OpenRouter 发给模型提供方"
+        ],
+        "comparison": "和 poki、xphoneuse、pinky 同属让 Agent 操作 iPhone：那几个多由电脑或外部 Agent 驱动手机；Stardive 是手机本机运行的语音 Agent。和 phil、mika（安卓）相比平台不同。和 skydive、freefall 的桌面语音操控相比，Stardive 把同样的「边说边做」搬到了 iPhone。",
+        "researched_at": "2026-12-17"
+      }
+    },
+    {
       "id": "webbrain",
       "name": "WebBrain",
       "summary": "装在 Chrome、Firefox 和 Edge 侧边栏里的开源浏览器 Agent：可以问答当前页面，也可以点击、输入、填表并跑多步工作流，模型可选用本地 llama.cpp / Ollama 或云端接口。",
@@ -8850,6 +9290,60 @@
       }
     },
     {
+      "id": "icode-dive",
+      "name": "iCode Dive",
+      "summary": "iCode 开源（Apache-2.0）的语音优先跨平台电脑操控框架，自称 Skydive 的开源替代：一个实时语音模型负责听、说和看活动窗口，同一个语音循环还能调用 Claude Code、Codex 等编码 Agent，带目标旁的确认按钮和可回放的运行记录。",
+      "category": "agent-eng",
+      "subcategory": "phone-computer-use",
+      "tags": [
+        "开源",
+        "go",
+        "electron",
+        "apache-2.0",
+        "computer-use",
+        "语音",
+        "实时模型",
+        "编码agent",
+        "跨平台"
+      ],
+      "source_url": "https://github.com/icodehq/icode-dive",
+      "preview_url": "https://icodehq.github.io/icode-dive/",
+      "post_url": "https://x.com/AdityaUmale17/status/2133237363799376177",
+      "author": "iCode（icodehq）",
+      "models": [
+        "Qwen-Omni-Realtime",
+        "Gemini Live"
+      ],
+      "first_seen": "2026-12-16",
+      "origin": "daily-digest",
+      "stars": 508,
+      "notes": "窗口内多条 Skydive 开源替代盘点帖提到 iCode Dive，原帖取其中一条盘点帖。2026-12-16（美西）查询 GitHub API：508 星，2026-12-15 07:17 UTC 建仓，Go，Apache-2.0。README 标注版本 v0.3.0。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Apache-2.0。Electron 只做界面壳（desktop/，React 渲染层），全部运行逻辑在一个 Go 1.26 编写的 sidecar（sidecar/，内部按 realtime、policy、approvals、tools、journal、replay 等划分），两者用 NDJSON stdio 上的 JSON-RPC 2.0 通信。实时模型适配 Qwen-Omni-Realtime 和 Gemini Live 的 WebSocket，麦克风音频以 16 kHz PCM 直接送入，不用单独的识别管线。原生桌面桥负责活动窗口截取、窗口边界、按显示器 DPI 映射坐标和输入。",
+        "method": "只用一个实时模型完成端到端会话：它接收语音、可选的活动窗口画面和工具定义，返回文字、语音和工具调用。所有有副作用的调用都经过 dry-run / review / auto 策略、可选审批、动作次数和频率限制，以及无变化、重复调用、重复点击的循环防护；坐标类动作会在目标旁弹出带倒计时的确认按钮。每次会话在本地写入 run.json、journal.jsonl 和可选画面，可逐步回放但不执行工具。需要写代码时，同一循环把任务交给编码 Agent。",
+        "features": [
+          "语音或文字操控桌面，只截取活动窗口",
+          "同一语音调用 Claude Code、Codex、Gemini CLI、Cursor、GitHub Copilot、Windsurf、Cline、Amp、Qwen Code、Goose、OpenCode 或 Pi",
+          "目标旁确认按钮、透明目标标注层，界面默认不出现在模型截图里",
+          "可读的步骤记录和历史回放",
+          "Linux、Windows、macOS；无需账号、无遥测，密钥用系统安全存储加密"
+        ],
+        "highlights": [
+          "把桌面操控和编码 Agent 调度放进同一个语音循环，区别于只做点击的替代品",
+          "审批、策略和回放设计完整，默认保守",
+          "508 星"
+        ],
+        "limitations": [
+          "实时模型只支持 Qwen-Omni-Realtime 和 Gemini Live，依赖云端 API",
+          "v0.3.0，端到端成功率未查到公开评测",
+          "未找到作者本人的 X 发布帖，来源为盘点帖"
+        ],
+        "comparison": "和 freefall、deskdive、opendive、localdive 同属 Skydive 的开源替代。DeskDive 和 Freefall 把规划交给可替换模型；iCode Dive 只用实时语音模型，并把编码 Agent 纳入同一循环。和 pocket-dev（用手机指挥本机编码 Agent）相比，iCode Dive 以桌面操作为主，编码只是其中一个能力。",
+        "researched_at": "2026-12-17"
+      }
+    },
+    {
       "id": "image-context-manager",
       "name": "image-context-manager",
       "summary": "帮操作电脑的 Agent 管理截图：裁剪压缩、记下发现、按需回调。",
@@ -8942,6 +9436,61 @@
         ],
         "comparison": "和 opencode-browse、tencent-browserskill、n8n-nod 一样操作真实浏览器，但后三者主要让通用大模型直接点选，karpo-browser 把逐步动作交给决策模型。obscura 是轻量无头引擎而不是完整 Chromium 工作流。pointer、redraft 解决的是指代和可视化改页，不是通用浏览任务。要压低逐步操作成本并接到 Claude Code/Codex，选 karpo-browser；要复用已登录会话并把付款交还给人，仍可看 opencode-browse。",
         "researched_at": "2026-11-21"
+      }
+    },
+    {
+      "id": "localdive",
+      "name": "localdive",
+      "summary": "EschatiaLabs 开源（Apache-2.0）的全本地 Skydive 替代：在 Mac、Windows、Linux 上用本地决策模型选动作、Deixis 视觉模型定位点击，Moonshine 本地听写、本地语音合成回答，也可只把点击能力通过 MCP 给其他 Agent 用。",
+      "category": "agent-eng",
+      "subcategory": "phone-computer-use",
+      "tags": [
+        "开源",
+        "python",
+        "apache-2.0",
+        "computer-use",
+        "语音",
+        "本地模型",
+        "mcp",
+        "跨平台"
+      ],
+      "source_url": "https://github.com/EschatiaLabs/localdive",
+      "preview_url": "https://localdive.mertkayacs.com",
+      "post_url": "https://x.com/AdityaUmale17/status/2133237363799376177",
+      "author": "EschatiaLabs",
+      "models": [
+        "Qwen3.5（2B/4B/27B）",
+        "Deixis 0.8B/4B",
+        "Deem-4B 等决策模型",
+        "Moonshine",
+        "VoxCPM"
+      ],
+      "first_seen": "2026-12-16",
+      "origin": "daily-digest",
+      "stars": 316,
+      "notes": "窗口内多条 Skydive 开源替代盘点帖提到 localdive。2026-12-16（美西）查询 GitHub API：316 星，2026-12-15 01:30 UTC 建仓，Python，Apache-2.0。README 提供 13 种语言版本。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Python 3.11～3.13，Apache-2.0，支持 macOS、Windows、Linux；也发布 npm 包 localdive。模型配置在 src/localdive/models.toml，按 tiny、balanced、max、hermes 等档位选择大脑模型和定位模型，本地推理走 Ollama 标签。文档在 docs/（duplex、models、architecture、configuration）。",
+        "method": "由四个可替换的本地部件组成：可选语音（VoxCPM 或 sherpa-onnx 的 Kokoro/Piper 合成 + Moonshine 识别）、负责看屏并指向或点击目标的 Deixis、负责选动作的决策模型、可选的语言模型。每步截屏并读取系统无障碍树，决策模型对一小组带标签的动作做一次前向打分，读取首个答案 token 的概率；高于阈值且通过安全策略才执行，低于阈值就询问用户；执行后检查屏幕是否变化。",
+        "features": [
+          "语音或文字操控电脑，全程本地",
+          "Do 模式执行点击、输入、滚动、拖拽、打开应用；Show me 模式只指向并圈出控件、讲解下一步，不点击",
+          "MCP 服务和 Hermes Agent 插件，供其他 Agent 调用屏幕、输入和语音工具",
+          "可只运行点击器部分"
+        ],
+        "highlights": [
+          "全本地、跨平台，隐私边界清楚",
+          "用小决策模型按概率决定是否行动，低于阈值就询问",
+          "316 星"
+        ],
+        "limitations": [
+          "本地模型能力有限，复杂任务效果未查到公开评测",
+          "Linux 完整支持 X11，Wayland 需改用 X11 会话或 XWayland",
+          "按硬件分档配置，从 8 GB 内存 CPU 档到 24 GB GPU 或 32 GB 内存 Apple Silicon 档"
+        ],
+        "comparison": "和 opendive 同属全本地的 Skydive 替代：OpenDive 用自训练小模型但只支持 Mac 且核心权重未公开；localdive 用公开的小型 Qwen、Deixis 等模型，跨三个平台。和 freefall、deskdive 相比，它默认不依赖云端模型。",
+        "researched_at": "2026-12-17"
       }
     },
     {
@@ -12350,22 +12899,26 @@
       "author": "LexnLin",
       "models": [],
       "first_seen": "2026-11-17",
-      "origin": "bookmark",
-      "stars": 1274,
-      "notes": "星标 2026-11-17（美西）查询。许可证 MIT。v1.1 称默认节奏更稳、文案更短，声音用 earshot 一类代码生成。较早书签，此前扫描未覆盖。",
+      "origin": "bookmark+daily-digest",
+      "stars": 2312,
+      "notes": "星标 2026-11-17（美西）查询。许可证 MIT。v1.1 称默认节奏更稳、文案更短，声音用 earshot 一类代码生成。较早书签，此前扫描未覆盖。 2026-12-16（美西）更新：v3.0.0 于 2026-12-16 15:27 UTC（美西 07:27）发布，发布帖 https://x.com/LexnLin/status/2133244776971698626 （约 2,750 赞、82 回复）。同日查询 2,312 星。v3 新增独立的 cinetic-studio 技能（一个可移植文件夹，不绑定渲染器）、八个合成工具、动态文字、声音与画面同步工具和导出检查（节奏流失、文字可读时间、解码帧、音频和颜色）；本地工具改用 Python 3.10+ 和 FFmpeg；提供 Codex 与 Claude Code 插件，旧的 React/Remotion 项目可继续用 cinetic 技能。",
       "analysis": {
         "depth": "full",
-        "core_tech": "面向编程 Agent 的技能，用代码生成电影感的发布视频和动效。v1.1 调整文案长度和默认节奏，声音用代码生成。许可证 MIT。",
+        "core_tech": "面向编程 Agent 的技能，用代码生成电影感的发布视频和动效。v1.1 调整文案长度和默认节奏，声音用代码生成。许可证 MIT。 v3（2026-12-16）新增 cinetic-studio 技能：一个可移植的技能文件夹，可配合自选渲染器；本地工具为 Python 3.10+ 与 FFmpeg，可选 numpy、scipy、skia-python 等；提供 Codex 和 Claude Code 插件。",
         "method": "不直接让模型「做一条视频」，而是由 Agent 按技能约束生成可改的代码时间轴。",
         "features": [
           "代码化的发布片和动效",
           "可调节奏和文案长度",
           "声音也可代码化",
-          "开源技能"
+          "开源技能",
+          "v3：按 brief 规划分镜、动画、配乐剪辑并检查导出，交付成片和可修改的工程",
+          "v3：八个合成工具，例如用真实轮廓驱动转场、按像素网格对齐两个镜头、在形状之间传递墨迹",
+          "v3：导出检查，找出失去节奏的片段、核对每行文字的可读时间，并校验解码帧、音频和颜色"
         ],
         "highlights": [
           "把发布视频变成可版本管理的代码，而不是一段不可改的渲染结果",
-          "与 earshot 形成影像和声音的组合"
+          "与 earshot 形成影像和声音的组合",
+          "v3 发布帖约 2,750 赞；仓库提供 Jump、Launch、Loop 等可改的示例工程"
         ],
         "limitations": [
           "最终成片风格仍依赖模型和提示",
@@ -12373,7 +12926,7 @@
           "不替代专业剪辑软件"
         ],
         "comparison": "和 HyperFrames、rea-video、gmclip 都做视频，但 Cinetic 走的是「技能 + 代码生成动效」。gmclip 剪的是已有录像；Cinetic 从代码里长出片子。和 stick-scene 相比完成度更高、也更重。",
-        "researched_at": "2026-11-18"
+        "researched_at": "2026-12-17"
       }
     },
     {
@@ -14765,6 +15318,62 @@
         ],
         "comparison": "库内没有同类论文审稿工具；与 deeptutor、science-s-last-exam 同属科研方向，但 Reviewer 是生产流程而非学习或评测；评论区有人推荐 agent-teams-ai 的 research 团队模板，后者更通用但没有这套解析和结构化校验。",
         "researched_at": "2026-11-14"
+      }
+    },
+    {
+      "id": "ruddle",
+      "name": "Ruddle",
+      "summary": "macOS 上的设计优先工作区，配合 Codex、Claude Code、Antigravity 等编码 Agent 做界面设计、原型和动效视频：在画布上点选元素留言，Agent 看到同一画面，设计稿和代码一起进 Git，也能把设计好的界面做成带声音的发布片。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "闭源",
+        "商业",
+        "macos",
+        "设计",
+        "原型",
+        "动效",
+        "视频",
+        "codex",
+        "claude-code",
+        "评论区发现"
+      ],
+      "source_url": "",
+      "preview_url": "https://ruddle.app/",
+      "post_url": "https://x.com/robbertbrandsma/status/2133279534132912235",
+      "author": "Robbert Brandsma（@robbertbrandsma）",
+      "models": [
+        "Codex",
+        "Claude Code",
+        "Antigravity"
+      ],
+      "first_seen": "2026-12-16",
+      "origin": "reply-on-popular-post",
+      "stars": null,
+      "notes": "在 Cinetic v3 发布帖（https://x.com/LexnLin/status/2133244776971698626）的评论里发现：作者回复「I think I accidentally built the perfect app for it」并附演示视频。未查到公开源码。官网称 7 天免费试用、之后每月 12 欧元（未含税），需要 macOS 27 或更高。v1.3.0（2026-12-14）加入动效板的声音功能。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "闭源商业 Mac 应用，官网提供 DMG 下载。使用用户自己的 Codex、Claude Code 或 Antigravity 账号。设计稿和代码保存在用户的 Git 仓库中。未查到源码，内部实现未公开。",
+        "method": "用户在画布上点击要改的元素并留言，Ruddle 把评论连同具体元素和用户看到的画面一起发给 Agent；Agent 修改后，用户拖动滑块对比前后版本。同一任务里可让 Agent 把设计实现成代码，也可以用设计好的界面做动效视频。",
+        "features": [
+          "用 Codex、Claude Code 或 Antigravity 做 UI 设计和原型，对话中途可换 Agent",
+          "点击元素留言，Agent 收到元素和截图",
+          "设计与代码同在 Git 仓库，可在一个 PR 里审查",
+          "动效板：做发布片，加配音或让 Agent 作曲配音效，导出带声音的 MP4、循环 GIF 或透明 ProRes",
+          "Apple 平台可导入 Apple 官方 UI 套件查看 Liquid Glass 效果"
+        ],
+        "highlights": [
+          "把「指给 Agent 看」做成核心交互，评论带上具体元素",
+          "设计、代码和动效视频在同一工作区",
+          "v1.3.0 加入随声音变化的动画、波形拖动试听和声音检查命令"
+        ],
+        "limitations": [
+          "闭源，只支持 macOS 27 或更高",
+          "付费订阅，只有 7 天试用",
+          "效果未查到独立评测"
+        ],
+        "comparison": "和 cinetic 都做 Agent 生成的动效和发布片：Cinetic 是开源技能，用代码生成视频；Ruddle 是闭源设计应用，把界面设计和动效板放在一起，作者在 Cinetic 评论区称它适合配合 Cinetic。和 dessn（闭源设计画布）同属 Agent 设计工作区，但 Ruddle 额外覆盖原型和动效视频。",
+        "researched_at": "2026-12-17"
       }
     },
     {

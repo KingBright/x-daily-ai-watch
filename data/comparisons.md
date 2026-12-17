@@ -2,7 +2,7 @@
 
 按子类对库内项目做横向对比，比较技术路线、核心能力、成熟度、开源情况和适用场景。每个项目的详细分析见 `projects.json` 里的 `analysis` 字段。
 
-- 更新：2026-12-16（Asia/Shanghai）；2026-12-15（Asia/Shanghai）；2026-11-30（Asia/Shanghai）；2026-11-29（Asia/Shanghai）；2026-11-27（Asia/Shanghai）；2026-11-18（Asia/Shanghai）；2026-11-17（美西）全量书签补录条目的星标在 2026-11-17（美西时间）查询；2026-11-16 每周书签新条目的星标在 2026-11-15（美西时间）查询；2026-11-15 新条目的星标在 2026-11-14（美西时间）查询；2026-11-14 新条目的星标在 2026-11-13（美西时间）查询；既有条目的星标多在 2026-11-09 至 11-10 查询，本批新条目的星标在 2026-11-12 查询，数字会变化
+- 更新：2026-12-17（Asia/Shanghai）；2026-12-16（Asia/Shanghai）；2026-12-15（Asia/Shanghai）；2026-11-30（Asia/Shanghai）；2026-11-29（Asia/Shanghai）；2026-11-27（Asia/Shanghai）；2026-11-18（Asia/Shanghai）；2026-11-17（美西）全量书签补录条目的星标在 2026-11-17（美西时间）查询；2026-11-16 每周书签新条目的星标在 2026-11-15（美西时间）查询；2026-11-15 新条目的星标在 2026-11-14（美西时间）查询；2026-11-14 新条目的星标在 2026-11-13（美西时间）查询；既有条目的星标多在 2026-11-09 至 11-10 查询，本批新条目的星标在 2026-11-12 查询，数字会变化
 - 「自报」表示数字来自项目方的 README 或博客，未经独立验证；light 表示只有页面或帖子，没有可查的源码
 - 各类项目数量不在本文写死，以 `projects.json` 的 `projects` 数组为准（「项目库」Page 会实时计算）
 
@@ -94,6 +94,11 @@
 | duskward | 单文件 HTML 托管在 agnt.gg，无独立仓库 | 可交互的奥尼尔圆柱殖民地 | light；体积和零依赖为自述 | 未查到 | 想打开看圆柱世界，不适合当实现教材 |
 | low-sun | 原生 WebGL 2 自研引擎，120 Hz 模拟，着色器做车体变形，MIT | 四个世界自由驾驶 + 八个连锁撞车路口挑战 | ★33，2026-11-28 建仓；可在线玩 | MIT | 想玩或学习浏览器驾驶、撞车游戏的实现 |
 | starglade-astra | Three.js 打包前端 + Node WebSocket 联机服务端 | 5v5 浏览器 MOBA，200 个英雄，单机人机或 1～10 人联机 | ★94，2026-12-14 建仓；可在线玩 | 未声明许可证 | 想看 AI 做出的浏览器 MOBA 和联机部署 |
+| physika | C++ 引擎（基于 Jolt）+ Python 命令行 + Blender 4.5+ 插件，Agent 技能 | 替代 Blender 内置刚体烘焙，按材料断裂，碎片和尘土，JSON 报告 | ★74，2026-12-16 建仓；速度和正确性为自报 | 引擎 MIT/Apache-2.0；插件 GPL-3.0-or-later | 让 Agent 或美术在 Blender 里做更可靠、更快的物理和破坏 |
+| blender-anything | Claude Code 插件形式的 Agent 技能 + Python 相机解算和测量脚本 | 从手机视频重建真实尺寸的可编辑 Blender 场景，匹配光照，标注测得与猜测 | ★262，2026-12-16 建仓；精度为自报 | MIT | 把真实房间、店铺、街景重建成可编辑三维场景 |
+| anyone3d | Codex Agent 技能，GPT Image 生成表情图，可选 Tripo 起始网格，Blender 拟合 | 一张人像做成带表情形态键的 3D 头部，分离嘴唇并建口腔 | ★217，2025-12-15（UTC）建仓 | MIT | 从照片做可动表情的数字人头部 |
+| broken-sky | Unreal Engine 5.9 + C++，AI Agent 团队长期迭代 | 在线 MMO：37 个任务、六种族五职业、专用服务器多人、组队和公会 | ★115，2026-12-16 建仓；itch.io 可下载游玩 | 代码 MIT；美术 CC BY 4.0 | 玩或研究 AI Agent 做出的大型 UE5 多人游戏 |
+| voxagame | TypeScript 桌面应用，Three.js / Phaser / Godot 4 路由，本地 MCP | 一句话生成可玩 2D/3D 游戏，隔离副本自动试玩后采用，导出多平台 | ★24，2026-12-10 建仓 | Apache-2.0 | 想用一个本地桌面工作室生成和发布小游戏 |
 2026-11-27 每日精选补入 opengame：它不是再做一个 Agent，而是给已有编码 Agent 配游戏工作室工具链。和 ohmygame 的一体化桌面应用不同，这里强调 25 个模板和上架路径；传播帖里的「一键复刻 GTA6 / 黑神话」与 README 不符，应按模板 remix 理解。
 
 ### 分析
@@ -127,6 +132,8 @@
 2026-11-23 每周书签补入四项：papercraft 把 Papertrails 的纸艺方法做成可安装技能，是风格化成品旁边的方法件；cube-to-cafe-racer 补上 Leon Lin 影像线里的 Blender/Cycles 机械变形短片；burn-it-back 是尚未发售的商业生存策略，只能看设定；duskward 提供圆柱殖民地的在线单文件预览，但没有独立源码，仍属 light 演示。
 
 2026-12-16 每日精选补入 low-sun 和 starglade-astra。Low Sun 与 amsterdam-racer、cloud-pass 同属浏览器驾驶或骑行展示，但有完整开源源码和自研 WebGL2 引擎，并加入撞车变形玩法。Starglade 是浏览器 5v5 MOBA，带可自托管的联机服务端，完成度较高，但未声明许可证，仓库以打包产物为主。
+
+2026-12-17 每日精选补入 physika、blender-anything、anyone3d、broken-sky 和 voxagame。Physika 是面向 Agent 的 Blender 物理与断裂引擎，库内此前没有同类；和 three-voxel-destruction 的浏览器体素破坏相比，它面向 Blender 和离线烘焙，错误报告以 JSON 返回。BLENDER-ANYTHING 和 Anyone3D 都是 Blender 方向的 Agent 技能：前者从手机视频测量式重建场景，和 cadground 的扫描测量重建相近；后者从一张人像生成带表情的头部。Broken Sky 是 AI Agent 团队在 UE5 中长期迭代出的在线 MMO，源码和美术开放，体量远大于 starglade-astra。VoxaGame 与 ohmygame 同属本机 AI 游戏工作室，增加了多引擎路由和隔离副本试玩，但关注度低。
 
 ## 研发效率
 
@@ -304,6 +311,11 @@
 | easi-run | 自托管真实 Chrome：Rust 控制器 + 自研合成器，MCP/REST | 隔离会话、人工接管登录/验证码，会话 ID 可交还给下一个 Agent | ★125，评论区发现；AGPL | AGPL-3.0 | 要在自己的 Linux 服务器上给 Agent 真 Chrome，而不是无头仿真引擎 |
 | skydive | 闭源，ChatGPT macOS 桌面应用，GPT-6 系列，实时屏幕视频 + 语音 | 语音或文字高速操控 Mac 应用，屏幕叠加标注 | 产品发布；速度倍数为官方自报 | 闭源 | 订阅 Pro / Business Premium、想用语音高速操作电脑 |
 | freefall | Python + ScreenCaptureKit，规划模型 + 快速决策模型 + 安全闸，MCP | 开源语音加屏幕 Agent，边说边做，可换任意模型 | ★4，2026-12-15（UTC）建仓，早期 | MIT | 想要开源、可换模型的 Skydive 类工具 |
+| opendive | Python，Apple Silicon 本机运行，自训练 Earlybird 29M 流式语音 + Kinglet（23M 时机 + 2B 动作） | 全本地语音操控 Mac，边说边做，不可逆操作先询问 | ★33，研究预览；Kinglet 权重尚未公开；87% 为自报 | MIT | 想在 Mac 上全本地运行语音电脑操控 |
+| deskdive | Rust 单文件约 16 MB，任意模型，可选本地 GPU 小模型，stdio MCP | 语音或文字操控 Linux/Windows/macOS，破坏性操作需本地确认 | ★1191，v0.2.0；延迟为自报 | MIT OR Apache-2.0 | 想要跨平台、可换模型、护栏在本地的 Skydive 替代 |
+| icode-dive | Electron 界面 + Go sidecar，Qwen-Omni-Realtime 或 Gemini Live 实时会话 | 语音操控桌面，同一循环调用多种编码 Agent，目标旁确认和回放 | ★508，v0.3.0 | Apache-2.0 | 想用一个语音循环同时操作桌面和编码 Agent |
+| stardive | Swift，iPhone 本机运行，Soniox 流式识别 + OpenRouter 视觉模型 + iCTRL runner | 语音操作 iPhone 应用，边说边做，风险操作三秒倒计时可取消 | ★112，2026-12-16 建仓；实验性，需自行签名 | Apache-2.0 | 研究手机本机运行的语音 Agent |
+| localdive | Python，本地决策模型 + Deixis 定位 + Moonshine 听写，MCP 与 Hermes 插件 | 全本地语音操控 Mac/Windows/Linux，Do 和 Show me 两种模式 | ★316 | Apache-2.0 | 想要全本地、跨平台的 Skydive 替代 |
 
 ### 分析
 
@@ -334,6 +346,8 @@
 2026-11-25 每日精选补入评论区发现的 easi-run：自托管真实 Chrome 会话，强调人工接管和会话交接，和 tencent-browserskill（本机已登录浏览器）、moli / obscura（自研无头引擎）不互相替代；许可证是 AGPL-3.0。
 
 2026-12-15 每日精选补入 skydive 和 freefall。Skydive 是 OpenAI 的闭源高速电脑操控产品，主打实时屏幕视频加语音；Freefall 是在 Skydive 发布帖评论区出现的开源 macOS 对应实现，可换任意模型，默认 Dry-run。两者把这一类从浏览器和手机扩展到「语音实时驱动的桌面操控」，此前桌面方向只有 windows-terminal、poinky 和 nosis。
+
+2026-12-17 每日精选补入 opendive、deskdive、icode-dive、stardive 和 localdive，Skydive 的开源替代明显增多。OpenDive 和 localdive 主打全本地：OpenDive 用自训练小模型但只支持 Mac 且 Kinglet 权重尚未公开，localdive 用公开小模型并跨三个平台。DeskDive 是 Rust 单文件、跨平台、可换任意模型，破坏性操作的确认放在本地界面。iCode Dive 只用实时语音模型，并把多种编码 Agent 纳入同一语音循环。Stardive 把「边说边做」搬到 iPhone 本机，和由电脑或外部 Agent 驱动手机的 poki、xphoneuse 不同，但安装门槛高。
 ## Agent 军团管理
 
 范围：agent-eng/agent-fleet
@@ -563,6 +577,7 @@
 | cadground | TypeScript + Three.js + 本地 Node 服务，MCP，虚拟无人机视角 | Agent 在真实扫描中巡查、测量，重建可编辑 CAD 并与扫描对照 | ★26，2026-11-07 建仓；精度未独立验证 | GPL-3.0 | 建筑、设备和场地扫描的测量与 Scan-to-CAD |
 | pubbug | Next.js + 本地 Companion 调用 Codex/Claude Code/Antigravity，MCP，浏览器扩展 | 审查论文中的数字和源数据，程序独立重算 Agent 提出的证明，社区复核 | ★7，2026-12-13 建仓 | MIT | 投稿前自查或公开审查论文数据 |
 | llm-for-zotero | Zotero 插件，可接 API、本地模型、Codex App Server、Claude Code | 在 Zotero 阅读器里问答、带可跳转引用，Agent 模式整理全库 | ★3,763；Agent 模式为 beta | AGPL-3.0 | 在 Zotero 里用 AI 阅读和整理文献 |
+| ruddle | 闭源 macOS 设计工作区，接 Codex、Claude Code、Antigravity，设计和代码存 Git | 点选元素给 Agent 留言做 UI 设计和原型，动效板做带声音的发布片 | 商业订阅，7 天试用；评论区发现 | 闭源 | 想在画布上指给 Agent 看并做设计和动效的 Mac 用户 |
 
 ### 分析
 2026-11-29 每日精选补入 llm.asm、Sage-Med-Preview、OS-Omni、Songe、demo-studio、openset-llm 和 FLYX。llm.asm 把小模型推理压到纯汇编和裸机，和 llama.cpp 不是同一类日常引擎；openset-llm 是 llama.cpp 分支上专攻无 GPU、8GB 跑三值 27B 的补丁，标题速度绑定 AVX-512 且为自报；FLYX 则是面向 NVIDIA 的单文件 GPU 引擎。Songe 补上「在本机 Agent 使用中持续改进本地模型」这一层，效果还没有公开基准。demo-studio 和已有的 product-demo-agent-toolkit 一样录真实产品，但更强调计划、预演和镜头质检。Sage-Med-Preview 是实验室医学多模态权重，成绩为自报，和 LingSante 系列对照时要注意它几乎没有可查源码。OS-Omni 是跨平台 Computer-Use 评测，和库内那些操控工具不是一类。
@@ -603,6 +618,8 @@
 2026-12-15 每日精选补入 deepseek-v4-1-flash-1214、mini-frontier-lab 和 amphionlive。DeepSeek-V4.1-Flash-1214 是当天开放权重的 Flash 档升级，重点是 Agent 和并行工具调用，基准为官方自报。Mini-Frontier-Lab 评测 Agent 做模型训练研究的能力，是库内评测类里的新方向。AmphionLive 把开源全双工语音模型和编码 Agent 结合起来，和 smitline、poinky 等语音入口相比自带模型和训练数据。
 
 2026-12-16 每日精选补入 cadground、pubbug 和 llm-for-zotero。CADground 让 Agent 驾驶虚拟无人机在真实扫描里测量和重建 CAD，和 lato-2、idol 这类三维生成工具用途不同。PubBug 专注核对论文数字和源数据，由程序重算证明，和写审稿意见的 ingar30-reviewer 互补。LLM for Zotero 嵌在 Zotero 阅读器里帮助阅读和整理文献，约 3.8k 星，但不是当天发布的新项目。
+
+2026-12-17 每日精选从 Cinetic v3 发布帖评论区补入 ruddle，并更新 cinetic 到 v3。Cinetic v3 新增独立的 cinetic-studio 技能，不绑定渲染器，并加入合成工具、声音与画面同步和导出检查。Ruddle 是闭源 Mac 设计工作区，把界面设计、原型和动效视频放在一起，作者在评论区称它适合配合 Cinetic；没有源码，只做轻量分析。
 
 ## 其他（未做对比）
 

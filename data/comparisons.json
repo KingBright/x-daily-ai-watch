@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-17",
   "sections": [
     {
       "key": "game",
@@ -589,6 +589,46 @@
           "maturity": "★94，2026-12-14 建仓；可在线玩",
           "license": "未声明许可证",
           "use_case": "想看 AI 做出的浏览器 MOBA 和联机部署"
+        },
+        {
+          "id": "physika",
+          "tech": "C++ 引擎（基于 Jolt）+ Python 命令行 + Blender 4.5+ 插件，Agent 技能",
+          "capability": "替代 Blender 内置刚体烘焙，按材料断裂，碎片和尘土，JSON 报告",
+          "maturity": "★74，2026-12-16 建仓；速度和正确性为自报",
+          "license": "引擎 MIT/Apache-2.0；插件 GPL-3.0-or-later",
+          "use_case": "让 Agent 或美术在 Blender 里做更可靠、更快的物理和破坏"
+        },
+        {
+          "id": "blender-anything",
+          "tech": "Claude Code 插件形式的 Agent 技能 + Python 相机解算和测量脚本",
+          "capability": "从手机视频重建真实尺寸的可编辑 Blender 场景，匹配光照，标注测得与猜测",
+          "maturity": "★262，2026-12-16 建仓；精度为自报",
+          "license": "MIT",
+          "use_case": "把真实房间、店铺、街景重建成可编辑三维场景"
+        },
+        {
+          "id": "anyone3d",
+          "tech": "Codex Agent 技能，GPT Image 生成表情图，可选 Tripo 起始网格，Blender 拟合",
+          "capability": "一张人像做成带表情形态键的 3D 头部，分离嘴唇并建口腔",
+          "maturity": "★217，2025-12-15（UTC）建仓",
+          "license": "MIT",
+          "use_case": "从照片做可动表情的数字人头部"
+        },
+        {
+          "id": "broken-sky",
+          "tech": "Unreal Engine 5.9 + C++，AI Agent 团队长期迭代",
+          "capability": "在线 MMO：37 个任务、六种族五职业、专用服务器多人、组队和公会",
+          "maturity": "★115，2026-12-16 建仓；itch.io 可下载游玩",
+          "license": "代码 MIT；美术 CC BY 4.0",
+          "use_case": "玩或研究 AI Agent 做出的大型 UE5 多人游戏"
+        },
+        {
+          "id": "voxagame",
+          "tech": "TypeScript 桌面应用，Three.js / Phaser / Godot 4 路由，本地 MCP",
+          "capability": "一句话生成可玩 2D/3D 游戏，隔离副本自动试玩后采用，导出多平台",
+          "maturity": "★24，2026-12-10 建仓",
+          "license": "Apache-2.0",
+          "use_case": "想用一个本地桌面工作室生成和发布小游戏"
         }
       ],
       "prose": [
@@ -607,7 +647,8 @@
         "2026-11-22 每日精选补入 sprite-stacking：把经典精灵堆叠做成四视图雕刻加 Agent 技能，属于可复用的方法件，可与 pixelfx 的代码像素特效对照；它不做真 3D 资产，也替代不了 blender-skills。",
         "2026-11-23 每日精选补入 ohmygame：库内第一个把设计、资产画布、编码、Agent 亲自试玩和发布收成一体的开源游戏工作室，可与 genex-desktop 的跨引擎构建试玩对照。它仍是 beta，发行版默认遥测，目前没有 Linux / Intel Mac 安装包。这补上了「可复用价值在方法和工具」之外的一条产品化工作室路线。",
         "2026-11-23 每周书签补入四项：papercraft 把 Papertrails 的纸艺方法做成可安装技能，是风格化成品旁边的方法件；cube-to-cafe-racer 补上 Leon Lin 影像线里的 Blender/Cycles 机械变形短片；burn-it-back 是尚未发售的商业生存策略，只能看设定；duskward 提供圆柱殖民地的在线单文件预览，但没有独立源码，仍属 light 演示。",
-        "2026-12-16 每日精选补入 low-sun 和 starglade-astra。Low Sun 与 amsterdam-racer、cloud-pass 同属浏览器驾驶或骑行展示，但有完整开源源码和自研 WebGL2 引擎，并加入撞车变形玩法。Starglade 是浏览器 5v5 MOBA，带可自托管的联机服务端，完成度较高，但未声明许可证，仓库以打包产物为主。"
+        "2026-12-16 每日精选补入 low-sun 和 starglade-astra。Low Sun 与 amsterdam-racer、cloud-pass 同属浏览器驾驶或骑行展示，但有完整开源源码和自研 WebGL2 引擎，并加入撞车变形玩法。Starglade 是浏览器 5v5 MOBA，带可自托管的联机服务端，完成度较高，但未声明许可证，仓库以打包产物为主。",
+        "2026-12-17 每日精选补入 physika、blender-anything、anyone3d、broken-sky 和 voxagame。Physika 是面向 Agent 的 Blender 物理与断裂引擎，库内此前没有同类；和 three-voxel-destruction 的浏览器体素破坏相比，它面向 Blender 和离线烘焙，错误报告以 JSON 返回。BLENDER-ANYTHING 和 Anyone3D 都是 Blender 方向的 Agent 技能：前者从手机视频测量式重建场景，和 cadground 的扫描测量重建相近；后者从一张人像生成带表情的头部。Broken Sky 是 AI Agent 团队在 UE5 中长期迭代出的在线 MMO，源码和美术开放，体量远大于 starglade-astra。VoxaGame 与 ohmygame 同属本机 AI 游戏工作室，增加了多引擎路由和隔离副本试玩，但关注度低。"
       ]
     },
     {
@@ -1420,7 +1461,8 @@
         "2026-11-23 每日精选补入 nosis：可换前端的本机个人 Agent 运行时，桌面控制和分档权限写得很细，并一等接入飞书。和 replit-amuse、n8n-nod 同属本机助手，但更像运行时而不是成品助手；当天没有作者原帖，星标也更少。",
         "2026-11-30 每日精选补入 webbrain：已有一定星标的浏览器侧边栏 Agent，当天因 Show HN 和本地 LLM 支持被集中讨论。它和 opencode-browse、tencent-browserskill 不同，后两者是让编程 Agent 操控已登录浏览器；WebBrain 本身就是扩展里的 Agent。许可证是 GPL-3.0-or-later。",
         "2026-11-25 每日精选补入评论区发现的 easi-run：自托管真实 Chrome 会话，强调人工接管和会话交接，和 tencent-browserskill（本机已登录浏览器）、moli / obscura（自研无头引擎）不互相替代；许可证是 AGPL-3.0。",
-        "2026-12-15 每日精选补入 skydive 和 freefall。Skydive 是 OpenAI 的闭源高速电脑操控产品，主打实时屏幕视频加语音；Freefall 是在 Skydive 发布帖评论区出现的开源 macOS 对应实现，可换任意模型，默认 Dry-run。两者把这一类从浏览器和手机扩展到「语音实时驱动的桌面操控」，此前桌面方向只有 windows-terminal、poinky 和 nosis。"
+        "2026-12-15 每日精选补入 skydive 和 freefall。Skydive 是 OpenAI 的闭源高速电脑操控产品，主打实时屏幕视频加语音；Freefall 是在 Skydive 发布帖评论区出现的开源 macOS 对应实现，可换任意模型，默认 Dry-run。两者把这一类从浏览器和手机扩展到「语音实时驱动的桌面操控」，此前桌面方向只有 windows-terminal、poinky 和 nosis。",
+        "2026-12-17 每日精选补入 opendive、deskdive、icode-dive、stardive 和 localdive，Skydive 的开源替代明显增多。OpenDive 和 localdive 主打全本地：OpenDive 用自训练小模型但只支持 Mac 且 Kinglet 权重尚未公开，localdive 用公开小模型并跨三个平台。DeskDive 是 Rust 单文件、跨平台、可换任意模型，破坏性操作的确认放在本地界面。iCode Dive 只用实时语音模型，并把多种编码 Agent 纳入同一语音循环。Stardive 把「边说边做」搬到 iPhone 本机，和由电脑或外部 Agent 驱动手机的 poki、xphoneuse 不同，但安装门槛高。"
       ]
     },
     {
@@ -2594,7 +2636,8 @@
         "2026-11-23 每周书签补入 tunelm 和 tufazip。TuneLM 把自然语言音乐描述变成可执行的 Strudel 代码，补上库内「代码做声音」里缺的专用微调模型，训练和听感数字为自报。tufazip 是以 Transformer 为唯一预测器的无损文本压缩研究记录，压缩率可核对，但耗时和硬件决定了它不是实用工具。",
         "2026-11-24 每日精选补入 GLM-5.4：智谱把 Loop Transformer 做成约 750B 的旗舰编程模型，和 inkling-2-mini 这类可本机跑的小循环模型不在同一档；当天只对 Coding Plan 等产品开放，权重和 API 尚未放出，对标 2T–3T 与速度数字均为官方自报，官方也承认容易陷入过长思考。",
         "2026-12-15 每日精选补入 deepseek-v4-1-flash-1214、mini-frontier-lab 和 amphionlive。DeepSeek-V4.1-Flash-1214 是当天开放权重的 Flash 档升级，重点是 Agent 和并行工具调用，基准为官方自报。Mini-Frontier-Lab 评测 Agent 做模型训练研究的能力，是库内评测类里的新方向。AmphionLive 把开源全双工语音模型和编码 Agent 结合起来，和 smitline、poinky 等语音入口相比自带模型和训练数据。",
-        "2026-12-16 每日精选补入 cadground、pubbug 和 llm-for-zotero。CADground 让 Agent 驾驶虚拟无人机在真实扫描里测量和重建 CAD，和 lato-2、idol 这类三维生成工具用途不同。PubBug 专注核对论文数字和源数据，由程序重算证明，和写审稿意见的 ingar30-reviewer 互补。LLM for Zotero 嵌在 Zotero 阅读器里帮助阅读和整理文献，约 3.8k 星，但不是当天发布的新项目。"
+        "2026-12-16 每日精选补入 cadground、pubbug 和 llm-for-zotero。CADground 让 Agent 驾驶虚拟无人机在真实扫描里测量和重建 CAD，和 lato-2、idol 这类三维生成工具用途不同。PubBug 专注核对论文数字和源数据，由程序重算证明，和写审稿意见的 ingar30-reviewer 互补。LLM for Zotero 嵌在 Zotero 阅读器里帮助阅读和整理文献，约 3.8k 星，但不是当天发布的新项目。",
+        "2026-12-17 每日精选从 Cinetic v3 发布帖评论区补入 ruddle，并更新 cinetic 到 v3。Cinetic v3 新增独立的 cinetic-studio 技能，不绑定渲染器，并加入合成工具、声音与画面同步和导出检查。Ruddle 是闭源 Mac 设计工作区，把界面设计、原型和动效视频放在一起，作者在评论区称它适合配合 Cinetic；没有源码，只做轻量分析。"
       ]
     },
     {
