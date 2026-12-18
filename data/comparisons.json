@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-18",
   "sections": [
     {
       "key": "game",
@@ -629,6 +629,14 @@
           "maturity": "★24，2026-12-10 建仓",
           "license": "Apache-2.0",
           "use_case": "想用一个本地桌面工作室生成和发布小游戏"
+        },
+        {
+          "id": "cinematic-city-blender",
+          "tech": "Blender 5.3+ Python 程序化建模 + matchmove 相机解算 + 影子估光 + 后期雾气合成，Claude Code 技能",
+          "capability": "复刻参考视频做出 10 秒 8K 曼哈顿航拍，零下载素材；技能可迁移到自己的镜头",
+          "maturity": "★234，2026-12-16 建仓；规模和耗时为自报",
+          "license": "MIT",
+          "use_case": "用 Claude Code 做电影感 Blender 场景和成片"
         }
       ],
       "prose": [
@@ -648,7 +656,8 @@
         "2026-11-23 每日精选补入 ohmygame：库内第一个把设计、资产画布、编码、Agent 亲自试玩和发布收成一体的开源游戏工作室，可与 genex-desktop 的跨引擎构建试玩对照。它仍是 beta，发行版默认遥测，目前没有 Linux / Intel Mac 安装包。这补上了「可复用价值在方法和工具」之外的一条产品化工作室路线。",
         "2026-11-23 每周书签补入四项：papercraft 把 Papertrails 的纸艺方法做成可安装技能，是风格化成品旁边的方法件；cube-to-cafe-racer 补上 Leon Lin 影像线里的 Blender/Cycles 机械变形短片；burn-it-back 是尚未发售的商业生存策略，只能看设定；duskward 提供圆柱殖民地的在线单文件预览，但没有独立源码，仍属 light 演示。",
         "2026-12-16 每日精选补入 low-sun 和 starglade-astra。Low Sun 与 amsterdam-racer、cloud-pass 同属浏览器驾驶或骑行展示，但有完整开源源码和自研 WebGL2 引擎，并加入撞车变形玩法。Starglade 是浏览器 5v5 MOBA，带可自托管的联机服务端，完成度较高，但未声明许可证，仓库以打包产物为主。",
-        "2026-12-17 每日精选补入 physika、blender-anything、anyone3d、broken-sky 和 voxagame。Physika 是面向 Agent 的 Blender 物理与断裂引擎，库内此前没有同类；和 three-voxel-destruction 的浏览器体素破坏相比，它面向 Blender 和离线烘焙，错误报告以 JSON 返回。BLENDER-ANYTHING 和 Anyone3D 都是 Blender 方向的 Agent 技能：前者从手机视频测量式重建场景，和 cadground 的扫描测量重建相近；后者从一张人像生成带表情的头部。Broken Sky 是 AI Agent 团队在 UE5 中长期迭代出的在线 MMO，源码和美术开放，体量远大于 starglade-astra。VoxaGame 与 ohmygame 同属本机 AI 游戏工作室，增加了多引擎路由和隔离副本试玩，但关注度低。"
+        "2026-12-17 每日精选补入 physika、blender-anything、anyone3d、broken-sky 和 voxagame。Physika 是面向 Agent 的 Blender 物理与断裂引擎，库内此前没有同类；和 three-voxel-destruction 的浏览器体素破坏相比，它面向 Blender 和离线烘焙，错误报告以 JSON 返回。BLENDER-ANYTHING 和 Anyone3D 都是 Blender 方向的 Agent 技能：前者从手机视频测量式重建场景，和 cadground 的扫描测量重建相近；后者从一张人像生成带表情的头部。Broken Sky 是 AI Agent 团队在 UE5 中长期迭代出的在线 MMO，源码和美术开放，体量远大于 starglade-astra。VoxaGame 与 ohmygame 同属本机 AI 游戏工作室，增加了多引擎路由和隔离副本试玩，但关注度低。",
+        "2026-12-18 每日精选补入 cinematic-city-blender。它和 blender-anything 同属 Claude Code 驱动的 Blender 工作流，也都从视频反推相机：blender-anything 重建真实场所的可编辑场景，Cinematic City 追求电影感的程序化镜头，并附带 15 章指南。和 blender-skills 的通用技能包相比，它是围绕一个完整 8K 案例打磨的单一方法包。"
       ]
     },
     {
@@ -1854,7 +1863,8 @@
         "2026-11-24 每日精选补入 SuperHive、Beluga 和 SpecWithCode。SuperHive 把控制台做成可自托管的共享房间，人可以从浏览器或飞书/微信加入，AGPL 对对外提供网络服务有要求；Beluga 与 unified-dev 一样用 worktree 隔离任务，但跨平台，并且能在批准后让 Agent 去朋友的电脑上办事；SpecWithCode 星标还很少，但把「额度用尽换提供方继续」和 git 里的规格/证据做成了差异点。t3-code 仍是体量最大的本机控制面。",
         "2026-11-25 每日精选补入 paradev、prism-agent 和 open-agent。Paradev 是体量最大的新入库控制面之一（查询时约 1.6 万星），与 t3-code、unified-dev、beluga、superhive 对照更完整（多端、worktree、自建主机），但 MIT 变更的博客日期是 2026-11-04，当天主要是再次宣布并加上 Linux 下载。Prism Agent 是 Mirantis 的企业向常驻助手，渠道限于 Web/终端/Slack/Teams，更靠近 argo / linger 这一侧而不是 CLI 控制台；刚开源，星标很少。Open-Agent 是本机 n8n 风格工作流加聊天控制面，仓库和测试量不小，但几乎还没有社区使用，宣传文档可能超前。t3-code 仍是本机多 CLI 控制面的体量基准。",
         "2026-12-15 每日精选补入 omega 和 sleepytoken。Omega 是 Future AGI 开源的长期运行多 Agent 框架，自带持久化、记忆和终端 Agent，和 loopx、vercel-eve 同属长程 Agent 运行时；原帖的「exactly-once」说法与仓库文档不一致，基准为内部自报。sleepytoken 以剩余订阅额度为预算，夜间从个人笔记选题并交给多个编码 Agent，和 andon、agent-autoloop 的无人值守运行相比更偏「利用闲置额度」。",
-        "2026-12-16 每日精选从 Sakana Code 发布帖评论区补入 orbi。Orbi 与 andon、mastra-factory 同属把 issue 自动变成 PR 的软件工厂，特点是只用 GitHub Issues 记录状态，由 Pi 执行，并把独立审查和合并门禁作为核心；要求 Python 3.14+，许可证为 AGPL-3.0。"
+        "2026-12-16 每日精选从 Sakana Code 发布帖评论区补入 orbi。Orbi 与 andon、mastra-factory 同属把 issue 自动变成 PR 的软件工厂，特点是只用 GitHub Issues 记录状态，由 Pi 执行，并把独立审查和合并门禁作为核心；要求 Python 3.14+，许可证为 AGPL-3.0。",
+        "2026-12-18 每日精选补入 openbot-copilotkit。它和 agentes-chat 最接近，都让人和多个 AI 同事在同一工作区协作并带审批；OpenBot 更偏企业部署，前端覆盖 Slack、Teams 和移动端，并可接入多家托管 Agent 平台，但记忆和部分治理依赖单独授权的 CopilotKit Intelligence。和 superhive 相比，SuperHive 强调把本机已登录的编码 Agent 拉进共享房间。"
       ]
     },
     {
@@ -2637,7 +2647,8 @@
         "2026-11-24 每日精选补入 GLM-5.4：智谱把 Loop Transformer 做成约 750B 的旗舰编程模型，和 inkling-2-mini 这类可本机跑的小循环模型不在同一档；当天只对 Coding Plan 等产品开放，权重和 API 尚未放出，对标 2T–3T 与速度数字均为官方自报，官方也承认容易陷入过长思考。",
         "2026-12-15 每日精选补入 deepseek-v4-1-flash-1214、mini-frontier-lab 和 amphionlive。DeepSeek-V4.1-Flash-1214 是当天开放权重的 Flash 档升级，重点是 Agent 和并行工具调用，基准为官方自报。Mini-Frontier-Lab 评测 Agent 做模型训练研究的能力，是库内评测类里的新方向。AmphionLive 把开源全双工语音模型和编码 Agent 结合起来，和 smitline、poinky 等语音入口相比自带模型和训练数据。",
         "2026-12-16 每日精选补入 cadground、pubbug 和 llm-for-zotero。CADground 让 Agent 驾驶虚拟无人机在真实扫描里测量和重建 CAD，和 lato-2、idol 这类三维生成工具用途不同。PubBug 专注核对论文数字和源数据，由程序重算证明，和写审稿意见的 ingar30-reviewer 互补。LLM for Zotero 嵌在 Zotero 阅读器里帮助阅读和整理文献，约 3.8k 星，但不是当天发布的新项目。",
-        "2026-12-17 每日精选从 Cinetic v3 发布帖评论区补入 ruddle，并更新 cinetic 到 v3。Cinetic v3 新增独立的 cinetic-studio 技能，不绑定渲染器，并加入合成工具、声音与画面同步和导出检查。Ruddle 是闭源 Mac 设计工作区，把界面设计、原型和动效视频放在一起，作者在评论区称它适合配合 Cinetic；没有源码，只做轻量分析。"
+        "2026-12-17 每日精选从 Cinetic v3 发布帖评论区补入 ruddle，并更新 cinetic 到 v3。Cinetic v3 新增独立的 cinetic-studio 技能，不绑定渲染器，并加入合成工具、声音与画面同步和导出检查。Ruddle 是闭源 Mac 设计工作区，把界面设计、原型和动效视频放在一起，作者在评论区称它适合配合 Cinetic；没有源码，只做轻量分析。",
+        "2026-12-18 每日精选补入 mistral-5-nemochonk、paperdraw、embeddinggemma-biomed、perplexity-hydra-1-flash、caramel-2，以及从 Mistral 发布帖评论区发现的 chonkengine-dual-sparks。Mistral 5 Flash 与库内 deepseek-v4-1-flash-1214 直接竞争：模型卡显示两者综合指数接近，但 Flash 的编程 Agent 指数落后；Nano 主打单张数据中心 GPU。Hydra 1 Flash 是在 GLM-5.3-Flash 上做多 Agent 强化学习后训练的研究模型，和 deep-research 类技能不同，它同时提供模型和 harness。EmbeddingGemma for Biomedicine 是库内首个医学嵌入模型，和 sage-med-preview 等生成式医疗模型互补。PaperDraw 专注论文配图，和 paper-orchestra 的完整投稿流程、pubbug 的论文数据审查互补。Caramel-2 是本地 TTS，和 amphionlive 的全双工语音对话 Agent 用途不同。"
       ]
     },
     {

@@ -2,7 +2,7 @@
 
 按子类对库内项目做横向对比，比较技术路线、核心能力、成熟度、开源情况和适用场景。每个项目的详细分析见 `projects.json` 里的 `analysis` 字段。
 
-- 更新：2026-12-17（Asia/Shanghai）；2026-12-16（Asia/Shanghai）；2026-12-15（Asia/Shanghai）；2026-11-30（Asia/Shanghai）；2026-11-29（Asia/Shanghai）；2026-11-27（Asia/Shanghai）；2026-11-18（Asia/Shanghai）；2026-11-17（美西）全量书签补录条目的星标在 2026-11-17（美西时间）查询；2026-11-16 每周书签新条目的星标在 2026-11-15（美西时间）查询；2026-11-15 新条目的星标在 2026-11-14（美西时间）查询；2026-11-14 新条目的星标在 2026-11-13（美西时间）查询；既有条目的星标多在 2026-11-09 至 11-10 查询，本批新条目的星标在 2026-11-12 查询，数字会变化
+- 更新：2026-12-18（Asia/Shanghai）；2026-12-17（Asia/Shanghai）；2026-12-16（Asia/Shanghai）；2026-12-15（Asia/Shanghai）；2026-11-30（Asia/Shanghai）；2026-11-29（Asia/Shanghai）；2026-11-27（Asia/Shanghai）；2026-11-18（Asia/Shanghai）；2026-11-17（美西）全量书签补录条目的星标在 2026-11-17（美西时间）查询；2026-11-16 每周书签新条目的星标在 2026-11-15（美西时间）查询；2026-11-15 新条目的星标在 2026-11-14（美西时间）查询；2026-11-14 新条目的星标在 2026-11-13（美西时间）查询；既有条目的星标多在 2026-11-09 至 11-10 查询，本批新条目的星标在 2026-11-12 查询，数字会变化
 - 「自报」表示数字来自项目方的 README 或博客，未经独立验证；light 表示只有页面或帖子，没有可查的源码
 - 各类项目数量不在本文写死，以 `projects.json` 的 `projects` 数组为准（「项目库」Page 会实时计算）
 
@@ -99,6 +99,7 @@
 | anyone3d | Codex Agent 技能，GPT Image 生成表情图，可选 Tripo 起始网格，Blender 拟合 | 一张人像做成带表情形态键的 3D 头部，分离嘴唇并建口腔 | ★217，2025-12-15（UTC）建仓 | MIT | 从照片做可动表情的数字人头部 |
 | broken-sky | Unreal Engine 5.9 + C++，AI Agent 团队长期迭代 | 在线 MMO：37 个任务、六种族五职业、专用服务器多人、组队和公会 | ★115，2026-12-16 建仓；itch.io 可下载游玩 | 代码 MIT；美术 CC BY 4.0 | 玩或研究 AI Agent 做出的大型 UE5 多人游戏 |
 | voxagame | TypeScript 桌面应用，Three.js / Phaser / Godot 4 路由，本地 MCP | 一句话生成可玩 2D/3D 游戏，隔离副本自动试玩后采用，导出多平台 | ★24，2026-12-10 建仓 | Apache-2.0 | 想用一个本地桌面工作室生成和发布小游戏 |
+| cinematic-city-blender | Blender 5.3+ Python 程序化建模 + matchmove 相机解算 + 影子估光 + 后期雾气合成，Claude Code 技能 | 复刻参考视频做出 10 秒 8K 曼哈顿航拍，零下载素材；技能可迁移到自己的镜头 | ★234，2026-12-16 建仓；规模和耗时为自报 | MIT | 用 Claude Code 做电影感 Blender 场景和成片 |
 2026-11-27 每日精选补入 opengame：它不是再做一个 Agent，而是给已有编码 Agent 配游戏工作室工具链。和 ohmygame 的一体化桌面应用不同，这里强调 25 个模板和上架路径；传播帖里的「一键复刻 GTA6 / 黑神话」与 README 不符，应按模板 remix 理解。
 
 ### 分析
@@ -134,6 +135,8 @@
 2026-12-16 每日精选补入 low-sun 和 starglade-astra。Low Sun 与 amsterdam-racer、cloud-pass 同属浏览器驾驶或骑行展示，但有完整开源源码和自研 WebGL2 引擎，并加入撞车变形玩法。Starglade 是浏览器 5v5 MOBA，带可自托管的联机服务端，完成度较高，但未声明许可证，仓库以打包产物为主。
 
 2026-12-17 每日精选补入 physika、blender-anything、anyone3d、broken-sky 和 voxagame。Physika 是面向 Agent 的 Blender 物理与断裂引擎，库内此前没有同类；和 three-voxel-destruction 的浏览器体素破坏相比，它面向 Blender 和离线烘焙，错误报告以 JSON 返回。BLENDER-ANYTHING 和 Anyone3D 都是 Blender 方向的 Agent 技能：前者从手机视频测量式重建场景，和 cadground 的扫描测量重建相近；后者从一张人像生成带表情的头部。Broken Sky 是 AI Agent 团队在 UE5 中长期迭代出的在线 MMO，源码和美术开放，体量远大于 starglade-astra。VoxaGame 与 ohmygame 同属本机 AI 游戏工作室，增加了多引擎路由和隔离副本试玩，但关注度低。
+
+2026-12-18 每日精选补入 cinematic-city-blender。它和 blender-anything 同属 Claude Code 驱动的 Blender 工作流，也都从视频反推相机：blender-anything 重建真实场所的可编辑场景，Cinematic City 追求电影感的程序化镜头，并附带 15 章指南。和 blender-skills 的通用技能包相比，它是围绕一个完整 8K 案例打磨的单一方法包。
 
 ## 研发效率
 
@@ -417,6 +420,7 @@
 | omega | TypeScript 运行时（Node 22.18+），持久化工作流、运行时日志、Omega Memory，Studio 与 CLI | 长期运行、崩溃可恢复、带长期记忆的多 Agent 团队 | ★363，v1.0.1；基准为内部密封评测自报 | Apache-2.0 | 构建要跑数小时到数天的多 Agent 系统 |
 | sleepytoken | Rust CLI，读取笔记和 Agent 会话，多 Agent 并行与接力 | 夜间用掉即将重置的剩余订阅额度，自动选题并实现 | ★1,575，2026-12-08 建仓 | MIT | 想利用闲置编码 Agent 额度 |
 | orbi | Python（3.14+），GitHub Issues 作为唯一状态存储，Pi 执行，systemd/launchd 调度 | Issue 打 ai-ready 标签后自动实现、开 PR，经独立审查和合并门禁后合并，发布由人决定 | ★270，2026-08-24 建仓；评论区发现 | AGPL-3.0 | 想在 GitHub 上自托管从 Issue 到合并 PR 的自动交付 |
+| openbot-copilotkit | TypeScript 后端 + AG-UI + MCP，每个 Bot 独立容器电脑，Docker Compose / Kubernetes 部署 | 可自托管的 AI 同事工作区，多前端接入，带权限、审批和审计 | ★16.0k，仓库 2026-08 建仓，2026-12-17 发布；Intelligence 单独授权 | MIT（CopilotKit Intelligence 单独授权） | 团队自托管 AI 同事并接入已有 Agent 平台 |
 
 2026-11-30 每日精选补入 forgebraid：桌面端项目树加 Agent 资料中心，重点是看清仓库和会话/记忆，并安全搬家，而不是并行调度。和 icons8-hub、paradev、coincide 不互相替代；和 sessionly、swarmy 也不是同一层。
 
@@ -460,6 +464,8 @@
 2026-12-15 每日精选补入 omega 和 sleepytoken。Omega 是 Future AGI 开源的长期运行多 Agent 框架，自带持久化、记忆和终端 Agent，和 loopx、vercel-eve 同属长程 Agent 运行时；原帖的「exactly-once」说法与仓库文档不一致，基准为内部自报。sleepytoken 以剩余订阅额度为预算，夜间从个人笔记选题并交给多个编码 Agent，和 andon、agent-autoloop 的无人值守运行相比更偏「利用闲置额度」。
 
 2026-12-16 每日精选从 Sakana Code 发布帖评论区补入 orbi。Orbi 与 andon、mastra-factory 同属把 issue 自动变成 PR 的软件工厂，特点是只用 GitHub Issues 记录状态，由 Pi 执行，并把独立审查和合并门禁作为核心；要求 Python 3.14+，许可证为 AGPL-3.0。
+
+2026-12-18 每日精选补入 openbot-copilotkit。它和 agentes-chat 最接近，都让人和多个 AI 同事在同一工作区协作并带审批；OpenBot 更偏企业部署，前端覆盖 Slack、Teams 和移动端，并可接入多家托管 Agent 平台，但记忆和部分治理依赖单独授权的 CopilotKit Intelligence。和 superhive 相比，SuperHive 强调把本机已登录的编码 Agent 拉进共享房间。
 ## 大模型工具
 
 范围：category=llm-tools
@@ -578,6 +584,12 @@
 | pubbug | Next.js + 本地 Companion 调用 Codex/Claude Code/Antigravity，MCP，浏览器扩展 | 审查论文中的数字和源数据，程序独立重算 Agent 提出的证明，社区复核 | ★7，2026-12-13 建仓 | MIT | 投稿前自查或公开审查论文数据 |
 | llm-for-zotero | Zotero 插件，可接 API、本地模型、Codex App Server、Claude Code | 在 Zotero 阅读器里问答、带可跳转引用，Agent 模式整理全库 | ★3,763；Agent 模式为 beta | AGPL-3.0 | 在 Zotero 里用 AI 阅读和整理文献 |
 | ruddle | 闭源 macOS 设计工作区，接 Codex、Claude Code、Antigravity，设计和代码存 Git | 点选元素给 Agent 留言做 UI 设计和原型，动效板做带声音的发布片 | 商业订阅，7 天试用；评论区发现 | 闭源 | 想在画布上指给 Agent 看并做设计和动效的 Mac 用户 |
+| mistral-5-nemochonk | 从零预训练 MoE，shortcut MoE + MTP + GDP 线性注意力混合，MXFP4，vLLM 分支 | Nano 95.2B/6.7B 激活单卡可跑，Flash 422.1B/24.1B 激活；1M 上下文，图文输入，推理强度可调 | 预览版；基准为模型卡引用的 AA 评测 | Mistral 5 Ecosystem Open-Weight License（MaaS 和年收入超 10 亿美元组织需另签约） | 自托管的前沿级开放权重模型 |
+| paperdraw | Claude Code/Codex harness，Markdown 角色与指南 + Python 脚本，多画师并行 | 论文 Figure 1、实验图、表格和附录的绘制、挑选、校对和 LaTeX 安装 | ★629，2026-12-16 建仓 | Apache-2.0（依赖 PyMuPDF 为 AGPL） | 给论文做出版级矢量配图 |
+| embeddinggemma-biomed | Gemma 4 架构多模态嵌入，2.7 亿文本 / 4.4 亿图文，768 维，8192 token | 医学影像、临床文本和单细胞数据的本地检索、分类和 RAG | 2026-12-17 发布；基准为官方博客自报；模型卡需申请访问 | HAI-DEF Terms of Use | 医院内网或端侧的私有医学检索 |
+| perplexity-hydra-1-flash | 321B MoE，基于 GLM-5.3-Flash 异步强化学习后训练；Rust 研究 harness | 单 Agent 或多 peer 协作的网页研究，peer 间共享消息板 | harness ★79；评测为模型卡所列 | 权重 MIT；harness Apache-2.0 | 自托管或经 API 使用的多 Agent 深度研究 |
+| caramel-2 | 1.1B TTS，Python + MLX，声学模型 + 流匹配 + 声码器，多候选择优 | Apple Silicon 离线合成，两个英语声音、六种语气、犹豫和停顿 | ★682；WER 和 UTMOS 为自报 | Apache-2.0 | Mac 上本地、接近真人表达的语音合成 |
+| chonkengine-dual-sparks | C++20/CUDA，MXFP4/MXFP8，MTP 投机解码，双 DGX Spark RoCEv2 TP=2 | NemoChonk Nano 的专用推理服务，支持图像和 1M 上下文 | ★1，评论区发现；性能为自报 | Apache-2.0 | 在 DGX Spark 或 Blackwell 上部署 NemoChonk Nano |
 
 ### 分析
 2026-11-29 每日精选补入 llm.asm、Sage-Med-Preview、OS-Omni、Songe、demo-studio、openset-llm 和 FLYX。llm.asm 把小模型推理压到纯汇编和裸机，和 llama.cpp 不是同一类日常引擎；openset-llm 是 llama.cpp 分支上专攻无 GPU、8GB 跑三值 27B 的补丁，标题速度绑定 AVX-512 且为自报；FLYX 则是面向 NVIDIA 的单文件 GPU 引擎。Songe 补上「在本机 Agent 使用中持续改进本地模型」这一层，效果还没有公开基准。demo-studio 和已有的 product-demo-agent-toolkit 一样录真实产品，但更强调计划、预演和镜头质检。Sage-Med-Preview 是实验室医学多模态权重，成绩为自报，和 LingSante 系列对照时要注意它几乎没有可查源码。OS-Omni 是跨平台 Computer-Use 评测，和库内那些操控工具不是一类。
@@ -620,6 +632,8 @@
 2026-12-16 每日精选补入 cadground、pubbug 和 llm-for-zotero。CADground 让 Agent 驾驶虚拟无人机在真实扫描里测量和重建 CAD，和 lato-2、idol 这类三维生成工具用途不同。PubBug 专注核对论文数字和源数据，由程序重算证明，和写审稿意见的 ingar30-reviewer 互补。LLM for Zotero 嵌在 Zotero 阅读器里帮助阅读和整理文献，约 3.8k 星，但不是当天发布的新项目。
 
 2026-12-17 每日精选从 Cinetic v3 发布帖评论区补入 ruddle，并更新 cinetic 到 v3。Cinetic v3 新增独立的 cinetic-studio 技能，不绑定渲染器，并加入合成工具、声音与画面同步和导出检查。Ruddle 是闭源 Mac 设计工作区，把界面设计、原型和动效视频放在一起，作者在评论区称它适合配合 Cinetic；没有源码，只做轻量分析。
+
+2026-12-18 每日精选补入 mistral-5-nemochonk、paperdraw、embeddinggemma-biomed、perplexity-hydra-1-flash、caramel-2，以及从 Mistral 发布帖评论区发现的 chonkengine-dual-sparks。Mistral 5 Flash 与库内 deepseek-v4-1-flash-1214 直接竞争：模型卡显示两者综合指数接近，但 Flash 的编程 Agent 指数落后；Nano 主打单张数据中心 GPU。Hydra 1 Flash 是在 GLM-5.3-Flash 上做多 Agent 强化学习后训练的研究模型，和 deep-research 类技能不同，它同时提供模型和 harness。EmbeddingGemma for Biomedicine 是库内首个医学嵌入模型，和 sage-med-preview 等生成式医疗模型互补。PaperDraw 专注论文配图，和 paper-orchestra 的完整投稿流程、pubbug 的论文数据审查互补。Caramel-2 是本地 TTS，和 amphionlive 的全双工语音对话 Agent 用途不同。
 
 ## 其他（未做对比）
 

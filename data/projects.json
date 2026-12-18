@@ -1,33 +1,33 @@
 {
   "meta": {
-    "generated_at": "2026-12-17",
+    "generated_at": "2026-12-18",
     "timezone": "Asia/Shanghai",
-    "projects_total": 443,
+    "projects_total": 451,
     "category_counts": {
-      "game": 78,
-      "agent-eng": 185,
-      "llm-tools": 110,
+      "game": 79,
+      "agent-eng": 186,
+      "llm-tools": 116,
       "other": 70
     },
     "subcategory_counts": {
       "dev-efficiency": 92,
       "phone-computer-use": 34,
-      "agent-fleet": 59
+      "agent-fleet": 60
     },
     "origin_counts": {
-      "reply-on-popular-post": 30,
+      "reply-on-popular-post": 31,
       "bookmark": 177,
-      "daily-digest": 215,
+      "daily-digest": 222,
       "bookmark+daily-digest": 14,
       "daily-digest+reply-on-popular-post": 5,
       "user-request": 1,
       "user-request+bookmark": 1
     },
     "analysis_counts": {
-      "full": 354,
+      "full": 362,
       "light": 89
     },
-    "analysis_updated_at": "2026-12-17"
+    "analysis_updated_at": "2026-12-18"
   },
   "projects": [
     {
@@ -767,6 +767,63 @@
         ],
         "comparison": "和 poke-bonk、hard-rock-hero、sapper-minesweeper 等同属可在浏览器里直接玩的成品小品，但 Cinderwatch 有 MIT 源码和 GitHub Pages 预览，比很多闭源演示更容易学习。它不是 opengame 那种可复用工作室，也不是大型 3A 管线。若想打开玩一局等距塔防，用这条；若想批量生产并上架小游戏，用 opengame。",
         "researched_at": "2026-11-30"
+      }
+    },
+    {
+      "id": "cinematic-city-blender",
+      "name": "Cinematic City（cinematic-blender-shots）",
+      "summary": "用 Claude Opus 5.5 在 Claude Code 里全程写代码，在无风扇 MacBook Air M5 上渲染的 10 秒真 8K 曼哈顿航拍镜头，以及把整套方法封装成的 Claude Code 技能 cinematic-blender-shots。场景全部程序化生成，没有下载任何素材。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "mit",
+        "blender",
+        "python",
+        "claude-code",
+        "skill",
+        "程序化生成",
+        "电影感",
+        "3d",
+        "渲染"
+      ],
+      "source_url": "https://github.com/Prithvi-Web/cinematic-city-blender",
+      "preview_url": "https://github.com/Prithvi-Web/cinematic-city-blender/releases/latest/download/Cinematic_City_8K_24fps.mp4",
+      "post_url": "https://x.com/fan1769311/status/2133220545638646263",
+      "author": "Prithvi-Web（GitHub）",
+      "models": [
+        "Claude Opus 5.5"
+      ],
+      "first_seen": "2026-12-17",
+      "origin": "daily-digest",
+      "stars": 234,
+      "notes": "2026-12-17（美西）查询 GitHub API：234 星，2026-12-16 05:16 UTC 建仓，MIT。未找到作者本人的原帖；post_url 填 12 月 16 日的中文介绍帖（764 赞），12 月 17 日另有 @AdityaUmale17 的汇总帖（231 赞）等讨论。README 注明构图、街道布局和运镜复刻自 Abrar Ahmed 的 CINEMATIC CITY，并致谢原作者。场景规模、耗时和 token 来自 README 自报。需要 Blender 5.3+，只在 macOS 上测试过。8K 成片和 .blend 下载链接已确认可访问。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Blender 5.3+ 的 Python 程序化建模：source/ 下有 scene.py、lib/ 材质库、fx/ 蒸汽模拟和 pipeline/ 后期合成，材质和招牌纹理由脚本生成。用 matchmove 从参考视频跟踪特征点，反推相机路径、焦距和真实尺寸；通过测量人物影子的方向估计太阳位置。雾气和光柱不在 Blender 中渲染，而是后期用太阳阴影图计算。",
+        "method": "先用灰盒确定正确的相机和光照，再逐步增加细节；给每个部件一个随机数，让材质颜色略有差异。多个 Claude Agent 分工：13 个建模、4 个审查、4 个修复，审查者按 8K 实际像素逐块检查画面。技能包包含方法、测量工具、49 种材质、35 种屋顶道具、渲染脚本和 15 章指南，可迁移到用户自己的镜头。",
+        "features": [
+          "可从源码重建完整城市，也可下载 1.2 GB 的成品 .blend",
+          "8K 和 4K 成片下载",
+          "Claude Code 技能：用自然语言或参考视频生成电影感 Blender 镜头",
+          "harbour 和 village 两个示例项目",
+          "15 章图文指南，包括失败案例清单，不用 Claude 也能手工照做"
+        ],
+        "highlights": [
+          "自报：7,496,077 个三角面、5,454 个物体、1,311 名行人、150 辆车，0 个下载素材",
+          "自报：7680×3216、24 fps、240 帧，Cycles 渲染约 17.5 小时，在 MacBook Air M5 16 GB 上完成",
+          "自报：本片用了 21 个 Agent、约 670 万 token；村庄和港口静帧各由 1 个 Agent 在 31 分钟和 23 分钟内完成",
+          "自报：相机解算误差约三分之一个像素，太阳方向由六个人影确定到 1 度以内"
+        ],
+        "limitations": [
+          "README 自述仍有不足：陡峭街墙的砖面像胶合板，骑车人不踩踏板，信号灯不变，人物没有面部",
+          "只在 Blender 5.3.1 和 macOS 上测试，Windows 建议直接打开成品场景",
+          "8K 渲染内存吃紧，16 GB 笔记本峰值约 17 GB",
+          "技能依赖 Claude Code，需要付费",
+          "构图来自他人作品，二次分享需保留原作者署名"
+        ],
+        "comparison": "和 blender-anything 同属 Claude Code 驱动的 Blender 工作流，并都用到从视频反推相机：blender-anything 重建真实场所的可编辑场景，Cinematic City 追求电影感的程序化镜头和成片。和 blender-skills（28 个通用 Blender 技能）相比，它是围绕一个完整案例打磨的单一方法包。和 crimson-loong、port-of-halvard 等纯代码程序化动画相比，它输出的是 Blender 场景和离线渲染的 8K 成片，并附带可复用技能。",
+        "researched_at": "2026-12-18"
       }
     },
     {
@@ -11229,6 +11286,59 @@
       }
     },
     {
+      "id": "openbot-copilotkit",
+      "name": "OpenBot（CopilotKit）",
+      "summary": "CopilotKit 推出的可自托管 AI 同事工作区：内置 Bot 或接入已有 Agent，每个 Bot 有自己的电脑和浏览器，通过 AG-UI 和 MCP 连接，提供网页、桌面、移动端以及 Slack、Teams 前端，并带权限、审批和审计。",
+      "category": "agent-eng",
+      "subcategory": "agent-fleet",
+      "tags": [
+        "开源",
+        "mit",
+        "ai同事",
+        "工作区",
+        "ag-ui",
+        "mcp",
+        "自托管",
+        "多智能体",
+        "产品发布"
+      ],
+      "source_url": "https://github.com/CopilotKit/OpenBot",
+      "preview_url": "https://open.bot",
+      "post_url": "https://x.com/0penBot/status/2133578266573447256",
+      "author": "CopilotKit（@0penBot）",
+      "models": [],
+      "first_seen": "2026-12-17",
+      "origin": "daily-digest",
+      "stars": 15978,
+      "notes": "2026-12-17（美西）查询 GitHub API：15,978 星，仓库 2026-08-17 建仓，TypeScript，MIT；最新版本 v1.2.24 发布于 2026-12-16 20:05 UTC。CopilotKit Intelligence（记忆、自动学习和治理服务）单独授权。发布帖 2026-12-17 15:01 UTC（美西 07:01），约 175 赞。评论区有人指出名称与 openbot-hub/openbot 冲突。https://open.bot 已确认可访问。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "TypeScript 后端提供工作区 API 和内置 Bot，Agent 通过 AG-UI 接入，工具通过内置连接器和 MCP 接入。每个 Bot 的电脑是独立容器，带自己的 Chromium、登录状态和工作区；也可接 Daytona、E2B、Modal 等外部沙箱。每次工具调用经网关按策略判断并写审计记录。PostgreSQL 存储配置和决策记录，部署用 Docker Compose 或 Kubernetes Helm。",
+        "method": "人在任一前端与 Bot 对话，Bot 在自己的电脑上使用浏览器和工具，需要发送等操作时等待审批，人可随时接管。外部 Agent 可托管在 Bedrock AgentCore、Claude Managed Agents、Gemini 平台、LangChain 或 Foundry 上，通过 AG-UI 接入同一工作区。密钥库可接 1Password、HashiCorp Vault 或 AWS Secrets Manager。",
+        "features": [
+          "Mac、Windows、网页、iOS、Android、Slack 和 Teams 前端",
+          "内置 Bot 或自带 Agent，模型和执行平台可自选",
+          "每个 Bot 独立电脑，或共享电脑评估模式",
+          "工具权限、动作策略、审批和审计",
+          "企业版提供公司登录、角色和治理",
+          "个人版在本机启动一个助手"
+        ],
+        "highlights": [
+          "GitHub 约 1.6 万星",
+          "README 称发布为签名镜像和 Helm chart",
+          "支持接入多家 Agent 托管平台"
+        ],
+        "limitations": [
+          "记忆、自动学习和部分治理依赖单独授权的 CopilotKit Intelligence",
+          "评估用的共享电脑模式会让一个 Bot 读到他人文件，README 建议正式使用沙箱模式",
+          "仓库 8 月已建，本次是产品发布而非首次开源",
+          "名称与其他 OpenBot 项目冲突"
+        ],
+        "comparison": "和 agentes-chat 最接近，都是人和多个 AI 同事在同一工作区协作并带审批；OpenBot 更偏企业部署，前端覆盖 Slack、Teams 和移动端，并接入多种托管 Agent 平台。和 superhive 相比，SuperHive 强调把本机已登录的编码 Agent 拉进共享房间，OpenBot 提供自带电脑的 Bot 和工作区治理。",
+        "researched_at": "2026-12-18"
+      }
+    },
+    {
       "id": "openduet-copilotkit",
       "name": "OpenDuet (CopilotKit)",
       "summary": "可自托管的开源 agent 模板，agent 主动推进、人可随时插手。",
@@ -12837,6 +12947,62 @@
       }
     },
     {
+      "id": "caramel-2",
+      "name": "Caramel-2",
+      "summary": "naklecha 发布的 11 亿参数开源文本转语音模型，在 Apple Silicon Mac 上用 MLX 离线运行：两个英语声音、六种语气，能表现犹豫、停顿、笑和呼吸。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "apache-2.0",
+        "tts",
+        "语音合成",
+        "mlx",
+        "apple-silicon",
+        "本地运行",
+        "python"
+      ],
+      "source_url": "https://github.com/naklecha/caramel-2",
+      "preview_url": "https://cloudy.so/caramel",
+      "post_url": "https://x.com/naklecha/status/2133038098212684116",
+      "author": "naklecha（@naklecha，Cloudy）",
+      "models": [
+        "Caramel-2"
+      ],
+      "first_seen": "2026-12-17",
+      "origin": "daily-digest",
+      "stars": 682,
+      "notes": "2026-12-17（美西）查询 GitHub API：682 星，2026-12-16 01:37 UTC 建仓，Apache-2.0；Hugging Face naklecha/caramel-2 为 Apache-2.0。发布帖 2026-12-16 03:14 UTC（美西 2026-12-15 19:14），早于本次窗口，但热度很高（约 1.1 万赞、532 回复），12 月 17 日仍有社区移植讨论，库内此前未收录。WER、UTMOS 和速度来自 README 自报。试听页 https://cloudy.so/caramel 已确认可访问。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Python + MLX 实现。caramel.py 中包含 Transformer 声学模型、瓶颈量化器（BottleneckQuantizer）、补丁编码器和流匹配式的 FlowEstimator，再由单独的声码器输出 48 kHz 音频。默认每句生成四个候选，按单声部清晰度、停顿干净程度、说话人匹配和语速一致性打分，保留最好的一个，最后做响度归一。",
+        "method": "文本经分词后由声学模型生成声学表示，声码器解码成波形。支持 Python 流式输出，按块解码。权重约 2.4 GB。官方只在 Mac 上测试；README 提到可尝试 MLX 的 CUDA 版本或由编码 Agent 协助移植。",
+        "features": [
+          "两个英语声音：caramel-2-female 和 caramel-2-male",
+          "六种语气：normal、thinking、happy、excited、serious、shout",
+          "文本内插入 <p:200>、<p:500>、<p:900> 停顿提示，可直接写出 um、I... 等犹豫",
+          "--seed 换一种演绎，--best-of 1 只生成一遍",
+          "命令行、Python CaramelEngine 和本地网页界面 web.py",
+          "输出 48 kHz WAV，完全离线"
+        ],
+        "highlights": [
+          "发布帖约 1.1 万赞，约 1 万收藏",
+          "自报：两个声音各读 90 段、近 2 万词，平均 WER 3.60%，UTMOS 自然度 3.74",
+          "自报：M3 Pro 上流式输出约 0.2 秒听到第一段声音，内存峰值 5.3 GB",
+          "社区在评论区发布了 Windows PyTorch 移植和带图形界面的 Windows 版本"
+        ],
+        "limitations": [
+          "只支持英语",
+          "只在 Apple Silicon 上官方测试",
+          "README 自述长回复错误较多（WER 8.5%），数字和字母约十分之一出错",
+          "停顿标记只是提示：145 次中只有 23 次落在目标长度 0.1 秒以内",
+          "作者说明尚未与其他语音模型并排比较，「state-of-the-art」只是作者的判断"
+        ],
+        "comparison": "和 amphionlive 都是开源语音模型，但 AmphionLive 是全双工对话 Agent 并能调用编码 Agent，Caramel-2 专注本地高质量文本转语音。和 phonic-1 语音演示（iOS 接入示例）、earshot（给编程 Agent 的本地听音和合成工具）相比，Caramel-2 提供独立的 1.1B 语音合成模型和权重，主打接近真人的表达。",
+        "researched_at": "2026-12-18"
+      }
+    },
+    {
       "id": "cicada-知了",
       "name": "Cicada / 知了",
       "summary": "开源会议纪要与同声传译客户端，读系统声音、实时字幕与本地纪要，支持多会议平台。",
@@ -13168,6 +13334,63 @@
         ],
         "comparison": "与 llama-cpp（通用底座）相比，edge0 是为自家 latent-MoE 模型定制的流式推理栈，换来的是在单卡上跑更大的模型；与库内 latent-sparse-attention（长上下文注意力研究）、kimi-k3-in-c（单模型 C 实现）同属推理效率方向，但 edge0 同时提供了可用的模型权重。要本地跑最强编程模型选 edge0，要广泛兼容选 llama-cpp。",
         "researched_at": "2026-11-14"
+      }
+    },
+    {
+      "id": "embeddinggemma-biomed",
+      "name": "EmbeddingGemma for Biomedicine",
+      "summary": "Google DeepMind 发布的开放生物医学多模态嵌入模型：基于 Gemma 4，把医学影像、临床文本和单细胞基因表达映射到同一个 768 维空间，用于本地、离线的检索、分类、聚类和 RAG。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开放权重",
+        "嵌入模型",
+        "多模态",
+        "医疗",
+        "rag",
+        "端侧",
+        "gemma",
+        "google-deepmind",
+        "模型发布"
+      ],
+      "source_url": "https://huggingface.co/google/embeddinggemma-biomed",
+      "preview_url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "post_url": "https://x.com/GoogleDeepMind/status/2133608262620561906",
+      "author": "Google DeepMind（@GoogleDeepMind）",
+      "models": [
+        "EmbeddingGemma for Biomedicine",
+        "Gemma 4"
+      ],
+      "first_seen": "2026-12-17",
+      "origin": "daily-digest",
+      "stars": null,
+      "notes": "2026-12-17（美西）发布，博客日期为 Dec 17, 2026。发布帖约 1,664 赞、104 回复。Hugging Face 模型卡需要申请访问，未能读取，规格和基准来自官方博客。许可为 HAI-DEF Terms of Use，不是标准开源许可。权重同时在 Gemini 平台和 Kaggle 提供。stars 不适用（非 GitHub 项目）。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "基于 Gemma 4 架构的多模态嵌入模型，采用 EmbeddingGemma 2 的紧凑端侧结构。模块化编码器：只加载文本时为 2.7 亿参数，文本加图像为 4.4 亿；统一检查点共 7.4 亿参数，保留了 3 亿参数的音频编码器以兼容工具链。上下文 8,192 token；用 Matryoshka 表示学习，可把向量截断到 512 或 256 维。",
+        "method": "在多种医学模态上训练，把胸片、乳腺钼靶、皮肤照片、病理切片、临床笔记和单细胞表达放进同一嵌入空间，便于跨模态检索。面向医院内网、工作站或手机的本地部署，可与 MedGemma 2 组合成可追溯来源的 RAG。",
+        "features": [
+          "医学影像与文本的跨模态检索、相似病例搜索",
+          "临床文本分类和聚类",
+          "单细胞数据的线性探针任务",
+          "与 MedGemma 2 配合做本地 RAG",
+          "支持 Transformers、Sentence Transformers、LiteRT-LM、vLLM、SGLang、MLX、llama.cpp 和 Ollama",
+          "官方博客提供胸片分类、相似病例、临床指南检索和数字病理四个交互演示"
+        ],
+        "highlights": [
+          "官方博客自报：在模型卡 33 项主要生物医学基准中的 32 项超过基线",
+          "官方博客自报：在 27 项影像和临床文本任务中的 26 项超过体量近两倍的 MedSigLIP；6 项单细胞任务全部领先 scFoundation、Geneformer 等专用模型",
+          "官方博客自报：MedGemma 2 26B A4B 只取前 5 条检索记录时，合成纵向病历问答准确率 95.0%，全部相关记录直接给出时为 97.4%",
+          "官方博客：文本约 550 MB，文本加图像约 880 MB，LiteRT-LM 端侧压缩版低于 200 MB"
+        ],
+        "limitations": [
+          "基准均为官方自报，未独立验证",
+          "HAI-DEF 使用条款，模型卡需申请访问",
+          "只做嵌入和检索，不是生成或诊断模型",
+          "官方说明演示仅供示意，不是成品或获批产品"
+        ],
+        "comparison": "和库内 sage-med-preview、lingsante-3-1-air-vl 同属医疗多模态模型，但后两者是生成式问答和报告模型，EmbeddingGemma for Biomedicine 是轻量嵌入模型，负责检索和分类，可与生成模型配合。和 hydrogen-1-0（化学、材料、生命科学生成模型）领域相邻但任务不同。库内此前没有专门的医学嵌入模型。",
+        "researched_at": "2026-12-18"
       }
     },
     {
@@ -14684,6 +14907,64 @@
       }
     },
     {
+      "id": "mistral-5-nemochonk",
+      "name": "Mistral 5 Nano / Flash（NemoChonk Preview）",
+      "summary": "Mistral 与 NVIDIA 通过 Nemotron Coalition 联合预训练的开放权重 MoE 预览模型：Nano 为 95.2B 总参、6.7B 激活，单张 H100/H200 可跑；Flash 为 422.1B 总参、24.1B 激活。两者都支持 1M 上下文、文字和图像输入，推理强度可按请求设为 low/high/max。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开放权重",
+        "模型发布",
+        "moe",
+        "多模态",
+        "长上下文",
+        "mistral",
+        "nvidia",
+        "vllm",
+        "推理"
+      ],
+      "source_url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "preview_url": "https://huggingface.co/collections/mistralai/mistral-5",
+      "post_url": "https://x.com/MistralAI/status/2133629913743663493",
+      "author": "Mistral AI（@MistralAI）",
+      "models": [
+        "Mistral 5 Nano",
+        "Mistral 5 Flash"
+      ],
+      "first_seen": "2026-12-17",
+      "origin": "daily-digest",
+      "stars": 32,
+      "notes": "2026-12-17（美西）查询 GitHub API：推理仓库 mistral/Mistral5-NemoChonk-Preview 32 星，2026-12-17 10:39 UTC 建仓，为 vLLM 分支，Apache-2.0。权重许可为 Mistral 5 Ecosystem Open-Weight License（修改版 MIT）：做模型即服务业务或年收入超过 10 亿美元的组织需与 Mistral 另行签约。Flash 权重：https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview 。发布帖 2026-12-17 18:26 UTC（美西 10:26），约 1.09 万赞、365 回复；此前 15:27 UTC 有一条磁力链接预告帖。基准数字引自模型卡列出的 Artificial Analysis 评测，属官方公布。预览版。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "从零预训练的 MoE：Nano 有 72 个子层，Flash 有 92 个；每层 512 个路由专家取 top-10，另有一个共享专家，并使用 shortcut MoE、从头训练的多 token 预测（MTP）和 GDP 线性注意力混合结构。用 Muon 优化器（路由器部分用 AdamW）以 MXFP8 精度训练，Nano 权重为 MXFP4。词表约 26.2 万（n4-v6）。官方推理代码是一个 vLLM 分支，支持 MTP 3 token 投机解码。",
+        "method": "两阶段 70/30 数据配比预训练，再按 Mistral 以往版本的对齐和安全流程做后训练。Nano 总参 95.2B、激活 6.7B，约 58 GiB MXFP4，单张 H100 或 H200 即可部署；Flash 总参 422.1B、激活 24.1B，约 241 GiB，需 8×H100、4×H200 或 2×B200/B300。每次请求可指定推理强度，默认 high。",
+        "features": [
+          "文字和图像输入，文字输出",
+          "1M token 上下文，面向长文档和长程 Agent 会话",
+          "推理强度 low/high/max 可调",
+          "约 50 种语言",
+          "vLLM 分支提供源码编译和预编译版本，支持 Hopper 和 Blackwell",
+          "Hugging Face 集合提供两个模型的权重"
+        ],
+        "highlights": [
+          "模型卡（AA Intelligence Index v5.0.2）：Nano 35.7，高于 Inkling 2 Small 的 30.7 和 Qwen4 35B A3B 的 24.7",
+          "模型卡：Flash 40.4，略低于 DeepSeek V4.1 Flash 1214 的 40.6，高于 GLM-5.3 的 31.3 和 Amazon Ergo 的 38.0",
+          "模型卡：Flash 的 Coding Agent Index 为 43.1，低于 DeepSeek V4.1 Flash 1214 的 49.0；防御向 Cyber Index 为 65.0，高于两个对比模型",
+          "发布帖约 1.09 万赞"
+        ],
+        "limitations": [
+          "预览版",
+          "许可不是标准开源许可：模型即服务业务和年收入超过 10 亿美元的组织需要另行签约",
+          "模型卡写明初步评测中攻击性网络安全能力不是同类最佳，也会产生错误或编造内容",
+          "Flash 在 Coding Agent Index 和 Terminal-Bench 上落后于 DeepSeek V4.1 Flash 1214",
+          "Flash 部署需要多张数据中心 GPU"
+        ],
+        "comparison": "和库内 mistral-large-4 同为 Mistral 开放权重，但 NemoChonk 是新的 Mistral 5 系列 MoE 预览版，Nano 主打单卡低成本，Flash 主打前沿水平。和 deepseek-v4-1-flash-1214 直接竞争：模型卡显示 Flash 的综合指数与之接近，编程 Agent 指数落后。和 inkling-2-mini、edge0 相比，NemoChonk 面向数据中心部署，不以笔记本或单张消费级显卡为目标。",
+        "researched_at": "2026-12-18"
+      }
+    },
+    {
       "id": "mistral-large-4",
       "name": "Mistral Large 4",
       "summary": "Mistral 开放权重的大模型，主打编程与防御性网络安全。",
@@ -15037,6 +15318,64 @@
       }
     },
     {
+      "id": "paperdraw",
+      "name": "PaperDraw",
+      "summary": "给 Claude Code、Codex 等编码 Agent 用的论文配图 harness：多个「画师」并行绘制同一张 Figure 1，作者挑选后继续修改，再由两个模型和脚本校对，最后装入 LaTeX。覆盖 Figure 1、实验图、实验表格和附录。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "apache-2.0",
+        "python",
+        "科研",
+        "论文配图",
+        "latex",
+        "claude-code",
+        "codex",
+        "多智能体",
+        "skill"
+      ],
+      "source_url": "https://github.com/xzx34/PaperDraw",
+      "preview_url": "",
+      "post_url": "https://x.com/xzx34/status/2133340668517093387",
+      "author": "xzx34（@xzx34）",
+      "models": [
+        "Claude Code",
+        "Codex"
+      ],
+      "first_seen": "2026-12-17",
+      "origin": "daily-digest",
+      "stars": 629,
+      "notes": "2026-12-17（美西）查询 GitHub API：629 星，2026-12-16 21:50 UTC（美西 13:50）建仓，Python 3.10+，Apache-2.0；依赖 PyMuPDF 为 AGPL。原帖 2026-12-16 23:17 UTC（美西 15:17），略早于本次约 24 小时窗口，但 12 月 17 日讨论较多，库内此前未收录。约 853 赞、18 回复。耗时和 token 用量来自 README 自报。未查到独立演示页，示例图在仓库 docs/。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Python 3.10+ 脚本加 Markdown 角色说明和绘图指南，以 SKILL.md 接入 Claude Code 或 Codex。主对话只负责与作者沟通、分派任务和展示图片；规划、绘图、校对和安装由独立调用完成，每次只拿到所需材料。图用网页、Python 脚本或 LaTeX 表格绘制，导出为嵌入字体的矢量 PDF。",
+        "method": "流程为：四个画师并行画 Figure 1 → 作者并排挑选 → 规划其余图表的结论、数据、图型和配色 → 每张图由两个画师绘制 → 原画师按作者意见修改 → 两个模型和 figcheck.py 对照论文与数据校对 → 把图、图注和重建命令装入 LaTeX → 附录图简化处理。参考图用来传达配色深度、布局密度等难以用文字描述的审美标准；作者的意见按原意传达给画师。",
+        "features": [
+          "Figure 1、实验图、实验表和附录的绘制与安装",
+          "多个模型家族可同时担任画师，增加初稿多样性",
+          "figcheck.py 检查 PDF：字体是否嵌入、字号下限、文字重叠和越界、线宽下限",
+          "kinds/ 下四份指南和 STANDARDS.md 保存可编辑的审美偏好",
+          "支持 macOS、Linux、WSL，需要 Chrome/Chromium 和 tectonic 或 latexmk",
+          "首次调用前会列出所用模型服务，请作者授权读取稿件和数据"
+        ],
+        "highlights": [
+          "仓库一天内约 629 星",
+          "README 示例：Attention Is All You Need 的 Figure 1 重绘，从四个初稿中选出，经过一次校对和一次小修改",
+          "自报：示例的四个初稿各用 4 到 20 分钟，合计约 20 万输出 token 和 870 万输入 token（含重复读取的上下文）"
+        ],
+        "limitations": [
+          "token 消耗较大",
+          "审美判断依赖作者人工挑选",
+          "依赖 PyMuPDF（AGPL），闭源商用集成需注意",
+          "需要本机 LaTeX 和 Chrome 环境",
+          "仓库 2026-12-16 才建仓，仍处早期"
+        ],
+        "comparison": "和 paper-orchestra 都面向论文，但 PaperOrchestra 覆盖从想法到投稿稿件的完整流程并附带绘图，PaperDraw 只专注配图和表格，并强调多画师并行和人工挑选。和 catalex、papilot（论文编辑器）互补：它们改文字，PaperDraw 做图。和 norman-skill、teachable-figures、math-to-manim 相比，PaperDraw 面向正式论文的出版级矢量图，而不是教学图示或动画。",
+        "researched_at": "2026-12-18"
+      }
+    },
+    {
       "id": "paper-orchestra",
       "name": "PaperOrchestra",
       "summary": "Google Cloud AI Research 开源的多智能体框架：把研究想法和实验记录整理成符合会议模板的投稿级 LaTeX 稿，并可检索文献、生成图表。",
@@ -15129,6 +15468,62 @@
         ],
         "comparison": "库内没有另一个专门做「浏览器里预测下一笔」的小模型演示。它和 mood-recognition 类似，都是设备端小模型，但任务完全不同：一个读操作情绪，一个生成笔迹。和通用大模型工具也不是同一条线。想看笔迹续写，直接打开 Penna。",
         "researched_at": "2026-11-30"
+      }
+    },
+    {
+      "id": "perplexity-hydra-1-flash",
+      "name": "Perplexity Hydra 1 Flash",
+      "summary": "Perplexity 发布的 321B MoE 开放权重模型，基于 GLM-5.3-Flash 用大规模异步强化学习后训练，面向单 Agent 和多 Agent 的网页研究；同时开源 Rust 编写的 Hydra 研究 harness。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开放权重",
+        "mit",
+        "模型发布",
+        "强化学习",
+        "多智能体",
+        "深度研究",
+        "moe",
+        "rust",
+        "perplexity"
+      ],
+      "source_url": "https://github.com/perplexityai/hydra",
+      "preview_url": "https://huggingface.co/perplexity-ai/hydra-1-flash",
+      "post_url": "https://x.com/perplexity_ai/status/2133248476440117552",
+      "author": "Perplexity（@perplexity_ai）",
+      "models": [
+        "Hydra 1 Flash",
+        "GLM-5.3-Flash"
+      ],
+      "first_seen": "2026-12-17",
+      "origin": "daily-digest",
+      "stars": 79,
+      "notes": "2026-12-17（美西）查询 GitHub API：harness 仓库 perplexityai/hydra 79 星，2026-12-16 05:29 UTC 建仓，Rust，Apache-2.0；权重为 MIT。发布帖 2026-12-16 17:10 UTC（美西 09:10），早于本次约 24 小时窗口，但 12 月 17 日讨论较多，库内此前未收录。Perplexity 博客返回 403，训练和评测信息来自 Hugging Face 模型卡。技术报告 PDF 链接可访问。评测数字为官方模型卡所列（部分来自 Vals AI）。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "321B 参数 MoE，每层 288 个专家、每个 token 激活 8 个，基座为 GLM-5.3-Flash，权重为合并后的 FP8-GPTQ 量化格式。后训练为纯强化学习：rank-32 LoRA、带 top-k 分数中心化的 CISPO、混合推理强度训练，并用关键路径延迟和工具成本做奖励塑形；不对 Agent 之间的消息做监督。",
+        "method": "模型卡自报：约 2120 亿训练 token，在 1,000 张 GB300 上的 12,000 个沙箱中训练约 5 天。同一套权重的多个 peer 共享策略，执行网页搜索并在 JavaScript 沙箱中运行代码，通过共享消息板异步协作，由协调者给出最终答案。Rust harness 在本地运行 Agent 循环，推理走 OpenAI 兼容的 Chat Completions，网页研究可选 Perplexity Search。",
+        "features": [
+          "单 Agent 或协调者加多个 worker 的研究任务",
+          "hydra chat 交互式多 peer 会话，hydra run 命令行任务",
+          "可接 Perplexity、OpenAI、OpenRouter 或自建兼容服务",
+          "步数预算、轨迹记录和 Docker 沙箱说明",
+          "离线测试，不需要凭据"
+        ],
+        "highlights": [
+          "模型卡自报：WANDR 上单 Agent（K=1）比 GLM-5.3-Flash 高 35 个百分点以上，超过 Claude Sonnet 5.5，与 Claude Opus 5.5 相当且单任务成本更低",
+          "模型卡自报：high 强度下 K=1 到 K=4，平均奖励从 65.5% 升到 80.6%，建模延迟从 97 分钟降到 69.3 分钟，并可零样本推广到 K=8 和 K=16",
+          "Vals AI 评测（模型卡引用）：Legal Research Bench v2 上为开放权重第一（截至 2026-12-16），55.77%、每任务 0.09 美元，基座为 47.60%、0.23 美元",
+          "Vals AI 评测：Finance Agent v2.1 为 63.52%，基座为 60.59%"
+        ],
+        "limitations": [
+          "321B 模型本地部署需要多张高端 GPU",
+          "harness 原生运行时可按用户权限执行 Bash 和读写文件，官方建议放在一次性环境或 Docker 中",
+          "没有浏览器自动化",
+          "评测数字主要来自官方模型卡，未独立复现"
+        ],
+        "comparison": "和 gemini-demolab 的 deep-research 技能、deep-research-optimized 同属深度研究，但后两者是在现成编码 Agent 上运行的技能，Hydra 同时提供专门做过多 Agent 强化学习的开放权重模型和配套 harness。和 daisyrose-27b（只做强化学习的开放权重模型）一样强调强化学习后训练，但 Hydra 面向多 Agent 协作研究。和 mistral-5-nemochonk 相比，Hydra 是在已有基座上后训练的研究专用模型。",
+        "researched_at": "2026-12-18"
       }
     },
     {
@@ -16218,6 +16613,61 @@
         ],
         "comparison": "和 cicada-知了、hy-simulmt 同涉及语音：本项目是端侧小模型的游戏化演示，后两者是生产级的翻译和字幕。",
         "researched_at": "2026-11-10"
+      }
+    },
+    {
+      "id": "chonkengine-dual-sparks",
+      "name": "chonkengine-dual-sparks",
+      "summary": "社区作者为 Mistral 5 Nano（NemoChonk 95B）写的 C++20/CUDA 推理引擎，面向两台 DGX Spark 以 TP=2 通过 RoCEv2 互联运行，也支持单张 Blackwell GPU。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "apache-2.0",
+        "推理引擎",
+        "c++",
+        "cuda",
+        "dgx-spark",
+        "mistral",
+        "mtp",
+        "量化"
+      ],
+      "source_url": "https://github.com/totally-tim/chonkengine-dual-sparks",
+      "preview_url": "",
+      "post_url": "https://x.com/bruh_its_tim/status/2133656418536624191",
+      "author": "totally-tim（@bruh_its_tim）",
+      "models": [
+        "Mistral 5 Nano"
+      ],
+      "first_seen": "2026-12-17",
+      "origin": "reply-on-popular-post",
+      "stars": 1,
+      "notes": "在 Mistral 5 NemoChonk 发布帖的评论区发现。2026-12-17（美西）查询 GitHub API：1 星，2026-12-17 17:38 UTC 建仓，C++，Apache-2.0。基于作者的 qwengine-dual-sparks 和 satellitedown/cinference。性能和质量数字来自 README 自报。未查到演示链接。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "直接加载官方 safetensors 权重。实现 3 路 BF16 宽残差、32 层 GDP 线性注意力、8 层 NoPE 稀疏 MQA 注意力（带 FP8 Lightning Indexer 和分页 fp8 KV 缓存）、28 层 MXFP4 shortcut MoE 和 30 层 Pixtral 视觉编码器。使用 Blackwell 微缩放 Tensor Core 指令，TP=2 时把 mixer 和 MoE 的部分结果合并成一次 RDMA AllReduce。",
+        "method": "默认把稠密投影、GDP 投影和 lm_head 量化为 MXFP8，专家保持 MXFP4；内置 3 token MTP 草稿和 n-gram 提示查找，按批大小和温度自适应草稿深度，并用无损拒绝采样验证。支持连续批处理（最多 32 个并发请求）和 TinyLFU 基数前缀缓存，提供 OpenAI 和 SGLang 兼容的 HTTP 接口。",
+        "features": [
+          "双 DGX Spark TP=2，1M 上下文",
+          "单张 Blackwell GPU TP=1",
+          "图像输入",
+          "命令行、服务、基准和性能分析程序",
+          "质量评估脚本 quality_eval.py",
+          "可切回 BF16 做对照"
+        ],
+        "highlights": [
+          "自报：双 Spark 默认配置下单请求解码 88.1 到 97.5 tok/s，8 并发合计 247.6 tok/s",
+          "自报：4 张 RTX PRO 6000 上 B=1 不开 MTP 为 69.70 tok/s，MTP-3 为 155.65 tok/s",
+          "自报：默认精度配置在 174 个任务上答对 173 个，与 BF16 参考的 top-1 一致率 93.65%"
+        ],
+        "limitations": [
+          "只有 1 星，新项目，未经他人验证",
+          "面向 DGX Spark 和 Blackwell，硬件门槛高",
+          "只支持 NemoChonk Nano，不支持 Flash",
+          "性能和质量均为作者自报"
+        ],
+        "comparison": "和官方 vLLM 分支相比，chonkengine 是针对 DGX Spark 双机互联优化的专用引擎，覆盖面窄但实现细节公开。和库内 llm-asm、edge0 的推理框架同属本地推理实现，但目标硬件和模型不同。",
+        "researched_at": "2026-12-18"
       }
     },
     {
