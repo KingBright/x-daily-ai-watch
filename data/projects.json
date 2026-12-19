@@ -2,21 +2,21 @@
   "meta": {
     "generated_at": "2026-12-19",
     "timezone": "Asia/Shanghai",
-    "projects_total": 501,
+    "projects_total": 503,
     "category_counts": {
-      "game": 98,
-      "agent-eng": 195,
+      "game": 99,
+      "agent-eng": 196,
       "llm-tools": 135,
       "other": 73
     },
     "subcategory_counts": {
-      "dev-efficiency": 97,
+      "dev-efficiency": 98,
       "phone-computer-use": 38,
       "agent-fleet": 60
     },
     "origin_counts": {
       "reply-on-popular-post": 40,
-      "bookmark": 208,
+      "bookmark": 210,
       "daily-digest": 232,
       "bookmark+daily-digest": 14,
       "daily-digest+reply-on-popular-post": 5,
@@ -24,7 +24,7 @@
       "user-request+bookmark": 1
     },
     "analysis_counts": {
-      "full": 400,
+      "full": 402,
       "light": 101
     },
     "analysis_updated_at": "2026-12-19"
@@ -23347,6 +23347,99 @@
           "AGPL-3.0 协议商用部署需注意开源义务"
         ],
         "comparison": "与 Dust（CAD 代码）类似，垂直于乐高积木拼装。",
+        "researched_at": "2026-12-19"
+      }
+    },
+    {
+      "id": "nedo",
+      "name": "NeDO (Neural Deformable Optimizer)",
+      "summary": "NVIDIA 与大连理工大学联合推出的通用神经物理求解器，仅 11 万参数即可无监督学习并实时仿真多层布料、软体、塑性、缝合与断裂，保证接触零穿透。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "物理仿真",
+        "布料",
+        "3d",
+        "webgpu",
+        "python",
+        "apache-2.0"
+      ],
+      "source_url": "https://github.com/zhojyu/nedo",
+      "preview_url": "https://zhoujingyu.com/nedo/",
+      "post_url": "https://x.com/AnkaHeChen/status/2129458926328639587",
+      "author": "AnkaHeChen",
+      "models": [],
+      "first_seen": "2026-12-06",
+      "origin": "bookmark",
+      "stars": 2426,
+      "notes": "星标查询于 2026-12-19（259 forks，最近推送 2026-12-14）；论文 zhoujingyu.com/nedo.pdf。社区生态已迅速衍生出跨平台/DCC 移植：Ni-zav/nedo-blender（300★，Blender 4.2–5.2+ LTS 插件）、scottstts/NeDO-Web-Sim（219★，Three.js/WebGPU，Apache-2.0）、Nuuuuk/nedo-houdini（59★，Houdini Vellum 风格节点，Apache-2.0）。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "约 11 万参数（~1MB）的图神经网络迭代优化器（Python / PyTorch，Apache-2.0），仅以解析计算的系统梯度为输入，配合 DAT 几何防穿透过滤直接求解隐式欧拉方程。",
+        "method": "无监督物理方程训练，无需教师求解器或预计算仿真轨迹；在单张 RTX 4090 上用 15 件单层服装和 56 段动作训练 98 分钟（50 万步）即可泛化到多层服装、软体与接触场景。",
+        "features": [
+          "约 11 万参数轻量权重，可移植至 WebGPU 甚至 iPhone 16 实时运行",
+          "只接收解析梯度，新增能量/力项无需改架构或重训",
+          "内嵌每步防穿透检查，泛化至多层服装、软体、塑性、缝合与断裂",
+          "社区已覆盖 Blender、Houdini 与 Three.js/WebGPU 移植"
+        ],
+        "highlights": [
+          "作者回复称单次迭代收敛速率接近 Newton-CG，计算成本约为 VBD 的 1/10；同运行时间下残差显著更低",
+          "Apache-2.0 许可，无商业限制，已在 2026-12-08 补充开源训练代码"
+        ],
+        "limitations": [
+          "官方主仓目前面向 Linux + NVIDIA CUDA，无官方 macOS / Windows 支持（需依赖社区移植）",
+          "外部解读指出低残差不直接等同于等倍 FPS 提升：作者双层布料 5 次迭代约 64.98 FPS（对比 VBD 12.12），但剧烈动作（如霹雳舞）需 20 次迭代约 21.55 FPS",
+          "项目非常新（2026-12 发布），生产管线稳定性与文档仍在完善中"
+        ],
+        "comparison": "相比传统 VBD / LBFGS / Newton-CG 数值求解器，NeDO 把学习到的更新步嵌回物理优化循环里并保留碰撞过滤，兼顾速度与零穿透；与仓库内 Humanoit（底层亦集成 NeDO 物理）互补。",
+        "researched_at": "2026-12-19"
+      }
+    },
+    {
+      "id": "extract-taste",
+      "name": "extract-taste (ibelick/skills)",
+      "summary": "Agent 设计语言提取与 UI 技能包：读取任意网页或图像等视觉参考，在画布上提取并重现其字体、组件、布局与动效体系。",
+      "category": "agent-eng",
+      "subcategory": "dev-efficiency",
+      "tags": [
+        "开源",
+        "skills",
+        "ui设计",
+        "前端",
+        "design-system",
+        "markdown",
+        "mit"
+      ],
+      "source_url": "https://github.com/ibelick/skills",
+      "preview_url": "https://ibelick.com/skills",
+      "post_url": "https://x.com/Ibelick/status/2128766346716500384",
+      "author": "Ibelick",
+      "models": [],
+      "first_seen": "2026-12-04",
+      "origin": "bookmark",
+      "stars": 3506,
+      "notes": "星标查询于 2026-12-19（157 forks，最近推送 2026-12-11）；原帖浏览 102.9 万、收藏 2 万。评论区作者确认提取出的设计语言会保存为文件供后续构建复用；@AmirMushich 提到同方向工具 extract-brand，@bil0090 建议与 @paper 组合使用。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "基于 Markdown 规范的 Agent 技能集合（MIT 开源，含 .claude-plugin / opencode.json 配置），共 15 个 UI 与视觉设计技能。",
+        "method": "向 Agent 提供网页、专辑封面等任意视觉参考，由 extract-taste 解构字体、配色、组件、布局与动效并在画布上还原，再沉淀为可复用的设计规范文件。",
+        "features": [
+          "extract-taste / refine-taste：提取与精炼视觉设计语言",
+          "create-canvas / component-canvas / create-design-md：画布还原与 DESIGN.md 生成",
+          "baseline-ui / improve-ui / fixing-accessibility / fixing-motion-performance：UI 质检与性能优化",
+          "device-frames / photographing-software / filming-software / session-reels：展示与录屏技能"
+        ],
+        "highlights": [
+          "不仅停留在截图模仿，支持输出可复用设计语言文件用于后续工程构建",
+          "原帖互动热度极高（102.9 万浏览 / 2 万收藏），覆盖从视觉提取到动效/无障碍修复的完整前端技能链"
+        ],
+        "limitations": [
+          "本质为 Prompt/Skill 规范（Markdown），实际还原质量高度依赖底层多模态模型与前端执行 Agent 的能力",
+          "对复杂交互动效与私有字体的还原仍需人工微调"
+        ],
+        "comparison": "和仓库内同类前端设计技能相比，ibelick/skills 更强调“从任意视觉参考反向提取并落盘到画布/规范文件”的端到端工作流，评论区亦可搭配 extract-brand / @paper 使用。",
         "researched_at": "2026-12-19"
       }
     }

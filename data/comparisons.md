@@ -714,3 +714,10 @@
 | `claude-animation-skills` (Claude Animation Skills) | llm-tools | ★3203 | MIT | 零素材直接通过代码与 Agent 制作动画短片的技能包（MIT，3.2K★）。 |
 | `cpp-3d-styles` (C++ 3D Styles) | game | ★2296 | MIT | 提供 630 种风格预设的 C++ 3D 电影化渲染与风格库（MIT，2.3K★）。 |
 | `ldraw-nova` (LDraw Nova) | other | ★617 | AGPL-3.0 | 单条提示词生成真实可搭建的乐高 LDraw 模型（AGPL-3.0，617★）。 |
+
+### 2026-12-19 补采收尾（NeDO / extract-taste）
+
+| 项目 | 分类 | Stars | 协议 | 核心定位与讨论串要点 |
+|---|---|---|---|---|
+| [NeDO](https://github.com/zhojyu/nedo) | `game` | 2426★ | Apache-2.0 | NVIDIA+DUT 11 万参数神经布料/软体求解器；单步成本约 VBD 1/10，公式/残差快但剧烈动作需 20 步（21.55 FPS）；官方限 Linux+CUDA，社区已出 `nedo-blender`(300★)、`NeDO-Web-Sim`(219★)、`nedo-houdini`(59★) |
+| [extract-taste (ibelick/skills)](https://github.com/ibelick/skills) | `agent-eng` / `dev-efficiency` | 3506★ | MIT | 视觉参考→画布→可复用设计语言文件，含 15 个 UI/动效/无障碍技能；评论区作者确认落盘复用，提及 `extract-brand` 与 `@paper` 搭配 |
