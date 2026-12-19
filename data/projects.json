@@ -1,33 +1,33 @@
 {
   "meta": {
-    "generated_at": "2026-12-18",
+    "generated_at": "2026-12-19",
     "timezone": "Asia/Shanghai",
-    "projects_total": 451,
+    "projects_total": 462,
     "category_counts": {
-      "game": 79,
-      "agent-eng": 186,
-      "llm-tools": 116,
+      "game": 82,
+      "agent-eng": 187,
+      "llm-tools": 123,
       "other": 70
     },
     "subcategory_counts": {
-      "dev-efficiency": 92,
+      "dev-efficiency": 93,
       "phone-computer-use": 34,
       "agent-fleet": 60
     },
     "origin_counts": {
-      "reply-on-popular-post": 31,
+      "reply-on-popular-post": 32,
       "bookmark": 177,
-      "daily-digest": 222,
+      "daily-digest": 232,
       "bookmark+daily-digest": 14,
       "daily-digest+reply-on-popular-post": 5,
       "user-request": 1,
       "user-request+bookmark": 1
     },
     "analysis_counts": {
-      "full": 362,
-      "light": 89
+      "full": 369,
+      "light": 93
     },
-    "analysis_updated_at": "2026-12-18"
+    "analysis_updated_at": "2026-12-19"
   },
   "projects": [
     {
@@ -1847,6 +1847,61 @@
       }
     },
     {
+      "id": "neon-brass",
+      "name": "Neon Brass",
+      "summary": "State Change Labs 开源的蒸汽朋克霓虹风 1v1 即时战略游戏（Godot），人、脚本机器人和 LLM Agent 通过同一套工具调用对战，模型思考会消耗游戏时间；附带高速无头对局采集框架，用于后训练。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "mit",
+        "godot",
+        "rts",
+        "llm对战",
+        "agent评测",
+        "强化学习",
+        "webmcp",
+        "gemma"
+      ],
+      "source_url": "https://github.com/statechangelabs/neon-brass",
+      "preview_url": "https://neonbrass.rakheja.xyz",
+      "post_url": "https://x.com/akshayrakheja_/status/2133824961966170395",
+      "author": "State Change Labs（Akshay Rakheja，@akshayrakheja_）",
+      "models": [
+        "Gemma 4 E2B",
+        "Qwen3 1.7B"
+      ],
+      "first_seen": "2026-12-18",
+      "origin": "daily-digest",
+      "stars": 3,
+      "notes": "2026-12-19（上海）查询 GitHub API：3 星，2026-12-06 建仓，GDScript，MIT。官网提供 macOS、Windows、Linux 桌面版下载，2026-12-19 复查可打开，构建尚未签名。训练结果来自作者 writeup 自报。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Godot 4.7，GDScript；game/ 下分 ai、sim、render、runner、ui 等目录，docs/ 有 30 多篇文档。座位可以是人、脚本机器人、通过 Ollama 或 llama.cpp 运行的本地模型、通过 Anthropic、OpenAI、Gemini、OpenRouter API 调用的模型，或通过 WebMCP 接入的自有 Agent。MIT 许可。",
+        "method": "鼠标点击和模型的工具调用对应同一条命令，同一张表同时生成界面操作和给模型的工具 schema。实时对局中模型思考期间游戏继续运行；快速和无头运行中，每次决策的实测延迟会折算成该玩家的游戏 tick。无头框架运行带种子的确定性对局并写出轨迹，GRPO 环境可恢复保存的局面、执行一次模型回复并继续对局以评分。",
+        "features": [
+          "人、机器人、LLM 混合对战，支持局域网联机",
+          "无头模式约每秒 3000 tick，输出用于微调的轨迹",
+          "可回放到相同哈希的录像、批量对局、联赛和评测",
+          "三档摩擦（延迟命令、生产失败、磨损）和四个小型战术训练关",
+          "浏览器版本可通过 WebMCP 让自有 Agent 入座"
+        ],
+        "highlights": [
+          "作者自报：用 White Circle 的 Halo 框架对 Gemma 4 E2B 做五阶段后训练，判定评测从 0.080 提升到 0.291",
+          "作者自报：提交的检查点在 60 局留出对局中赢了脚本机器人 7 局；脚本 hard 机器人未被击败",
+          "作者同时公开了模型检查点和训练轨迹"
+        ],
+        "limitations": [
+          "只有 3 星，知名度低",
+          "训练样本小，作者自己说明判定评测衡量的是对脚本玩家的模仿而非强度",
+          "桌面构建未签名，首次打开会被系统警告",
+          "浏览器版本不在官网上，需要本地运行"
+        ],
+        "comparison": "和库内 starglade-astra 的 5v5 浏览器 MOBA、broken-sky 的 MMO 不同，Neon Brass 既是可玩的 RTS，也是训练和评测 LLM 实时决策的开放框架。和 aura-autopilot 的游戏试玩 Agent 相比，它让模型通过与人类相同的指令空间参与对抗。",
+        "researched_at": "2026-12-19"
+      }
+    },
+    {
       "id": "ohmygame",
       "name": "OhMyGame",
       "summary": "开源的 AI 游戏工作室桌面应用：描述想法后，Agent 写设计、做资产、写代码，并在预览里自己试玩，再发布成可打开的链接。",
@@ -2289,6 +2344,60 @@
       }
     },
     {
+      "id": "raysynapse",
+      "name": "RaySynapse",
+      "summary": "georgevibing 开源的 C++23 实时 3D 渲染器，Windows 上用 Direct3D 12，浏览器中用 WebGPU，共用网格、材质和 Slang 着色器；作者用 GPT-6.3 Astra 辅助开发，并附带模型查看器和两个可玩示例游戏。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "mit",
+        "渲染器",
+        "c++",
+        "direct3d-12",
+        "webgpu",
+        "slang",
+        "游戏引擎",
+        "gpt-6.3-astra"
+      ],
+      "source_url": "https://github.com/georgevibing/raysynapse",
+      "preview_url": "https://georgevibing.github.io/raysynapse/",
+      "post_url": "https://x.com/georgevibing/status/2133822557023617229",
+      "author": "georgevibing（@georgevibing）",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "first_seen": "2026-12-18",
+      "origin": "daily-digest",
+      "stars": 40,
+      "notes": "2026-12-19（上海）查询 GitHub API：40 星，2026-12-17 17:26 UTC 建仓，C++，MIT。官网、模型查看器和 Night Shift 页面 2026-12-19 复查可打开。原帖约 222 赞、27 回复。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "C++23，CMake 3.28+ 构建，依赖 GLM；着色器用 Slang 编写，Windows 走 Direct3D 12，浏览器走 WebGPU。engine/ 下分 render（仅头文件、只需 GLM）、device（GPU 渲染）、materials、assets、animation、editor、world 等模块；docs/ 有 50 篇左右文档。MIT 许可。",
+        "method": "使用者保留自己的游戏循环、输入和物理，把场景交给渲染器，由它负责剔除、绘制、光照、阴影和后处理；提供前向渲染和完整 Pipeline 两条路径，Windows 上可选 DXR 光线追踪。",
+        "features": [
+          "从代码或 Blender 搭关卡，支持基本体、挤出路径、自定义三角形和 glTF 导入",
+          "PBR 材质、动态阴影、间接光、HDR、雾和手电筒",
+          "骨骼动画和 morph target，GPU 蒙皮",
+          "粒子、拖尾、贴花等特效",
+          "浏览器模型查看器，可拖入 32 MiB 以内的 .glb",
+          "示例游戏 Night Shift 和 Tidal Relay，可在浏览器中游玩"
+        ],
+        "highlights": [
+          "作者在评论区自述：人形动画连续镜头在 RTX 4090 上实时 140fps",
+          "文档完整，路线图逐项标注功能是可用还是受限",
+          "原帖约 222 赞"
+        ],
+        "limitations": [
+          "开发者 alpha（v0.1.0-alpha.3）",
+          "硬件测试只覆盖 Windows x64 和桌面 Chromium 上的 RTX 4090；Linux 和 macOS 只支持 CPU 库和测试",
+          "路线图显示 bloom、抗锯齿、贴花、LOD、流式加载等多项仍为受限状态"
+        ],
+        "comparison": "和库内 threepp（Three.js 的 C++ 移植）同属 C++ 渲染库，但 RaySynapse 是自研渲染器，同时支持 D3D12 和 WebGPU。和 solstice、aura-underground 的 Rust/WebGPU 演示相比，它是可作为游戏底座的通用渲染器，而不是单个演示。",
+        "researched_at": "2026-12-19"
+      }
+    },
+    {
       "id": "sapper-minesweeper",
       "name": "SAPPER",
       "summary": "用 Claude Fable 5.2 一次性提示在空项目里做成的扫雷游戏，带战争主题的三维场面，可在浏览器玩。",
@@ -2728,6 +2837,57 @@
         ],
         "comparison": "和 书桌之上 同属偏叙事或解谜的网页小品，和 dread-and-district、earth-on-spawn、guizang-game-skill 的动作或模拟向展示不同。技术与体量都只能做 light 对照。",
         "researched_at": "2026-11-12"
+      }
+    },
+    {
+      "id": "thunder-passage",
+      "name": "Thunder Passage（Three.js WebGPU 风暴海面拖船演示）",
+      "summary": "chetanankola 用 GPT-6.3 Astra 在 Codex 中做出的浏览器 3D 演示：一艘船在海崖之间的风暴海浪中航行，包含 FFT 海洋、浪花、闪电和电影感镜头，基于 Three.js WebGPU；作者同时让模型生成了大量实时调参控件。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "three.js",
+        "webgpu",
+        "3d",
+        "海洋",
+        "gpt-6.3-astra",
+        "codex",
+        "演示",
+        "实时调参"
+      ],
+      "source_url": "",
+      "preview_url": "https://thunder.3ditions.com",
+      "post_url": "https://x.com/chetanankola/status/2133864895154393451",
+      "author": "chetanankola（@chetanankola）",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "first_seen": "2026-12-18",
+      "origin": "daily-digest",
+      "stars": null,
+      "notes": "未查到公开源码。3ditions 页面显示 Thunder Passage 是即将推出的 Three.js 3D 套件，含可编辑源码、构建提示词和说明，需加入愿望清单，按一个商业项目授权。2026-12-19（上海）复查 thunder.3ditions.com 和 3ditions 页面均可打开。原帖约 1192 赞、77 回复。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "Three.js WebGPU 渲染，在浏览器中运行；场景包含 FFT 海洋、浪花、闪电和电影感镜头。作者在帖中说明会让 AI 在做场景的同时生成开发工具，把光照、物理、材质等参数暴露为实时控件，并支持保存预设和前后对比。",
+        "method": "用 GPT-6.3 Astra 生成场景，同时要求把有意义的参数做成按功能分组的实时滑块，用滑块而不是反复提示词来调效果。",
+        "features": [
+          "浏览器中实时运行的风暴海面和船只演示",
+          "数百个实时调参控件（作者自述）",
+          "预设保存与前后对比",
+          "底部栏还有 Cannon duel、Underwater 等模式（评论区提到）"
+        ],
+        "highlights": [
+          "画面接近游戏引擎效果，评论区不少人以为是 Unreal Engine",
+          "「让 AI 同时生成调参工具」的工作流被评论区广泛讨论",
+          "原帖约 1192 赞"
+        ],
+        "limitations": [
+          "源码尚未公开，3ditions 套件为商业授权、即将推出",
+          "属于演示场景，不是完整游戏",
+          "性能数据未查到"
+        ],
+        "comparison": "和库内 cloud-pass、crimson-loong、three-voxel-destruction 同属 Three.js 浏览器 3D 演示，但 Thunder Passage 主打写实风暴海面，并把实时调参面板作为工作流亮点。和 cinematic-city-blender 的 Blender 离线渲染路线不同。",
+        "researched_at": "2026-12-19"
       }
     },
     {
@@ -5764,6 +5924,61 @@
         ],
         "comparison": "和 openmoat、panel-firewall、landmine、stroq 同属确定性闸门，但对象不同：Ratchet 专门把写在技能/AGENTS.md 里的规则变成调用前检查，并返回可执行修正。openmoat 偏沙箱和敏感文件隔离，panel-firewall 偏 MCP 工具审批与回执，landmine 提醒当前依赖里的已知漏洞，stroq 偏事后审计会话。和 popcorn、tagteam 可叠加：前者强制阶段工作流，后者做跨 Agent 交接和路径约束。和 agents-md 不同，后者只是一份文档。",
         "researched_at": "2026-11-30"
+      }
+    },
+    {
+      "id": "rattle",
+      "name": "Rattle",
+      "summary": "Anthropic 发布的研究预览：一门类 Rust 的依赖类型语言，函数用 requires/ensures 契约标注，证明一路覆盖到 x86 Linux 可执行文件的字节；配套依赖类型证明助手 AnTT 和 x86 处理器与 Linux 进程的形式化模型，并提供给 AI 模型使用的两个 Agent Skill。",
+      "category": "agent-eng",
+      "subcategory": "dev-efficiency",
+      "tags": [
+        "开源",
+        "apache-2.0",
+        "anthropic",
+        "编程语言",
+        "形式化验证",
+        "rust-like",
+        "依赖类型",
+        "证明助手",
+        "skill",
+        "研究预览"
+      ],
+      "source_url": "https://github.com/anthropics/rattle",
+      "preview_url": "",
+      "post_url": "https://x.com/spok_vulkan/status/2134010052495266206",
+      "author": "Anthropic",
+      "models": [],
+      "first_seen": "2026-12-18",
+      "origin": "daily-digest",
+      "stars": 9009,
+      "notes": "仓库 2026-12-17 15:10 UTC 建仓，Anthropic 官方账号未查到专门的发布帖，X 上的讨论来自转述账号；post_url 取当天一条转述帖。2026-12-19（上海）查询 GitHub API：9009 星，Rust，Apache-2.0。性能数字来自 README 自报（且标注为 preliminary）。未查到在线演示。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "仓库分三部分：rattle/（编译器、程序逻辑、标准库、示例）、antt/（基于 Cartesian cubical type theory 的依赖类型理论和证明助手）、x86-model/（x86 处理器和 Linux 进程的形式化模型，Lean 和 AnTT 两版）。语法、类型系统、MIR 和标准库沿用 Rust，借用检查沿用 Polonius；程序逻辑建立在 Iris、RustBelt 一系工作上，后端证明参考 CompCert。用 Bazel 构建，Apache-2.0。",
+        "method": "函数用 AnTT 写 requires/ensures 契约，契约被提升为关于 MIR 的证明义务；编译器把 MIR 降到 x86 Linux 可执行文件，每个后端都要证明保持原程序语义。表层语言目前没有定义语义，所以前端从源码到 MIR 的编译属于可信基。证明终点是 x86 和 Linux 的模型，模型与真实硬件和内核的一致性靠测试而非证明。",
+        "features": [
+          "用契约和证明验证通用程序，默认包含内存安全，可扩展到大型系统的功能正确性证明",
+          "自托管、经过验证的 O3 后端",
+          "示例：经验证的表达式语言编译器、经验证的 zlib、从物理到浮点/SIMD/线程都经过证明的光线追踪器",
+          "AnTT 库包含 Lean Mathlib 的大部分内容（23 万多条定理，已翻译并检查）",
+          "x86 模型可从复位启动 Linux 到 shell，并运行 GCC、Python、nginx、Doom 等程序",
+          "提供 rattle 和 antt 两个 Agent Skill，方便让模型写代码和证明"
+        ],
+        "highlights": [
+          "目标是 debug 构建比 Rust 快 10 倍、增量模式下从编辑到二进制不到 100 毫秒（README 写的是 aims for，属于目标）",
+          "自报：经验证的 zlib 解压整文件约比 libdeflate 快 1.5 倍（preliminary）",
+          "自报：把 Levent Alpöge 借助 Claude 得到的广义黎曼猜想证明翻译成 1.4 GB 的 AnTT 证明项并完成检查，该证明尚未经过同行评审",
+          "一天多时间 GitHub 约 9k 星"
+        ],
+        "limitations": [
+          "研究预览，README 写明不维护、不接受贡献、未做安全审计，不能用于部署或验证不可信代码",
+          "AnTT 和 Rattle 都有已知漏洞，可能还有更多",
+          "只支持 x86-64 Linux 且不用 glibc；假设处理器和内核无 bug 等环境条件，运行时不检查",
+          "自举依赖目前未经验证的 AnTT 和 Rust 工具链"
+        ],
+        "comparison": "和库内 left-to-solve、pequalnp、axiom-stacks 都涉及形式化证明，但那些项目是让 Agent 在 Lean 里证明数学命题；Rattle 是让程序本身带上可机器检查的正确性证明，面向 AI 写代码后的验证。和 inference-proofs 的可验证推理评测也不同，后者验证的是模型推理过程。",
+        "researched_at": "2026-12-19"
       }
     },
     {
@@ -13488,6 +13703,62 @@
       }
     },
     {
+      "id": "flashprove",
+      "name": "FlashProve 2（Anthropic 可证明推理原型）",
+      "summary": "Anthropic 更新的开源研究原型，让模型服务商用零知识证明说明回复与事先承诺的模型一致，而不泄露权重；新版可隐藏模型架构、证明安全防护已执行，证明吞吐最高提升到上一版的 30 倍。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "apache-2.0",
+        "anthropic",
+        "零知识证明",
+        "可验证推理",
+        "lean",
+        "rust",
+        "vllm",
+        "研究原型"
+      ],
+      "source_url": "https://github.com/anthropics/FlashProve",
+      "preview_url": "https://www.anthropic.com/research/progress-on-flashprove",
+      "post_url": "https://x.com/AnthropicAI/status/2133985631860846733",
+      "author": "Anthropic（@AnthropicAI）",
+      "models": [
+        "Llama 4 Maverick",
+        "Nemotron 3 Super"
+      ],
+      "first_seen": "2026-12-18",
+      "origin": "daily-digest",
+      "stars": 1223,
+      "notes": "Anthropic 博客发布日期为 2026-12-17，X 帖为 2026-12-18 17:59 UTC。2026-12-19（上海）查询 GitHub API：1223 星，仓库 2026-10-30 建仓，当前版本 0.20.0。性能数字为 Anthropic 自报。库内此前没有 FlashProve 条目。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "仓库以 Lean 为主，另有 Rust 验证器和 Python 脚本；回复由 vLLM 生成，GPU 批量生成每个回复的证明。协议规范放在 spec/，Lean 中的陈述和缺口分别在 lean-spec/ 和 lean/。验证器是一个小型虚拟机，一套程序服务所有变体。Apache 2.0。",
+        "method": "服务商先公开承诺模型权重和安全防护的规格，再对每个回复证明一个分数，表示其 token 与模型自身选择的偏离程度；验证不需要 GPU。新版用一种领域专用语言描述由注意力、MoE、状态空间层等常见模块组成的架构类别，承诺和证明隐藏实际使用的是类别中的哪一个模型；同一语言也能描述安全防护约束，从而证明防护在请求和回复上执行过。",
+        "features": [
+          "为回复附加密码学证明，说明与承诺的模型一致",
+          "架构隐藏：示例中隐藏了 Llama 4 Maverick 和 NVIDIA Nemotron 3 Super 两个差异很大的模型",
+          "安全防护证明",
+          "短上下文模式最多 8K token，长上下文模式最多 256K token",
+          "命令行验证只需几秒，用 Lean 验证最长几分钟，也有网页验证"
+        ],
+        "highlights": [
+          "自报：1K token 请求下每张 H100 证明吞吐最高 3,680 token/s（带架构隐藏为 2,900），上一版为 110；同时整数精度从 4 位提高到 10 位和 12 位",
+          "自报：1K token 时单核 CPU 验证 0.3 到 0.6 秒；估算开销为 vLLM prefill 成本的 3 到 5 倍（带架构隐藏为 4 到 7 倍）",
+          "发布帖约 3.7k 赞"
+        ],
+        "limitations": [
+          "研究原型，README 写明不维护、不接受贡献",
+          "分数的含义只是测量结果：好分数是证据而非证明；4 位量化、轻微微调、短隐藏提示等细微变化常常仍能通过",
+          "在模型不熟悉的语言上，诚实的服务也常不通过",
+          "证明不指明模型身份，需要可信方为承诺的权重背书",
+          "需要 8 张 H100 级别的硬件"
+        ],
+        "comparison": "和库内 inference-proofs 直接相关：后者是比较各证明系统成本的可验证推理评测，FlashProve 是 Anthropic 自己的证明系统实现。和 rattle 同为 Anthropic 的可验证方向，但 Rattle 验证程序正确性，FlashProve 验证推理是否来自承诺的模型。",
+        "researched_at": "2026-12-19"
+      }
+    },
+    {
       "id": "frontier-harness-eval",
       "name": "FrontierHarness Eval",
       "summary": "把同一个模型放进不同编程 Agent harness 里跑同一批任务，比较通过率、费用和耗时的公开基准。",
@@ -13590,6 +13861,60 @@
       }
     },
     {
+      "id": "gpt-live-1-2",
+      "name": "GPT-Live-1.2",
+      "summary": "OpenAI 在 12 月 18 日发布的语音模型，把 GPT-Live 的全双工音频架构扩展到实时视频，可以同时听、说、看；成为 ChatGPT 付费档和 Codex 语音的默认模型，并在 API 中开放。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "模型发布",
+        "闭源",
+        "openai",
+        "语音",
+        "实时视频",
+        "全双工",
+        "多模态",
+        "api"
+      ],
+      "source_url": "",
+      "preview_url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "post_url": "https://x.com/OpenAI/status/2133960979360985268",
+      "author": "OpenAI（@OpenAI）",
+      "models": [
+        "GPT-Live-1.2",
+        "GPT-Live-1.2 Quip"
+      ],
+      "first_seen": "2026-12-18",
+      "origin": "daily-digest",
+      "stars": null,
+      "notes": "闭源模型，没有源码。资料来自 OpenAI 发布博客（2026-12-19 上海检索）。发布帖约 2 万赞、1161 回复。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "闭源的全双工语音模型。持续处理语音和来自摄像头或手机共享屏幕的视频帧，同时决定何时开口、何时把复杂推理交给前沿模型。API 新增 speech_eagerness 参数调节回应速度。架构细节和参数量未查到。",
+        "method": "在全双工音频基础上加入实时视频，让模型边听边看边说，用于分步指导、主动反馈和翻译文字；复杂问题委派给更强的模型处理。",
+        "features": [
+          "ChatGPT 移动端实时视频和屏幕共享（Plus、Pro、Business、Enterprise）",
+          "Free 和 Go 用户默认使用 GPT-Live-1.2 Quip",
+          "Codex 语音和 dot 通话",
+          "ChatGPT 新增 15 种声音，共 41 种声音、11 种语言；API 共 40 种声音",
+          "API 可用于构建能听、说、看的语音 Agent"
+        ],
+        "highlights": [
+          "OpenAI 自报：在 5 项视频基准中的 4 项、5 项语音基准中的 4 项上高于或持平其他被评测模型",
+          "客户自述：Fin 称语音生成幻觉降低一个数量级；HubSpot 称 80 个口头请求中 79 个成功委派执行",
+          "发布帖约 2 万赞，是当天讨论度最高的产品发布之一"
+        ],
+        "limitations": [
+          "闭源",
+          "OpenAI 说明实时视频可能漏掉快速动作、误读小字，或声称完成了实际跳过的步骤",
+          "实时视频和屏幕共享只在移动端付费档提供",
+          "基准多为 OpenAI 自报或引用"
+        ],
+        "comparison": "和库内 amphionlive（开源全双工语音 Agent）和 caramel-2（本地 TTS）不同，GPT-Live-1.2 是闭源的商用语音加视频模型。和 gemini-helium 同为当天的闭源模型发布，但侧重实时语音视频交互。",
+        "researched_at": "2026-12-19"
+      }
+    },
+    {
       "id": "gemini-4-hydrogen",
       "name": "Gemini 4 Hydrogen",
       "summary": "Google 2026-11-12 发布的 Gemini 4 快速档模型，面向日常编程和 Agent 工作流，1M 上下文，取代 Flash 系列。",
@@ -13635,6 +13960,57 @@
         ],
         "comparison": "与库内 antigravity-dynamic-workflows 直接相关（其工作流可选用 Hydrogen）；与 mistral-large-4、longcat-2-5 等模型条目一样只能做 light；qingming-3d 里有 Hydrogen 生成大场景的对照样本可参考。",
         "researched_at": "2026-11-16"
+      }
+    },
+    {
+      "id": "gemini-helium",
+      "name": "Gemini Helium",
+      "summary": "Google DeepMind 在 12 月 18 日发布的闭源模型，由 Gemini 4 Hydrogen 改进而来，面向高并发工作负载、并行子 Agent 和日常编程，强调更少的输出 token 和更低成本，1M 上下文。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "模型发布",
+        "闭源",
+        "google",
+        "gemini",
+        "agent",
+        "编程",
+        "api"
+      ],
+      "source_url": "",
+      "preview_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "post_url": "https://x.com/GoogleDeepMind/status/2133963958016999919",
+      "author": "Google DeepMind（@GoogleDeepMind）",
+      "models": [
+        "Gemini Helium"
+      ],
+      "first_seen": "2026-12-18",
+      "origin": "daily-digest",
+      "stars": null,
+      "notes": "闭源模型，没有源码。资料来自 Google 博客、DeepMind 模型卡和 Artificial Analysis 文章（2026-12-19 上海检索）。发布帖约 1.2 万赞、408 回复。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "闭源模型，模型卡写明改编自 Gemini 4 Hydrogen。输入支持文字、图像、音频和视频，统一 1M token 上下文，默认同步输出最多 128K，后台长输出最多 1M。重新提供 minimal 思考档，另有 low/medium/high/xhigh。在 Gemini API、AI Studio、Antigravity、Gemini 应用和搜索 AI Mode 中提供。架构与参数量未查到。",
+        "method": "定位为快速、高效的执行模型：默认思考档下用更少输出 token 达到 Hydrogen 最高档的智能水平，编程时做更有针对性的修改，减少不必要的操作和编造；适合并行子 Agent。",
+        "features": [
+          "日常编程和多步 Agent 编程",
+          "并行子 Agent 和高并发、低延迟任务",
+          "知识工作和业务自动化",
+          "价格 1.5 / 7.5 美元每百万输入 / 输出 token"
+        ],
+        "highlights": [
+          "Google 自报：默认档输出 token 比 Hydrogen 少 40% 以上；内部编程测试中 medium 档成本降低 20% 到 30%，xhigh 档编程回合最多快 2 倍，开发者取消或回退编辑的比例少 40%",
+          "模型卡：AA Intelligence Index v5.1 为 55（Hydrogen 50）；AutomationBench v1.5 52.0%；GraphWalks 256k–1M 86.8%",
+          "Artificial Analysis 第三方：与 Claude Opus 5.5（max，55）持平，单任务成本约为其 32%（3.80 对 11.99 美元）"
+        ],
+        "limitations": [
+          "闭源，无权重",
+          "多数效率数字来自 Google 内部测试",
+          "模型卡写明知识截止为 2026 年 3 月，仍可能出现幻觉，偶尔会变慢或超时",
+          "模型卡 Terminal-Bench 4.1 为 60.0%，低于所列 Claude Sonnet 5.5 的 63.9%"
+        ],
+        "comparison": "是库内 gemini-4-hydrogen 的后继，价格同为 1.5/7.5 美元，重点从速度转向同等智能下更省 token。和 muse-glimmer-1-5 相比，Helium 是闭源 API 模型，Glimmer 是可本地部署的开放权重模型。",
+        "researched_at": "2026-12-19"
       }
     },
     {
@@ -14704,6 +15080,60 @@
       }
     },
     {
+      "id": "mtva-bench",
+      "name": "MTVA-Bench（多轮语音 Agent 基准）",
+      "summary": "Smallest AI 开源的多轮语音 Agent 基准：在级联式语音 Agent 中评估负责决策的 LLM，用模拟来电者完成整通电话，从质量、速度和成本三个角度打分，覆盖 600 通电话、100 个 Agent、29 个行业和 10 种语言。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "apache-2.0",
+        "评测基准",
+        "语音agent",
+        "python",
+        "排行榜",
+        "smallest-ai"
+      ],
+      "source_url": "https://github.com/smallest-inc/mtva-bench",
+      "preview_url": "",
+      "post_url": "https://x.com/smallest_AI/status/2133931384616169965",
+      "author": "Smallest AI（@smallest_AI）",
+      "models": [
+        "GPT-6.1 Sol",
+        "Claude Opus 5.5",
+        "Electron 2.0"
+      ],
+      "first_seen": "2026-12-18",
+      "origin": "daily-digest",
+      "stars": 99,
+      "notes": "仓库 2026-11-06 建仓，最后推送 2026-11-12；本次由 2026-12-18 的开源宣传帖发现。2026-12-19（上海）查询 GitHub API：99 星，Python，Apache-2.0。排行榜数字为 Smallest AI 自报。未查到独立官网。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Python 3.10+，用 uv 管理依赖；mtva_bench/ 下有 simulate（模拟来电者、通话、工具）、scoring（汇总、延迟、成本、指数、统计）、arena、leaderboard 等模块，leaderboard/ 保存运行结果。Apache-2.0。",
+        "method": "模拟来电者带着自己的目标、事实和耐心，与被测 LLM 从问候到挂断完成整通电话；裁判阅读通话记录，按任务完成、工具调用、指令遵循、忠实度四项等权平均得到 0 到 100 的 MTVA Score。MTVA Index 用加权几何平均综合质量（50%）、首 token 速度（30%）和单通成本（20%）。另有盲测两两对比，判断哪个 Agent 更像熟练的真人。",
+        "features": [
+          "600 通电话，呼入和呼出，10 种语言",
+          "MTVA Score 和分项得分",
+          "首 token 和首句延迟的中位数与 P90",
+          "单通电话成本",
+          "Sounds human 盲测对比"
+        ],
+        "highlights": [
+          "自报排行：MTVA Score 前三为 GPT-6.1 Sol 86.9、GPT-6.1 Terra 86.7、GPT-5.6 Sol 86.2",
+          "自报：Smallest AI 自家的 Electron 2.0 得分 78.6，但首 token 中位 169 ms，MTVA Index 78.8 排第一",
+          "宣传帖约 239 赞"
+        ],
+        "limitations": [
+          "测试集保持私有（README 标注 data 1.0.0 private），外部难以完整复现",
+          "基准由 Smallest AI 制作并运行，自家模型在综合指数上领先，存在利益相关",
+          "评论区指出基于文字记录的裁判听不到 TTS 层的韵律、数字读法和节奏问题",
+          "只评估级联式架构中的 LLM"
+        ],
+        "comparison": "和库内 agent-initiative-benchmark、tracetrial-bench 同属 Agent 评测，但 MTVA-Bench 专门针对电话语音场景，并把延迟和成本纳入综合指数。和 amphionlive 的全双工语音 Agent 是评测与被评测系统的关系。",
+        "researched_at": "2026-12-19"
+      }
+    },
+    {
       "id": "math-to-manim",
       "name": "Math To Manim",
       "summary": "从题目、文本或图像生成数学和物理动画及学习笔记的开源工具链。",
@@ -15052,6 +15482,62 @@
       }
     },
     {
+      "id": "muse-glimmer-1-5",
+      "name": "Muse Glimmer 1.5",
+      "summary": "Meta 在 12 月 18 日发布的 300 亿参数稠密多模态开放权重模型（Apache 2.0），主打在一台 Mac 或单张消费级 GPU 上本地运行的 Agent 和编程能力，同时开源本地推理包 muse-inference。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开放权重",
+        "apache-2.0",
+        "模型发布",
+        "meta",
+        "muse",
+        "多模态",
+        "本地推理",
+        "量化",
+        "agent",
+        "编程"
+      ],
+      "source_url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "preview_url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+      "post_url": "https://x.com/AIatMeta/status/2134035004175028414",
+      "author": "Meta AI（@AIatMeta）",
+      "models": [
+        "Muse Glimmer 1.5"
+      ],
+      "first_seen": "2026-12-18",
+      "origin": "daily-digest",
+      "stars": 51,
+      "notes": "权重在 Hugging Face（完整精度、INT4、NVFP4，另有 DFlash-2 草稿模型），没有单独的模型源码仓库。2026-12-19（上海）查询 GitHub API：meta-models/muse-inference 51 星，Apache-2.0。基准为 Meta 博客自报及博客引用的 Artificial Analysis 数据。发布帖约 6.9k 赞、248 回复。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "30B 稠密多模态模型，沿用 Muse Glimmer 1.0 的架构并整体重新训练；支持图像和视频输入，推理强度从 low 到 xhigh 可调。提供 INT4（面向 Apple Silicon、Blackwell 之前的 NVIDIA、AMD、Intel GPU 和 CPU）与 NVFP4（Blackwell 及之后）两种量化版本。muse-inference 基于 PyTorch、ExecuTorch 和 Helion；也支持 llama.cpp、ExecuTorch，可用 vLLM、SGLang 服务化，用 TorchTitan 微调。",
+        "method": "在同等规模下追求更大模型才有的 Agent 和编程能力，并通过更短的推理过程和更少的工具调用提高效率；4 位权重加 4 位 KV 缓存量化，使 32 GB 内存可容纳 1M 上下文。",
+        "features": [
+          "本地 Agent 编程和多步工作流",
+          "图像、视频输入",
+          "INT4 / NVFP4 量化权重和 DFlash-2 草稿模型",
+          "muse-inference 本地推理引擎（Apache-2.0）",
+          "dev.meta.ai 和 Hugging Face 可获取"
+        ],
+        "highlights": [
+          "博客自报（xhigh）：DeepSWE v1.1 74.1（1.0 为 4.4），Terminal-Bench 4.1-AA 34.9，OSWorld v2.1 32.1，Agents' Last Exam v1.1 39.7",
+          "博客引用 AA：AA Intelligence Index v5.0.2 为 34，输出 token 约 88.7M；AA-Omniscience 为 -5.9",
+          "自报：INT4 权重加 1M KV 缓存约 22.1 GiB，量化带来的平均精度下降 INT4 为 2.0%、NVFP4 为 1.3%",
+          "Apache 2.0 许可"
+        ],
+        "limitations": [
+          "基准多为 Meta 自报",
+          "30B 稠密模型在 32 GB 设备上跑满 1M 上下文余量有限，24 GB 显卡需 512K 或把视觉编码器放到 CPU",
+          "AA-Omniscience 仍为负值，评论区也有人指出这一点",
+          "只有权重和推理包，没有训练代码"
+        ],
+        "comparison": "和库内 mistral-5-nemochonk 的 Nano（95B 总参、约 7B 激活的 MoE）同属可本地或单卡部署的开放权重模型，但 Glimmer 是 30B 稠密模型，更强调消费级硬件和多模态。和 deepseek-v4-1-flash-1214 相比规模小得多，定位是本地 Agent 模型。",
+        "researched_at": "2026-12-19"
+      }
+    },
+    {
       "id": "nomi",
       "name": "Nomi",
       "summary": "开源本地 AI 视频工作台，经 MCP 让 Agent 指挥分镜与粗剪。",
@@ -15182,6 +15668,63 @@
         ],
         "comparison": "和库内 agent-initiative-benchmark、rsi-inference-bench 同属 Agent 评测，但对象不同：前者看 Agent 会不会主动推进，后者看 Agent 能不能改推理栈，OS-Omni 评的是跨操作系统的长程计算机使用。它和 pinky、n8n-nod、karpo-browser 那些 Computer/Phone Use 工具也不是一类——那些是产品，OS-Omni 是用来给它们打分的活基准。要衡量「一个通用 Agent 能否在多个系统上把一件事做完」，应看 OS-Omni；要直接操控手机或浏览器，应看上述工具。",
         "researched_at": "2026-11-29"
+      }
+    },
+    {
+      "id": "oxil",
+      "name": "OXIL",
+      "summary": "zach0028 开源的 Apple Silicon 本地推理引擎，用 Rust 和 C++20 基于 libmlx 并手写 Metal 内核，面向长上下文编码 Agent；v0.1.9 支持 Qwen4-35B-A3B 和 Mistral 5 Nano 95B，后者可在 64 GB 的 2021 款 MacBook 上运行。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "apache-2.0",
+        "推理引擎",
+        "rust",
+        "metal",
+        "apple-silicon",
+        "mlx",
+        "长上下文",
+        "mistral",
+        "多模态"
+      ],
+      "source_url": "https://github.com/zach0028/oxil",
+      "preview_url": "https://oxil.dev",
+      "post_url": "https://x.com/zach0028_/status/2134027957870154210",
+      "author": "zach0028（@zach0028_）",
+      "models": [
+        "Qwen4-35B-A3B",
+        "Mistral 5 Nano"
+      ],
+      "first_seen": "2026-12-18",
+      "origin": "reply-on-popular-post",
+      "stars": 75,
+      "notes": "在 Mistral 社区作品合集帖（conversation 2134000429050495338）的回复中自荐发现。2026-12-19（上海）查询 GitHub API：75 星，2026-12-12 建仓，Rust，Apache-2.0。oxil.dev 2026-12-19 复查可打开。性能和质量数字为 README 自报。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Rust 加 C++20，基于 libmlx 并手写 Metal 内核；crates/ 下分 oxil-engine、oxil-metal、oxil-kv、oxil-models、oxil-server 等。Mistral 5 Nano 走纯 Direct Metal 4 路径，不依赖 libmlx。Apache-2.0。",
+        "method": "针对 64 GB Mac 上长上下文 Agent 的内存、首 token 延迟和通用算子调度三方面问题：用 TQ4 量化 KV 缓存，用 NVMe SSD 保存和恢复会话，用 HotSessionPool 加速多轮对话，支持 MTP 和 DFlash2 投机解码、中间编辑拼接（HYPIC）和连续批处理。",
+        "features": [
+          "运行 Qwen4-35B-A3B（含视觉、视频输入）和 Mistral 5 Nano 95B-A7B",
+          "1M 级上下文",
+          "服务重启后从 SSD 恢复长会话",
+          "连续批处理 B=1..32",
+          "OpenAI 兼容接口和 Anthropic /v1/messages 接口（可用于 Claude Code）"
+        ],
+        "highlights": [
+          "自报：M1 Max 64 GB 上 Mistral 5 Nano 单路解码 61.1 tok/s（MTP-3，关闭思考），冷加载 1.24 s",
+          "自报：Mistral 5 Nano 在 524K 上下文下 KV 占 1.85 GiB，解码 20.6 tok/s，无交换",
+          "自报：Mistral 5 Nano HumanEval pass@1 160/164（97.56%）",
+          "自报：Qwen4-35B-A3B 编码解码 102 到 132 tok/s，约为 oMLX 0.8.5 的 2.25 到 2.92 倍"
+        ],
+        "limitations": [
+          "只支持 Apple Silicon",
+          "目前只支持两个模型",
+          "性能和质量数字均为作者自报，对比时双方热状态不完全一致（README 有说明）",
+          "版本仍为 v0.1.x"
+        ],
+        "comparison": "和库内 chonkengine-dual-sparks 都针对 Mistral 5 Nano，但 chonkengine 面向 DGX Spark 和 Blackwell，OXIL 面向 Apple Silicon Mac。和 mlx-serve 同为 Mac 本地推理，OXIL 更强调超长上下文和会话恢复。",
+        "researched_at": "2026-12-19"
       }
     },
     {
@@ -15620,6 +16163,64 @@
         ],
         "comparison": "库内科研相关项目有 ingar30-reviewer（多 Agent 论文审稿流水线）、norman-skill（论文精读等科研技能）和 paper-orchestra（把研究整理成投稿稿件）。PubBug 的重点不是写审稿意见，而是核对论文中的数字和源数据，并由程序重算、社区复核。",
         "researched_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "qvac-grid",
+      "name": "QVAC Grid",
+      "summary": "Tether 旗下 QVAC 开源的 NVIDIA GPU 服务器推理引擎：把 SGLang 的调度器、内存池、前缀缓存、投机解码和内核用 C++20/LibTorch 重写，服务进程中不运行 Python，提供 OpenAI 兼容接口。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "apache-2.0",
+        "推理引擎",
+        "c++",
+        "cuda",
+        "sglang",
+        "tether",
+        "qvac",
+        "nvidia"
+      ],
+      "source_url": "https://github.com/tetherto/qvac-grid",
+      "preview_url": "https://qvac.tether.io/products/grid",
+      "post_url": "https://x.com/qvac/status/2133925491115704425",
+      "author": "QVAC（Tether）",
+      "models": [
+        "DeepSeek V4.1 Flash",
+        "GLM-5.3",
+        "GLM-5.3-Flash",
+        "Qwen3.8-Flash-Next",
+        "Qwen3.8-27B"
+      ],
+      "first_seen": "2026-12-18",
+      "origin": "daily-digest",
+      "stars": 64,
+      "notes": "官方发布帖为 @qvac 2026-12-18 14:00 UTC，约 3255 赞；另有 @biabuilds 的转述帖。2026-12-19（上海）查询 GitHub API：64 星，2026-12-17 18:14 UTC 建仓，C++，Apache-2.0。性能数字来自官方帖自报。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "C++20/LibTorch 服务，源自 SGLang 的 C++ 移植；内核使用 FlashInfer、FlashMLA、DeepGEMM、sgl-kernel、Triton，配合 CUDA graphs 和重叠调度。目录分为 src/（服务、调度器、模型实现）、kernels/、registry/、configs/（按模型和 GPU 的默认参数）等。需要 CUDA 13.0，可用 Docker 构建。Apache-2.0。",
+        "method": "去掉服务进程中的 Python 和 GIL 开销；内核按 GPU 架构提前编译打包并校验哈希，必须运行时编译的内核放到独立进程。另加按 GPU 调好的默认参数、让 MTP 草稿模型共享目标模型的 embedding 和 LM head 以扩大 KV 池，以及若干更快的融合内核。",
+        "features": [
+          "OpenAI 兼容 HTTP 接口，另有 /generate、/server_info 等原生接口",
+          "投机解码：MTP、NEXTN、EAGLE 树、DSpark、DFLASH、NGRAM",
+          "张量、专家和注意力数据并行，从单卡到 8 卡节点",
+          "支持 H100、B300、RTX 5090、DGX Spark",
+          "多个模型支持图像输入"
+        ],
+        "highlights": [
+          "官方帖自报：8×B300 上单用户运行 DeepSeek V4.1 Flash，SGLang 195 tok/s、vLLM 270 tok/s、QVAC Grid 509 tok/s",
+          "官方帖自报：在最多 64 个并发用户下都快于 SGLang 和 vLLM",
+          "DeepSeek V4.1 Flash 默认 1,048,576 token 上下文"
+        ],
+        "limitations": [
+          "只支持 NVIDIA GPU",
+          "支持的模型有限，README 列出 5 个模型",
+          "首次启动加载权重和填充编译缓存可能需要 15 分钟以上",
+          "性能为官方自报，仓库星标较少，社区验证有限"
+        ],
+        "comparison": "和库内 chonkengine-dual-sparks 同为 C++/CUDA 推理引擎，但 chonkengine 专为 NemoChonk Nano 和 DGX Spark 双机优化，QVAC Grid 是面向多模型、多卡服务器的通用引擎。和 flyx、ferrite 等本地推理引擎相比，QVAC Grid 面向数据中心 GPU 服务器。",
+        "researched_at": "2026-12-19"
       }
     },
     {

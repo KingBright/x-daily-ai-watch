@@ -2,7 +2,7 @@
 
 按子类对库内项目做横向对比，比较技术路线、核心能力、成熟度、开源情况和适用场景。每个项目的详细分析见 `projects.json` 里的 `analysis` 字段。
 
-- 更新：2026-12-18（Asia/Shanghai）；2026-12-17（Asia/Shanghai）；2026-12-16（Asia/Shanghai）；2026-12-15（Asia/Shanghai）；2026-11-30（Asia/Shanghai）；2026-11-29（Asia/Shanghai）；2026-11-27（Asia/Shanghai）；2026-11-18（Asia/Shanghai）；2026-11-17（美西）全量书签补录条目的星标在 2026-11-17（美西时间）查询；2026-11-16 每周书签新条目的星标在 2026-11-15（美西时间）查询；2026-11-15 新条目的星标在 2026-11-14（美西时间）查询；2026-11-14 新条目的星标在 2026-11-13（美西时间）查询；既有条目的星标多在 2026-11-09 至 11-10 查询，本批新条目的星标在 2026-11-12 查询，数字会变化
+- 更新：2026-12-19（Asia/Shanghai）；2026-12-18（Asia/Shanghai）；2026-12-17（Asia/Shanghai）；2026-12-16（Asia/Shanghai）；2026-12-15（Asia/Shanghai）；2026-11-30（Asia/Shanghai）；2026-11-29（Asia/Shanghai）；2026-11-27（Asia/Shanghai）；2026-11-18（Asia/Shanghai）；2026-11-17（美西）全量书签补录条目的星标在 2026-11-17（美西时间）查询；2026-11-16 每周书签新条目的星标在 2026-11-15（美西时间）查询；2026-11-15 新条目的星标在 2026-11-14（美西时间）查询；2026-11-14 新条目的星标在 2026-11-13（美西时间）查询；既有条目的星标多在 2026-11-09 至 11-10 查询，本批新条目的星标在 2026-11-12 查询，数字会变化
 - 「自报」表示数字来自项目方的 README 或博客，未经独立验证；light 表示只有页面或帖子，没有可查的源码
 - 各类项目数量不在本文写死，以 `projects.json` 的 `projects` 数组为准（「项目库」Page 会实时计算）
 
@@ -100,6 +100,9 @@
 | broken-sky | Unreal Engine 5.9 + C++，AI Agent 团队长期迭代 | 在线 MMO：37 个任务、六种族五职业、专用服务器多人、组队和公会 | ★115，2026-12-16 建仓；itch.io 可下载游玩 | 代码 MIT；美术 CC BY 4.0 | 玩或研究 AI Agent 做出的大型 UE5 多人游戏 |
 | voxagame | TypeScript 桌面应用，Three.js / Phaser / Godot 4 路由，本地 MCP | 一句话生成可玩 2D/3D 游戏，隔离副本自动试玩后采用，导出多平台 | ★24，2026-12-10 建仓 | Apache-2.0 | 想用一个本地桌面工作室生成和发布小游戏 |
 | cinematic-city-blender | Blender 5.3+ Python 程序化建模 + matchmove 相机解算 + 影子估光 + 后期雾气合成，Claude Code 技能 | 复刻参考视频做出 10 秒 8K 曼哈顿航拍，零下载素材；技能可迁移到自己的镜头 | ★234，2026-12-16 建仓；规模和耗时为自报 | MIT | 用 Claude Code 做电影感 Blender 场景和成片 |
+| thunder-passage | Three.js WebGPU，FFT 海洋、浪花、闪电和电影感镜头，GPT-6.3 Astra 生成场景和实时调参面板 | 浏览器里的风暴海面拖船演示，数百个实时滑块和预设 | 演示；无公开源码；3ditions 套件即将推出 | 未开源（套件为商业授权） | 看 AI 生成的写实浏览器 3D 场景和调参工作流 |
+| raysynapse | C++23，Windows Direct3D 12 + 浏览器 WebGPU，共用 Slang 着色器，可选 DXR | 通用实时 3D 渲染器：PBR、阴影、间接光、动画、粒子，附模型查看器和两个示例游戏 | ★40，v0.1.0-alpha.3；只在 RTX 4090 上测试 | MIT | 想要 D3D12/WebGPU 双后端的自研渲染底座 |
+| neon-brass | Godot 4.7（GDScript），统一动作表生成界面操作和模型工具 schema，无头确定性对局 | 人、脚本机器人和 LLM 通过工具调用对战的 1v1 RTS，兼作训练和评测框架 | ★3；训练结果为作者自报 | MIT | 玩 RTS 或研究 LLM 实时决策与后训练 |
 2026-11-27 每日精选补入 opengame：它不是再做一个 Agent，而是给已有编码 Agent 配游戏工作室工具链。和 ohmygame 的一体化桌面应用不同，这里强调 25 个模板和上架路径；传播帖里的「一键复刻 GTA6 / 黑神话」与 README 不符，应按模板 remix 理解。
 
 ### 分析
@@ -137,6 +140,8 @@
 2026-12-17 每日精选补入 physika、blender-anything、anyone3d、broken-sky 和 voxagame。Physika 是面向 Agent 的 Blender 物理与断裂引擎，库内此前没有同类；和 three-voxel-destruction 的浏览器体素破坏相比，它面向 Blender 和离线烘焙，错误报告以 JSON 返回。BLENDER-ANYTHING 和 Anyone3D 都是 Blender 方向的 Agent 技能：前者从手机视频测量式重建场景，和 cadground 的扫描测量重建相近；后者从一张人像生成带表情的头部。Broken Sky 是 AI Agent 团队在 UE5 中长期迭代出的在线 MMO，源码和美术开放，体量远大于 starglade-astra。VoxaGame 与 ohmygame 同属本机 AI 游戏工作室，增加了多引擎路由和隔离副本试玩，但关注度低。
 
 2026-12-18 每日精选补入 cinematic-city-blender。它和 blender-anything 同属 Claude Code 驱动的 Blender 工作流，也都从视频反推相机：blender-anything 重建真实场所的可编辑场景，Cinematic City 追求电影感的程序化镜头，并附带 15 章指南。和 blender-skills 的通用技能包相比，它是围绕一个完整 8K 案例打磨的单一方法包。
+
+2026-12-19 每日精选补入 thunder-passage、raysynapse 和 neon-brass。Thunder Passage 和 cloud-pass、crimson-loong 同属 Three.js 浏览器 3D 演示，但主打写实风暴海面，并把让模型同时生成实时调参面板作为工作流亮点；源码尚未公开。RaySynapse 和 threepp 同属 C++ 渲染库，但它是自研渲染器，同时支持 D3D12 和 WebGPU，目前仍是 alpha。Neon Brass 是库内第一个把人和 LLM 放进同一指令空间对战的开源 RTS，兼作后训练数据和对局评测框架，和 aura-autopilot 的游戏试玩 Agent 用途不同。
 
 ## 研发效率
 
@@ -238,6 +243,7 @@
 | geminidock | Python + Swift 辅助功能 API，stdio MCP | 把 macOS Gemini 应用变成后台 CLI/MCP 子 Agent | ★777，仅 Apple Silicon + macOS 15+ | MIT | 让 Codex、Claude Code、Cursor 调用 Gemini 订阅 |
 | habit | Python CLI，轨迹审计 → 封存孪生沙箱 → 五段验证器 | 把生产轨迹和人工纠正变成可训练的离线环境，对接 TRL/Harbor | ★1，2026-12-14 建仓；效果为自报 | Apache-2.0 | 想用生产日志训练更便宜的小模型 Agent |
 | sakana-code | Rust 核心 + CLI，控制循环、工具、中间件、界面可插件替换，支持 Wasm 插件 | 围绕 Fugu Max v2 调优的可扩展编码 Agent，可写代码、整理文档报告 | ★148，官方标注实验性；基准为官方自报 | Apache-2.0 | 想要可深度定制、默认搭配 Sakana Fugu 的编码 Agent |
+| rattle | 类 Rust 依赖类型语言 + AnTT 证明助手 + x86/Linux 形式化模型，Bazel 构建，附 Agent Skill | 用 requires/ensures 契约证明程序正确性，一直覆盖到 x86 Linux 可执行文件字节 | ★9.0k，研究预览，不维护；性能为自报 | Apache-2.0 | 研究 AI 写代码后的形式化验证 |
 
 ### 分析
 2026-11-30 每日精选补入 ratchet、popcorn、herd-sdlc、stepfork、mcp-shelf 和 tagteam。Ratchet 是当天最受关注的项目：它把技能和 AGENTS.md 写成确定性 hook，执行时不调用模型，也明确默认 fail-open。Popcorn 和 Herd 都在 Claude Code 里强化流程，前者管 YAML 阶段和批准，后者管红灯先行与收工证据（基准为自报）。Stepfork 补上了库内几乎没有的「录制并导出 pytest」层。MCP Shelf 是共享 MCP 目录的网关，和 OpenMoat / Panel 的安全闸门不是同一件事。tagteam 对准额度用尽后的可验证交接。
@@ -278,6 +284,8 @@
 2026-12-15 每日精选补入 freehand、nanolize、geminidock 和 habit。Freehand 是微软的极简 harness，主张把决策留给前沿模型，和比较 harness 的 frontier-harness-eval 互补，但没有沙箱。nanolize 是 NVIDIA 的整库重写瘦身工具，和 nonhuman 这类约束输出习惯的技能不同，它直接减少代码量。GeminiDock 通过 macOS 辅助功能 API 把 Gemini 桌面应用变成子 Agent，和走接口的 magpie 路线不同，但依赖应用界面。Habit 把生产轨迹变成训练沙箱，和用于回归测试的 stepfork 用途不同。以上项目的基准和效果数字均为自报。
 
 2026-12-16 每日精选补入 sakana-code。Sakana Code 是 Sakana AI 开源的编码 Agent，和极简的 freehand 相反，它把 harness 各层都做成可替换插件，并与自家编排模型 Fugu Max v2 一起调优；官方自报同一模型下平均分略高于 Codex，尚未独立复现。
+
+2026-12-19 每日精选补入 rattle。它和库内 left-to-solve、pequalnp 都涉及形式化证明，但后两者让 Agent 在 Lean 中证明数学命题，Rattle 则是一门让程序本身带上机器可检查证明的语言，目标是在 AI 写大部分代码时提供正确性保证。它仍是研究预览，有已知漏洞，只支持 x86-64 Linux。
 ## Phone/Computer Use
 
 范围：agent-eng/phone-computer-use
@@ -590,6 +598,13 @@
 | perplexity-hydra-1-flash | 321B MoE，基于 GLM-5.3-Flash 异步强化学习后训练；Rust 研究 harness | 单 Agent 或多 peer 协作的网页研究，peer 间共享消息板 | harness ★79；评测为模型卡所列 | 权重 MIT；harness Apache-2.0 | 自托管或经 API 使用的多 Agent 深度研究 |
 | caramel-2 | 1.1B TTS，Python + MLX，声学模型 + 流匹配 + 声码器，多候选择优 | Apple Silicon 离线合成，两个英语声音、六种语气、犹豫和停顿 | ★682；WER 和 UTMOS 为自报 | Apache-2.0 | Mac 上本地、接近真人表达的语音合成 |
 | chonkengine-dual-sparks | C++20/CUDA，MXFP4/MXFP8，MTP 投机解码，双 DGX Spark RoCEv2 TP=2 | NemoChonk Nano 的专用推理服务，支持图像和 1M 上下文 | ★1，评论区发现；性能为自报 | Apache-2.0 | 在 DGX Spark 或 Blackwell 上部署 NemoChonk Nano |
+| muse-glimmer-1-5 | 30B 稠密多模态开放权重，INT4 / NVFP4 量化，DFlash-2 草稿模型；muse-inference 推理包 | 单张消费级 GPU 或 Mac 上本地运行的 Agent 和编程模型，图像和视频输入 | 2026-12-18 发布；基准为 Meta 博客自报 | Apache-2.0 | 本地部署的 Agent 编程模型 |
+| gemini-helium | 闭源，改编自 Gemini 4 Hydrogen，1M 上下文，思考档含 minimal | 高并发、并行子 Agent 和日常编程，输出 token 更少 | 2026-12-18 发布；效率数字多为 Google 内部测试 | 闭源 | 通过 API 使用的高并发编码和 Agent 任务 |
+| flashprove | Lean + Rust 验证器 + vLLM，零知识证明，架构隐藏和安全防护证明 | 证明服务商的回复与事先承诺的模型一致，不泄露权重 | ★1.2k，研究原型，不维护；性能为自报 | Apache-2.0 | 研究可证明推理和模型服务审计 |
+| gpt-live-1-2 | 闭源全双工语音模型，扩展到实时视频 | 同时听、说、看，ChatGPT 实时视频和屏幕共享，API 可构建语音 Agent | 2026-12-18 发布；基准为 OpenAI 自报 | 闭源 | 实时语音加视频的助手和语音 Agent |
+| qvac-grid | SGLang 的 C++20/LibTorch 移植，服务进程无 Python，内核提前编译 | NVIDIA GPU 服务器上的多模型 LLM 推理，OpenAI 兼容接口 | ★64，2026-12-17 建仓；性能为官方自报 | Apache-2.0 | 在 GPU 服务器上部署 DeepSeek、GLM、Qwen 等模型 |
+| mtva-bench | Python，模拟来电者完成整通电话，裁判按四项能力打分 | 评估级联式语音 Agent 中的 LLM：质量、延迟、成本和拟人程度 | ★99；测试集私有；排行榜为自报 | Apache-2.0 | 为电话语音 Agent 挑选 LLM |
+| oxil | Rust + C++20，libmlx 加手写 Metal 内核，TQ4 KV 缓存，NVMe 会话恢复 | Apple Silicon 上运行 Qwen4-35B-A3B 和 Mistral 5 Nano 的长上下文推理 | ★75，v0.1.9，评论区发现；性能为自报 | Apache-2.0 | 在 Mac 上本地跑长上下文编码 Agent |
 
 ### 分析
 2026-11-29 每日精选补入 llm.asm、Sage-Med-Preview、OS-Omni、Songe、demo-studio、openset-llm 和 FLYX。llm.asm 把小模型推理压到纯汇编和裸机，和 llama.cpp 不是同一类日常引擎；openset-llm 是 llama.cpp 分支上专攻无 GPU、8GB 跑三值 27B 的补丁，标题速度绑定 AVX-512 且为自报；FLYX 则是面向 NVIDIA 的单文件 GPU 引擎。Songe 补上「在本机 Agent 使用中持续改进本地模型」这一层，效果还没有公开基准。demo-studio 和已有的 product-demo-agent-toolkit 一样录真实产品，但更强调计划、预演和镜头质检。Sage-Med-Preview 是实验室医学多模态权重，成绩为自报，和 LingSante 系列对照时要注意它几乎没有可查源码。OS-Omni 是跨平台 Computer-Use 评测，和库内那些操控工具不是一类。
@@ -634,6 +649,8 @@
 2026-12-17 每日精选从 Cinetic v3 发布帖评论区补入 ruddle，并更新 cinetic 到 v3。Cinetic v3 新增独立的 cinetic-studio 技能，不绑定渲染器，并加入合成工具、声音与画面同步和导出检查。Ruddle 是闭源 Mac 设计工作区，把界面设计、原型和动效视频放在一起，作者在评论区称它适合配合 Cinetic；没有源码，只做轻量分析。
 
 2026-12-18 每日精选补入 mistral-5-nemochonk、paperdraw、embeddinggemma-biomed、perplexity-hydra-1-flash、caramel-2，以及从 Mistral 发布帖评论区发现的 chonkengine-dual-sparks。Mistral 5 Flash 与库内 deepseek-v4-1-flash-1214 直接竞争：模型卡显示两者综合指数接近，但 Flash 的编程 Agent 指数落后；Nano 主打单张数据中心 GPU。Hydra 1 Flash 是在 GLM-5.3-Flash 上做多 Agent 强化学习后训练的研究模型，和 deep-research 类技能不同，它同时提供模型和 harness。EmbeddingGemma for Biomedicine 是库内首个医学嵌入模型，和 sage-med-preview 等生成式医疗模型互补。PaperDraw 专注论文配图，和 paper-orchestra 的完整投稿流程、pubbug 的论文数据审查互补。Caramel-2 是本地 TTS，和 amphionlive 的全双工语音对话 Agent 用途不同。
+
+2026-12-19 每日精选补入 muse-glimmer-1-5、gemini-helium、flashprove、gpt-live-1-2、qvac-grid、mtva-bench，以及从 Mistral 社区作品帖评论区发现的 oxil。Muse Glimmer 1.5 是 30B 稠密开放权重模型，和 mistral-5-nemochonk 的 Nano 同属可本地或单卡部署的开放模型，但更强调消费级硬件。Gemini Helium 是库内 gemini-4-hydrogen 的后继，价格相同，重点是同等智能下更省输出 token。FlashProve 和 inference-proofs 直接相关：后者比较各证明系统的成本，前者是 Anthropic 的证明系统实现，新版加入架构隐藏和安全防护证明。GPT-Live-1.2 是闭源的语音加实时视频模型，和开源全双工语音 Agent amphionlive 定位不同。QVAC Grid 是面向 GPU 服务器的通用 C++ 推理引擎，和专为 NemoChonk Nano 与 DGX Spark 优化的 chonkengine-dual-sparks 不同；OXIL 同样支持 Mistral 5 Nano，但面向 Apple Silicon Mac。MTVA-Bench 是库内第一个专门评估电话语音 Agent 所用 LLM 的基准，测试集不公开。
 
 ## 其他（未做对比）
 
