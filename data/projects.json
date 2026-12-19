@@ -2,21 +2,21 @@
   "meta": {
     "generated_at": "2026-12-19",
     "timezone": "Asia/Shanghai",
-    "projects_total": 462,
+    "projects_total": 501,
     "category_counts": {
-      "game": 82,
-      "agent-eng": 187,
-      "llm-tools": 123,
-      "other": 70
+      "game": 98,
+      "agent-eng": 195,
+      "llm-tools": 135,
+      "other": 73
     },
     "subcategory_counts": {
-      "dev-efficiency": 93,
-      "phone-computer-use": 34,
+      "dev-efficiency": 97,
+      "phone-computer-use": 38,
       "agent-fleet": 60
     },
     "origin_counts": {
-      "reply-on-popular-post": 32,
-      "bookmark": 177,
+      "reply-on-popular-post": 40,
+      "bookmark": 208,
       "daily-digest": 232,
       "bookmark+daily-digest": 14,
       "daily-digest+reply-on-popular-post": 5,
@@ -24,8 +24,8 @@
       "user-request+bookmark": 1
     },
     "analysis_counts": {
-      "full": 369,
-      "light": 93
+      "full": 400,
+      "light": 101
     },
     "analysis_updated_at": "2026-12-19"
   },
@@ -21686,6 +21686,1668 @@
         ],
         "comparison": "和 wowtype 都是开源拼音输入法，且都强调整句连打、双拼和本地习惯学习。wowtype 只做 Linux x86_64 的 fcitx5，引擎是 Rust，并带离线语音；言泉覆盖 Windows / Linux / macOS，用 Pascal/Delphi 引擎加本地语言模型，没有语音输入。言泉更接近传统桌面输入法全家桶，wowtype 更接近在 Linux 上追赶商业输入法手感。",
         "researched_at": "2026-11-12"
+      }
+    },
+    {
+      "id": "tsubunova",
+      "name": "TsubuNova",
+      "summary": "浏览器离线运行的开源 3D 游戏特效（VFX）编辑器，无需 Unity/Blender 或 API Key。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "3d",
+        "vfx",
+        "浏览器",
+        "javascript",
+        "mit"
+      ],
+      "source_url": "https://github.com/HarukiExplorer/tsubunova",
+      "preview_url": null,
+      "post_url": "https://x.com/BeyondTheBoxCN/status/2134098894535667888",
+      "author": "BeyondTheBoxCN",
+      "models": [],
+      "first_seen": "2026-12-19",
+      "origin": "bookmark",
+      "stars": 144,
+      "notes": "星标查询于 2026-12-19；原帖称建库 3 天即迭代至 v3.7.0 / 18 个版本 / 211 次提交（自报）。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "JavaScript / 浏览器端离线渲染（MIT 开源），组合粒子系统与着色器制作 3D 游戏特效。",
+        "method": "零本地重型 DCC 依赖、免 API Key，打开浏览器即可拼装粒子与 Shader 并导出游戏 VFX。",
+        "features": [
+          "离线浏览器端 3D VFX 编辑",
+          "粒子与着色器组合",
+          "MIT 开源"
+        ],
+        "highlights": [
+          "上手门槛极低，无需安装 Unity/虚幻/Blender",
+          "更新节奏非常快"
+        ],
+        "limitations": [
+          "项目建库时间很短（2026-12-15），生产管线稳定性仍待观察"
+        ],
+        "comparison": "和 spell-vfx-pack 同属浏览器端实时特效路线，TsubuNova 更偏交互式编辑器。",
+        "researched_at": "2026-12-19"
+      }
+    },
+    {
+      "id": "rustyard",
+      "name": "Rustyard",
+      "summary": "面向 Rust 生态的反向开源应用商店，按你当前嫌臃肿的老软件搜索高性能 Rust 平替。",
+      "category": "other",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "rust",
+        "桌面应用",
+        "导航",
+        "mit"
+      ],
+      "source_url": "https://github.com/rustyardorg/rustyard",
+      "preview_url": "https://rustyard.store",
+      "post_url": "https://x.com/linlin454136/status/2133762834488340707",
+      "author": "linlin454136",
+      "models": [],
+      "first_seen": "2026-12-18",
+      "origin": "bookmark",
+      "stars": 444,
+      "notes": "星标查询于 2026-12-19；原帖称已收录 209 款 Rust 平替。评论区反馈（@lunkertw）：反向从想换掉的旧工具查非常方便，已将 pip→uv、grep→rg。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Rust（MIT 开源）+ Web 目录站点 rustyard.store。",
+        "method": "不按陌生项目分类浏览，而是输入现有软件（如 VS Code、TeamViewer、pip、grep），反向映射到 Rust 平替（Zed、RustDesk、uv、ripgrep）。",
+        "features": [
+          "旧软件→Rust 平替反向检索",
+          "收录 200+ 款工具（自报）",
+          "开源仓库与在线商店联动"
+        ],
+        "highlights": [
+          "切入视角精准，评论区对反向检索体验反馈正面"
+        ],
+        "limitations": [
+          "条目覆盖度与维护频率依赖社区持续收录"
+        ],
+        "comparison": "区别于传统 awesome-rust 列表，用「替换需求」而非「库分类」组织。",
+        "researched_at": "2026-12-19"
+      }
+    },
+    {
+      "id": "motion-sdk",
+      "name": "Motion SDK",
+      "summary": "确定性 Rust 物理引擎（原生与 WASM 位级一致），v0.5.0 发布 10 万刚体基准。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "rust",
+        "物理",
+        "wasm",
+        "确定性",
+        "apache-2.0"
+      ],
+      "source_url": "https://github.com/brainfish-ai/motion",
+      "preview_url": "https://motionsdk.dev/demos",
+      "post_url": "https://x.com/ajainvivek/status/2133711742878486979",
+      "author": "ajainvivek",
+      "models": [],
+      "first_seen": "2026-12-18",
+      "origin": "bookmark",
+      "stars": 32,
+      "notes": "星标查询于 2026-12-19；作者线程自报基准（4 核 Xeon VM）：10k 多米诺 938ms native，100k 多米诺 12.3s native（4 线程）/ 35.8s WASM，100k 凸包岩石 74.5s native，可选物理包 brotli 后 545 kB。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Rust + WebAssembly（Apache-2.0 开源），凸包/三角网格碰撞体、空间哈希宽相位、整岛休眠与裁剪接触流形。",
+        "method": "确保 native 与 WASM 每一帧计算结果严格一致，支持确定性回放。",
+        "features": [
+          "native/WASM 确定性回放",
+          "凸包与三角网格碰撞",
+          "空间哈希宽相位 + 整岛休眠",
+          "545 kB（brotli）可选物理包（自报）"
+        ],
+        "highlights": [
+          "Apache-2.0 商用友好，WASM 体积控制克制",
+          "附公开演示与基准页面"
+        ],
+        "limitations": [
+          "GitHub 星标基数仍小（32★），生态成熟度不及 Rapier/PhysX",
+          "基准数据为项目方自报"
+        ],
+        "comparison": "和 Rapier 同为 Rust/WASM 物理引擎路线，更强调确定性回放与轻包体。",
+        "researched_at": "2026-12-19"
+      }
+    },
+    {
+      "id": "ply2d",
+      "name": "ply2d",
+      "summary": "6.9 KiB gzip 零 WebGL 的 2.5D 像素精灵堆叠引擎，附 AI Agent 技能与模型导入器。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "像素",
+        "2d",
+        "sprite",
+        "typescript",
+        "mit"
+      ],
+      "source_url": "https://github.com/danielwh2/ply2d",
+      "preview_url": "https://sprite-stacking.dev",
+      "post_url": "https://x.com/dwhitedesign/status/2133663053023756436",
+      "author": "dwhitedesign",
+      "models": [],
+      "first_seen": "2026-12-18",
+      "origin": "bookmark",
+      "stars": 2820,
+      "notes": "星标查询于 2026-12-19；原仓库名 danielwh2/sprite-stacking 已重定向合并至此仓库（2820★，去重保留一条）。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "TypeScript（MIT 开源），零 WebGL 纯 2D 精灵堆叠（sprite stacking），gzip 体积仅 6.9 KiB（自报）。",
+        "method": "用多层平面像素切片旋转叠加伪造 2.5D 立体旋转效果，附模型导入器、React 组件与 Agent 技能。",
+        "features": [
+          "零 WebGL 2.5D 像素堆叠",
+          "6.9 KiB gzip 极小体积",
+          "模型导入器与 React 组件",
+          "配套像素四视图转伪 3D Agent Skill"
+        ],
+        "highlights": [
+          "免 WebGL 兼容性好，星标高（2820★）",
+          "同时覆盖运行时库与 Agent 工作流"
+        ],
+        "limitations": [
+          "复杂场景切片重绘开销较高（可结合 Susuki 讨论区的体素化思路对比帧耗）"
+        ],
+        "comparison": "和 susuki 同属像素切片伪 3D 路线，ply2d 走零 WebGL 超轻 2D 路线，susuki 走 WebGPU 引擎路线。",
+        "researched_at": "2026-12-19"
+      }
+    },
+    {
+      "id": "apple-flito",
+      "name": "Apple FLiTo",
+      "summary": "苹果发布的单图一步转 3D 高斯泼溅（3DGS）开放权重模型。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "模型",
+        "3d",
+        "gaussian-splatting",
+        "多模态",
+        "apple"
+      ],
+      "source_url": "https://huggingface.co/apple/FLiTo",
+      "preview_url": null,
+      "post_url": "https://x.com/calebfahlgren/status/2133503613748375743",
+      "author": "calebfahlgren",
+      "models": [
+        "FLiTo"
+      ],
+      "first_seen": "2026-12-18",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "作者实测（自报）：M3 Max 上 10.17 秒生成并保存 882,112 个 3D 高斯点。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "Apple 发布的单图前馈一步 3D Gaussian Splatting 模型，权重托管于 Hugging Face。",
+        "method": "输入单张图片直接一步推理输出高密度 3D 高斯点云，支持 Apple Silicon 本地运行。",
+        "features": [
+          "单图一步生成 3DGS",
+          "支持 Apple Silicon 本地加速"
+        ],
+        "highlights": [
+          "实测约 10 秒即可生成近 90 万高斯点（自报）"
+        ],
+        "limitations": [
+          "输出为高斯泼溅点云，进传统游戏引擎仍需格式转换或网格重建；仅基于原帖整理，未深读模型卡许可证"
+        ],
+        "comparison": "和 Dust（输出可编辑 Python CAD 程序）互补：FLiTo 偏写实视觉还原，Dust 偏可编辑结构代码。",
+        "researched_at": "2026-12-19"
+      }
+    },
+    {
+      "id": "voxt-dictation",
+      "name": "Voxt Dictation（SGLang 博客）",
+      "summary": "SGLang 团队披露 Voxt 语音听写加速方案：将 speculative decoding 引入 ASR。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "语音",
+        "asr",
+        "推理",
+        "博客"
+      ],
+      "source_url": "https://sglang.io/blog/voxt-dictation",
+      "preview_url": null,
+      "post_url": "https://x.com/GenAI_is_real/status/2133542173712842764",
+      "author": "GenAI_is_real",
+      "models": [],
+      "first_seen": "2026-12-18",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "作者明确说明商用输入法本体不开源，但部分核心加速技术已在 SGLang 开源。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "ASR 上的 speculative decoding 投机解码加速技术。",
+        "method": "通过小模型草稿+主模型验证降低语音转文字的首字与整句延迟。",
+        "features": [
+          "低延迟语音听写原理拆解",
+          "ASR 投机解码开源技术参考"
+        ],
+        "highlights": [
+          "对自研语音输入法（低延迟本地/云端 ASR）极具参考价值"
+        ],
+        "limitations": [
+          "Voxt 产品本身闭源，仅为技术博客分享"
+        ],
+        "comparison": "和 fishaudio/realtime1-mini-thinker（端到端全双工语音模型）属于不同层级的语音优化。",
+        "researched_at": "2026-12-19"
+      }
+    },
+    {
+      "id": "baku",
+      "name": "Baku",
+      "summary": "面向 AI 智能体的 Blender 工具（Psychoscript），支持 GPU 流体与贴图直烘 glTF。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "3d",
+        "blender",
+        "agent",
+        "渲染",
+        "产品发布"
+      ],
+      "source_url": "https://anoma.ly/baku/",
+      "preview_url": null,
+      "post_url": "https://x.com/kmdrfx/status/2133031765216284725",
+      "author": "kmdrfx",
+      "models": [],
+      "first_seen": "2026-12-16",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "同作者两帖合并（含 2026-12-17 对比帖）：v0.7.0 新增四相 GPU 流体/OpenVDB/泡沫、原生剪辑与音频 DSP、3D/UV Lint 检查、跨 OS/混合 GPU P2P Cycles 渲染农场。线程回复确认 blind test 裸用 Baku 6 分钟 vs three.js 20 分钟（自报），可把光照/AO/法线/PBR 烘焙进 glTF 供 three.js 实时渲染。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Anomaly 出品的 Agent 原生 Blender（Agents write Psychoscript），支持 GPU 流体模拟、OpenVDB、glTF 烘焙与 P2P Cycles 渲染农场。",
+        "method": "让智能体直接编写 Psychoscript 控制建模、材质烘焙、UV 检查和渲染管线，并与 Three.js 实时渲染互补。",
+        "features": [
+          "原生 GPU 流体与 OpenVDB",
+          "3D 裁剪与 UV 拉伸 Lint",
+          "光照/AO/法线/PBR 烘焙导出 glTF",
+          "跨系统混合 GPU P2P 渲染农场"
+        ],
+        "highlights": [
+          "与 Three.js 明确互补而非替代",
+          "自带 UV/几何 Lint，减少 Agent 产出坏模型"
+        ],
+        "limitations": [
+          "未在 GitHub 找到公开源码仓库，以官网分发为主",
+          "性能对比为作者单次 blind test 自报"
+        ],
+        "comparison": "和 sculta / vork 同为 Agent 3D 生产工具，Baku 走完整 Blender+烘焙+渲染农场重管线路线。",
+        "researched_at": "2026-12-19"
+      }
+    },
+    {
+      "id": "animajs",
+      "name": "AnimaJS",
+      "summary": "面向 Three.js/WebGPU/WebGL 2 的开源动态动物 3D 模型库（基于实拍动作分析）。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "3d",
+        "three.js",
+        "webgpu",
+        "动画",
+        "mit"
+      ],
+      "source_url": "https://github.com/maxliebscher/animaJS",
+      "preview_url": "https://maxliebscher.github.io/animaJS/",
+      "post_url": "https://x.com/maxliebscher/status/2133389219808641503",
+      "author": "maxliebscher",
+      "models": [],
+      "first_seen": "2026-12-17",
+      "origin": "bookmark",
+      "stars": 134,
+      "notes": "星标查询于 2026-12-19；GitHub 描述写 151 个动画动物，原帖 12 月 17 日称更新至 263 个模型（自报）。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "JavaScript（MIT 开源），兼容 Three.js、WebGPU 与 WebGL 2。",
+        "method": "通过分析真实拍摄素材动作来构建飞鸟、昆虫、小型哺乳动物等多类动画模型，并提供在线演示实验室。",
+        "features": [
+          "151–263 个动画动物模型",
+          "支持 Three.js / WebGPU / WebGL 2",
+          "在线演示实验室"
+        ],
+        "highlights": [
+          "MIT 协议可直接用于网页与游戏原型",
+          "动物品类覆盖广"
+        ],
+        "limitations": [
+          "仓库描述数量与推文自报数量存在时间差",
+          "仍在持续打磨动画质量"
+        ],
+        "comparison": "垂直补充了 3D 生物与动态动物资产缺口。",
+        "researched_at": "2026-12-19"
+      }
+    },
+    {
+      "id": "susuki",
+      "name": "Susuki",
+      "summary": "面向 AI 智能体的开源 Rust + WebGPU 像素游戏引擎（零 3D 网格，纯像素切片+代码）。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "rust",
+        "webgpu",
+        "像素",
+        "引擎",
+        "mit"
+      ],
+      "source_url": "https://github.com/Baylel-Games/susuki",
+      "preview_url": "https://susuki.baylel.games",
+      "post_url": "https://x.com/BeyondTheBoxCN/status/2133298147036192779",
+      "author": "BeyondTheBoxCN",
+      "models": [],
+      "first_seen": "2026-12-17",
+      "origin": "bookmark",
+      "stars": 198,
+      "notes": "星标查询于 2026-12-19。评论区关键反馈（@sorcererxw）：精灵堆叠对 AI 友好但 GPU 开销高，建议结合「体素化」（引用 spelltip.com 演示）降低运行开销；作者回复值得拿同场景对比体素网格与切片帧耗。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Rust + WebGPU（MIT 开源），将 2D 像素层堆叠成伪 3D 场景与角色。",
+        "method": "省去传统 3D 网格管线，全部由像素切片与代码驱动，降低 AI 代理生成 3D 像素游戏的心智负担。",
+        "features": [
+          "零 3D 网格像素堆叠渲染",
+          "WebGPU 在线演示",
+          "面向 AI 代理设计"
+        ],
+        "highlights": [
+          "MIT + Rust + WebGPU 技术栈现代",
+          "社区讨论直接点出体素化优化方向"
+        ],
+        "limitations": [
+          "切片堆叠方案 GPU 填充率开销偏高",
+          "生态仍在早期阶段（198★）"
+        ],
+        "comparison": "和 ply2d 同属 sprite stacking，但 Susuki 是完整 WebGPU 游戏引擎。",
+        "researched_at": "2026-12-19"
+      }
+    },
+    {
+      "id": "humanoit",
+      "name": "Humanoit",
+      "summary": "浏览器端开源 MetaHuman 竞品（MIT），支持解剖级手部/角色编辑与原生 MCP。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "3d",
+        "three.js",
+        "mcp",
+        "角色",
+        "mit"
+      ],
+      "source_url": "https://github.com/azakhary/humanoit",
+      "preview_url": "https://humanoit.dev",
+      "post_url": "https://x.com/vexkern/status/2133290987447324779",
+      "author": "vexkern",
+      "models": [],
+      "first_seen": "2026-12-17",
+      "origin": "bookmark",
+      "stars": 2579,
+      "notes": "星标查询于 2026-12-19。评论区关键反馈：浏览器工作室需本地配套 GPU 助手处理重度物理计算（作者确认中端 Windows 笔记本风扇会明显转起来）；支持原生 MCP 让 Claude Code 调人体结构与姿势；评论者提醒牙齿与湿润牙龈着色器是 3D 人脸恐怖谷最大难关。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "JavaScript / Three.js（MIT 开源），结合 NVIDIA NeDO 物理与原生 MCP 接口，由 @azakhary 开发。",
+        "method": "在浏览器工作室中参数化编辑解剖结构、手部与姿态，重度物理计算交给本地配套 GPU 助手，并可通过 MCP 由 Agent 驱动。",
+        "features": [
+          "浏览器端解剖/手部/角色编辑",
+          "原生 MCP 支持 Agent 调参绑骨",
+          "MIT 开源"
+        ],
+        "highlights": [
+          "热度很高（2579★），MIT 协议极友好",
+          "原生 MCP 省去大量手动调滑块工作"
+        ],
+        "limitations": [
+          "重度物理依赖本地 GPU 助手，低配笔记本负载明显",
+          "写实人脸牙齿/牙龈着色仍易触发恐怖谷"
+        ],
+        "comparison": "聚焦浏览器端开源数字人/角色解剖编辑，与 PoCoRA（单图生成写实化身）互补。",
+        "researched_at": "2026-12-19"
+      }
+    },
+    {
+      "id": "opendesign-tv",
+      "name": "OpenDesign TV",
+      "summary": "开源全栈 AI 短剧/影视工作台（BYOA+BYOK），22 种 Agent 通过 35 个 MCP 工具操控画布。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "视频",
+        "mcp",
+        "多模态",
+        "typescript",
+        "apache-2.0"
+      ],
+      "source_url": "https://github.com/nexu-io/opendesign-tv",
+      "preview_url": null,
+      "post_url": "https://x.com/tuturetom/status/2133163979937661242",
+      "author": "tuturetom",
+      "models": [
+        "Seedance",
+        "HappyWan",
+        "MAGI-2",
+        "Kling",
+        "Veo",
+        "MiniMax H3"
+      ],
+      "first_seen": "2026-12-16",
+      "origin": "bookmark",
+      "stars": 1505,
+      "notes": "星标查询于 2026-12-19。原帖线程称逆向复刻了 Higgsfield 与 LibTV，48 小时产出 25 万行代码、接入 631+ 多模态模型并内建零 GPU 的 Rust 场景摆位模块（自报成本：一集 60 秒 1.5 美元起）。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "TypeScript（Apache-2.0 开源）+ 35 个 MCP 工具 + 内建 Rust 场景摆位模块。",
+        "method": "BYOA + BYOK 模式，让 Codex/Claude Code 等外部 Agent 直接操控分镜、角色锁、同镜多模型对比、配音与剪辑画布，支持多语种本地化分发。",
+        "features": [
+          "35 个 MCP 工具操控影视画布",
+          "角色/画风一致锁与 v1/v2 回溯",
+          "单节点实时计费与多模型对比",
+          "中英日韩西多语配音/口型/字幕"
+        ],
+        "highlights": [
+          "Apache-2.0 开源且自带 BYOK 无需平台积分",
+          "建库即获 1505★，短剧全链路覆盖完整"
+        ],
+        "limitations": [
+          "涉及「完整逆向闭源平台」与极快生成的 25 万行代码，可维护性与长期合规需审慎评估",
+          "成本数据为项目方自报"
+        ],
+        "comparison": "定位一站式开源 AI 影视画布工作台，和轻量的 video-to-mannequin 技能形成上下游关系。",
+        "researched_at": "2026-12-19"
+      }
+    },
+    {
+      "id": "everos-voiceprint",
+      "name": "EverOS-VoicePrint",
+      "summary": "端侧 3D-Speaker 声纹识别 + FunASR 转写 + EverOS 多人独立长期记忆方案。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "语音",
+        "声纹",
+        "记忆",
+        "javascript",
+        "mit"
+      ],
+      "source_url": "https://github.com/cyfyifanchen/EverOS-VoicePrint",
+      "preview_url": "https://cyfyifanchen.github.io/EverOS-VoicePrint/",
+      "post_url": "https://x.com/ElliotChen/status/2133099116750594456",
+      "author": "ElliotChen",
+      "models": [
+        "3D-Speaker",
+        "FunASR"
+      ],
+      "first_seen": "2026-12-16",
+      "origin": "bookmark",
+      "stars": 36,
+      "notes": "星标查询于 2026-12-19。面向家庭、车载、会议室等多人共处空间，端侧免费声纹匹配 User ID。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "JavaScript（MIT 开源）+ 3D-Speaker 端侧声纹识别 + FunASR + EverOS 长期记忆。",
+        "method": "先按声纹将混合语音归属到具体说话人 User ID，再分别写入独立记忆库，避免多人家庭/会议场景记忆串台。",
+        "features": [
+          "端侧免费声纹匹配",
+          "FunASR 语音转写",
+          "按人隔离的 EverOS 长期记忆"
+        ],
+        "highlights": [
+          "切中家庭/车载多用户语音助手的真实痛点",
+          "MIT 开源可复用"
+        ],
+        "limitations": [
+          "项目较新（36★），噪声与重叠说话鲁棒性需实测"
+        ],
+        "comparison": "和单纯 ASR/TTS 工具不同，重点解决「谁在说话 + 记忆归属」。",
+        "researched_at": "2026-12-19"
+      }
+    },
+    {
+      "id": "pocora",
+      "name": "PoCoRA",
+      "summary": "单张图片生成便携、跨平台兼容的 3D 写实虚拟形象，支持 Web/Unity/UE/Blender。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "3d",
+        "多模态",
+        "虚拟形象",
+        "产品发布"
+      ],
+      "source_url": "https://gvrm.dev/pocora",
+      "preview_url": null,
+      "post_url": "https://x.com/namahoge/status/2133097222749450636",
+      "author": "namahoge",
+      "models": [
+        "PoCoRA"
+      ],
+      "first_seen": "2026-12-16",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "定位 Portable & ultra-Compatible Realistic Avatar。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "单图驱动的跨平台写实 3D 化身生成方案。",
+        "method": "输入单张照片输出可在 Web、Unity、Unreal Engine、Blender 中直接加载的 3D 虚拟形象。",
+        "features": [
+          "单图生成 3D 虚拟形象",
+          "多引擎跨平台导出"
+        ],
+        "highlights": [
+          "兼顾便携性与主流 3D 引擎兼容性"
+        ],
+        "limitations": [
+          "尚未查到公开 GitHub 源码，仅基于官方发布页与原帖整理"
+        ],
+        "comparison": "和 Humanoit（浏览器参数化捏人）相比，PoCoRA 侧重从照片快速生成。",
+        "researched_at": "2026-12-19"
+      }
+    },
+    {
+      "id": "realtime1-mini-thinker",
+      "name": "FishAudio Realtime1-Mini-Thinker",
+      "summary": "开源权重全双工端到端语音模型，支持随时打断、边听边想与情绪感知。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "模型",
+        "语音",
+        "全双工"
+      ],
+      "source_url": "https://huggingface.co/fishaudio/realtime1-mini-thinker",
+      "preview_url": null,
+      "post_url": "https://x.com/Israfilv2/status/2133056328067309921",
+      "author": "Israfilv2",
+      "models": [
+        "realtime1-mini-thinker"
+      ],
+      "first_seen": "2026-12-16",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "权重托管于 Hugging Face；原帖强调无需先转文字即可直接语音交互。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "FishAudio 发布的开放权重端到端全双工语音模型。",
+        "method": "原生音频流同时听和说，绕过传统 ASR→LLM→TTS 串行延迟，能在用户说话过程中同步思考与响应打断。",
+        "features": [
+          "全双工实时打断",
+          "原生语音输入免 ASR 中转",
+          "情绪感知与边听边想"
+        ],
+        "highlights": [
+          "开放权重，对本地实时语音助手很有吸引力"
+        ],
+        "limitations": [
+          "具体显存占用、许可协议与多语种效果待实测验证"
+        ],
+        "comparison": "和 Voxt（ASR 投机解码）相比，这是更彻底的端到端全双工路线。",
+        "researched_at": "2026-12-19"
+      }
+    },
+    {
+      "id": "dust-sandflow",
+      "name": "Dust (Sandflow)",
+      "summary": "2B/4B/9B 小规模开放权重模型，将文本/图片/图纸转为可编辑 Python 3D 程序与 GLB。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "模型",
+        "3d",
+        "python",
+        "cad",
+        "apache-2.0"
+      ],
+      "source_url": "https://github.com/Sandflow-ai/comfyui-dust",
+      "preview_url": "https://huggingface.co/collections/Sandflow/dust",
+      "post_url": "https://x.com/ThiboNeveu/status/2132813383783141429",
+      "author": "ThiboNeveu",
+      "models": [
+        "Dust-2B",
+        "Dust-4B",
+        "Dust-9B"
+      ],
+      "first_seen": "2026-12-15",
+      "origin": "bookmark",
+      "stars": 128,
+      "notes": "星标查询于 2026-12-19；论文 arXiv:2612.20963。评论区实测反馈：@stochasticloom 用它生成猛禽发动机和栅格舵并离线组装效果不错；@Physalis20 实测 9B bf16 生成公园长椅不太满意；@nexus_core_cc 认为部分模型造型偏普通。回复中另发现同方向项目 Code-Any-Shape。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Python / Apache-2.0（ComfyUI 插件）+ 2B/4B/9B 开放权重小模型，输出结构化 sand3d Python 程序并执行导出 GLB。",
+        "method": "先规划各部件层级，再输出真实尺寸与材质参数，支持文本、最多 4 张图片或工程图纸作为输入。",
+        "features": [
+          "2B/4B/9B 三档轻量化开放权重",
+          "输出可编辑 Python 3D 程序",
+          "支持尺寸约束与多图/图纸输入",
+          "ComfyUI 一键节点集成"
+        ],
+        "highlights": [
+          "Apache-2.0 协议，适合硬表面/CAD 类程序化资产",
+          "小模型可本地部署"
+        ],
+        "limitations": [
+          "评论区实测对日常有机/复杂美学家具（如公园长椅）表现一般",
+          "更擅长几何规则清晰的工业/硬表面件"
+        ],
+        "comparison": "和 Apple FLiTo（高斯点云）互补；同方向可对比评论区提及的 Code-Any-Shape（CAS-600K）。",
+        "researched_at": "2026-12-19"
+      }
+    },
+    {
+      "id": "code-any-shape",
+      "name": "Code-Any-Shape",
+      "summary": "单张图片生成可编辑 3D 程序代码的开源研究项目（Dust 评论区提及，含 CAS-600K）。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "3d",
+        "多模态",
+        "研究",
+        "数据集"
+      ],
+      "source_url": "https://dyfcalid.github.io/code-any-shape/",
+      "preview_url": null,
+      "post_url": "https://x.com/ThiboNeveu/status/2132813383783141429",
+      "author": "Zehan Zheng 等（Dust 评论区补充）",
+      "models": [],
+      "first_seen": "2026-12-15",
+      "origin": "reply-on-popular-post",
+      "stars": null,
+      "notes": "从 Dust 发布帖评论区作者互动中捕获的同方向补充项目（含 CAS-600K 数据集）。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "Image-to-3D-Code 程序化重建 + CAS-600K 大规模数据集。",
+        "method": "从单张输入图像生成可编辑的 3D 形状代码表示。",
+        "features": [
+          "单图转可编辑 3D 代码",
+          "CAS-600K 数据集"
+        ],
+        "highlights": [
+          "被 Dust 官方论文引用，代表 3D 代码表征方向的前沿基线"
+        ],
+        "limitations": [
+          "本次仅从项目主页链接捕获，未深读代码仓库与许可证"
+        ],
+        "comparison": "与 Dust 同属 3D-as-Code 路线。",
+        "researched_at": "2026-12-19"
+      }
+    },
+    {
+      "id": "agent-reach",
+      "name": "Agent Reach",
+      "summary": "零 API 费用让 AI 智能体一键读取与搜索 X、Reddit、YouTube、B 站、小红书、GitHub。",
+      "category": "agent-eng",
+      "subcategory": "dev-efficiency",
+      "tags": [
+        "开源",
+        "cli",
+        "python",
+        "信息检索",
+        "skill",
+        "mit"
+      ],
+      "source_url": "https://github.com/Panniantong/Agent-Reach",
+      "preview_url": null,
+      "post_url": "https://x.com/2363yzzy/status/2132734904723017863",
+      "author": "2363yzzy",
+      "models": [],
+      "first_seen": "2026-12-15",
+      "origin": "bookmark",
+      "stars": 121999,
+      "notes": "星标查询于 2026-12-19（实测 121,997★，高于原帖 11.8 万）。主打免逐个配置 MCP，丢提示词即可接入。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Python CLI（MIT 开源），统一封装多平台公开数据抓取与视频字幕提取。",
+        "method": "无需申请付费平台 API 或逐个搭建 MCP Server，一条 CLI 为 Agent 提供全网阅读与搜索能力。",
+        "features": [
+          "覆盖 X、Reddit、B 站、YouTube、小红书、LinkedIn、GitHub、V2EX",
+          "视频信息与字幕提取",
+          "零 API 费用"
+        ],
+        "highlights": [
+          "社区现象级热度（12.2 万★）",
+          "中英文内容生态兼顾"
+        ],
+        "limitations": [
+          "依赖各平台公开接口/页面结构，长期稳定性受反爬与条款变更影响"
+        ],
+        "comparison": "和 muse-xkit（仅聚焦免登录读 X）相比覆盖面广得多。",
+        "researched_at": "2026-12-19"
+      }
+    },
+    {
+      "id": "orbit",
+      "name": "Orbit",
+      "summary": "Rust 原生重写的 Windows 光标旁 AI 助手，复用 WebView2 将安装包压到 4.6 MB。",
+      "category": "agent-eng",
+      "subcategory": "phone-computer-use",
+      "tags": [
+        "开源",
+        "rust",
+        "桌面应用",
+        "windows",
+        "ocr",
+        "mit"
+      ],
+      "source_url": "https://github.com/Yasine8710/orbit",
+      "preview_url": "https://orbit-sandy-two-36.vercel.app",
+      "post_url": "https://x.com/geekbb/status/2132689056758063241",
+      "author": "geekbb",
+      "models": [
+        "Ollama"
+      ],
+      "first_seen": "2026-12-15",
+      "origin": "bookmark",
+      "stars": 258,
+      "notes": "星标查询于 2026-12-19。安装包 122 MB→4.6 MB（原帖自报）。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Rust + Windows WebView2（MIT 开源），内置系统原生 OCR 与本地 Ollama 支持。",
+        "method": "在鼠标光标处呼出轻量悬浮层，直接执行 8 种划词动作与 111 种语言翻译。",
+        "features": [
+          "4.6 MB 极小安装包（自报）",
+          "8 种划词动作与 111 种语言翻译",
+          "支持本地 Ollama 与系统原生 OCR"
+        ],
+        "highlights": [
+          "Rust + WebView2 极致瘦身典范",
+          "MIT 开源且支持纯本地模型"
+        ],
+        "limitations": [
+          "目前主要面向 Windows 生态"
+        ],
+        "comparison": "典型的轻量原生桌面 AI 划词工具路线。",
+        "researched_at": "2026-12-19"
+      }
+    },
+    {
+      "id": "quant-stack",
+      "name": "quant-stack",
+      "summary": "面向 AI 量化研究的 MCP 工具栈：50 个已测公式 + 83 个免 Key 数据工具 + 过拟合校验。",
+      "category": "agent-eng",
+      "subcategory": "dev-efficiency",
+      "tags": [
+        "开源",
+        "mcp",
+        "量化",
+        "金融",
+        "claude-code",
+        "mit"
+      ],
+      "source_url": "https://github.com/PhoenixYin13/quant-stack",
+      "preview_url": null,
+      "post_url": "https://x.com/Phoenixyin13/status/2131700794357403848",
+      "author": "Phoenixyin13",
+      "models": [],
+      "first_seen": "2026-12-12",
+      "origin": "bookmark",
+      "stars": 25,
+      "notes": "星标查询于 2026-12-19。作者在评论区明确交代数据限制：免费源为 Yahoo Finance（主）+ Cboe（备），IV 两家都有，Greeks 仅 Cboe 返回（Yahoo 需通过 qtmath 公式层自算），延迟为 15 分钟交易所延迟行情而非实时行情。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "MCP Server 集合（MIT 开源），整合 12 个开源量化组件与经济物理学知识层。",
+        "method": "支持 Claude Code、Cursor 与 Codex 直接调用公式层、免 Key 数据源与 deflated Sharpe/Kelly/VaR 风险检验。",
+        "features": [
+          "50 个测试公式 MCP 直连",
+          "83 个免 API Key 数据工具",
+          "deflated Sharpe 过拟合过滤与 VaR/Kelly 风险分析",
+          "回测与组合优化基础链路"
+        ],
+        "highlights": [
+          "坦诚标注 15 分钟延迟行情限制，注重防过拟合与少亏",
+          "免 Key 开箱即用"
+        ],
+        "limitations": [
+          "非实时行情（15 分钟延迟），不适合高频实盘",
+          "项目仍在早期（25★）"
+        ],
+        "comparison": "垂直面向 AI 量化研究与面试辅助，减少跨仓库拼接工作。",
+        "researched_at": "2026-12-19"
+      }
+    },
+    {
+      "id": "mossmere",
+      "name": "Mossmere",
+      "summary": "Ethan Mollick 演示的 GPT-6.3 Astra 程序化生成奇幻城市模拟（含经济/个体/任务/关系）。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "demo",
+        "模拟",
+        "pcg",
+        "网页游戏"
+      ],
+      "source_url": "https://mossmere.netlify.app",
+      "preview_url": "https://mossmere.netlify.app",
+      "post_url": "https://x.com/emollick/status/2131582616578920554",
+      "author": "emollick",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "first_seen": "2026-12-11",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "Ethan Mollick 评测 GPT-6.3 Astra 可控性提升的代表性互动 demo。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "纯前端程序化生成（Netlify 托管），由 GPT-6.3 Astra 辅助生成。",
+        "method": "在浏览器中模拟持续演化的奇幻城市，包含经济体系、个体状态、任务与人际关系。",
+        "features": [
+          "程序化城市演化",
+          "经济/任务/关系系统模拟"
+        ],
+        "highlights": [
+          "展示前沿模型在复杂多子系统前端模拟上的可控性"
+        ],
+        "limitations": [
+          "未开源源码，偏概念展示"
+        ],
+        "comparison": "类似 AI 生成的微型模拟经营沙盒。",
+        "researched_at": "2026-12-19"
+      }
+    },
+    {
+      "id": "simbox",
+      "name": "Simbox",
+      "summary": "在 Linux / Windows (WSL) 上近原生运行未经修改的 ARM64 iOS/iPadOS/watchOS 模拟器。",
+      "category": "agent-eng",
+      "subcategory": "phone-computer-use",
+      "tags": [
+        "开源",
+        "ios",
+        "模拟器",
+        "python",
+        "linux",
+        "mit"
+      ],
+      "source_url": "https://github.com/anshpay/simbox",
+      "preview_url": null,
+      "post_url": "https://x.com/anshpay/status/2131259922058183123",
+      "author": "anshpay",
+      "models": [],
+      "first_seen": "2026-12-10",
+      "origin": "bookmark",
+      "stars": 3679,
+      "notes": "星标查询于 2026-12-19。无需 macOS 虚拟机；配套 x86sim/KVM/Android 执行层。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Python + KVM/x86sim 执行层（MIT 开源），面向移动端与 Apple 开发的开源执行底座。",
+        "method": "在 Linux/WSL 上直接承载未经修改的 ARM64 iOS/iPadOS/watchOS/tvOS 模拟器运行时，以及 Android 模拟。",
+        "features": [
+          "免 macOS 虚拟机跑 Apple 模拟器",
+          "统一管理 iOS 与 Android 运行时",
+          "MIT 开源"
+        ],
+        "highlights": [
+          "直击云端 CI 和非 Mac 开发者痛点，星标高达 3679★"
+        ],
+        "limitations": [
+          "Apple 生态模拟器涉及专有系统镜像获取与条款边界，生产 CI 需自查合规"
+        ],
+        "comparison": "和 wasmdroid（浏览器跑 Android）、iDroid（Android 内跑 iOS）构成跨平台移动模拟三剑客。",
+        "researched_at": "2026-12-19"
+      }
+    },
+    {
+      "id": "muse-xkit",
+      "name": "muse-xkit",
+      "summary": "24KB 零依赖纯 Python 工具，0 登录/0 Cookie/0 API Key 读取与搜索 X 帖子。",
+      "category": "agent-eng",
+      "subcategory": "dev-efficiency",
+      "tags": [
+        "开源",
+        "python",
+        "cli",
+        "信息检索",
+        "mit"
+      ],
+      "source_url": "https://github.com/Jonnyhlkw/muse-xkit",
+      "preview_url": null,
+      "post_url": "https://x.com/DLDX028/status/2130963822668325263",
+      "author": "DLDX028（原作者 @Jonnyhlkw）",
+      "models": [],
+      "first_seen": "2026-12-10",
+      "origin": "bookmark",
+      "stars": 531,
+      "notes": "星标查询于 2026-12-19。原帖自报 0.7 秒读帖、1.3 秒扒号、4.3 秒免登录搜 X。评论区纠错：有人指出 Muse 本身并不消耗 Grok 额度；另一位作者提到配合发帖 24h 后回读曝光台账才算闭环。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "纯 Python 零第三方依赖单文件脚本（约 24KB，MIT 开源）。",
+        "method": "免登录、免 Cookie、免 API Key 直接抓取 X 单帖、账号时间线与公开搜索结果。",
+        "features": [
+          "0 登录 / 0 Cookie / 0 API Key",
+          "单文件零依赖易于 Agent 调用",
+          "读帖/扒号/搜索一体化"
+        ],
+        "highlights": [
+          "体积极小且 MIT 开源，社区关注度不错（531★）"
+        ],
+        "limitations": [
+          "免登录公开接口随时可能被 X 调整或限流，不适合需要登录态的书签读取",
+          "原帖关于「省 Grok 额度」的说法被评论区质疑"
+        ],
+        "comparison": "和 Agent-Reach 相比更轻量单一，仅聚焦 X 平台免登录读取。",
+        "researched_at": "2026-12-19"
+      }
+    },
+    {
+      "id": "microduck",
+      "name": "Microduck",
+      "summary": "全开源可编辑机器人硬件项目（PCB + CAD + 接线 + 组装），支持浏览器内 Fork 修改。",
+      "category": "other",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "机器人",
+        "硬件",
+        "pcb",
+        "cad"
+      ],
+      "source_url": "https://heypcb.ai/microduck",
+      "preview_url": "https://heypcb.ai/microduck",
+      "post_url": "https://x.com/justinplaygame/status/2130833893310869630",
+      "author": "justinplaygame",
+      "models": [],
+      "first_seen": "2026-12-10",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "主打浏览器内直接编辑电路板 PCB、CAD 结构、接线与组装说明。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "HeyPCB 浏览器端协同硬件设计平台承载的开源机器人。",
+        "method": "将 PCB、CAD、接线与组装全链路放在浏览器里，像 Fork 代码仓库一样定制机器人。",
+        "features": [
+          "可编辑 PCB + CAD",
+          "浏览器内 Fork 与修改",
+          "完整接线与组装文档"
+        ],
+        "highlights": [
+          "大大降低开源小型机器人复刻与魔改门槛"
+        ],
+        "limitations": [
+          "依赖 heypcb.ai 平台，未单独查到 GitHub 源码仓库"
+        ],
+        "comparison": "偏开源教育/桌面小型机器人硬件协作。",
+        "researched_at": "2026-12-19"
+      }
+    },
+    {
+      "id": "water-world",
+      "name": "Water World",
+      "summary": "Three.js 开源水世界场景：石亭、叠岩、瀑布与清澈泻湖实时渲染。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "3d",
+        "three.js",
+        "demo",
+        "javascript",
+        "mit"
+      ],
+      "source_url": "https://github.com/iamtechartist/water-world",
+      "preview_url": "https://iamtechartist.github.io/water-world/",
+      "post_url": "https://x.com/techartist_/status/2130815064350368029",
+      "author": "techartist_",
+      "models": [
+        "Claude"
+      ],
+      "first_seen": "2026-12-09",
+      "origin": "bookmark",
+      "stars": 70,
+      "notes": "星标查询于 2026-12-19。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "JavaScript + Three.js（MIT 开源），水体、瀑布、岩石与石亭实时着色。",
+        "method": "用 Claude 协助编写的轻量网页 3D 景观演示，GitHub Pages 直接可看。",
+        "features": [
+          "清澈泻湖与瀑布水体",
+          "石亭与叠岩景观",
+          "MIT 开源可复用着色器"
+        ],
+        "highlights": [
+          "视觉完成度高，适合做 Three.js 水体材质参考"
+        ],
+        "limitations": [
+          "偏静态场景展示，不包含完整游戏玩法循环"
+        ],
+        "comparison": "和同作者的 spell-vfx-pack、pixel-art-lightning-farm 同属高质量网页图形学开源作品。",
+        "researched_at": "2026-12-19"
+      }
+    },
+    {
+      "id": "idroid",
+      "name": "iDroid",
+      "summary": "开源项目（GPL-3.0）：打开一个应用即可在 Android 上进入 iOS 环境。",
+      "category": "agent-eng",
+      "subcategory": "phone-computer-use",
+      "tags": [
+        "开源",
+        "ios",
+        "android",
+        "模拟器",
+        "c++",
+        "gpl-3.0"
+      ],
+      "source_url": "https://github.com/tiann/iDroid",
+      "preview_url": "https://idroid.run/",
+      "post_url": "https://x.com/weishu1024/status/2130541161882407175",
+      "author": "weishu1024",
+      "models": [],
+      "first_seen": "2026-12-09",
+      "origin": "bookmark",
+      "stars": 16422,
+      "notes": "星标查询于 2026-12-19（16,422★）。由 KernelSU 作者 @tiann / @weishu1024 开源。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "C++（GPL-3.0 开源），跨移动系统容器/模拟层。",
+        "method": "在 Android 设备上以应用形式直接运行 iOS 环境。",
+        "features": [
+          "Android 内运行 iOS 应用环境",
+          "配套官网 idroid.run"
+        ],
+        "highlights": [
+          "现象级开源热度（1.64 万★），作者在 Android 底层圈公信力强"
+        ],
+        "limitations": [
+          "GPL-3.0 协议；实际兼容范围与苹果系统镜像授权边界需自行核查"
+        ],
+        "comparison": "和 Simbox（Linux/WSL 跑 iOS）、wasmdroid（浏览器跑 Android）互补。",
+        "researched_at": "2026-12-19"
+      }
+    },
+    {
+      "id": "experience-engine-skill",
+      "name": "Experience Engine Skill",
+      "summary": "把《体验引擎》17 章提炼为 10 套游戏设计指南与 6 套实战工作流的 AI Agent 技能。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "skill",
+        "游戏设计",
+        "mit"
+      ],
+      "source_url": "https://github.com/Justin-sky/experience-engine-skill",
+      "preview_url": null,
+      "post_url": "https://x.com/CY160909/status/2130347709295477149",
+      "author": "CY160909",
+      "models": [],
+      "first_seen": "2026-12-08",
+      "origin": "bookmark",
+      "stars": 233,
+      "notes": "星标查询于 2026-12-19。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "MIT 开源 Agent Skill 知识包（结构化设计宪法与工作流文档）。",
+        "method": "将经典游戏设计理论沉淀为 Agent 可遵循的核心玩法循环、平衡性与体验评审步骤。",
+        "features": [
+          "10 套专业游戏设计指南",
+          "6 套实战工作流",
+          "MIT 开源"
+        ],
+        "highlights": [
+          "补齐 AI 做游戏「会写代码但不好玩」的设计视角短板"
+        ],
+        "limitations": [
+          "偏方法论与提示词资产，不包含具体引擎代码"
+        ],
+        "comparison": "和 awesome-gamedev-agent-skills 相比更聚焦《体验引擎》单一设计体系。",
+        "researched_at": "2026-12-19"
+      }
+    },
+    {
+      "id": "wasmdroid",
+      "name": "wasmdroid",
+      "summary": "基于 WebAssembly 在浏览器标签页内直接运行 Android 15/16/17（LineageOS），可拖入 APK。",
+      "category": "agent-eng",
+      "subcategory": "phone-computer-use",
+      "tags": [
+        "开源",
+        "android",
+        "wasm",
+        "模拟器",
+        "浏览器",
+        "mit"
+      ],
+      "source_url": "https://github.com/Aditya1404Sal/wasmdroid",
+      "preview_url": "https://wasmdroid.dev",
+      "post_url": "https://x.com/TiagerBao/status/2130198856594935935",
+      "author": "TiagerBao",
+      "models": [],
+      "first_seen": "2026-12-08",
+      "origin": "bookmark",
+      "stars": 2114,
+      "notes": "星标查询于 2026-12-19。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "JavaScript + WebAssembly + WebGL（MIT 开源），本地运行 LineageOS 22.2/23.2/24。",
+        "method": "无需云手机或本地重型安卓模拟器，打开浏览器即可加载并拖入 APK 运行。",
+        "features": [
+          "支持 Android 15/16/17",
+          "纯本地浏览器运行无云端 VM",
+          "拖入 APK 直接运行"
+        ],
+        "highlights": [
+          "MIT 开源且热度高（2114★），非常适合浏览器端测试与演示"
+        ],
+        "limitations": [
+          "受限于浏览器内存与 WebAssembly 性能，重度 3D 游戏或底层驱动能力有限"
+        ],
+        "comparison": "和 Simbox、iDroid 共同组成 2026 年底移动模拟爆发潮。",
+        "researched_at": "2026-12-19"
+      }
+    },
+    {
+      "id": "vidu-s3",
+      "name": "Vidu S3",
+      "summary": "生数科技发布的实时 1080p 视频/数字人/游戏生成模型系列（含 S3-Avatar/Editing/Game）。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "模型",
+        "视频",
+        "数字人",
+        "多模态"
+      ],
+      "source_url": "http://vidu.com/vidu-stream",
+      "preview_url": null,
+      "post_url": "https://x.com/amiaoapp/status/2130082847675568454",
+      "author": "amiaoapp",
+      "models": [
+        "Vidu S3-Avatar",
+        "Vidu S3-Editing",
+        "Vidu S3-Game"
+      ],
+      "first_seen": "2026-12-08",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "评论区重要纠错与限制反馈：① 权重需申请，代码遵循社区许可且禁止商用/违规用途，并非完全自由开源；② 原帖所谓「消费级显卡实时推理 1080p」实际指 RTX 4090 / 5090 级别。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "实时流式视频生成模型系列（Pro/Mini），覆盖实时数字人、视频编辑与交互式游戏。",
+        "method": "高算力消费级旗舰 GPU 上实现低延迟 1080p 流式生成。",
+        "features": [
+          "S3-Avatar 实时数字人",
+          "S3-Editing 视频编辑",
+          "S3-Game 实时交互场景"
+        ],
+        "highlights": [
+          "将实时 1080p 生成推向单卡旗舰桌面级"
+        ],
+        "limitations": [
+          "权重需申请且禁止商用",
+          "硬件门槛高（需 4090/5090 级显卡）"
+        ],
+        "comparison": "商用门槛高于 MIT/Apache 协议项目，更偏技术验证与研究试用。",
+        "researched_at": "2026-12-19"
+      }
+    },
+    {
+      "id": "game-anything",
+      "name": "Game-Anything",
+      "summary": "港大 HKUDS 开源项目（8413★）：把任意想学的知识内容自动变成可玩的学习游戏。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "教育",
+        "javascript",
+        "游戏",
+        "mit"
+      ],
+      "source_url": "https://github.com/HKUDS/Game-Anything",
+      "preview_url": "https://agx.cool",
+      "post_url": "https://x.com/huang_chao4969/status/2129612789477294312",
+      "author": "huang_chao4969",
+      "models": [],
+      "first_seen": "2026-12-06",
+      "origin": "bookmark",
+      "stars": 8413,
+      "notes": "星标查询于 2026-12-19（8413★，810 forks）。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "JavaScript（MIT 开源），HKUDS 团队开源的「玩中学」游戏生成框架。",
+        "method": "输入主题或学习材料，生成定制化互动小游戏帮助理解与记忆。",
+        "features": [
+          "主题一键转可玩教学游戏",
+          "在线站点 agx.cool",
+          "MIT 开源"
+        ],
+        "highlights": [
+          "学术团队背书，社区传播极广（8.4K★）"
+        ],
+        "limitations": [
+          "生成游戏的长期教育留存与关卡平衡性仍需按学科精调"
+        ],
+        "comparison": "聚焦教育游戏化生成，区别于通用游戏引擎技能包。",
+        "researched_at": "2026-12-19"
+      }
+    },
+    {
+      "id": "mcpfs",
+      "name": "mcpfs (OpenAI)",
+      "summary": "OpenAI Lab 开源的 MCP Filesystem Tools：把 MCP 工具抽象为文件系统用 ls/grep 调用。",
+      "category": "agent-eng",
+      "subcategory": "dev-efficiency",
+      "tags": [
+        "开源",
+        "mcp",
+        "rust",
+        "cli",
+        "apache-2.0"
+      ],
+      "source_url": "https://github.com/openai/mcpfs",
+      "preview_url": null,
+      "post_url": "https://x.com/fanxing321/status/2129258881762939090",
+      "author": "fanxing321",
+      "models": [],
+      "first_seen": "2026-12-05",
+      "origin": "bookmark",
+      "stars": 4092,
+      "notes": "星标查询于 2026-12-19（4092★，Apache-2.0，Rust）。处于 Lab 阶段。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Rust（Apache-2.0 开源），将 MCP 工具/资源暴露为统一文件系统语义。",
+        "method": "让 Agent 在 bash 中直接用熟悉的 ls、grep、cat 等文件命令按需发现与调用 MCP 工具，避免一次性把海量 Tool Schema 塞爆上下文。",
+        "features": [
+          "MCP 工具文件系统抽象",
+          "配合 bash 原生命令按需检索",
+          "Rust 实现，Apache-2.0"
+        ],
+        "highlights": [
+          "直击大工具集上下文膨胀痛点",
+          "OpenAI 官方 Lab 出品，4K+ 星标"
+        ],
+        "limitations": [
+          "尚处早期 Lab 阶段，接口可能变动"
+        ],
+        "comparison": "代表「渐进式工具发现 / CLI 化」替代传统全量 MCP Schema 注入的新范式。",
+        "researched_at": "2026-12-19"
+      }
+    },
+    {
+      "id": "video-to-mannequin",
+      "name": "video-to-mannequin（大白模 Skill）",
+      "summary": "Agent Skill：将任意真人/群舞/卡通视频转为 3D 标准白模/红白模动作母版。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "skill",
+        "视频",
+        "3d",
+        "python",
+        "mit"
+      ],
+      "source_url": "https://github.com/gnipbao/video-to-mannequin",
+      "preview_url": null,
+      "post_url": "https://x.com/GeekCatX/status/2128816434353615014",
+      "author": "GeekCatX",
+      "models": [
+        "wan3",
+        "MAGI-2",
+        "Seedance 2.5"
+      ],
+      "first_seen": "2026-12-04",
+      "origin": "bookmark",
+      "stars": 166,
+      "notes": "星标查询于 2026-12-19。支持单人舞蹈、群舞与打戏。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Python Agent Skill（MIT 开源），衔接 wan3 / MAGI-2 / Seedance 2.5 视频生成工作流。",
+        "method": "先提取低分辨率标准白模/红白模动作母版（含睁眼眼神复刻、防审核拦截着装、ceil 时长控制与无损原音轨合回），再二创转绘成目标视频。",
+        "features": [
+          "单人/群舞/打戏白模动作母版",
+          "无损原音轨合回",
+          "防审核着装与转绘提示词"
+        ],
+        "highlights": [
+          "实战型视频二创工作流，有效提升动作一致性并规避审核误拦"
+        ],
+        "limitations": [
+          "成片质量高度依赖下游视频生成模型"
+        ],
+        "comparison": "与 OpenDesign TV（全栈工作台）互补，可作为其上游动作参考环节。",
+        "researched_at": "2026-12-19"
+      }
+    },
+    {
+      "id": "vork",
+      "name": "vork",
+      "summary": "面向 AI 智能体的 Rust 3D/VFX/动态图形引擎，基于 Vulkan 与 Metal 实现高速路径追踪。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "rust",
+        "3d",
+        "渲染",
+        "vfx"
+      ],
+      "source_url": "https://github.com/voyager-so/vork",
+      "preview_url": "https://vork.world/",
+      "post_url": "https://x.com/ravisparikh/status/2128770922591293770",
+      "author": "ravisparikh",
+      "models": [],
+      "first_seen": "2026-12-03",
+      "origin": "bookmark",
+      "stars": 2725,
+      "notes": "星标查询于 2026-12-19（2725★，247 forks，Rust，许可证字段为 NOASSERTION 需自查）。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Rust + Vulkan / Metal，面向 AI 智能体的原生 3D、VFX 与路径追踪渲染引擎。",
+        "method": "用原生 GPU 路径追踪管线替代 Blender 做照片级渲染与建模，宣称速度大幅快于 Blender（自报）。",
+        "features": [
+          "Vulkan/Metal 原生路径追踪",
+          "建模 + VFX + 动态图形一体",
+          "面向 Agent 自动化场景生成"
+        ],
+        "highlights": [
+          "2725★ 高关注度，Rust 原生栈性能潜力大"
+        ],
+        "limitations": [
+          "GitHub 许可证显示 NOASSERTION，商用前务必人工核查 LICENSE 文件",
+          "插件生态远不如 Blender"
+        ],
+        "comparison": "和 sculta（1.2MB 纯 Rust 建模引擎）、Baku（Agent 版 Blender）构成 Agent 3D 引擎三强。",
+        "researched_at": "2026-12-19"
+      }
+    },
+    {
+      "id": "sculta",
+      "name": "Sculta",
+      "summary": "1.2 MB 纯 Rust 3D 建模引擎，面向 AI 智能体替代无头 Blender。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "rust",
+        "3d",
+        "建模",
+        "gpl-3.0"
+      ],
+      "source_url": "https://github.com/wrong-nebula/sculta",
+      "preview_url": null,
+      "post_url": "https://x.com/anstapnever/status/2131756494874108124",
+      "author": "wrong-nebula（榜单帖 @anstapnever）",
+      "models": [],
+      "first_seen": "2026-12-12",
+      "origin": "reply-on-popular-post",
+      "stars": 32472,
+      "notes": "星标查询于 2026-12-19（32,472★，GPL-3.0）；从 3D 动画工作室 20 仓分级榜单帖提取（S 级）。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "纯 Rust（GPL-3.0 开源），约 1.2 MB 极小二进制。",
+        "method": "无需安装/打开数百 MB 的 Blender，直接供 AI Agent 做 headless 3D 建模。",
+        "features": [
+          "1.2 MB 纯 Rust 可执行体",
+          "免 Blender headless 3D 建模"
+        ],
+        "highlights": [
+          "3.2 万+ 星标的现象级 Agent 3D 工具"
+        ],
+        "limitations": [
+          "GPL-3.0 强传染协议，闭源商用集成需留意"
+        ],
+        "comparison": "和 vork（偏路径追踪渲染）互补，Sculta 主打极致轻量建模。",
+        "researched_at": "2026-12-19"
+      }
+    },
+    {
+      "id": "awesome-gamedev-agent-skills",
+      "name": "Awesome Gamedev Agent Skills",
+      "summary": "面向 AI 智能体的 79 项游戏开发技能集合（Apache-2.0，16.4K★）。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "skill",
+        "游戏开发",
+        "python",
+        "apache-2.0"
+      ],
+      "source_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "preview_url": null,
+      "post_url": "https://x.com/anstapnever/status/2131756494874108124",
+      "author": "gamedev-skills（榜单帖 @anstapnever）",
+      "models": [],
+      "first_seen": "2026-12-12",
+      "origin": "reply-on-popular-post",
+      "stars": 16442,
+      "notes": "星标查询于 2026-12-19（16,442★，Apache-2.0）；从 3D 动画 20 仓榜单帖提取（S 级）。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Python / Agent Skills 规范集合（Apache-2.0 开源）。",
+        "method": "将常见游戏开发流程打包为可复用的 Agent 技能，避免每次从零写提示词。",
+        "features": [
+          "79 项游戏开发技能（自报）",
+          "Apache-2.0 开源"
+        ],
+        "highlights": [
+          "星标高、更新活跃（2026-12-18）"
+        ],
+        "limitations": [
+          "技能质量参差，建议按引擎栈挑选验证"
+        ],
+        "comparison": "覆盖面广，适合与 experience-engine-skill 搭配使用。",
+        "researched_at": "2026-12-19"
+      }
+    },
+    {
+      "id": "godogen",
+      "name": "Godogen",
+      "summary": "单条提示词生成真正可运行的 Godot 开源游戏项目（MIT，7.7K★）。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "godot",
+        "python",
+        "游戏生成",
+        "mit"
+      ],
+      "source_url": "https://github.com/htdt/godogen",
+      "preview_url": null,
+      "post_url": "https://x.com/anstapnever/status/2131756494874108124",
+      "author": "htdt（榜单帖 @anstapnever）",
+      "models": [],
+      "first_seen": "2026-12-12",
+      "origin": "reply-on-popular-post",
+      "stars": 7752,
+      "notes": "星标查询于 2026-12-19（7,752★，MIT）；从 3D 动画 20 仓榜单帖提取（A 级）。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Python（MIT 开源），面向 Godot 引擎的自动化工程生成工具。",
+        "method": "从自然语言提示词直接产出可打开、可编译运行的 Godot 项目结构与脚本。",
+        "features": [
+          "提示词→Godot 工程",
+          "MIT 开源"
+        ],
+        "highlights": [
+          "直击开源引擎 Godot 生态，7.7K★ 验证需求"
+        ],
+        "limitations": [
+          "复杂商业游戏仍需人工迭代美术与数值"
+        ],
+        "comparison": "聚焦 Godot 引擎生成，与 Game-Anything（网页教学游戏）区分。",
+        "researched_at": "2026-12-19"
+      }
+    },
+    {
+      "id": "motion-skills",
+      "name": "Motion Skills",
+      "summary": "面向动态设计与动画视频制作的 56 项 Agent 技能包（MIT，3.3K★）。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "skill",
+        "动画",
+        "视频",
+        "javascript",
+        "mit"
+      ],
+      "source_url": "https://github.com/iart-ai/motion-skills",
+      "preview_url": null,
+      "post_url": "https://x.com/anstapnever/status/2131756494874108124",
+      "author": "iart-ai（榜单帖 @anstapnever）",
+      "models": [],
+      "first_seen": "2026-12-12",
+      "origin": "reply-on-popular-post",
+      "stars": 3350,
+      "notes": "星标查询于 2026-12-19（3,350★，MIT）；从 3D 动画 20 仓榜单帖提取（A 级）。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "JavaScript / Agent Skills（MIT 开源）。",
+        "method": "将动态图形设计、转场、节奏与动画视频制作经验封装为 Agent 技能。",
+        "features": [
+          "56 项动效与动画视频技能（自报）",
+          "MIT 开源"
+        ],
+        "highlights": [
+          "适合做产品发布片与解释动画"
+        ],
+        "limitations": [
+          "仍需结合渲染引擎或视频管线落地"
+        ],
+        "comparison": "和 claude-animation-skills（3.2K★）同属代码驱动动画技能赛道。",
+        "researched_at": "2026-12-19"
+      }
+    },
+    {
+      "id": "claude-animation-skills",
+      "name": "Claude Animation Skills",
+      "summary": "零素材直接通过代码与 Agent 制作动画短片的技能包（MIT，3.2K★）。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "skill",
+        "动画",
+        "html",
+        "mit"
+      ],
+      "source_url": "https://github.com/artemnovitckii/claude-animation-skills",
+      "preview_url": null,
+      "post_url": "https://x.com/anstapnever/status/2131756494874108124",
+      "author": "artemnovitckii（榜单帖 @anstapnever）",
+      "models": [],
+      "first_seen": "2026-12-12",
+      "origin": "reply-on-popular-post",
+      "stars": 3203,
+      "notes": "星标查询于 2026-12-19（3,203★，MIT）；从 3D 动画 20 仓榜单帖提取（B 级）。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "HTML / CSS / JS 动画技能集（MIT 开源）。",
+        "method": "无需外部视频/贴图素材，直接用前端代码生成动画短片。",
+        "features": [
+          "零素材动画短片生成",
+          "MIT 开源"
+        ],
+        "highlights": [
+          "轻量零依赖，易于在浏览器中预览修改"
+        ],
+        "limitations": [
+          "表现形式偏矢量/动态图形，不适合写实镜头"
+        ],
+        "comparison": "和 motion-skills 类似，更偏 HTML 零素材短片。",
+        "researched_at": "2026-12-19"
+      }
+    },
+    {
+      "id": "cpp-3d-styles",
+      "name": "C++ 3D Styles",
+      "summary": "提供 630 种风格预设的 C++ 3D 电影化渲染与风格库（MIT，2.3K★）。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "3d",
+        "渲染",
+        "c++",
+        "mit"
+      ],
+      "source_url": "https://github.com/petergpt/cpp-3d-styles",
+      "preview_url": null,
+      "post_url": "https://x.com/anstapnever/status/2131756494874108124",
+      "author": "petergpt（榜单帖 @anstapnever）",
+      "models": [],
+      "first_seen": "2026-12-12",
+      "origin": "reply-on-popular-post",
+      "stars": 2296,
+      "notes": "星标查询于 2026-12-19（2,296★，MIT）；从 3D 动画 20 仓榜单帖提取（S 级）。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "C++（MIT 开源），3D 视觉风格预设集合。",
+        "method": "预置数百种渲染/光照/色调风格，供 Agent 快速选型输出统一美学的 3D 画面。",
+        "features": [
+          "630 种 3D 风格预设（自报）",
+          "MIT 开源"
+        ],
+        "highlights": [
+          "解决 Agent 生成 3D 画面风格单一问题"
+        ],
+        "limitations": [
+          "需接入 C++ 渲染环境或提取参数迁移"
+        ],
+        "comparison": "垂直做 3D 视觉风格预设，与模型/建模引擎互补。",
+        "researched_at": "2026-12-19"
+      }
+    },
+    {
+      "id": "ldraw-nova",
+      "name": "LDraw Nova",
+      "summary": "单条提示词生成真实可搭建的乐高 LDraw 模型（AGPL-3.0，617★）。",
+      "category": "other",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "3d",
+        "python",
+        "硬件",
+        "agpl-3.0"
+      ],
+      "source_url": "https://github.com/anteloc/ldraw-nova",
+      "preview_url": null,
+      "post_url": "https://x.com/anstapnever/status/2131756494874108124",
+      "author": "anteloc（榜单帖 @anstapnever）",
+      "models": [],
+      "first_seen": "2026-12-12",
+      "origin": "reply-on-popular-post",
+      "stars": 617,
+      "notes": "星标查询于 2026-12-19（617★，AGPL-3.0）；从 3D 动画 20 仓榜单帖提取（A 级）。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Python + LDraw 标准积木格式（AGPL-3.0 开源）。",
+        "method": "通过自然语言生成满足真实拼装几何约束的积木模型。",
+        "features": [
+          "提示词→可搭建 LDraw 模型",
+          "AGPL-3.0 开源"
+        ],
+        "highlights": [
+          "将 AI 3D 生成延伸到实体积木搭建领域"
+        ],
+        "limitations": [
+          "AGPL-3.0 协议商用部署需注意开源义务"
+        ],
+        "comparison": "与 Dust（CAD 代码）类似，垂直于乐高积木拼装。",
+        "researched_at": "2026-12-19"
       }
     }
   ]

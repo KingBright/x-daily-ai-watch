@@ -661,6 +661,134 @@
           "maturity": "★3；训练结果为作者自报",
           "license": "MIT",
           "use_case": "玩 RTS 或研究 LLM 实时决策与后训练"
+        },
+        {
+          "id": "tsubunova",
+          "tech": "JavaScript / 浏览器端离线渲染（MIT 开源），组合粒子系统与着色器制作 3D 游戏特效。",
+          "capability": "浏览器离线运行的开源 3D 游戏特效（VFX）编辑器，无需 Unity/Blender 或 API Key。",
+          "maturity": "★144（2026-12-19）",
+          "license": "MIT",
+          "use_case": "和 spell-vfx-pack 同属浏览器端实时特效路线，TsubuNova 更偏交互式编辑器。"
+        },
+        {
+          "id": "motion-sdk",
+          "tech": "Rust + WebAssembly（Apache-2.0 开源），凸包/三角网格碰撞体、空间哈希宽相位、整岛休眠与裁剪",
+          "capability": "确定性 Rust 物理引擎（原生与 WASM 位级一致），v0.5.0 发布 10 万刚体基准。",
+          "maturity": "★32（2026-12-19）",
+          "license": "APACHE-2.0",
+          "use_case": "和 Rapier 同为 Rust/WASM 物理引擎路线，更强调确定性回放与轻包体。"
+        },
+        {
+          "id": "ply2d",
+          "tech": "TypeScript（MIT 开源），零 WebGL 纯 2D 精灵堆叠（sprite stacking），gzip 体",
+          "capability": "6.9 KiB gzip 零 WebGL 的 2.5D 像素精灵堆叠引擎，附 AI Agent 技能与模型导入器。",
+          "maturity": "★2820（2026-12-19）",
+          "license": "MIT",
+          "use_case": "和 susuki 同属像素切片伪 3D 路线，ply2d 走零 WebGL 超轻 2D 路线，susuki 走"
+        },
+        {
+          "id": "baku",
+          "tech": "Anomaly 出品的 Agent 原生 Blender（Agents write Psychoscript），支持 G",
+          "capability": "面向 AI 智能体的 Blender 工具（Psychoscript），支持 GPU 流体与贴图直烘 glTF。",
+          "maturity": "无 GitHub 星标（2026-12-19）",
+          "license": "未标注/闭源",
+          "use_case": "和 sculta / vork 同为 Agent 3D 生产工具，Baku 走完整 Blender+烘焙+渲染"
+        },
+        {
+          "id": "animajs",
+          "tech": "JavaScript（MIT 开源），兼容 Three.js、WebGPU 与 WebGL 2。",
+          "capability": "面向 Three.js/WebGPU/WebGL 2 的开源动态动物 3D 模型库（基于实拍动作分析）。",
+          "maturity": "★134（2026-12-19）",
+          "license": "MIT",
+          "use_case": "垂直补充了 3D 生物与动态动物资产缺口。"
+        },
+        {
+          "id": "susuki",
+          "tech": "Rust + WebGPU（MIT 开源），将 2D 像素层堆叠成伪 3D 场景与角色。",
+          "capability": "面向 AI 智能体的开源 Rust + WebGPU 像素游戏引擎（零 3D 网格，纯像素切片+代码）。",
+          "maturity": "★198（2026-12-19）",
+          "license": "MIT",
+          "use_case": "和 ply2d 同属 sprite stacking，但 Susuki 是完整 WebGPU 游戏引擎。"
+        },
+        {
+          "id": "humanoit",
+          "tech": "JavaScript / Three.js（MIT 开源），结合 NVIDIA NeDO 物理与原生 MCP 接口，由 ",
+          "capability": "浏览器端开源 MetaHuman 竞品（MIT），支持解剖级手部/角色编辑与原生 MCP。",
+          "maturity": "★2579（2026-12-19）",
+          "license": "MIT",
+          "use_case": "聚焦浏览器端开源数字人/角色解剖编辑，与 PoCoRA（单图生成写实化身）互补。"
+        },
+        {
+          "id": "mossmere",
+          "tech": "纯前端程序化生成（Netlify 托管），由 GPT-6.3 Astra 辅助生成。",
+          "capability": "Ethan Mollick 演示的 GPT-6.3 Astra 程序化生成奇幻城市模拟（含经济/个体/任务/关系）。",
+          "maturity": "无 GitHub 星标（2026-12-19）",
+          "license": "未标注/闭源",
+          "use_case": "类似 AI 生成的微型模拟经营沙盒。"
+        },
+        {
+          "id": "water-world",
+          "tech": "JavaScript + Three.js（MIT 开源），水体、瀑布、岩石与石亭实时着色。",
+          "capability": "Three.js 开源水世界场景：石亭、叠岩、瀑布与清澈泻湖实时渲染。",
+          "maturity": "★70（2026-12-19）",
+          "license": "MIT",
+          "use_case": "和同作者的 spell-vfx-pack、pixel-art-lightning-farm 同属高质量网页图形"
+        },
+        {
+          "id": "experience-engine-skill",
+          "tech": "MIT 开源 Agent Skill 知识包（结构化设计宪法与工作流文档）。",
+          "capability": "把《体验引擎》17 章提炼为 10 套游戏设计指南与 6 套实战工作流的 AI Agent 技能。",
+          "maturity": "★233（2026-12-19）",
+          "license": "MIT",
+          "use_case": "和 awesome-gamedev-agent-skills 相比更聚焦《体验引擎》单一设计体系。"
+        },
+        {
+          "id": "game-anything",
+          "tech": "JavaScript（MIT 开源），HKUDS 团队开源的「玩中学」游戏生成框架。",
+          "capability": "港大 HKUDS 开源项目（8413★）：把任意想学的知识内容自动变成可玩的学习游戏。",
+          "maturity": "★8413（2026-12-19）",
+          "license": "MIT",
+          "use_case": "聚焦教育游戏化生成，区别于通用游戏引擎技能包。"
+        },
+        {
+          "id": "vork",
+          "tech": "Rust + Vulkan / Metal，面向 AI 智能体的原生 3D、VFX 与路径追踪渲染引擎。",
+          "capability": "面向 AI 智能体的 Rust 3D/VFX/动态图形引擎，基于 Vulkan 与 Metal 实现高速路径追踪。",
+          "maturity": "★2725（2026-12-19）",
+          "license": "未标注/闭源",
+          "use_case": "和 sculta（1.2MB 纯 Rust 建模引擎）、Baku（Agent 版 Blender）构成 Age"
+        },
+        {
+          "id": "sculta",
+          "tech": "纯 Rust（GPL-3.0 开源），约 1.2 MB 极小二进制。",
+          "capability": "1.2 MB 纯 Rust 3D 建模引擎，面向 AI 智能体替代无头 Blender。",
+          "maturity": "★32472（2026-12-19）",
+          "license": "GPL-3.0",
+          "use_case": "和 vork（偏路径追踪渲染）互补，Sculta 主打极致轻量建模。"
+        },
+        {
+          "id": "awesome-gamedev-agent-skills",
+          "tech": "Python / Agent Skills 规范集合（Apache-2.0 开源）。",
+          "capability": "面向 AI 智能体的 79 项游戏开发技能集合（Apache-2.0，16.4K★）。",
+          "maturity": "★16442（2026-12-19）",
+          "license": "APACHE-2.0",
+          "use_case": "覆盖面广，适合与 experience-engine-skill 搭配使用。"
+        },
+        {
+          "id": "godogen",
+          "tech": "Python（MIT 开源），面向 Godot 引擎的自动化工程生成工具。",
+          "capability": "单条提示词生成真正可运行的 Godot 开源游戏项目（MIT，7.7K★）。",
+          "maturity": "★7752（2026-12-19）",
+          "license": "MIT",
+          "use_case": "聚焦 Godot 引擎生成，与 Game-Anything（网页教学游戏）区分。"
+        },
+        {
+          "id": "cpp-3d-styles",
+          "tech": "C++（MIT 开源），3D 视觉风格预设集合。",
+          "capability": "提供 630 种风格预设的 C++ 3D 电影化渲染与风格库（MIT，2.3K★）。",
+          "maturity": "★2296（2026-12-19）",
+          "license": "MIT",
+          "use_case": "垂直做 3D 视觉风格预设，与模型/建模引擎互补。"
         }
       ],
       "prose": [
@@ -1273,6 +1401,38 @@
           "maturity": "新建，★0；案例数字为自报",
           "license": "MIT",
           "use_case": "用自己的日志验证「模型是不是更懒了」"
+        },
+        {
+          "id": "agent-reach",
+          "tech": "Python CLI（MIT 开源），统一封装多平台公开数据抓取与视频字幕提取。",
+          "capability": "零 API 费用让 AI 智能体一键读取与搜索 X、Reddit、YouTube、B 站、小红书、GitHub。",
+          "maturity": "★121999（2026-12-19）",
+          "license": "MIT",
+          "use_case": "和 muse-xkit（仅聚焦免登录读 X）相比覆盖面广得多。"
+        },
+        {
+          "id": "quant-stack",
+          "tech": "MCP Server 集合（MIT 开源），整合 12 个开源量化组件与经济物理学知识层。",
+          "capability": "面向 AI 量化研究的 MCP 工具栈：50 个已测公式 + 83 个免 Key 数据工具 + 过拟合校验。",
+          "maturity": "★25（2026-12-19）",
+          "license": "MIT",
+          "use_case": "垂直面向 AI 量化研究与面试辅助，减少跨仓库拼接工作。"
+        },
+        {
+          "id": "muse-xkit",
+          "tech": "纯 Python 零第三方依赖单文件脚本（约 24KB，MIT 开源）。",
+          "capability": "24KB 零依赖纯 Python 工具，0 登录/0 Cookie/0 API Key 读取与搜索 X 帖子。",
+          "maturity": "★531（2026-12-19）",
+          "license": "MIT",
+          "use_case": "和 Agent-Reach 相比更轻量单一，仅聚焦 X 平台免登录读取。"
+        },
+        {
+          "id": "mcpfs",
+          "tech": "Rust（Apache-2.0 开源），将 MCP 工具/资源暴露为统一文件系统语义。",
+          "capability": "OpenAI Lab 开源的 MCP Filesystem Tools：把 MCP 工具抽象为文件系统用 ls/grep",
+          "maturity": "★4092（2026-12-19）",
+          "license": "APACHE-2.0",
+          "use_case": "代表「渐进式工具发现 / CLI 化」替代传统全量 MCP Schema 注入的新范式。"
         }
       ],
       "prose": [
@@ -1480,6 +1640,38 @@
           "maturity": "★2，alpha；公开演示以仿真为主",
           "license": "Apache-2.0",
           "use_case": "在仿真里试验「模型开车/开臂」的套件"
+        },
+        {
+          "id": "orbit",
+          "tech": "Rust + Windows WebView2（MIT 开源），内置系统原生 OCR 与本地 Ollama 支持。",
+          "capability": "Rust 原生重写的 Windows 光标旁 AI 助手，复用 WebView2 将安装包压到 4.6 MB。",
+          "maturity": "★258（2026-12-19）",
+          "license": "MIT",
+          "use_case": "典型的轻量原生桌面 AI 划词工具路线。"
+        },
+        {
+          "id": "simbox",
+          "tech": "Python + KVM/x86sim 执行层（MIT 开源），面向移动端与 Apple 开发的开源执行底座。",
+          "capability": "在 Linux / Windows (WSL) 上近原生运行未经修改的 ARM64 iOS/iPadOS/watchOS",
+          "maturity": "★3679（2026-12-19）",
+          "license": "MIT",
+          "use_case": "和 wasmdroid（浏览器跑 Android）、iDroid（Android 内跑 iOS）构成跨平台移动"
+        },
+        {
+          "id": "idroid",
+          "tech": "C++（GPL-3.0 开源），跨移动系统容器/模拟层。",
+          "capability": "开源项目（GPL-3.0）：打开一个应用即可在 Android 上进入 iOS 环境。",
+          "maturity": "★16422（2026-12-19）",
+          "license": "GPL-3.0",
+          "use_case": "和 Simbox（Linux/WSL 跑 iOS）、wasmdroid（浏览器跑 Android）互补。"
+        },
+        {
+          "id": "wasmdroid",
+          "tech": "JavaScript + WebAssembly + WebGL（MIT 开源），本地运行 LineageOS 22.2",
+          "capability": "基于 WebAssembly 在浏览器标签页内直接运行 Android 15/16/17（LineageOS），可拖入 ",
+          "maturity": "★2114（2026-12-19）",
+          "license": "MIT",
+          "use_case": "和 Simbox、iDroid 共同组成 2026 年底移动模拟爆发潮。"
         }
       ],
       "prose": [
@@ -2649,6 +2841,102 @@
           "maturity": "★2，评论区发现；免费版有限额",
           "license": "MIT（免费版）",
           "use_case": "用 Claude 从长录像/直播切 Shorts"
+        },
+        {
+          "id": "apple-flito",
+          "tech": "Apple 发布的单图前馈一步 3D Gaussian Splatting 模型，权重托管于 Hugging Face。",
+          "capability": "苹果发布的单图一步转 3D 高斯泼溅（3DGS）开放权重模型。",
+          "maturity": "无 GitHub 星标（2026-12-19）",
+          "license": "未标注/闭源",
+          "use_case": "和 Dust（输出可编辑 Python CAD 程序）互补：FLiTo 偏写实视觉还原，Dust 偏可编辑结构"
+        },
+        {
+          "id": "voxt-dictation",
+          "tech": "ASR 上的 speculative decoding 投机解码加速技术。",
+          "capability": "SGLang 团队披露 Voxt 语音听写加速方案：将 speculative decoding 引入 ASR。",
+          "maturity": "无 GitHub 星标（2026-12-19）",
+          "license": "未标注/闭源",
+          "use_case": "和 fishaudio/realtime1-mini-thinker（端到端全双工语音模型）属于不同层级的语音"
+        },
+        {
+          "id": "opendesign-tv",
+          "tech": "TypeScript（Apache-2.0 开源）+ 35 个 MCP 工具 + 内建 Rust 场景摆位模块。",
+          "capability": "开源全栈 AI 短剧/影视工作台（BYOA+BYOK），22 种 Agent 通过 35 个 MCP 工具操控画布。",
+          "maturity": "★1505（2026-12-19）",
+          "license": "APACHE-2.0",
+          "use_case": "定位一站式开源 AI 影视画布工作台，和轻量的 video-to-mannequin 技能形成上下游关系。"
+        },
+        {
+          "id": "everos-voiceprint",
+          "tech": "JavaScript（MIT 开源）+ 3D-Speaker 端侧声纹识别 + FunASR + EverOS 长期记忆",
+          "capability": "端侧 3D-Speaker 声纹识别 + FunASR 转写 + EverOS 多人独立长期记忆方案。",
+          "maturity": "★36（2026-12-19）",
+          "license": "MIT",
+          "use_case": "和单纯 ASR/TTS 工具不同，重点解决「谁在说话 + 记忆归属」。"
+        },
+        {
+          "id": "pocora",
+          "tech": "单图驱动的跨平台写实 3D 化身生成方案。",
+          "capability": "单张图片生成便携、跨平台兼容的 3D 写实虚拟形象，支持 Web/Unity/UE/Blender。",
+          "maturity": "无 GitHub 星标（2026-12-19）",
+          "license": "未标注/闭源",
+          "use_case": "和 Humanoit（浏览器参数化捏人）相比，PoCoRA 侧重从照片快速生成。"
+        },
+        {
+          "id": "realtime1-mini-thinker",
+          "tech": "FishAudio 发布的开放权重端到端全双工语音模型。",
+          "capability": "开源权重全双工端到端语音模型，支持随时打断、边听边想与情绪感知。",
+          "maturity": "无 GitHub 星标（2026-12-19）",
+          "license": "未标注/闭源",
+          "use_case": "和 Voxt（ASR 投机解码）相比，这是更彻底的端到端全双工路线。"
+        },
+        {
+          "id": "dust-sandflow",
+          "tech": "Python / Apache-2.0（ComfyUI 插件）+ 2B/4B/9B 开放权重小模型，输出结构化 sand",
+          "capability": "2B/4B/9B 小规模开放权重模型，将文本/图片/图纸转为可编辑 Python 3D 程序与 GLB。",
+          "maturity": "★128（2026-12-19）",
+          "license": "APACHE-2.0",
+          "use_case": "和 Apple FLiTo（高斯点云）互补；同方向可对比评论区提及的 Code-Any-Shape（CAS-6"
+        },
+        {
+          "id": "code-any-shape",
+          "tech": "Image-to-3D-Code 程序化重建 + CAS-600K 大规模数据集。",
+          "capability": "单张图片生成可编辑 3D 程序代码的开源研究项目（Dust 评论区提及，含 CAS-600K）。",
+          "maturity": "无 GitHub 星标（2026-12-19）",
+          "license": "未标注/闭源",
+          "use_case": "与 Dust 同属 3D-as-Code 路线。"
+        },
+        {
+          "id": "vidu-s3",
+          "tech": "实时流式视频生成模型系列（Pro/Mini），覆盖实时数字人、视频编辑与交互式游戏。",
+          "capability": "生数科技发布的实时 1080p 视频/数字人/游戏生成模型系列（含 S3-Avatar/Editing/Game）。",
+          "maturity": "无 GitHub 星标（2026-12-19）",
+          "license": "未标注/闭源",
+          "use_case": "商用门槛高于 MIT/Apache 协议项目，更偏技术验证与研究试用。"
+        },
+        {
+          "id": "video-to-mannequin",
+          "tech": "Python Agent Skill（MIT 开源），衔接 wan3 / MAGI-2 / Seedance 2.5 视",
+          "capability": "Agent Skill：将任意真人/群舞/卡通视频转为 3D 标准白模/红白模动作母版。",
+          "maturity": "★166（2026-12-19）",
+          "license": "MIT",
+          "use_case": "与 OpenDesign TV（全栈工作台）互补，可作为其上游动作参考环节。"
+        },
+        {
+          "id": "motion-skills",
+          "tech": "JavaScript / Agent Skills（MIT 开源）。",
+          "capability": "面向动态设计与动画视频制作的 56 项 Agent 技能包（MIT，3.3K★）。",
+          "maturity": "★3350（2026-12-19）",
+          "license": "MIT",
+          "use_case": "和 claude-animation-skills（3.2K★）同属代码驱动动画技能赛道。"
+        },
+        {
+          "id": "claude-animation-skills",
+          "tech": "HTML / CSS / JS 动画技能集（MIT 开源）。",
+          "capability": "零素材直接通过代码与 Agent 制作动画短片的技能包（MIT，3.2K★）。",
+          "maturity": "★3203（2026-12-19）",
+          "license": "MIT",
+          "use_case": "和 motion-skills 类似，更偏 HTML 零素材短片。"
         }
       ],
       "prose": [

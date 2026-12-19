@@ -670,3 +670,47 @@
 - how-its-wired、lexifina、nospeaker 是本周书签新增的 other：分别是家庭用电启蒙页、法律形式化仓库、以及把 Mac 触控板当扬声器的演示，彼此不可比，只和各自邻近条目对照（教育页、Lean 项目、硬件恶作剧）。
 
 - 机器人与仿真：inspatio-r2s2r（2026-12-15 每日精选新增，InSpatio 开源的真实—仿真—真实操作流水线，用仿真示范训练策略并部署到双臂真机）可与 openrocode（机械臂的「三维电脑操控」套件）和 lingbot-navi（场景导航模型）对照，三者分别对应训练数据生成、操作接口和导航。
+
+## 2026-12-19 书签补采增量对比
+
+| 项目 | 类别 | 星标（2026-12-19） | 许可 | 一句话定位 |
+|---|---|---|---|---|
+| `tsubunova` (TsubuNova) | game | ★144 | MIT | 浏览器离线运行的开源 3D 游戏特效（VFX）编辑器，无需 Unity/Blender 或 API Key。 |
+| `rustyard` (Rustyard) | other | ★444 | MIT | 面向 Rust 生态的反向开源应用商店，按你当前嫌臃肿的老软件搜索高性能 Rust 平替。 |
+| `motion-sdk` (Motion SDK) | game | ★32 | APACHE-2.0 | 确定性 Rust 物理引擎（原生与 WASM 位级一致），v0.5.0 发布 10 万刚体基准。 |
+| `ply2d` (ply2d) | game | ★2820 | MIT | 6.9 KiB gzip 零 WebGL 的 2.5D 像素精灵堆叠引擎，附 AI Agent 技能与模型导入器。 |
+| `apple-flito` (Apple FLiTo) | llm-tools | — | 未标注/闭源 | 苹果发布的单图一步转 3D 高斯泼溅（3DGS）开放权重模型。 |
+| `voxt-dictation` (Voxt Dictation（SGLang 博客）) | llm-tools | — | 未标注/闭源 | SGLang 团队披露 Voxt 语音听写加速方案：将 speculative decoding 引入 ASR。 |
+| `baku` (Baku) | game | — | 未标注/闭源 | 面向 AI 智能体的 Blender 工具（Psychoscript），支持 GPU 流体与贴图直烘 glTF。 |
+| `animajs` (AnimaJS) | game | ★134 | MIT | 面向 Three.js/WebGPU/WebGL 2 的开源动态动物 3D 模型库（基于实拍动作分析）。 |
+| `susuki` (Susuki) | game | ★198 | MIT | 面向 AI 智能体的开源 Rust + WebGPU 像素游戏引擎（零 3D 网格，纯像素切片+代码）。 |
+| `humanoit` (Humanoit) | game | ★2579 | MIT | 浏览器端开源 MetaHuman 竞品（MIT），支持解剖级手部/角色编辑与原生 MCP。 |
+| `opendesign-tv` (OpenDesign TV) | llm-tools | ★1505 | APACHE-2.0 | 开源全栈 AI 短剧/影视工作台（BYOA+BYOK），22 种 Agent 通过 35 个 MCP 工具操控画布。 |
+| `everos-voiceprint` (EverOS-VoicePrint) | llm-tools | ★36 | MIT | 端侧 3D-Speaker 声纹识别 + FunASR 转写 + EverOS 多人独立长期记忆方案。 |
+| `pocora` (PoCoRA) | llm-tools | — | 未标注/闭源 | 单张图片生成便携、跨平台兼容的 3D 写实虚拟形象，支持 Web/Unity/UE/Blender。 |
+| `realtime1-mini-thinker` (FishAudio Realtime1-Mini-Thinker) | llm-tools | — | 未标注/闭源 | 开源权重全双工端到端语音模型，支持随时打断、边听边想与情绪感知。 |
+| `dust-sandflow` (Dust (Sandflow)) | llm-tools | ★128 | APACHE-2.0 | 2B/4B/9B 小规模开放权重模型，将文本/图片/图纸转为可编辑 Python 3D 程序与 GLB。 |
+| `code-any-shape` (Code-Any-Shape) | llm-tools | — | 未标注/闭源 | 单张图片生成可编辑 3D 程序代码的开源研究项目（Dust 评论区提及，含 CAS-600K）。 |
+| `agent-reach` (Agent Reach) | agent-eng/dev-efficiency | ★121999 | MIT | 零 API 费用让 AI 智能体一键读取与搜索 X、Reddit、YouTube、B 站、小红书、GitHub。 |
+| `orbit` (Orbit) | agent-eng/phone-computer-use | ★258 | MIT | Rust 原生重写的 Windows 光标旁 AI 助手，复用 WebView2 将安装包压到 4.6 MB。 |
+| `quant-stack` (quant-stack) | agent-eng/dev-efficiency | ★25 | MIT | 面向 AI 量化研究的 MCP 工具栈：50 个已测公式 + 83 个免 Key 数据工具 + 过拟合校验。 |
+| `mossmere` (Mossmere) | game | — | 未标注/闭源 | Ethan Mollick 演示的 GPT-6.3 Astra 程序化生成奇幻城市模拟（含经济/个体/任务/关系）。 |
+| `simbox` (Simbox) | agent-eng/phone-computer-use | ★3679 | MIT | 在 Linux / Windows (WSL) 上近原生运行未经修改的 ARM64 iOS/iPadOS/watchOS 模拟器。 |
+| `muse-xkit` (muse-xkit) | agent-eng/dev-efficiency | ★531 | MIT | 24KB 零依赖纯 Python 工具，0 登录/0 Cookie/0 API Key 读取与搜索 X 帖子。 |
+| `microduck` (Microduck) | other | — | 未标注/闭源 | 全开源可编辑机器人硬件项目（PCB + CAD + 接线 + 组装），支持浏览器内 Fork 修改。 |
+| `water-world` (Water World) | game | ★70 | MIT | Three.js 开源水世界场景：石亭、叠岩、瀑布与清澈泻湖实时渲染。 |
+| `idroid` (iDroid) | agent-eng/phone-computer-use | ★16422 | GPL-3.0 | 开源项目（GPL-3.0）：打开一个应用即可在 Android 上进入 iOS 环境。 |
+| `experience-engine-skill` (Experience Engine Skill) | game | ★233 | MIT | 把《体验引擎》17 章提炼为 10 套游戏设计指南与 6 套实战工作流的 AI Agent 技能。 |
+| `wasmdroid` (wasmdroid) | agent-eng/phone-computer-use | ★2114 | MIT | 基于 WebAssembly 在浏览器标签页内直接运行 Android 15/16/17（LineageOS），可拖入 APK。 |
+| `vidu-s3` (Vidu S3) | llm-tools | — | 未标注/闭源 | 生数科技发布的实时 1080p 视频/数字人/游戏生成模型系列（含 S3-Avatar/Editing/Game）。 |
+| `game-anything` (Game-Anything) | game | ★8413 | MIT | 港大 HKUDS 开源项目（8413★）：把任意想学的知识内容自动变成可玩的学习游戏。 |
+| `mcpfs` (mcpfs (OpenAI)) | agent-eng/dev-efficiency | ★4092 | APACHE-2.0 | OpenAI Lab 开源的 MCP Filesystem Tools：把 MCP 工具抽象为文件系统用 ls/grep 调用。 |
+| `video-to-mannequin` (video-to-mannequin（大白模 Skill）) | llm-tools | ★166 | MIT | Agent Skill：将任意真人/群舞/卡通视频转为 3D 标准白模/红白模动作母版。 |
+| `vork` (vork) | game | ★2725 | 未标注/闭源 | 面向 AI 智能体的 Rust 3D/VFX/动态图形引擎，基于 Vulkan 与 Metal 实现高速路径追踪。 |
+| `sculta` (Sculta) | game | ★32472 | GPL-3.0 | 1.2 MB 纯 Rust 3D 建模引擎，面向 AI 智能体替代无头 Blender。 |
+| `awesome-gamedev-agent-skills` (Awesome Gamedev Agent Skills) | game | ★16442 | APACHE-2.0 | 面向 AI 智能体的 79 项游戏开发技能集合（Apache-2.0，16.4K★）。 |
+| `godogen` (Godogen) | game | ★7752 | MIT | 单条提示词生成真正可运行的 Godot 开源游戏项目（MIT，7.7K★）。 |
+| `motion-skills` (Motion Skills) | llm-tools | ★3350 | MIT | 面向动态设计与动画视频制作的 56 项 Agent 技能包（MIT，3.3K★）。 |
+| `claude-animation-skills` (Claude Animation Skills) | llm-tools | ★3203 | MIT | 零素材直接通过代码与 Agent 制作动画短片的技能包（MIT，3.2K★）。 |
+| `cpp-3d-styles` (C++ 3D Styles) | game | ★2296 | MIT | 提供 630 种风格预设的 C++ 3D 电影化渲染与风格库（MIT，2.3K★）。 |
+| `ldraw-nova` (LDraw Nova) | other | ★617 | AGPL-3.0 | 单条提示词生成真实可搭建的乐高 LDraw 模型（AGPL-3.0，617★）。 |
