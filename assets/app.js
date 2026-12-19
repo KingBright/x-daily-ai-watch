@@ -21,13 +21,63 @@
   const state = {
     cat: "all",
     sub: "all",
+    cluster: "all",
     tag: "all",
     q: "",
     view: "list",
     ck: "",
     sel: null,
     hist: [],
+    expanded: new Set(["cat:game", "cat:agent-eng", "cat:llm-tools", "cat:other"]),
   };
+
+  const CLUSTER_RULES = {
+    game: [
+      ["game-3d-vfx", "3D / 渲染 / VFX", (t, hay) => t.some((x) => ["3d", "three.js", "webgpu", "blender", "webgl", "vfx", "shader"].includes(x)) || /3d|webgpu|three\.js|vfx|blender|shader|gauss|高斯/.test(hay)],
+      ["game-pixel-2d", "像素 / 2D / 精灵", (t, hay) => t.some((x) => ["像素", "2d", "pixel", "sprite"].includes(x)) || /像素|pixel|sprite|2\.5d|精灵/.test(hay)],
+      ["game-physics-anim", "物理 / 动画 / 角色", (t, hay) => t.some((x) => ["物理", "动画", "骨骼"].includes(x)) || /物理|physics|动画|animation|vrm|骨骼|rig/.test(hay)],
+      ["game-design-engine", "引擎 / 设计 / 工作流", (t, hay) => t.some((x) => ["引擎", "skill", "游戏设计", "godot", "unity"].includes(x)) || /引擎|engine|设计指南|cheatsheet|godot|unity/.test(hay)],
+      ["game-other", "可玩原型 / 其他", () => true],
+    ],
+    "dev-efficiency": [
+      ["dev-skills-mcp", "Skills / MCP 协议", (t, hay) => t.some((x) => ["skill", "mcp", "hooks", "plugin"].includes(x)) || /\bmcp\b|\bskill\b|plugin|hook/.test(hay)],
+      ["dev-coding-cli", "编程 Agent / CLI", (t, hay) => t.some((x) => ["claude-code", "codex", "cli", "ide", "rust"].includes(x)) || /claude-code|codex|\bcli\b|coding|ide/.test(hay)],
+      ["dev-eval-spec", "评测 / 规范 / 审计", (t, hay) => t.some((x) => ["评测", "测试", "规范", "审计"].includes(x)) || /评测|eval|bench|规范|review|审计|lint/.test(hay)],
+      ["dev-other", "其他研发效率", () => true],
+    ],
+    "phone-computer-use": [
+      ["cua-mobile-sim", "手机 / 模拟器 / 端侧", (t, hay) => t.some((x) => ["android", "ios", "手机", "模拟器", "wasm"].includes(x)) || /android|ios|iphone|simbox|wasmdroid|idroid|模拟器/.test(hay)],
+      ["cua-browser-gui", "浏览器 / 桌面 GUI", (t, hay) => t.some((x) => ["computer-use", "浏览器", "桌面应用", "browser"].includes(x)) || /browser|gui|桌面|computer-use|playwright|cdp/.test(hay)],
+      ["cua-other", "其他操控", () => true],
+    ],
+    "agent-fleet": [
+      ["fleet-multi", "多智能体编排", (t, hay) => t.some((x) => ["多智能体", "多agent", "编排", "swarm"].includes(x)) || /多智能体|多agent|orchestr|swarm|fleet|团队/.test(hay)],
+      ["fleet-memory-loop", "记忆 / 自治循环", (t, hay) => t.some((x) => ["memory", "记忆", "自托管", "工作流"].includes(x)) || /memory|记忆|loop|cron|autoloop|自治/.test(hay)],
+      ["fleet-other", "其他军团管理", () => true],
+    ],
+    "llm-tools": [
+      ["llm-voice-audio", "语音 / 全双工 / 声纹", (t, hay) => t.some((x) => ["语音", "tts", "asr", "audio", "声纹"].includes(x)) || /语音|voice|tts|asr|audio|声纹|dictation|全双工/.test(hay)],
+      ["llm-media-3d", "视觉 / 视频 / 3D 生成", (t, hay) => t.some((x) => ["视频", "多模态", "3d", "图像", "生成"].includes(x)) || /视频|video|3d|图像|image|vidu|短剧|gaussian/.test(hay)],
+      ["llm-model-quant", "模型 / 权重 / 量化", (t, hay) => t.some((x) => ["模型", "量化", "本地模型", "推理"].includes(x)) || /模型|model|量化|quant|权重|ollama|2b|4b|9b/.test(hay)],
+      ["llm-other", "其他大模型工具", () => true],
+    ],
+    other: [
+      ["other-robotics-hw", "机器人 / 硬件 / 仿真", (t, hay) => t.some((x) => ["机器人", "硬件", "仿真", "pcb"].includes(x)) || /机器人|robot|pcb|cad|硬件|仿真|unitree|g1/.test(hay)],
+      ["other-edu-viz", "教育 / 可视化 / 知识", (t, hay) => t.some((x) => ["教育", "可视化", "历史", "课程"].includes(x)) || /教育|课程|physics|可视化|地图|cheatsheet/.test(hay)],
+      ["other-apps", "桌面应用 / 效率 / 其他", () => true],
+    ],
+  };
+
+  function clusterOf(p) {
+    const scope = p.category === "agent-eng" ? (p.subcategory || "dev-efficiency") : p.category;
+    const rules = CLUSTER_RULES[scope] || [];
+    const tags = (p.tags || []).map((x) => String(x).toLowerCase());
+    const hay = [p.name, p.summary, p.notes, (p.analysis && p.analysis.core_tech) || ""].join(" ").toLowerCase();
+    for (const [id, label, fn] of rules) {
+      if (fn(tags, hay)) return { id, label };
+    }
+    return { id: scope + "-other", label: "其他" };
+  }
 
   let projects = [];
   let byId = {};
@@ -75,6 +125,7 @@
       if (state.sub !== "all") {
         if (p.category !== "agent-eng" || p.subcategory !== state.sub) return false;
       }
+      if (state.cluster !== "all" && clusterOf(p).id !== state.cluster) return false;
       if (state.tag !== "all" && !(p.tags || []).includes(state.tag)) return false;
       if (q) {
         const a = p.analysis || {};
@@ -179,6 +230,75 @@
       .concat(tags.map((t) => `<option value="${esc(t)}">${esc(t)}</option>`))
       .join("");
     tag.value = state.tag;
+  }
+
+  function renderTree() {
+    const nav = $("tree-nav");
+    if (!nav) return;
+    const catMap = {};
+    const subMap = {};
+    const clMap = {};
+    for (const p of projects) {
+      catMap[p.category] = (catMap[p.category] || 0) + 1;
+      if (p.category === "agent-eng" && p.subcategory) {
+        subMap[p.subcategory] = (subMap[p.subcategory] || 0) + 1;
+      }
+      const c = clusterOf(p);
+      const scope = p.category === "agent-eng" ? (p.subcategory || "dev-efficiency") : p.category;
+      const key = `${p.category}|${scope}|${c.id}`;
+      if (!clMap[key]) clMap[key] = { cat: p.category, sub: p.category === "agent-eng" ? scope : "all", id: c.id, label: c.label, count: 0 };
+      clMap[key].count += 1;
+    }
+
+    const clustersFor = (cat, sub) =>
+      Object.values(clMap)
+        .filter((x) => x.cat === cat && (cat !== "agent-eng" || x.sub === sub))
+        .sort((a, b) => b.count - a.count);
+
+    const allOn = state.cat === "all" && state.sub === "all" && state.cluster === "all";
+    let html = `<ul><li><div class="tree-row"><span class="tree-toggle-spacer"></span><button type="button" class="tree-item${allOn ? " is-on" : ""}" data-tree="all"><span>全部项目</span><span class="count">${projects.length}</span></button></div></li>`;
+
+    for (const cat of CAT_ORDER) {
+      const catKey = `cat:${cat}`;
+      const isOpen = state.expanded.has(catKey);
+      const catOn = state.cat === cat && state.sub === "all" && state.cluster === "all";
+      html += `<li class="tree-node-l1"><div class="tree-row">
+        <button type="button" class="tree-toggle" data-toggle="${catKey}" aria-label="展开或收起">${isOpen ? "▾" : "▸"}</button>
+        <button type="button" class="tree-item${catOn ? " is-on" : ""}" data-tree="cat" data-val="${cat}"><span>${esc(catLabel(cat))}</span><span class="count">${catMap[cat] || 0}</span></button>
+      </div>`;
+      if (isOpen) {
+        html += `<ul class="tree-children">`;
+        if (cat === "agent-eng") {
+          for (const sub of SUB_ORDER) {
+            const subKey = `sub:${sub}`;
+            const subOpen = state.expanded.has(subKey);
+            const subOn = state.cat === "agent-eng" && state.sub === sub && state.cluster === "all";
+            html += `<li class="tree-node-l2"><div class="tree-row">
+              <button type="button" class="tree-toggle" data-toggle="${subKey}" aria-label="展开或收起">${subOpen ? "▾" : "▸"}</button>
+              <button type="button" class="tree-item${subOn ? " is-on" : ""}" data-tree="sub" data-val="${sub}"><span>${esc(subLabel(sub))}</span><span class="count">${subMap[sub] || 0}</span></button>
+            </div>`;
+            if (subOpen) {
+              html += `<ul class="tree-children">`;
+              for (const cl of clustersFor("agent-eng", sub)) {
+                const clOn = state.cluster === cl.id;
+                html += `<li class="tree-node-l3"><div class="tree-row"><span class="tree-toggle-spacer"></span><button type="button" class="tree-item${clOn ? " is-on" : ""}" data-tree="cluster" data-cat="agent-eng" data-sub="${sub}" data-val="${esc(cl.id)}"><span>${esc(cl.label)}</span><span class="count">${cl.count}</span></button></div></li>`;
+              }
+              html += `</ul>`;
+            }
+            html += `</li>`;
+          }
+        } else {
+          for (const cl of clustersFor(cat, cat)) {
+            const clOn = state.cluster === cl.id;
+            html += `<li class="tree-node-l3"><div class="tree-row"><span class="tree-toggle-spacer"></span><button type="button" class="tree-item${clOn ? " is-on" : ""}" data-tree="cluster" data-cat="${cat}" data-sub="all" data-val="${esc(cl.id)}"><span>${esc(cl.label)}</span><span class="count">${cl.count}</span></button></div></li>`;
+          }
+        }
+        html += `</ul>`;
+      }
+      html += `</li>`;
+    }
+    html += `</ul>`;
+    nav.innerHTML = html;
   }
 
   function renderTable() {
@@ -431,14 +551,24 @@
       const btn = e.target.closest("[data-cat]");
       if (!btn) return;
       state.cat = btn.dataset.cat;
+      state.cluster = "all";
       if (state.cat !== "all" && state.cat !== "agent-eng") state.sub = "all";
       $("sub-select").value = state.sub;
       renderCatSeg();
+      renderTree();
       renderTable();
     });
 
     $("sub-select").addEventListener("change", (e) => {
       state.sub = e.target.value;
+      state.cluster = "all";
+      if (state.sub !== "all") {
+        state.cat = "agent-eng";
+        state.expanded.add("cat:agent-eng");
+        state.expanded.add(`sub:${state.sub}`);
+      }
+      renderCatSeg();
+      renderTree();
       renderTable();
     });
     $("tag-select").addEventListener("change", (e) => {
@@ -448,6 +578,58 @@
     $("search").addEventListener("input", (e) => {
       state.q = e.target.value;
       renderTable();
+    });
+
+    const treeNav = $("tree-nav");
+    if (treeNav) {
+      treeNav.addEventListener("click", (e) => {
+        const tog = e.target.closest("[data-toggle]");
+        if (tog) {
+          const k = tog.dataset.toggle;
+          if (state.expanded.has(k)) state.expanded.delete(k);
+          else state.expanded.add(k);
+          renderTree();
+          return;
+        }
+        const item = e.target.closest("[data-tree]");
+        if (!item) return;
+        const kind = item.dataset.tree;
+        if (kind === "all") {
+          state.cat = "all";
+          state.sub = "all";
+          state.cluster = "all";
+        } else if (kind === "cat") {
+          state.cat = item.dataset.val;
+          state.sub = "all";
+          state.cluster = "all";
+          state.expanded.add(`cat:${state.cat}`);
+        } else if (kind === "sub") {
+          state.cat = "agent-eng";
+          state.sub = item.dataset.val;
+          state.cluster = "all";
+          state.expanded.add("cat:agent-eng");
+          state.expanded.add(`sub:${state.sub}`);
+        } else if (kind === "cluster") {
+          state.cat = item.dataset.cat;
+          state.sub = item.dataset.sub;
+          state.cluster = item.dataset.val;
+        }
+        $("sub-select").value = state.sub;
+        renderCatSeg();
+        renderTree();
+        renderTable();
+      });
+    }
+    const expBtn = $("tree-expand");
+    if (expBtn) expBtn.addEventListener("click", () => {
+      for (const c of CAT_ORDER) state.expanded.add(`cat:${c}`);
+      for (const s of SUB_ORDER) state.expanded.add(`sub:${s}`);
+      renderTree();
+    });
+    const colBtn = $("tree-collapse");
+    if (colBtn) colBtn.addEventListener("click", () => {
+      state.expanded.clear();
+      renderTree();
     });
 
     document.addEventListener("click", (e) => {
@@ -512,6 +694,7 @@
       renderMetrics();
       renderCatSeg();
       renderSelects();
+      renderTree();
       renderTable();
       renderCompareTabs();
       bind();

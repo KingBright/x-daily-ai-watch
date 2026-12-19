@@ -37,6 +37,18 @@
     </div>
 
     <section id="list-view">
+      <div class="list-layout">
+        <aside class="tree-sidebar" aria-label="树状主题索引">
+          <div class="tree-head">
+            <span class="tree-title">树状索引</span>
+            <div class="tree-actions">
+              <button type="button" class="tree-mini" id="tree-expand">展开</button>
+              <button type="button" class="tree-mini" id="tree-collapse">收起</button>
+            </div>
+          </div>
+          <nav id="tree-nav" class="tree-nav"></nav>
+        </aside>
+        <div class="list-main">
       <div class="filters" id="filters">
         <div class="seg wrap-seg" id="cat-seg" role="group" aria-label="类别"></div>
         <div class="filter-grid">
@@ -71,6 +83,8 @@
           </thead>
           <tbody id="project-body"></tbody>
         </table>
+      </div>
+        </div>
       </div>
     </section>
 
