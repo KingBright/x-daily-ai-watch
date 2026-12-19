@@ -2,9 +2,9 @@
   "meta": {
     "generated_at": "2026-12-19",
     "timezone": "Asia/Shanghai",
-    "projects_total": 503,
+    "projects_total": 510,
     "category_counts": {
-      "game": 99,
+      "game": 106,
       "agent-eng": 196,
       "llm-tools": 135,
       "other": 73
@@ -16,7 +16,7 @@
     },
     "origin_counts": {
       "reply-on-popular-post": 40,
-      "bookmark": 210,
+      "bookmark": 217,
       "daily-digest": 232,
       "bookmark+daily-digest": 14,
       "daily-digest+reply-on-popular-post": 5,
@@ -24,8 +24,8 @@
       "user-request+bookmark": 1
     },
     "analysis_counts": {
-      "full": 402,
-      "light": 101
+      "full": 407,
+      "light": 103
     },
     "analysis_updated_at": "2026-12-19"
   },
@@ -101,8 +101,8 @@
       "models": [],
       "first_seen": "2026-10-31",
       "origin": "bookmark",
-      "stars": null,
-      "notes": null,
+      "stars": 5160,
+      "notes": "增量刷新 2026-12-19：★5160，最近推送 2026-12-18，最新 Release skills-v0.64.0（2026-12-14）",
       "analysis": {
         "depth": "full",
         "core_tech": "Agent Skills 格式（agentskills.io）的技能库，主体是 skills/ 下约 1660 个文件；内容生成走 Scenario MCP 服务器，专家工具则直接驱动本机的 Blender、Maya、ZBrush、Unreal、Unity、Godot、Roblox Studio（仓库含 Python、C#、GDScript、Luau 脚本）。",
@@ -124,7 +124,7 @@
           "DCC 专家技能需要本机已装对应软件，各技能族的验证程度不一（README 自述）"
         ],
         "comparison": "和 scenario-blender-plugin 同出 Scenario：本项目是给 Agent 的技能层，插件是 Blender 内的 UI 加本地 MCP。和 parametric-topdown-pixel-architecture 相比，后者只做程序化像素建筑，完全离线；本项目覆盖面广，但依赖云端生成。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-19"
       }
     },
     {
@@ -4098,8 +4098,8 @@
       ],
       "first_seen": "2026-11-01",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 210,
+      "notes": "增量刷新 2026-12-19：★210，最近推送 2026-12-19，最新 Release v0.3.0（2026-12-10）",
       "analysis": {
         "depth": "full",
         "core_tech": "TypeScript 终端 Agent，用 React 加 Ink 风格 reconciler 和 yoga-layout 渲染 TUI；接入 Anthropic、OpenAI、Ollama、MCP 等 SDK，以独立二进制分发（目录里有 Bun 相关文件和 native/）。",
@@ -4119,7 +4119,7 @@
           "「靠工作流省钱」缺乏公开的独立测量"
         ],
         "comparison": "和 Claude Code、Codex 这类官方 CLI 定位相近，但模型中立；和 oar-kanso 相比，Agav 自己就是 harness，OAR 是统一调用各 harness 的接口层。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-19"
       }
     },
     {
@@ -4187,8 +4187,8 @@
       "models": [],
       "first_seen": "2026-11-03",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 5400,
+      "notes": "增量刷新 2026-12-19：★5400，最近推送 2026-12-13，最新 Release v0.1.54（2026-12-13）",
       "analysis": {
         "depth": "full",
         "core_tech": "Electron 桌面应用（Node 22.13+），内置 magpie 模型网关，Agent 跑在 DeepSeek Harness 上（dsh-runtime/）；bots/ 目录约 1960 个文件；可接入 Modelflare 的 70+ 模型，也可直连官方 API。",
@@ -4208,7 +4208,7 @@
           "0.1.x 版本，成熟度有限"
         ],
         "comparison": "和 dsh-superagent-prototype 同源（都基于 DeepSeek Harness），但它是面向个人的通用助手。和 rerun、bot-teams 相比，它侧重单人多 bot，不做团队编排。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-19"
       }
     },
     {
@@ -6908,8 +6908,8 @@
       "models": [],
       "first_seen": "2026-11-04",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 7521,
+      "notes": "增量刷新 2026-12-19：★7521，最近推送 2026-12-18，最新 Release v1.13.5（2026-12-18）",
       "analysis": {
         "depth": "full",
         "core_tech": "TypeScript 写的零外部依赖内核（kernel/、host/、worker/、protocol/），需要 Node 24+；事件源、Agent、通知渠道和发布流水线都做成插件；通过命令行调用本机已登录的 Agent（如 Claude Code、Codex）。",
@@ -6929,7 +6929,7 @@
           "高风险判定依赖规则和 Agent 自报，没有沙箱隔离"
         ],
         "comparison": "和 dsh-superagent-prototype 思路相近（事件到工单再到 Agent），但它更轻、更通用，dsh 绑定 DeepSeek Harness 和单个仓库。和 openduet-copilotkit 等编排器相比，它重在后台常驻加人工审批，不提供可视化面板。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-19"
       }
     },
     {
@@ -7096,8 +7096,8 @@
       "models": [],
       "first_seen": "2026-11-04",
       "origin": "bookmark",
-      "stars": null,
-      "notes": null,
+      "stars": 133,
+      "notes": "增量刷新 2026-12-19：★133，最近推送 2026-11-04",
       "analysis": {
         "depth": "full",
         "core_tech": "纯文档：AGENTS.md 中英两版，没有代码。",
@@ -7115,7 +7115,7 @@
           "没有评测数据"
         ],
         "comparison": "和 grokbot-field-notes 的 AGENTS.md 同类，后者更长并附 40 条踩坑记录。和 superpowers、pstack 相比，它只是单个文件，不是完整方法论。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-19"
       }
     },
     {
@@ -7184,8 +7184,8 @@
       "models": [],
       "first_seen": "2026-11-06",
       "origin": "bookmark",
-      "stars": null,
-      "notes": null,
+      "stars": 146,
+      "notes": "增量刷新 2026-12-19：★146，最近推送 2026-10-04",
       "analysis": {
         "depth": "full",
         "core_tech": "awesome 列表仓库：README、CATALOG.md、catalog.csv、plugins.json、llms.txt，附条目健康报告。",
@@ -7205,7 +7205,7 @@
           "许可证为 NOASSERTION"
         ],
         "comparison": "和 xai-plugin-marketplace（官方 Grok Build 插件索引）互补：一个是社区目录，一个是官方安装源。和 grokbot-field-notes 相比，后者是实战经验，本项目是资源索引。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-19"
       }
     },
     {
@@ -7226,8 +7226,8 @@
       "models": [],
       "first_seen": "2026-11-07",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 113,
+      "notes": "增量刷新 2026-12-19：★113，最近推送 2026-11-17，最新 Release v1.0.0（2026-11-07）",
       "analysis": {
         "depth": "full",
         "core_tech": "Rust 1.88+ 加 Tokio，workspace 分为 borg、borg-loop、borg-macros、borg-mcp、borg-sandbox、borg-tools、borg-tracing 七个 crate；不发布到 crates.io，用 git tag 引用。",
@@ -7248,7 +7248,7 @@
           "15 星，项目刚创建，生态很小"
         ],
         "comparison": "和 oar-kanso 相比：OAR 统一驱动现成的编程 Agent，borg 是从零编排 LLM 调用的库。和 octopus-si-os 同为 Rust 实现，后者是完整的「Agent OS」，borg 是嵌入式运行时。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-19"
       }
     },
     {
@@ -7269,8 +7269,8 @@
       "models": [],
       "first_seen": "2026-10-31",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 3610,
+      "notes": "增量刷新 2026-12-19：★3610，最近推送 2026-12-11",
       "analysis": {
         "depth": "full",
         "core_tech": "Python 3.11+ 共 7 个包（shopping-agent、merchant-agent、commerce-common 等），可运行在 Messages API、Claude Agent SDK 和 Managed Agents 上；前端是 8 个 Web 应用组成的 Node 22 workspace；附带 Claude Code 插件 commerce-builder。",
@@ -7290,7 +7290,7 @@
           "业务规则、授权和合规需部署方自行实现"
         ],
         "comparison": "和 dsh-superagent-prototype 同属大厂开源的 Agent 参考实现：Anthropic 偏垂直业务，DeepSeek 偏研发流程。和 rerun（AI 员工）相比，本项目是框架，不是成品。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-19"
       }
     },
     {
@@ -8340,8 +8340,8 @@
       "models": [],
       "first_seen": "2026-11-01",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 961,
+      "notes": "增量刷新 2026-12-19：★961，最近推送 2026-12-19，最新 Release v1.0.0-0a8a6a3（2026-12-19）",
       "analysis": {
         "depth": "full",
         "core_tech": "Python 3.12 Agent 端（autopilot/），配合各引擎插件（plugin/ 下 445 个文件：C++ 写 UE5、C# 写 Unity、GDScript 写 Godot、Luau 写 Roblox）；通过 websockets 通信，录制 H.264 MP4；以 MCP 接入 Claude Code 和 Codex。",
@@ -8361,7 +8361,7 @@
           "需要在工程里安装插件，与 Aura 商业产品绑定"
         ],
         "comparison": "和 windows-terminal、pinky 同属「给 Agent 一个可操作的环境」，但目标环境是游戏引擎。和游戏类的 3d-os-scenario-skills 构成「生成内容 → 自动试玩」的闭环。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-19"
       }
     },
     {
@@ -10307,8 +10307,8 @@
       "models": [],
       "first_seen": "2026-11-06",
       "origin": "bookmark",
-      "stars": null,
-      "notes": null,
+      "stars": 31,
+      "notes": "增量刷新 2026-12-19：★31，最近推送 2026-12-18",
       "analysis": {
         "depth": "full",
         "core_tech": "Next.js 网站（botteams.io）加仓库即 CMS：每个团队是 teams/ 里的一个 markdown 文件（front matter 写明 Bots、群聊、routines、connectors），经 JSON Schema 和语义校验；Neon Postgres、Stripe（赞助）、S3；还有一个 X mention worker 自动起草 PR。",
@@ -10328,7 +10328,7 @@
           "非官方，团队质量取决于贡献者"
         ],
         "comparison": "和 hypergrok-trading-desk（单个垂直团队）相比，bot-teams 是目录平台。和 grokbot-field-notes 的角色库相比，bot-teams 能一键安装。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-19"
       }
     },
     {
@@ -12998,8 +12998,8 @@
       "models": [],
       "first_seen": "2026-11-05",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 224,
+      "notes": "增量刷新 2026-12-19：★224，最近推送 2026-12-18，最新 Release v0.6.0（2026-12-01）",
       "analysis": {
         "depth": "full",
         "core_tech": "Python 包 openreynolds：基于 Anthropic 工具调用循环，配 9 个工具，指向装有 OpenFOAM v2512 的 Linux 工作区；也有托管版（tryreynolds.com）；MIT。",
@@ -13018,7 +13018,7 @@
           "CFD 计算资源要求高"
         ],
         "comparison": "和 science-s-last-exam、rsi-inference-bench 同为 AI 做科研或工程的方向：本项目是实际做仿真的工具，后两者是评测。和 hydrogen-1-0 相比，后者是科学模型本身。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-19"
       }
     },
     {
@@ -13039,8 +13039,8 @@
       "models": [],
       "first_seen": "2026-11-07",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 36702,
+      "notes": "增量刷新 2026-12-19：★36702，最近推送 2026-12-19，最新 Release v0.7.29（2026-12-18）",
       "analysis": {
         "depth": "full",
         "core_tech": "React 19 加 StyleX 的设计系统，pnpm monorepo（core、lab、charts、richtext、vega、多套主题），附 CLI 和 Storybook；Meta 内部用了 8 年，支撑 13000+ 个应用（README 自述）；MIT。",
@@ -13060,7 +13060,7 @@
           "必须用 React 19+"
         ],
         "comparison": "和 opendesigner（为项目生成设计系统）不同，Astryx 是现成的组件库。和 unslop（agent-eng）相比，一个从源头给规范，一个事后纠偏。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-19"
       }
     },
     {
@@ -13082,8 +13082,8 @@
       "models": [],
       "first_seen": "2026-11-04",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 167,
+      "notes": "增量刷新 2026-12-19：★167，最近推送 2026-12-16",
       "analysis": {
         "depth": "full",
         "core_tech": "Lean 4（v4.34.0-rc2）加 Mathlib；分 StacksCore（人工审过）和 StacksFrontier（AI Agent 写的，约 4.9 万个文件）两层；Apache-2.0。",
@@ -13102,7 +13102,7 @@
           "具体用了哪些模型和流水线，README 未详述（未查到）"
         ],
         "comparison": "和权重空间编程-mit、nesformer 一样，偏前沿研究展示。和 science-s-last-exam（评测）相比，本项目是 AI 产出的实际成果。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-19"
       }
     },
     {
@@ -17149,8 +17149,8 @@
       "models": [],
       "first_seen": "2026-10-26",
       "origin": "bookmark",
-      "stars": null,
-      "notes": null,
+      "stars": 299,
+      "notes": "增量刷新 2026-12-19：★299，最近推送 2026-10-04",
       "analysis": {
         "depth": "full",
         "core_tech": "单个 Claude Skill 加 Python 脚本 seedance_swap.py（只依赖 Python 3 和 ffmpeg），调用 Seedance 2.5（BytePlus ModelArk / 火山方舟 API）。",
@@ -17171,7 +17171,7 @@
           "未声明许可证；存在搬运他人视频的版权风险"
         ],
         "comparison": "和 claude-make-an-anime、huashu-motion 同属 Agent 视频技能：本项目改造现有视频，后两者从零生成。和 gif-factory 都有角色一致性方案。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-19"
       }
     },
     {
@@ -17193,8 +17193,8 @@
       "models": [],
       "first_seen": "2026-11-03",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 0,
+      "notes": "增量刷新 2026-12-19：★0，最近推送 2026-11-03",
       "analysis": {
         "depth": "full",
         "core_tech": "Kotlin 加 Jetpack Compose 的安卓应用；QVAC SDK 0.23.0 在本机推理，对话用 Qwen3.5 2B Q4_K_M，语音识别用 Whisper Tiny Q8，语音合成用 Parler Mini v1 Q8。",
@@ -17213,7 +17213,7 @@
           "需要数 GB 存储；英文 TTS"
         ],
         "comparison": "和 cicada-知了、hy-simulmt 同涉及语音：本项目是端侧小模型的游戏化演示，后两者是生产级的翻译和字幕。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-19"
       }
     },
     {
@@ -23440,6 +23440,311 @@
           "对复杂交互动效与私有字体的还原仍需人工微调"
         ],
         "comparison": "和仓库内同类前端设计技能相比，ibelick/skills 更强调“从任意视觉参考反向提取并落盘到画布/规范文件”的端到端工作流，评论区亦可搭配 extract-brand / @paper 使用。",
+        "researched_at": "2026-12-19"
+      }
+    },
+    {
+      "id": "dotomata",
+      "name": "dotomata",
+      "summary": "AI 像素游戏角色动画流水线（Claude Code 插件 + Python CLI）：仅用 Codex 生成基础站姿，再经网格识别、调色板约束、部件拆解与关节模板程序化构建并逐像素验收精灵图。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "像素画",
+        "精灵图",
+        "游戏资产",
+        "python",
+        "mit"
+      ],
+      "source_url": "https://github.com/zeikar/dotomata",
+      "preview_url": "https://zeikar.dev/projects/dotomata/",
+      "post_url": "https://x.com/Maxdkhye/status/2134200349485420594",
+      "author": "Maxdkhye",
+      "models": [
+        "Codex"
+      ],
+      "first_seen": "2026-12-19",
+      "origin": "bookmark",
+      "stars": 10,
+      "notes": "星标查询于 2026-12-19（2 forks，最近推送 2026-12-05）。安装命令 `uv tool install dotomata`；生成阶段依赖已登录且具图像生成能力的 Codex CLI，后续转换/构建/验证无需再调用 Codex。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Python CLI + Claude Code 插件（MIT 开源），将 AI 概念原画生成与确定性程序化像素骨骼动画、自动化资产校验管线解耦。",
+        "method": "只让 AI 绘制单张角色基础站姿，随后自动识别像素网格与抠图、限制调色板、拆分头身四肢与装备并绑定关节模板，经 `assemble` / `build` / `verify` 输出透明精灵图、遮罩、motion JSON、GIF 预览与质检报告。",
+        "features": [
+          "支持待机、攻击、受击、防御、倒地等可复用动作模板",
+          "自动化资产验收（检查高度、脚底对齐、颜色数、边界与帧数）",
+          "`dotomata verify` 支持从源文件重构建并逐像素比对回归",
+          "导出产物可直接接入 Godot、Unity 或 Web 游戏引擎"
+        ],
+        "highlights": [
+          "直击 AI 逐帧生成像素动画常见的角色变形、武器消失与颜色漂移痛点",
+          "把美术资产纳入类似代码的可重复构建与 CI 验收体系"
+        ],
+        "limitations": [
+          "异形体型、特殊武器与非标准动作仍需手工调整部件与模板",
+          "项目尚属早期（10★），首次概念图生成强绑定 Codex CLI 图像能力"
+        ],
+        "comparison": "相比直接用文生图/图生视频出精灵帧的方案，dotomata 走“AI 出基座 + 程序化驱动与验收”的工程路线，适合需要大批量统一风格角色的像素 RPG。",
+        "researched_at": "2026-12-19"
+      }
+    },
+    {
+      "id": "silverscreen",
+      "name": "Silverscreen",
+      "summary": "50 部完全由 GLSL 着色器与 Three.js 在浏览器 WebGL 2 实时渲染的 30 秒电影级程序化风景短片，零导入 3D 模型、零预渲染视频。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "shader",
+        "threejs",
+        "webgl2",
+        "程序化生成",
+        "glsl"
+      ],
+      "source_url": "https://github.com/gokayfem/silverscreen",
+      "preview_url": "https://gokayfem.github.io/silverscreen/",
+      "post_url": "https://x.com/gokayfem/status/2134031333336703357",
+      "author": "gokayfem",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "first_seen": "2026-12-19",
+      "origin": "bookmark",
+      "stars": 18,
+      "notes": "星标查询于 2026-12-19（5 forks，最近推送 2026-12-18）。评论区作者确认全部 50 个场景均由自己引导 Astra 编写纯代码完成（无底层模型资产，无预渲染视频）。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "GLSL 着色器 + Three.js + WebGL 2 纯代码实时渲染（含 50 个独立 `films/` 场景与在线 GitHub Pages 展映）。",
+        "method": "全部地形、大气、水体与镜头运动均用程序化着色器与 Three.js 场景脚本编写，在浏览器端实时运行 30 秒电影镜头。",
+        "features": [
+          "内置 50 个不同主题的程序化电影级自然/风景环境",
+          "支持 URL Hash 直达单个场景（如 `#grove`）在线播放",
+          "完全开源代码结构，便于拆解学习 GLSL 程序化造景技巧"
+        ],
+        "highlights": [
+          "零外部 3D 模型与视频资源即可呈现高氛围电影质感",
+          "展示了 GPT-6.3 Astra 在复杂 GLSL / Three.js 视觉编排上的高上限"
+        ],
+        "limitations": [
+          "GitHub 仓库未声明标准 SPDX 许可证（需留意 `licenses/` 目录具体条款）",
+          "重度片元着色器在低端 GPU 或移动端浏览器可能帧率偏低"
+        ],
+        "comparison": "与仓库内 `water-world` 等单场景 WebGL 实验相比，Silverscreen 一次性提供 50 个可对照学习的程序化电影场景合集。",
+        "researched_at": "2026-12-19"
+      }
+    },
+    {
+      "id": "falcon-view",
+      "name": "Peregrine (falcon-view)",
+      "summary": "纯 C++ 代码生成的写实风格视频实验项目：作者用 GPT-6.3 Astra 持久模式连续运行 6 小时、消耗约 $25 API 费用，零外部素材生成完整短片。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "程序化渲染",
+        "cpp",
+        "代码生成视频"
+      ],
+      "source_url": "https://github.com/Zambrini/falcon-view",
+      "preview_url": null,
+      "post_url": "https://x.com/DanielZambrini/status/2134041099610063225",
+      "author": "DanielZambrini",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "first_seen": "2026-12-19",
+      "origin": "bookmark",
+      "stars": 8,
+      "notes": "星标查询于 2026-12-19（1 fork，最近推送 2026-12-18）。6 小时持久模式与 $25 API 成本均为作者自报；仓库包含 `Makefile`、`render.py`、`preview.sh` 与 `source/` C++ 源码。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "C++ 离线渲染源码 + `Makefile` + Python 渲染驱动脚本（`render.py` / `preview.sh`）。",
+        "method": "由 GPT-6.3 Astra 在持久模式下自主迭代 6 小时编写纯代码几何、材质与渲染管线，不导入任何外部贴图或模型，直接离线出片。",
+        "features": [
+          "100% 代码驱动的写实画面渲染流程",
+          "提供 `preview.sh` 与 `render.py` 一键复现预览与成片"
+        ],
+        "highlights": [
+          "验证了长时自主编码 Agent 以低成本（自报 $25）直接合成程序化写实视频的可行性"
+        ],
+        "limitations": [
+          "仓库未附带开源许可证且无仓库描述，复用前需确认授权",
+          "属于单作品技术验证而非通用视频生成引擎"
+        ],
+        "comparison": "与 `Silverscreen`（WebGL 2 实时浏览器渲染）同属“用代码替代视频/3D 资产”路线，但 Peregrine 走离线 C++ 写实渲染路径。",
+        "researched_at": "2026-12-19"
+      }
+    },
+    {
+      "id": "gutstomper",
+      "name": "GUTSTOMPER",
+      "summary": "单文件 180 KB 的 3D 像素风机甲射击网页游戏，由 GPT-6.3 Astra 用纯 JavaScript + WebGL2（零 Three.js/外部库）耗时 31 分钟、花费 $12.86 生成。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "webgl2",
+        "游戏",
+        "单文件",
+        "像素风",
+        "javascript"
+      ],
+      "source_url": "https://gutstomper.vercel.app",
+      "preview_url": "https://gutstomper.vercel.app",
+      "post_url": "https://x.com/vib3coded/status/2134009024295117196",
+      "author": "vib3coded",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "first_seen": "2026-12-19",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "实测在线页面体积确为 180,623 字节（~176.4 KB 单 HTML 文件）；31 分钟与 $12.86 成本为作者自报。评论区有人质疑 180KB 体积，作者回应可直接在单 HTML 源码核验；试玩玩家反馈桌面端操作体验明显优于移动端。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "单文件 HTML + 原生 JavaScript + WebGL2 + 代码合成模型与程序化音效，无任何第三方渲染或音频库。",
+        "method": "通过单条结构化提示词驱动 GPT-6.3 Astra 在约半小时内从零生成完整 3D 像素机甲射击玩法、着色器、网格与音效。",
+        "features": [
+          "整款 3D 游戏打包在 180 KB 单个 HTML 文件内",
+          "零外部依赖（不依赖 Three.js 或外部音频/贴图文件）",
+          "打开浏览器即玩"
+        ],
+        "highlights": [
+          "实测单文件仅 180,623 字节，极限展示模型编写自包含 WebGL2 游戏引擎的能力"
+        ],
+        "limitations": [
+          "未提供独立 GitHub 源码仓库与开源许可证",
+          "评论区玩家反馈更适合 PC 键鼠游玩，移动端体验一般"
+        ],
+        "comparison": "作为 GPT-6.3 Astra 3D 编码能力的轻量级标杆样本，与 `Silverscreen`、`falcon-view` 共同反映当下模型在原生图形编程上的跃升。",
+        "researched_at": "2026-12-19"
+      }
+    },
+    {
+      "id": "wavefunctioncollapse",
+      "name": "WaveFunctionCollapse",
+      "summary": "经典开源程序化内容生成（PCG）算法实现：仅凭单个样本图或瓦片集，通过局部相邻约束传播自动生成风格一致的位图与游戏关卡地图。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "pcg",
+        "程序化生成",
+        "地图生成",
+        "csharp"
+      ],
+      "source_url": "https://github.com/mxgmn/WaveFunctionCollapse",
+      "preview_url": null,
+      "post_url": "https://x.com/Maxdkhye/status/2133882057302630483",
+      "author": "Maxdkhye",
+      "models": [],
+      "first_seen": "2026-12-19",
+      "origin": "bookmark",
+      "stars": 25629,
+      "notes": "星标查询于 2026-12-19（1,379 forks，最近推送 2026-10-15）；出自 @Maxdkhye 的《我的世界》程序化世界生成技术梳理帖。原帖提醒：算法并非真正的量子力学计算，且局部约束满足不保证生成地图天然可全局通关。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "C# 实现的重叠模型（Overlapping）与简易瓦片模型（Simple Tiled）约束传播求解器。",
+        "method": "从单张输入样本提取局部 N×N 邻接规则，循环选择熵最小格子坍缩并向周边传播约束，逐步合成任意尺寸的纹理或关卡布局。",
+        "features": [
+          "仅需单个样本即可生成无限变体，无需训练神经网络",
+          "支持 2D 位图、瓦片地图及社区扩展的 3D 体素/建筑生成",
+          "被《Townscaper》《Bad North》等知名独立游戏采用同类思想"
+        ],
+        "highlights": [
+          "2.56 万星行业经典参考实现，思路简洁且多语言移植极全"
+        ],
+        "limitations": [
+          "可能出现矛盾态（无解）需要回溯或重启，且不自动保证宏观关卡连通性/可通关性"
+        ],
+        "comparison": "与 `FastNoiseLite`（连续宏观地形）互补：噪声擅长造山川气候，WFC 擅长按局部语法拼装道路、城镇与地牢。",
+        "researched_at": "2026-12-19"
+      }
+    },
+    {
+      "id": "fastnoiselite",
+      "name": "FastNoiseLite",
+      "summary": "跨 9 种编程语言的轻量高速便携噪声库（Perlin/Simplex/Cellular/Value 等），专用于程序化地形、生物群系与纹理生成。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "pcg",
+        "噪声算法",
+        "地形生成",
+        "rust",
+        "cpp",
+        "mit"
+      ],
+      "source_url": "https://github.com/Auburn/FastNoiseLite",
+      "preview_url": "http://auburn.github.io/FastNoiseLite/",
+      "post_url": "https://x.com/Maxdkhye/status/2133882057302630483",
+      "author": "Maxdkhye",
+      "models": [],
+      "first_seen": "2026-12-19",
+      "origin": "bookmark",
+      "stars": 3640,
+      "notes": "星标查询于 2026-12-19（388 forks，最近推送 2026-10-17）；MIT 协议，官方提供 Web 交互预览器，出自 @Maxdkhye 的 PCG 推荐帖。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "单文件/零依赖多语言实现（C# / C++ / C / Java / HLSL / GLSL / JS / Rust / Go，MIT 开源）。",
+        "method": "提供统一 API 的 OpenSimplex2、Perlin、Cellular、Value、Domain Warping 与分形叠加，供 CPU 或 GPU 着色器直接采样连续噪声场。",
+        "features": [
+          "覆盖主流游戏引擎与着色器语言，易于跨端保持一致种子输出",
+          "内置域扭曲（Domain Warp）与多种分形（FBm/Ridged/PingPong）",
+          "附带在线 Web 调参预览工具"
+        ],
+        "highlights": [
+          "极低集成成本，几乎所有自研或跨引擎程序化地形项目都能直接嵌入"
+        ],
+        "limitations": [
+          "仅提供基础噪声采样，区块流式加载、网格化与生物群系规则需上层自行搭建"
+        ],
+        "comparison": "与 `godot_voxel` 常配套使用：FastNoiseLite 负责底层高度/密度场生成，体素引擎负责区块管理与渲染。",
+        "researched_at": "2026-12-19"
+      }
+    },
+    {
+      "id": "godot-voxel",
+      "name": "godot_voxel",
+      "summary": "面向 Godot 引擎的开源 C++ 体素世界模块，支持多线程区块流式加载、方块/平滑地形网格化、LOD 与实时挖建编辑。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "pcg",
+        "体素",
+        "godot",
+        "cpp",
+        "mit"
+      ],
+      "source_url": "https://github.com/Zylann/godot_voxel",
+      "preview_url": null,
+      "post_url": "https://x.com/Maxdkhye/status/2133882057302630483",
+      "author": "Maxdkhye",
+      "models": [],
+      "first_seen": "2026-12-19",
+      "origin": "bookmark",
+      "stars": 4445,
+      "notes": "星标查询于 2026-12-19（439 forks，最近推送 2026-12-11）；MIT 协议，出自 @Maxdkhye 的《我的世界》程序化世界生成技术梳理帖。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "C++ 编写的 Godot 引擎模块/GDExtension（MIT 开源），内置区块流式加载（Chunk Streaming）、多线程生成与多种体素网格化器。",
+        "method": "按玩家视野动态调度周边体素区块的生成、网格构建、LOD 切换与持久化读写，将超大世界逻辑规模与实时内存占用解耦。",
+        "features": [
+          "支持方块风（Minecraft 类）与平滑等值面（Transvoxel）双路线",
+          "内置多线程区块流式加载与远景 LOD",
+          "支持运行时实时地形挖掘、堆叠与存档"
+        ],
+        "highlights": [
+          "Godot 生态最成熟活跃的体素基础设施之一（4.4K+★，持续维护至 2026-12）"
+        ],
+        "limitations": [
+          "强绑定 Godot 引擎，且完整性能通常需编译自定义 Godot 模块或使用对应版本构建"
+        ],
+        "comparison": "相比纯噪声库（`FastNoiseLite`）或纯算法实现（`WaveFunctionCollapse`），`godot_voxel` 提供了可直接落地的完整体素引擎层。",
         "researched_at": "2026-12-19"
       }
     }

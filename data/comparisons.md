@@ -721,3 +721,15 @@
 |---|---|---|---|---|
 | [NeDO](https://github.com/zhojyu/nedo) | `game` | 2426★ | Apache-2.0 | NVIDIA+DUT 11 万参数神经布料/软体求解器；单步成本约 VBD 1/10，公式/残差快但剧烈动作需 20 步（21.55 FPS）；官方限 Linux+CUDA，社区已出 `nedo-blender`(300★)、`NeDO-Web-Sim`(219★)、`nedo-houdini`(59★) |
 | [extract-taste (ibelick/skills)](https://github.com/ibelick/skills) | `agent-eng` / `dev-efficiency` | 3506★ | MIT | 视觉参考→画布→可复用设计语言文件，含 15 个 UI/动效/无障碍技能；评论区作者确认落盘复用，提及 `extract-brand` 与 `@paper` 搭配 |
+
+### 2026-12-19 晚间定时巡检增量
+
+| 项目 | 分类 | Stars | 协议 | 核心定位与讨论串要点 |
+|---|---|---|---|---|
+| [dotomata](https://github.com/zeikar/dotomata) | `game` | 10★ | MIT | Codex 出基础站姿 + 程序化像素骨骼动画与 `verify` 逐像素质检，解决 AI 像素帧漂移 |
+| [Silverscreen](https://github.com/gokayfem/silverscreen) | `game` | 18★ | 见仓库 | 50 部纯 GLSL+Three.js 30 秒电影风景短片；作者确认全由 Astra 引导纯代码写成 |
+| [Peregrine (falcon-view)](https://github.com/Zambrini/falcon-view) | `game` | 8★ | 未声明 | GPT-6.3 Astra 持久模式 6h/$25 产出的纯 C++ 写实渲染视频源码 |
+| [GUTSTOMPER](https://gutstomper.vercel.app) | `game` | Web | 页面 | 实测 180,623 字节单 HTML 纯 JS+WebGL2 3D 像素机甲射击；评论反馈桌面端体验佳 |
+| [WaveFunctionCollapse](https://github.com/mxgmn/WaveFunctionCollapse) | `game` | 25629★ | NOASSERTION | 经典单样本约束传播 PCG 算法；局部规则不保证全局通关 |
+| [FastNoiseLite](https://github.com/Auburn/FastNoiseLite) | `game` | 3640★ | MIT | 跨 9 语言轻量便携噪声库，附 Web 交互预览器 |
+| [godot_voxel](https://github.com/Zylann/godot_voxel) | `game` | 4445★ | MIT | Godot C++ 体素世界模块，支持多线程区块流式加载、LOD 与实时编辑 |
