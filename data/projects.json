@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-19",
+    "generated_at": "2026-12-20",
     "timezone": "Asia/Shanghai",
     "projects_total": 510,
     "category_counts": {
@@ -27,13 +27,13 @@
       "full": 407,
       "light": 103
     },
-    "analysis_updated_at": "2026-12-19"
+    "analysis_updated_at": "2026-12-20"
   },
   "projects": [
     {
       "id": "gamefactory-3a",
-      "name": "3AGameFactory",
-      "summary": "开源的 3A 向游戏生成技能和资产框架：用编码 Agent 把需求变成资产和引擎侧代码，覆盖图、3D、动作、音频和 CG 视频，并接 UE5、Unity、Godot、Blender 和 three.js。",
+      "name": "3AGameFactory（含 3AGameFactory-VFX）",
+      "summary": "开源 3A 向游戏生成技能和资产框架（覆盖图/3D/动作/音频/CG 视频与 UE5/Unity/Godot/Blender/three.js），并于 2026-12 发布 Inverse VFX / 3AGameFactory-VFX 论文与可执行特效树管线。",
       "category": "game",
       "subcategory": null,
       "tags": [
@@ -45,10 +45,14 @@
         "godot",
         "blender",
         "three.js",
-        "apache-2.0"
+        "apache-2.0",
+        "vfx",
+        "实时特效",
+        "effect-tree",
+        "arxiv"
       ],
       "source_url": "https://github.com/OpenDCAI/GameFactory-3A",
-      "preview_url": null,
+      "preview_url": "https://huggingface.co/papers/2612.03822",
       "post_url": "https://x.com/bohan_zeng/status/2126272616038383710",
       "author": "OpenDCAI（评论区由 @bohan_zeng 自荐）",
       "models": [
@@ -57,29 +61,31 @@
       ],
       "first_seen": "2026-11-29",
       "origin": "reply-on-popular-post",
-      "stars": 1440,
-      "notes": "2026-11-30 查询 GitHub API：1440 星、155 fork，2026-07-06 建仓，Python，Apache-2.0。发现于 OpenGame 热门开源帖的评论。README 展示的 Unity/UE5/Godot/Blender 演示里，角色和运动常混用 Meshy、Hunyuan3D、Puppeteer、MoMask、Mixamo 及引擎自带或开源场景资产，不能理解成「全流程从零生成一部 3A」。未查到单独的常驻可玩官网，演示以仓库文档和录屏为主。",
+      "stars": 1928,
+      "notes": "2026-12-20 查询 GitHub API：1,928 星（较 2026-11-30 的 1,440 星 +488）、204 fork，2026-07-06 建仓，Python，Apache-2.0，最新推送 2026-12-17，已发布 v0.1.0（2026-12-06）。2026-12 新增重磅子工作 3AGameFactory-VFX（论文 Inverse VFX: Recovering Executable Effect Trees from Text and Video，arXiv:2612.03822 / HF papers/2612.03822，北京大学 / OpenDCAI，配套数据集 dongyu2005/Inverse-VFX，仓库报告 docs/papers/GameFactory3A-VFX.md）；同时仓库还包含 3AGameFactory-GameBench 评测报告。发现于 OpenGame 热门开源帖评论（@bohan_zeng 自荐）。README 演示仍混用 Meshy、Hunyuan3D、Puppeteer、MoMask、Mixamo 与开源场景资产，不宜理解为「全流程从零一键生成完整 3A」。",
       "analysis": {
         "depth": "full",
-        "core_tech": "Apache-2.0。面向编码 Agent 的技能和资产框架，覆盖图像、3D 资产、动作、音频和 CG 视频，并支持在 UE5、Blender、Unity、Godot 4 和 three.js 中组游戏。仓库还包含关于 agentic rigging 和复杂运动生成的报告目录。演示链中出现 Meshy、Hunyuan3D、自研 Puppeteer + MoMask、Mixamo 和引擎资产库。",
+        "core_tech": "Apache-2.0。面向编码 Agent 的多模态游戏资产与引擎技能框架，覆盖图像、3D、动作、音频、CG 视频与实时 VFX，支持 UE5、Unity、Godot 4、Blender 和 three.js。2026-12 新增的 3AGameFactory-VFX（Inverse VFX）将实时特效生成形式化为“逆问题”：由文本和可选参考视频帧恢复闭词表的可执行特效树（Effect Tree），再经确定性执行器编译为 UE、Unity 或 Godot 的原生实时特效。",
         "method": "把「游戏需求」拆成可生成的资产和可进入引擎的代码，用编码 Agent 驱动多工具管线，而不是只做一个网页小游戏模板。官方演示按引擎分类展示格斗、FPS、竞速、RPG 等片段，并写明哪些角色或场景来自生成模型，哪些来自现成资产。",
         "features": [
-          "用技能把需求推向多引擎可运行的资产和代码",
-          "覆盖多模态资产（图、3D、动作、音频、CG 视频）",
-          "文档按 Unity、UE5、Godot、Blender 给出风格和镜头不同的演示"
+          "用技能把需求推向多引擎（UE5/Unity/Godot/Blender/three.js）可运行的资产和代码",
+          "覆盖多模态资产（图、3D、动作、音频、CG 视频）与实时 VFX 管线",
+          "3AGameFactory-VFX（Inverse VFX）：闭词表可执行特效树 + 渲染在环（render-in-the-loop）数据引擎 + 微调开源 LLM 语法约束生成",
+          "配套 VFX-Bench 评测基准（仅基于渲染视频与逐 prompt 检查清单评判，公平对比特效树模型、编码 Agent 与检索方案）",
+          "仓库同步提供 3AGameFactory-GameBench 报告与多引擎演示录屏"
         ],
         "highlights": [
-          "2026-07 建仓，2026-11-30 查询 1440 星，是评论区发现里体量较大的框架",
-          "支持的引擎面比多数「Three.js 小游戏技能」宽",
-          "README 对演示资产来源写得比较坦白，有利于判断它实际自动了哪一段"
+          "星标从 2026-11-30 的 1,440 涨至 2026-12-20 的 1,928（+488），持续高频迭代并已发 v0.1.0",
+          "Inverse VFX 论文称其模型在 UE 中全部输出均可编译渲染，前沿 Agent 写特效树可匹配甚至超越原生写代码 Agent 且耗时约为其 1/4",
+          "配套开源数据集 dongyu2005/Inverse-VFX 与完整学术报告，便于复现研究"
         ],
         "limitations": [
-          "「3A」是方向表述，演示仍大量借用 Mixamo 和引擎/开源场景，不能当成一键出可发售 3A",
-          "可玩性和安装门槛都高于单文件网页游戏，本轮未找到一键在线试玩",
-          "具体技能质量和各引擎模板的完成度需要按子目录再验，不能从总述一概而论"
+          "「3A」仍是方向表述，演示仍大量借用 Mixamo 和引擎/开源场景，不能当成一键出可发售 3A",
+          "论文亦坦承微调后的小模型在复杂特效表现上仍大幅落后前沿 Agent",
+          "可玩性和安装门槛高于单文件网页游戏，目前无统一在线试玩入口"
         ],
         "comparison": "和 opengame、ohmygame、3d-os-scenario-skills、blender-skills 都想用 Agent 做游戏，但分工不同：opengame 偏已有编码 Agent 的小游戏复刻和上架，ohmygame 是本地一体化工作室，3d-os-scenario-skills 和 blender-skills 偏 DCC 美术管线，3AGameFactory 试图把资产生成接到 UE/Unity/Godot 等引擎代码上。做小游戏变现看 opengame；要引擎侧资产和运动管线，再看 3AGameFactory。",
-        "researched_at": "2026-11-30"
+        "researched_at": "2026-12-20"
       }
     },
     {

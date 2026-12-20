@@ -733,3 +733,9 @@
 | [WaveFunctionCollapse](https://github.com/mxgmn/WaveFunctionCollapse) | `game` | 25629★ | NOASSERTION | 经典单样本约束传播 PCG 算法；局部规则不保证全局通关 |
 | [FastNoiseLite](https://github.com/Auburn/FastNoiseLite) | `game` | 3640★ | MIT | 跨 9 语言轻量便携噪声库，附 Web 交互预览器 |
 | [godot_voxel](https://github.com/Zylann/godot_voxel) | `game` | 4445★ | MIT | Godot C++ 体素世界模块，支持多线程区块流式加载、LOD 与实时编辑 |
+
+### 2026-12-20 存量重点更新：3AGameFactory-VFX（Inverse VFX）
+
+| 项目 | 分类 | Stars | 协议 | 更新要点 |
+|---|---|---|---|---|
+| [3AGameFactory / 3AGameFactory-VFX](https://github.com/OpenDCAI/GameFactory-3A) | `game` | 1,928★（+488） | Apache-2.0 | 补入论文 [Inverse VFX (arXiv:2612.03822)](https://huggingface.co/papers/2612.03822)：提出闭词表可执行特效树 + 渲染在环数据引擎 + `VFX-Bench` + `dongyu2005/Inverse-VFX` 数据集，确定性编译为 UE/Unity/Godot 原生特效；仓库已发 `v0.1.0` |
