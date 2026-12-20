@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-20",
   "sections": [
     {
       "key": "game",
@@ -2986,6 +2986,62 @@
         "纯代码短片：aero-scarborough-fair（零依赖歌声物理建模 + Canvas 水彩短片）",
         "how-its-wired、lexifina、nospeaker 是本周书签新增的 other：分别是家庭用电启蒙页、法律形式化仓库、以及把 Mac 触控板当扬声器的演示，彼此不可比，只和各自邻近条目对照（教育页、Lean 项目、硬件恶作剧）。",
         "机器人与仿真：inspatio-r2s2r（2026-12-15 每日精选新增，InSpatio 开源的真实—仿真—真实操作流水线，用仿真示范训练策略并部署到双臂真机）可与 openrocode（机械臂的「三维电脑操控」套件）和 lingbot-navi（场景导航模型）对照，三者分别对应训练数据生成、操作接口和导航。"
+      ]
+    },
+    {
+      "key": "daily-2026-12-20",
+      "title": "2026-12-20 每日书签增量对比",
+      "scope": "2026-12-20 X 书签及讨论串增量项目",
+      "columns": [
+        "项目",
+        "分类",
+        "Stars",
+        "协议",
+        "核心定位与要点"
+      ],
+      "rows": [
+        [
+          "SenseNova-Realita",
+          "llm-tools",
+          "491★",
+          "Apache-2.0",
+          "商汤基于 MiniMax-H3 的流式实时音视频数字人，支持 24h 零漂移与 0.71s 动作控场"
+        ],
+        [
+          "chibi-tts (+ chibi-yomi)",
+          "llm-tools",
+          "112★",
+          "Apache-2.0",
+          "3.1 MB 纯浏览器日语 24kHz TTS，tiny-voca 架构蒸馏 Irodori-TTS"
+        ],
+        [
+          "Irodori-TTS",
+          "llm-tools",
+          "1979★",
+          "MIT",
+          "Flow Matching (RF-DiT+DACVAE) 日语 TTS，支持 Voice/Style Caption 与克隆"
+        ],
+        [
+          "tiny-voca",
+          "llm-tools",
+          "1051★",
+          "Apache-2.0",
+          "4.5M/18MB 双音色英语端侧 TTS，4 核 CPU 70x 实时，支持 ONNX Web"
+        ],
+        [
+          "Heretic (Archived)",
+          "llm-tools",
+          "48354★",
+          "AGPL-3.0",
+          "免训练 LLM 去拒绝/抑 slop/降迎合工具（GitHub 已于 2026-11-28 归档）"
+        ],
+        [
+          "Awesome-Gaussian-Skills",
+          "agent-eng / dev-efficiency",
+          "227★",
+          "Apache-2.0",
+          "1000+ 3DGS 论文 + 15 Agent Skills + 34 工具 MCP Server"
+        ]
       ]
     }
   ]

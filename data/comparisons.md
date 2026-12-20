@@ -739,3 +739,14 @@
 | 项目 | 分类 | Stars | 协议 | 更新要点 |
 |---|---|---|---|---|
 | [3AGameFactory / 3AGameFactory-VFX](https://github.com/OpenDCAI/GameFactory-3A) | `game` | 1,928★（+488） | Apache-2.0 | 补入论文 [Inverse VFX (arXiv:2612.03822)](https://huggingface.co/papers/2612.03822)：提出闭词表可执行特效树 + 渲染在环数据引擎 + `VFX-Bench` + `dongyu2005/Inverse-VFX` 数据集，确定性编译为 UE/Unity/Godot 原生特效；仓库已发 `v0.1.0` |
+
+### 2026-12-20 晚间定时巡检增量
+
+| 项目 | 分类 | Stars | 协议 | 核心定位与讨论串要点 |
+|---|---|---|---|---|
+| [SenseNova-Realita](https://github.com/OpenSenseNova/SenseNova-Realita) | `llm-tools` | 491★ | Apache-2.0 | 商汤基于 MiniMax-H3 的流式实时音视频数字人，0.71s 动作提示切换 + LightX2V FP8/GGUF 单卡 5090 可跑 |
+| [chibi-tts](https://github.com/simulacra-inc/chibi-tts) | `llm-tools` | 112★ | Apache-2.0 | 3.1 MB 纯浏览器日语 24kHz TTS（tiny-voca 蒸馏 Irodori-TTS）+ 配套 `chibi-yomi`(24★) 日语 g2p |
+| [Irodori-TTS](https://github.com/Aratako/Irodori-TTS) | `llm-tools` | 1979★ | MIT | Flow Matching (RF-DiT+DACVAE) 日语 TTS v5，支持 Voice/Style Caption、克隆与 CoreML/Server 生态 |
+| [tiny-voca](https://github.com/n4ze3m/tiny-voca) | `llm-tools` | 1051★ | Apache-2.0 | 4.5M/18MB 双音色英语端侧 TTS，4 核 CPU 70x 实时，支持 ONNX Runtime Web 与 ESP32-S3 移植 |
+| [Heretic](https://github.com/p-e-w/heretic) | `llm-tools` | 48354★ | AGPL-3.0 | 免训练 LLM 去拒绝/抑 slop/降迎合工具；注意主仓库已于 2026-11-28 归档（Codeberg 留镜像） |
+| [Awesome-Gaussian-Skills](https://github.com/jaccen/Awesome-Gaussian-Skills) | `agent-eng` / `dev-efficiency` | 227★ | Apache-2.0 | 1000+ arXiv 3DGS 论文 + 15 Agent Skills + 34 工具 MCP Server（发现于讨论串） |

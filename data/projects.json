@@ -2,21 +2,21 @@
   "meta": {
     "generated_at": "2026-12-20",
     "timezone": "Asia/Shanghai",
-    "projects_total": 510,
+    "projects_total": 516,
     "category_counts": {
       "game": 106,
-      "agent-eng": 196,
-      "llm-tools": 135,
+      "agent-eng": 197,
+      "llm-tools": 140,
       "other": 73
     },
     "subcategory_counts": {
-      "dev-efficiency": 98,
+      "dev-efficiency": 99,
       "phone-computer-use": 38,
       "agent-fleet": 60
     },
     "origin_counts": {
-      "reply-on-popular-post": 40,
-      "bookmark": 217,
+      "reply-on-popular-post": 41,
+      "bookmark": 222,
       "daily-digest": 232,
       "bookmark+daily-digest": 14,
       "daily-digest+reply-on-popular-post": 5,
@@ -24,8 +24,8 @@
       "user-request+bookmark": 1
     },
     "analysis_counts": {
-      "full": 407,
-      "light": 103
+      "full": 412,
+      "light": 104
     },
     "analysis_updated_at": "2026-12-20"
   },
@@ -4325,8 +4325,8 @@
       "models": [],
       "first_seen": "2026-11-05",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 98,
+      "notes": "增量刷新 2026-12-20：★98，最近推送 2026-12-05",
       "analysis": {
         "depth": "full",
         "core_tech": "Nx monorepo（TypeScript），有 Chrome 扩展、Swift 写的 macOS 应用和 Web 看板；可自托管在 Cloudflare（wrangler）；AGPL-3.0。",
@@ -4346,7 +4346,7 @@
           "AGPL 对商业集成有约束"
         ],
         "comparison": "在研发效率类里，它是少有的「给 Agent 产出可视证据」的工具，和 stageshow 的录屏自检思路相近，但 stageshow 是做营销 UI 的技能，CaptureFlow 是录屏平台。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-20"
       }
     },
     {
@@ -4367,8 +4367,8 @@
       "models": [],
       "first_seen": "2026-11-06",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 25,
+      "notes": "增量刷新 2026-12-20：★25，最近推送 2026-12-19，最新 Release v0.5.2（2026-12-19）",
       "analysis": {
         "depth": "full",
         "core_tech": "macOS（Apple Silicon）原生桌面应用，TypeScript 加 Rust（推测为 Tauri 一类壳，未核实），turbo monorepo；从 ClaudePrism / Open Prism 演化而来；AGPL-3.0。",
@@ -4389,7 +4389,7 @@
           "没有实时协作，批注不会同步到 Overleaf"
         ],
         "comparison": "和 norman-skill（科研技能包）互补：一个是写论文的工作台，一个是科研技能。和 perch 一样是「原生 App 加本地 Agent CLI」路线，perch 面向 PR 审查。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-20"
       }
     },
     {
@@ -4599,8 +4599,8 @@
       ],
       "first_seen": "2026-11-09",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": "原帖为转介绍帖",
+      "stars": 27717,
+      "notes": "原帖为转介绍帖 ｜ 增量刷新 2026-12-20：★27717，最近推送 2026-12-20，最新 Release v0.2.0（2026-12-04）",
       "analysis": {
         "depth": "full",
         "core_tech": "跨平台 Agent 插件，含 38 个技能文件、reviewer agents、文档标准；为 Claude Code、Codex、Antigravity、Copilot、Cursor、Gemini 分别提供发行包（distributions/）；Python 测试；Apache-2.0，Google 出品。",
@@ -4619,7 +4619,7 @@
           "内置的设计评审流程面向软件规格"
         ],
         "comparison": "和 superpowers 都是先写规格再实现，superpowers 覆盖完整开发周期（TDD、子 Agent 实施），EGM 专注设计评审。和 pstack 的多模型审查思路类似。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-20"
       }
     },
     {
@@ -7317,8 +7317,8 @@
       "models": [],
       "first_seen": "2026-10-31",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 25629,
+      "notes": "增量刷新 2026-12-20：★25629，最近推送 2026-11-03",
       "analysis": {
         "depth": "full",
         "core_tech": "TypeScript，作为 DeepSeek Harness（DSH）bundle 运行；有 src/、prompts/、Web 面板；用 tsdown 构建、vitest 测试。",
@@ -7338,7 +7338,7 @@
           "绑定 DSH 和单个仓库"
         ],
         "comparison": "和 agent-autoloop 最接近：dsh 有授权模型和面板，autoloop 更轻、可接任意 CLI。和 aether 相比，dsh 自托管、事件驱动，aether 是云端 SaaS。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-20"
       }
     },
     {
@@ -7462,8 +7462,8 @@
       "models": [],
       "first_seen": "2026-11-06",
       "origin": "bookmark",
-      "stars": null,
-      "notes": null,
+      "stars": 222,
+      "notes": "增量刷新 2026-12-20：★222，最近推送 2026-12-18，最新 Release v0.12.5（2026-11-04）",
       "analysis": {
         "depth": "full",
         "core_tech": "Node 22.19+ CLI（gbot），复用 Grok Bot 桌面应用的加密会话和路由凭据；内置 MCP server（@modelcontextprotocol/server）和 agent-bundle 运行时；有 Claude/Cursor 插件清单。",
@@ -7483,7 +7483,7 @@
           "读取本地会话凭据，有安全顾虑"
         ],
         "comparison": "和 bot-teams（Agent 军团类）同属 Grok Bot 生态，CLI 偏运维，bot-teams 偏团队设计。和 awesome-grok-bot 相比，这是工具，不是目录。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-20"
       }
     },
     {
@@ -10555,8 +10555,8 @@
       "models": [],
       "first_seen": "2026-11-01",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 6,
+      "notes": "增量刷新 2026-12-20：★6，最近推送 2026-12-17，最新 Release v0.2.0（2026-12-17）",
       "analysis": {
         "depth": "full",
         "core_tech": "T3 Code 的原生 macOS 移植：AppKit 加 SwiftUI，Rust core（借用 gpui）；进程内直接驱动各 Agent 的 CLI；有 Fuzz 测试、远程端（CoincideRemote）和 Windows 目录。",
@@ -10576,7 +10576,7 @@
           "14 星"
         ],
         "comparison": "直接对标 t3-code：功能对齐，换成原生实现。和 tastecode（面向创意工作）、relay（CLI 间的交接）相比，coincide 侧重统一 UI 里的切换。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-20"
       }
     },
     {
@@ -13244,8 +13244,8 @@
       ],
       "first_seen": "2026-11-08",
       "origin": "bookmark",
-      "stars": null,
-      "notes": null,
+      "stars": 4782,
+      "notes": "增量刷新 2026-12-20：★4782，最近推送 2026-12-12，最新 Release v1.11.0（2026-11-29）",
       "analysis": {
         "depth": "full",
         "core_tech": "Swift（Mac）、C#（Windows）、Linux 版、Kotlin（Android）四端原生客户端；Apple Silicon 上在本机做语音识别；其他平台接 Ling、OpenRouter、ZenMux 等 AI 服务（Ming 负责语音识别）；Apache-2.0。",
@@ -13265,7 +13265,7 @@
           "Windows、Linux、Android 必须有 AI key"
         ],
         "comparison": "和 hy-simulmt 对比：Hy-SimulMT 是同传模型，知了是终端产品（可以接各家模型）。和 argument-cat 的端侧语音演示相比，知了是成熟的生产工具。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-20"
       }
     },
     {
@@ -13430,8 +13430,8 @@
       "models": [],
       "first_seen": "2026-10-26",
       "origin": "bookmark",
-      "stars": null,
-      "notes": null,
+      "stars": 68371,
+      "notes": "增量刷新 2026-12-20：★68371，最近推送 2026-12-20，最新 Release v1.7.7（2026-12-13）",
       "analysis": {
         "depth": "full",
         "core_tech": "Python 后端（多 Agent 加 RAG，用 FAISS）、TypeScript Web 和桌面应用、CLI；1000+ 个测试文件；港大 HKUDS 出品；Apache-2.0。",
@@ -13451,7 +13451,7 @@
           "效果依赖所接模型"
         ],
         "comparison": "和 janestreet-agent-skills 的苏格拉底辅导（单个技能）相比，DeepTutor 是完整的学习平台。和 teachable-figures（交互教学图示）可以互补。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-20"
       }
     },
     {
@@ -17297,8 +17297,8 @@
       ],
       "first_seen": "2026-11-07",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 396,
+      "notes": "增量刷新 2026-12-20：★396，最近推送 2026-12-15",
       "analysis": {
         "depth": "full",
         "core_tech": "Claude Code 插件，技能包里约 210 个文件；工具链是 Ruby 3.2（主体）、FFmpeg、ImageMagick、Python（绿幕抠像、配乐编辑）、Node 加 Chrome（用 p5 渲染标题和字幕）、可选 Swift Core Image VFX；所有付费生成走 Fal。",
@@ -17317,7 +17317,7 @@
           "只有 16 星"
         ],
         "comparison": "和同作者的 motion-graphics-music-video-skill（纯代码出画面）相比，本项目依赖生成模型。和 nomi（AI 视频工作台 GUI）相比，本项目是纯 Agent 流水线。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-20"
       }
     },
     {
@@ -17532,8 +17532,8 @@
       ],
       "first_seen": "2026-11-08",
       "origin": "bookmark",
-      "stars": null,
-      "notes": null,
+      "stars": 2237,
+      "notes": "增量刷新 2026-12-20：★2237，最近推送 2026-11-20",
       "analysis": {
         "depth": "full",
         "core_tech": "Agent 技能（Codex 等能生成图片、运行脚本的 Agent）加 Python 脚本；风格文档在 styles/；362 个示例文件。",
@@ -17552,7 +17552,7 @@
           "质量依赖图像模型"
         ],
         "comparison": "和 ai-character-swap 同为社媒视觉技能：一个做 GIF，一个做视频换人。和 lieflat-charts 都是用 Agent 技能统一视觉语法。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-20"
       }
     },
     {
@@ -19228,8 +19228,8 @@
       ],
       "first_seen": "2026-11-01",
       "origin": "bookmark",
-      "stars": null,
-      "notes": null,
+      "stars": 789,
+      "notes": "增量刷新 2026-12-20：★789，最近推送 2026-10-31，最新 Release v2.5.0（2026-10-31）",
       "analysis": {
         "depth": "full",
         "core_tech": "多平台原生实现：windows（C#）、mac、linux、android（Kotlin），共享 JS 层加各平台 helper；设备之间加密直连，没有云端；支持 Wi-Fi、USB、蓝牙、Wi-Fi Direct 和热点，提供 Nix flake；GPL-3.0。",
@@ -19249,7 +19249,7 @@
           "库内记录作者用 Claude Opus 开发，大型多平台代码的质量还需检验"
         ],
         "comparison": "库内没有直接对手；功能上相当于开源版的 Synergy、Barrier 加上 Phone Link 的合体。和 phone-computer-use 子类（Agent 控制设备）不同，它服务人的跨设备协同。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-20"
       }
     },
     {
@@ -19270,8 +19270,8 @@
       "models": [],
       "first_seen": "2026-11-05",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 203,
+      "notes": "增量刷新 2026-12-20：★203，最近推送 2026-12-15",
       "analysis": {
         "depth": "full",
         "core_tech": "哥伦比亚大学 FlexiTac 开源触觉方案：Arduino 固件逐行逐列扫描 16×32 阵列，以 2Mbaud 串口输出帧（帧头 0xAA55 加 512 字节）；Python 包 flexitac 负责刷固件、读数据和显示热力图；FlexiTac-Gen 是浏览器端工具，为你的夹爪设计传感器的两块 FPC。",
@@ -19290,7 +19290,7 @@
           "需要自己焊接组装硬件"
         ],
         "comparison": "库内唯一的机器人硬件项目。和 threepp（C++ 3D 库，可用于机器人可视化）只有间接关联。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-20"
       }
     },
     {
@@ -19359,8 +19359,8 @@
       ],
       "first_seen": "2026-11-07",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 2357,
+      "notes": "增量刷新 2026-12-20：★2357，最近推送 2026-12-14",
       "analysis": {
         "depth": "full",
         "core_tech": "Vite 打包，纯 ES Modules 加 CSS，没有 UI 框架和运行时依赖（只用 lucide 图标子集）；分层：core、data，ui、shell、views，actions；有 ESLint、Prettier 和 CI。",
@@ -19379,7 +19379,7 @@
           "未声明许可证"
         ],
         "comparison": "和 terminus-notes、quairone 同为效率类应用，但它只是 UI 壳。和 agent-fleet 子类里带看板的 Agent 管理工具相比，它不涉及 Agent。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-20"
       }
     },
     {
@@ -21193,8 +21193,8 @@
       "models": [],
       "first_seen": "2026-11-07",
       "origin": "bookmark",
-      "stars": null,
-      "notes": "2026-11-23 书签补充：作者 @hassanyehiaa 称已补齐小学各科，科学、道德与法治已上线，数学和英语题目做了升级，网站还要改版。以上为作者自述，未在本次逐科复核完成度。新书签 https://x.com/hassanyehiaa/status/2115781957317759127。",
+      "stars": 11285,
+      "notes": "2026-11-23 书签补充：作者 @hassanyehiaa 称已补齐小学各科，科学、道德与法治已上线，数学和英语题目做了升级，网站还要改版。以上为作者自述，未在本次逐科复核完成度。新书签 https://x.com/hassanyehiaa/status/2115781957317759127。 ｜ 增量刷新 2026-12-20：★11285，最近推送 2026-12-20，最新 Release v2026.12.11（2026-12-11）",
       "analysis": {
         "depth": "full",
         "core_tech": "纯静态站（HTML、JS，带 PWA 的 sw.js），数据和生成脚本用 Python（scripts/ 下 189 个文件）；内容是知识点、先修边和题库组成的知识图谱，按课标条目对齐；采用 CC BY-NC 4.0，商用需另外授权。",
@@ -21214,7 +21214,7 @@
           "部分课标条目还待核对，没有高中语文"
         ],
         "comparison": "和 wrong-notebook（错题管理和举一反三）互补：本项目提供知识结构和诊断，错题本负责练习闭环。和 teachable-figures、wedulab 相比，本项目偏数据层，不做可视化。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-20"
       }
     },
     {
@@ -23752,6 +23752,270 @@
         ],
         "comparison": "相比纯噪声库（`FastNoiseLite`）或纯算法实现（`WaveFunctionCollapse`），`godot_voxel` 提供了可直接落地的完整体素引擎层。",
         "researched_at": "2026-12-19"
+      }
+    },
+    {
+      "id": "sensenova-realita",
+      "name": "SenseNova-Realita",
+      "summary": "商汤开源的实时流式音视频数字人生成模型（基于 MiniMax-H3）：支持全局提示锚定与 0.71 秒/17 帧级动作提示实时干预，官方展示连续 24 小时生成不崩脸。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "数字人",
+        "视频生成",
+        "实时流式",
+        "python",
+        "apache-2.0"
+      ],
+      "source_url": "https://github.com/OpenSenseNova/SenseNova-Realita",
+      "preview_url": "https://www.sensenova.ai/realita",
+      "post_url": "https://x.com/LiuGuang710820/status/2134590999112683688",
+      "author": "LiuGuang710820",
+      "models": [
+        "MiniMax-H3"
+      ],
+      "first_seen": "2026-12-20",
+      "origin": "bookmark",
+      "stars": 491,
+      "notes": "星标查询于 2026-12-20（50 forks，最近推送 2026-12-11，Apache-2.0）。原版权重在 HF sensenova/SenseNova-Realita-V1.0；配套 LightX2V 提供 FP8 与 GGUF 量化权重（自报单卡 32GB RTX 5090 可跑通推理，四卡达 544p 24fps 实时流）。衍生生态已有本地跨平台客户端 locraftapp/locavatar（368★）与 ComfyUI 节点。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "基于 MiniMax-H3 的分块流式音视频联合生成模型（Python，Apache-2.0），通过持久 global prompt 锁定人物与场景，分段 motion prompt 实时驱动动作。",
+        "method": "按 chunk 连续生成同步音画流，每 17 帧（约 0.71 秒）可切换动作指令，并支持单张参考图 + 参考音色驱动多语种开口与二次元/实拍风格。",
+        "features": [
+          "音视频联合流式生成，适合实时交互数字人与长时直播表演",
+          "全局提示锁定形象 + 17 帧粒度动作提示实时控场",
+          "官方与 LightX2V 提供原版、FP8 及 GGUF 量化权重"
+        ],
+        "highlights": [
+          "官方实测切片覆盖 0–24 小时连续生成，直击传统数字人几十秒后五官漂移与背景崩坏痛点",
+          "Apache-2.0 开源协议，配合量化权重可在单张 32GB 消费级旗舰卡跑通"
+        ],
+        "limitations": [
+          "满血 544p 24fps 实时流仍需 4 卡配置，单卡消费级显卡以离线/准实时为主",
+          "24 小时稳定性为官方切片展示，复杂光照与大角度转身下的长时稳定性仍需实测"
+        ],
+        "comparison": "相比普通口型同步或短视频片段模型，SenseNova-Realita 面向超长流式交互与中途动作可控，适合做直播与对话 Avatar 底座。",
+        "researched_at": "2026-12-20"
+      }
+    },
+    {
+      "id": "chibi-tts",
+      "name": "chibi-tts（含 chibi-yomi）",
+      "summary": "仅 3.1 MB、纯浏览器离线运行的超轻量日语 24 kHz TTS（用 tiny-voca 架构蒸馏 Irodori-TTS），体积仅为 irodori-cpu 的 1/170，配套轻量日语读音/重音模块 chibi-yomi。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "tts",
+        "语音合成",
+        "浏览器",
+        "蒸馏",
+        "python",
+        "apache-2.0"
+      ],
+      "source_url": "https://github.com/simulacra-inc/chibi-tts",
+      "preview_url": "https://nyosegawa.com/posts/chibi-tts-and-chibi-yomi/",
+      "post_url": "https://x.com/izutorishima/status/2134508086052401354",
+      "author": "gyakuse / izutorishima",
+      "models": [
+        "Irodori-TTS",
+        "tiny-voca"
+      ],
+      "first_seen": "2026-12-20",
+      "origin": "bookmark",
+      "stars": 112,
+      "notes": "星标查询于 2026-12-20（4 forks，Apache-2.0）；配套日语读音与音高重音（g2p）仓库 simulacra-inc/chibi-yomi（24★，Apache-2.0）。@izutorishima 评价其虽然原则上偏爱词典式 g2p，但将词典式 g2p 蒸馏压缩到极致（3.1 MB 纯浏览器运行）且保持音质令人服气。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "基于 tiny-voca 轻量架构对 Irodori-TTS 进行知识蒸馏（Python / ONNX Web，Apache-2.0），输出 24 kHz 日语语音；前端由蒸馏版 chibi-yomi 预测读音与高低音重音。",
+        "method": "用大型高质量日语 TTS（Irodori-TTS）做教师模型蒸馏到约 3.1 MB 超小网络，并同步压缩日语 g2p 模块，实现浏览器端免后端极速合成。",
+        "features": [
+          "约 3.1 MB 极致体积，可直接嵌入网页浏览器离线合成 24 kHz 音频",
+          "配套 chibi-yomi 处理日语汉字读音与音高重音（pitch accent）",
+          "博客文章内嵌即点即用交互试听 Demo"
+        ],
+        "highlights": [
+          "体积仅为作者此前 irodori-cpu 的 1/170，却在社区实听中获得高音质评价",
+          "Apache-2.0 开源，为端侧/浏览器多语种极小 TTS 提供了完整蒸馏范式"
+        ],
+        "limitations": [
+          "仅专注日语单语种，音色多样性与表现力上限弱于教师模型 Irodori-TTS",
+          "神经蒸馏版 g2p 面对生僻词、新造词时不如持续更新的完整词典灵活"
+        ],
+        "comparison": "处于 `tiny-voca`（4.5M/18MB 英语端侧）与 `Irodori-TTS`（高质量 Flow Matching 日语大模型）的交汇点，专攻浏览器极小体积日语语音。",
+        "researched_at": "2026-12-20"
+      }
+    },
+    {
+      "id": "irodori-tts",
+      "name": "Irodori-TTS",
+      "summary": "基于 Flow Matching（RF-DiT + DACVAE）的开源日语语音合成模型 v5，支持自然语言捏声线（Voice Caption）、参考音频克隆与情绪/语速风格控制。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "tts",
+        "语音合成",
+        "flow-matching",
+        "python",
+        "mit"
+      ],
+      "source_url": "https://github.com/Aratako/Irodori-TTS",
+      "preview_url": "https://huggingface.co/collections/Aratako/irodori-tts",
+      "post_url": "https://x.com/izutorishima/status/2134508086052401354",
+      "author": "Aratako",
+      "models": [],
+      "first_seen": "2026-12-20",
+      "origin": "bookmark",
+      "stars": 1979,
+      "notes": "星标查询于 2026-12-20（214 forks，最近推送 2026-12-19，MIT 代码许可，论文 arXiv:2612.20156）。衍生生态完善：OpenAI 兼容服务 Aratako/Irodori-TTS-Server（100★）、Apple Silicon/iPhone CoreML 版 Corvelis/irodori-tts-coreml（75★），也是 chibi-tts 的蒸馏教师模型。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "遵循 Echo-TTS 设计的 Rectified Flow Diffusion Transformer（RF-DiT）生成连续 DACVAE 潜变量，再由音频编解码器解码为波形（Python，MIT）。",
+        "method": "支持通过文本描述（Voice Caption）零音频捏造声线，或拼接多段参考音频做声音克隆，并可叠加 Style Caption 独立调节情绪、语速与演绎方式。",
+        "features": [
+          "Voice Caption 文本捏声线 + 多段参考音频声音克隆",
+          "Style Caption 独立控制语气、情绪与语速",
+          "开源训练与推理代码、HF 权重（v5-Small）及 OpenAI 兼容服务端"
+        ],
+        "highlights": [
+          "近 2,000 星且生态活跃，覆盖服务端部署、CoreML 端侧以及被蒸馏为 3.1 MB 的 chibi-tts"
+        ],
+        "limitations": [
+          "以日语为核心优化，跨语种泛化能力非首要目标；当前主仓库仅维护 v5"
+        ],
+        "comparison": "日语开源 TTS 中兼顾可控性与音质的标杆方案，适合作为高质量教师模型或云/本地服务端引擎。",
+        "researched_at": "2026-12-20"
+      }
+    },
+    {
+      "id": "tiny-voca",
+      "name": "tiny-voca",
+      "summary": "从零训练的 4.5M 参数（18 MB）双音色英语 TTS 模型，含波形生成器，4 核 CPU 推理达 70 倍实时，支持 PyTorch、ONNX Runtime 与浏览器 Web 运行。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "tts",
+        "语音合成",
+        "端侧",
+        "onnx",
+        "python",
+        "apache-2.0"
+      ],
+      "source_url": "https://github.com/n4ze3m/tiny-voca",
+      "preview_url": "https://tiny-voca.n4ze3m.com",
+      "post_url": "https://x.com/izutorishima/status/2134508086052401354",
+      "author": "n4ze3m",
+      "models": [],
+      "first_seen": "2026-12-20",
+      "origin": "bookmark",
+      "stars": 1051,
+      "notes": "星标查询于 2026-12-20（124 forks，最近推送 2026-12-20，Apache-2.0）。代码、权重、训练配方与数据集全开源；社区已衍生德语版 marselnenaj/tiny-voca-de（157★，270x CPU 实时）、ESP32-S3 单片机移植 ngxson/tiny-voca-esp32s3（16★）与日语蒸馏版 chibi-tts。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "4,537,291 参数（约 18 MB，含波形生成器）端到端轻量声学模型（Python / ONNX Runtime / ONNX Runtime Web，Apache-2.0）。",
+        "method": "从零全开源训练配方，内置美式英语男女双音色（F2/M2，24 kHz），无需 GPU 即可在 CPU、浏览器甚至嵌入式设备上高速合成。",
+        "features": [
+          "18 MB 完整模型含 vocoder，4 核 CPU 约 70× 实时",
+          "跨 PyTorch / ONNX Runtime / ONNX Runtime Web 一致运行",
+          "代码、权重、训练脚本与数据集全部开源"
+        ],
+        "highlights": [
+          "短时间拿下 1,051★ 并催生德语、日语（chibi-tts）与 ESP32-S3 移植，验证了极小参数 TTS 架构的通用性"
+        ],
+        "limitations": [
+          "原版仅含 2 个美式英语固定音色，不支持零样本克隆或复杂情感控制"
+        ],
+        "comparison": "相比重型 Flow Matching / LLM TTS，tiny-voca 主打极致体积、零 GPU 成本与端侧/嵌入式可移植性。",
+        "researched_at": "2026-12-20"
+      }
+    },
+    {
+      "id": "heretic",
+      "name": "Heretic",
+      "summary": "免训练开源语言模型修改工具（4.8 万星，现已归档）：在消费级游戏 PC 上半天内完成模型去拒绝（abliteration）、抑 slop 与降低阿谀奉承。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "模型微调",
+        "abliteration",
+        "python",
+        "agpl-3.0",
+        "已归档"
+      ],
+      "source_url": "https://github.com/p-e-w/heretic",
+      "preview_url": "https://heretic-project.org",
+      "post_url": "https://x.com/wuyi_ai/status/2134466109743226904",
+      "author": "p-e-w / wuyi_ai",
+      "models": [],
+      "first_seen": "2026-12-20",
+      "origin": "bookmark",
+      "stars": 48354,
+      "notes": "星标查询于 2026-12-20（48,354★，10,595 forks，Python，AGPL-3.0）。注意：GitHub 主仓库已于 2026-11-28 正式归档（archived: true，原因见 issue #601），Codeberg 上留有镜像 codeberg.org/p-e-w/heretic。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "免训练权重方向干预/表征工程工具（Python，AGPL-3.0），可在本地单卡游戏 PC 上直接修改开源 LLM 权重。",
+        "method": "通过激活方向分析与权重正交化等免训练方法，批量移除模型过度拒绝、压制套话（slop）与阿谀奉承倾向，无需完整微调算力。",
+        "features": [
+          "免训练修改本地任意可运行开源 LLM",
+          "除移除过度拒绝外，亦支持抑制 AI 八股（slop）与降迎合",
+          "配套统计站与社区模型生态"
+        ],
+        "highlights": [
+          "4.8 万星高热度开源项目，显著降低了开源模型行为校准的算力门槛"
+        ],
+        "limitations": [
+          "GitHub 主仓库已归档停止维护（archived），需关注安全与合规边界",
+          "AGPL-3.0 具有强传染性，且免训练权重干预可能伴随推理/安全能力轻微退化"
+        ],
+        "comparison": "相比 LoRA/DPO 对齐微调，Heretic 用表征干预实现小时级低成本行为修改，适合本地研究与去过度拒答测试。",
+        "researched_at": "2026-12-20"
+      }
+    },
+    {
+      "id": "awesome-gaussian-skills",
+      "name": "Awesome-Gaussian-Skills",
+      "summary": "面向 3D 高斯泼溅（3DGS）科研与工程的 AI 原生工具箱：整合 1,000+ arXiv 验证方法、15 个 Agent Skills、34 工具 MCP Server 与开源电子书。",
+      "category": "agent-eng",
+      "subcategory": "dev-efficiency",
+      "tags": [
+        "开源",
+        "skills",
+        "mcp",
+        "3dgs",
+        "科研工具",
+        "apache-2.0"
+      ],
+      "source_url": "https://github.com/jaccen/Awesome-Gaussian-Skills",
+      "preview_url": null,
+      "post_url": "https://x.com/LiuGuang710820/status/2134636656439255470",
+      "author": "jaccen / LiuGuang710820",
+      "models": [],
+      "first_seen": "2026-12-20",
+      "origin": "reply-on-popular-post",
+      "stars": 227,
+      "notes": "星标查询于 2026-12-20（Apache-2.0）；发现于 @LiuGuang710820 推文上下文，主打让编码/科研 Agent 直接检索 1,000+ 篇 3DGS 论文与排查渲染/显存坑。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "Agent Skills（15 个）+ MCP Server（34 个工具）+ 结构化 3DGS 论文知识库与开源电子书（Apache-2.0）。",
+        "method": "把分散在千余篇 arXiv 论文和代码仓库中的 3DGS 架构、对比基线、渲染与显存调优经验封装为 Agent 可直接调用的 Skill 与 MCP 工具。",
+        "features": [
+          "覆盖 1,000+ 篇经 arXiv 核验的 3DGS 方法索引",
+          "内置 15 个面向 3DGS 开发的 AI Agent Skills",
+          "提供含 34 个工具的 MCP Server 与配套开源电子书"
+        ],
+        "highlights": [
+          "把垂直图形学领域的“Awesome 论文列表”升级为 Agent 可执行的 MCP + Skills 工具箱"
+        ],
+        "limitations": [
+          "垂直知识库价值取决于索引更新频率与 MCP 工具实测准确率"
+        ],
+        "comparison": "将传统 Awesome-List 与 Agent Skills/MCP 结合的新形态，类似游戏/Blender 领域技能包在 3DGS 科研场景的延伸。",
+        "researched_at": "2026-12-20"
       }
     }
   ]
