@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "sections": [
     {
       "key": "game",
@@ -3041,6 +3041,83 @@
           "227★",
           "Apache-2.0",
           "1000+ 3DGS 论文 + 15 Agent Skills + 34 工具 MCP Server"
+        ]
+      ]
+    },
+    {
+      "key": "daily-2026-12-21",
+      "title": "2026-12-21 每日书签增量对比",
+      "scope": "2026-12-21 X 书签及讨论串增量项目",
+      "columns": [
+        "项目",
+        "分类",
+        "Stars",
+        "协议",
+        "核心定位与要点"
+      ],
+      "rows": [
+        [
+          "NVIDIA NOCA",
+          "agent-eng / phone-computer-use",
+          "4913★",
+          "Apache-2.0",
+          "NVIDIA 开源模型无关 Computer-Use Agent & CLI（隔离目标机）"
+        ],
+        [
+          "Echo (Echo Vision 1)",
+          "agent-eng / phone-computer-use",
+          "93★",
+          "MIT",
+          "Windows 本地 GPU 实时视频流语音操控 Agent，替代截屏上传方案"
+        ],
+        [
+          "Open Intelligent UI",
+          "agent-eng / dev-efficiency",
+          "1223★",
+          "MIT",
+          "Thesys 开源流式生成式 UI（地图/图表/工具），非 OpenAI 官方"
+        ],
+        [
+          "Google GNM (GNM Head)",
+          "game",
+          "5651★",
+          "Apache-2.0",
+          "Google 开源参数化 3D 人体/头部模型与感知栈"
+        ],
+        [
+          "LingBot-Map",
+          "game",
+          "19683★",
+          "Apache-2.0",
+          "ECCV 2026 最佳论文候选，大尺度实时流式 3D 重建（另有 v2）"
+        ],
+        [
+          "ZeroChrome",
+          "llm-tools",
+          "191★",
+          "NOASSERTION",
+          "Rattle 编写的无浏览器视频引擎实验（337KB ELF，自报 150fps）"
+        ],
+        [
+          "weird-silicon (ShaperNet)",
+          "other",
+          "534★",
+          "NOASSERTION",
+          "1.27 MiB 纯 .otf 字体内嵌情感分析神经网络（零 JS/WASM）"
+        ],
+        [
+          "Qwen4-8G-Turbo",
+          "llm-tools",
+          "86★",
+          "NOASSERTION",
+          "8GB 显存 35B 便携推理包（指标自报，完整源码尚未开源）"
+        ],
+        [
+          "Nemotron-Labs-Cascade-3-30B-A3B",
+          "llm-tools",
+          "HF",
+          "见模型卡",
+          "NVIDIA 30B 总参 / 3B 激活稀疏 MoE 开放权重"
         ]
       ]
     }

@@ -1,22 +1,22 @@
 {
   "meta": {
-    "generated_at": "2026-12-20",
+    "generated_at": "2026-12-21",
     "timezone": "Asia/Shanghai",
-    "projects_total": 516,
+    "projects_total": 525,
     "category_counts": {
-      "game": 106,
-      "agent-eng": 197,
-      "llm-tools": 140,
-      "other": 73
+      "game": 108,
+      "agent-eng": 200,
+      "llm-tools": 143,
+      "other": 74
     },
     "subcategory_counts": {
-      "dev-efficiency": 99,
-      "phone-computer-use": 38,
+      "dev-efficiency": 100,
+      "phone-computer-use": 40,
       "agent-fleet": 60
     },
     "origin_counts": {
       "reply-on-popular-post": 41,
-      "bookmark": 222,
+      "bookmark": 231,
       "daily-digest": 232,
       "bookmark+daily-digest": 14,
       "daily-digest+reply-on-popular-post": 5,
@@ -24,10 +24,10 @@
       "user-request+bookmark": 1
     },
     "analysis_counts": {
-      "full": 412,
-      "light": 104
+      "full": 413,
+      "light": 112
     },
-    "analysis_updated_at": "2026-12-20"
+    "analysis_updated_at": "2026-12-21"
   },
   "projects": [
     {
@@ -7504,8 +7504,8 @@
       "models": [],
       "first_seen": "2026-11-06",
       "origin": "bookmark",
-      "stars": null,
-      "notes": null,
+      "stars": 751,
+      "notes": "增量刷新 2026-12-21：★751，最近推送 2026-09-20，最新 Release v1.0（2026-09-20）",
       "analysis": {
         "depth": "full",
         "core_tech": "文档仓库：AGENTS.md、ANTIPATTERNS.md、69 个角色文件（roster/）、9 个职能剧本、由 roster 生成的 Cursor .mdc 规则（ports/，Python 生成）。",
@@ -7526,7 +7526,7 @@
           "绑定 Grok Bot/Cursor 生态"
         ],
         "comparison": "和 agents-md 相比：agents-md 是个人偏好，本项目是团队级实践。和 bot-teams 相比，它更偏「写好的规则加角色库」。和 pstack 的作者有交集（Lauren Tan）。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-21"
       }
     },
     {
@@ -7643,8 +7643,8 @@
       "models": [],
       "first_seen": "2026-10-31",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 11,
+      "notes": "增量刷新 2026-12-21：★11，最近推送 2026-10-31，最新 Release v0.2.2（2026-10-24）",
       "analysis": {
         "depth": "full",
         "core_tech": "TypeScript CLI 加 MCP 服务器（@modelcontextprotocol/server），用 tsup 构建；bench/ 下约 1261 个基准文件；可选用 Anthropic SDK 生成 trigger card。",
@@ -7663,7 +7663,7 @@
           "10 星，社区验证少"
         ],
         "comparison": "和 openmoat、stroq 同为 Agent 的编辑前或调用前 hook，但关注的是依赖 bug，不是安全。和 tokeneconomizer 都在「给 Agent 注入经验」，后者从历史会话学习。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-21"
       }
     },
     {
@@ -8591,8 +8591,8 @@
       "models": [],
       "first_seen": "2026-10-30",
       "origin": "bookmark",
-      "stars": null,
-      "notes": null,
+      "stars": 11906,
+      "notes": "增量刷新 2026-12-21：★11906，最近推送 2026-12-20，最新 Release v0.1.69（2026-12-20）",
       "analysis": {
         "depth": "full",
         "core_tech": "Kotlin 加 Jetpack Compose 的安卓应用；通过无障碍服务、无线调试配对在隐藏的后台虚拟屏上操作；没有服务端，自带模型 key，或用 ChatGPT、xAI、OpenRouter 账号登录。",
@@ -8612,7 +8612,7 @@
           "纯视觉方案的速度和稳定性受模型影响"
         ],
         "comparison": "和 pinky、poki 相比：后两者由电脑端 Agent 经 MCP 控制手机，Mika 是手机上的 Agent。phongent 在 Mika 上加了多设备主控。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-21"
       }
     },
     {
@@ -9544,8 +9544,8 @@
       "models": [],
       "first_seen": "2026-11-06",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 952,
+      "notes": "增量刷新 2026-12-21：★952，最近推送 2026-12-21，最新 Release v0.2.0（2026-11-08）",
       "analysis": {
         "depth": "full",
         "core_tech": "Home Assistant 自定义集成（custom_components/，Python 3.13）加 HACS 包；旧 Echo 刷 echo-dot-assist 作为 Assist 卫星；Echo Show 的屏幕是一个网页；另有 wakeword/ 唤醒词资源。",
@@ -9564,7 +9564,7 @@
           "依赖 Home Assistant 加 Hermes 部署"
         ],
         "comparison": "在 Phone/Computer Use 类中，它是唯一的语音和智能家居入口。和 poinky（Mac 上的语音加看屏）相比，hermes-voice 不看屏幕、不操作 UI，重在语音接入。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-21"
       }
     },
     {
@@ -9639,8 +9639,8 @@
       "models": [],
       "first_seen": "2026-11-02",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 3,
+      "notes": "增量刷新 2026-12-21：★3，最近推送 2026-11-02",
       "analysis": {
         "depth": "full",
         "core_tech": "Python 包（只依赖 Pillow）加 Claude Code / Codex 技能，icm install 安装到项目里。",
@@ -9660,7 +9660,7 @@
           "依赖 Agent 正确遵循技能"
         ],
         "comparison": "和 tokeneconomizer 同属上下文和成本治理，这个专门处理图片。可以作为 pinky、poki、windows-terminal 等 Computer Use 工具的配套。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-21"
       }
     },
     {
@@ -12743,8 +12743,8 @@
       "models": [],
       "first_seen": "2026-11-06",
       "origin": "bookmark",
-      "stars": null,
-      "notes": null,
+      "stars": 766,
+      "notes": "增量刷新 2026-12-21：★766，最近推送 2026-12-20，最新 Release v1.11.1（2026-12-20）",
       "analysis": {
         "depth": "full",
         "core_tech": "Agent 插件包：7 个角色 profile、17 个技能、只读 Python 工具（只用标准库）；为 Grok Bot、Claude Code、Cursor、Codex、Gemini CLI、Grok Build 提供清单。",
@@ -12763,7 +12763,7 @@
           "只支持 Hyperliquid"
         ],
         "comparison": "和 bot-teams 的通用团队模板相比，这是一个深度垂直的军团样板。和 anthropic-commerce-agents 一样，「写操作需人批准」。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-21"
       }
     },
     {
@@ -13685,8 +13685,8 @@
       "models": [],
       "first_seen": "2026-11-07",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 0,
+      "notes": "增量刷新 2026-12-21：★0，最近推送 2026-12-21，最新 Release v0.14.0（2026-12-21）",
       "analysis": {
         "depth": "full",
         "core_tech": "从 HTTP 服务器到 GPU kernel 全部用 Rust：kernel 经 rustc 的 nvptx64 后端编译成 PTX，面向 GB10 sm_121a，通过一层很薄的绑定调用 CUDA driver；只服务 Qwen3.8-27B（EXL3 量化）；两台 DGX Spark 之间用 RoCE 做 TP2。",
@@ -13705,7 +13705,7 @@
           "0 星，作者建议需要成熟引擎时用 TensorFold"
         ],
         "comparison": "和 kimi-k3-in-c（纯 C、CPU、超大模型）同为从零写推理引擎：Ferrite 追求单卡高吞吐，kimi-k3-in-c 追求极低内存。和 mlx-serve（Apple Silicon 通用服务）相比，Ferrite 是单点极致优化。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-21"
       }
     },
     {
@@ -14088,8 +14088,8 @@
       "models": [],
       "first_seen": "2026-11-01",
       "origin": "bookmark",
-      "stars": null,
-      "notes": null,
+      "stars": 1347,
+      "notes": "增量刷新 2026-12-21：★1347，最近推送 2026-11-13",
       "analysis": {
         "depth": "full",
         "core_tech": "PyTorch 2.8（CUDA 12.8，也支持 Apple MPS）；Card VAE 把每片发片编码成一个 token，再用条件集合扩散 Transformer 联合生成整组发片；另有颜色模型和链式扩散模型生成弹簧骨骼；清华、CMU、港中文合作，Apache-2.0。",
@@ -14109,7 +14109,7 @@
           "只做风格化头发"
         ],
         "comparison": "和游戏类的 3d-os-scenario-skills、scenario-blender-plugin 同服务于游戏资产，HairDeck 是专用模型。和 parametric-topdown-pixel-architecture 相比，一个是神经生成，一个是程序化生成。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-21"
       }
     },
     {
@@ -14227,8 +14227,8 @@
       ],
       "first_seen": "2026-10-26",
       "origin": "bookmark",
-      "stars": null,
-      "notes": null,
+      "stars": 311,
+      "notes": "增量刷新 2026-12-21：★311，最近推送 2026-10-27",
       "analysis": {
         "depth": "full",
         "core_tech": "腾讯混元的同传模型：仓库提供 SimulInfer 推理服务和 SimulTrain 训练工具；中英双向语音到语音，实时克隆声音（需要配 TTS 服务）；权重在 HF。",
@@ -14247,7 +14247,7 @@
           "许可证是自定义的 LICENSE-Hy-SimulMT，需要确认商用条款"
         ],
         "comparison": "和 cicada-知了 互补：一个是模型，一个是客户端。和 argument-cat 相比，后者是端侧小模型演示。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-21"
       }
     },
     {
@@ -14609,8 +14609,8 @@
       "models": [],
       "first_seen": "2026-11-03",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 519,
+      "notes": "增量刷新 2026-12-21：★519，最近推送 2026-11-28",
       "analysis": {
         "depth": "full",
         "core_tech": "PyTorch，索引 kernel 用 Triton，Triton 做不到的部分用 CuTeDSL（经 TVM-FFI 调用）；在 SGLang 中提供服务；统一命令 lsa；配置 413 个，测试 290 个。",
@@ -14629,7 +14629,7 @@
           "数据都是论文作者自测"
         ],
         "comparison": "和 sensenova-loop-9b-preview（架构层面复用权重）都在提升效率：LSA 针对超长上下文的注意力，SenseNova 针对参数量和深度。和 ferrite 的推理工程相比，LSA 是算法层面的改进。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-21"
       }
     },
     {
@@ -14651,8 +14651,8 @@
       "models": [],
       "first_seen": "2026-10",
       "origin": "bookmark",
-      "stars": null,
-      "notes": "作者于 2026-11-11 上线作品站 https://lieflat.work，并提供商业授权入口。同日书签还指向其 Less AI Tone、Gongwen、Diagrams、Code Video 和写作蒸馏器等后续技能，已分别建档。",
+      "stars": 7220,
+      "notes": "作者于 2026-11-11 上线作品站 https://lieflat.work，并提供商业授权入口。同日书签还指向其 Less AI Tone、Gongwen、Diagrams、Code Video 和写作蒸馏器等后续技能，已分别建档。 ｜ 增量刷新 2026-12-21：★7220，最近推送 2026-11-12，最新 Release v1.2.0（2026-08-14）",
       "analysis": {
         "depth": "full",
         "core_tech": "Agent Skills 格式的技能，内容是 HTML、SVG、JS 模板（约 60 个模板加色板、token 文件）。",
@@ -14672,7 +14672,7 @@
           "输出是 HTML，嵌入其他系统需要转换"
         ],
         "comparison": "和 teachable-figures 都是让 Agent 产出可视化：lieflat 做数据图表，teachable-figures 做可交互的教学实验。和 opendesigner 都在给 Agent 统一设计规范。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-21"
       }
     },
     {
@@ -17665,8 +17665,8 @@
       "models": [],
       "first_seen": "2026-10-31",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 3805,
+      "notes": "增量刷新 2026-12-21：★3805，最近推送 2026-12-10，最新 Release v0.6.1（2026-11-23）",
       "analysis": {
         "depth": "full",
         "core_tech": "Agent 技能（npx skills add），包含运行时、CLI、浏览器编辑器 studio、模板和字体；动画基于 GSAP（topics 标注）；配乐用 ABC 记谱加乐器采样，在本机合成。",
@@ -17686,7 +17686,7 @@
           "效果很依赖人当导演（作者自己也这么说）"
         ],
         "comparison": "和 motion-graphics-music-video-skill（从音乐生成画面）、claude-make-an-anime（叙事动画）相比，huashu-motion 专注产品宣传片，交互式精修最强。和 stageshow（agent-eng）在产品展示上有交集。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-21"
       }
     },
     {
@@ -17749,8 +17749,8 @@
       "models": [],
       "first_seen": "2026-11-04",
       "origin": "bookmark",
-      "stars": null,
-      "notes": null,
+      "stars": 22,
+      "notes": "增量刷新 2026-12-21：★22，最近推送 2026-08-17",
       "analysis": {
         "depth": "full",
         "core_tech": "Python 3.12 MCP 服务，基于 pyJianYingDraft 0.3.0；附 Skill；可选用 C++ 小工具 jy-draftc 调用本机剪映的 videoeditor.dll 读取加密草稿；用 ffmpeg 抽帧和字幕，没有字幕时可调用 Whisper API。",
@@ -17769,7 +17769,7 @@
           "未声明许可证；读取加密草稿有合规灰色地带"
         ],
         "comparison": "和 nomi（AI 视频工作台）都是 Agent 驱动剪辑：nomi 自带时间线，本项目复用剪映。和 simcraft-perspective-illusion 的 rough-cut 技能相比，本项目更偏工程化。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-21"
       }
     },
     {
@@ -17793,8 +17793,8 @@
       ],
       "first_seen": "2026-11-03",
       "origin": "bookmark",
-      "stars": null,
-      "notes": null,
+      "stars": 13428,
+      "notes": "增量刷新 2026-12-21：★13428，最近推送 2026-11-16，最新 Release v2.0.0（2026-11-15）",
       "analysis": {
         "depth": "full",
         "core_tech": "可移植 C99 推理引擎（整个引擎 176KB），不依赖 BLAS、框架和 GPU；支持 AVX2 和 NEON SIMD、MXFP4 量化、MoE 和线性注意力；用 Python 工具做与参考实现的一致性校验。",
@@ -17813,7 +17813,7 @@
           "需要 1.56TB 磁盘和高速 NVMe"
         ],
         "comparison": "和 ferrite 是两个极端：ferrite 在专用 GPU 上追求吞吐，本项目在任意 CPU 上追求可运行。和 mlx-serve 的实用服务定位不同。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-21"
       }
     },
     {
@@ -19998,8 +19998,8 @@
       "models": [],
       "first_seen": "2026-10-26",
       "origin": "bookmark",
-      "stars": null,
-      "notes": null,
+      "stars": 44001,
+      "notes": "增量刷新 2026-12-21：★44001，最近推送 2026-12-10，最新 Release v1.1.3（2026-02-18）",
       "analysis": {
         "depth": "full",
         "core_tech": "油猴（Tampermonkey、ScriptCat）用户脚本，单文件 JS，基于「网盘直链下载助手」修改；AGPL-3.0。",
@@ -20017,7 +20017,7 @@
           "README 强调「不破解限速」，但实际使用可能违反服务商条款；配套的「会员青春版」脚本风险更高"
         ],
         "comparison": "库内没有同类工具。属于用户脚本工具，和 Agent、LLM 无关。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-21"
       }
     },
     {
@@ -24016,6 +24016,383 @@
         ],
         "comparison": "将传统 Awesome-List 与 Agent Skills/MCP 结合的新形态，类似游戏/Blender 领域技能包在 3DGS 科研场景的延伸。",
         "researched_at": "2026-12-20"
+      }
+    },
+    {
+      "id": "nvidia-noca",
+      "name": "NVIDIA NOCA",
+      "summary": "NVIDIA 开源的通用计算机操作智能体与 CLI（Apache-2.0）：面向隔离目标机执行桌面、浏览器与终端工作流，不绑定特定模型，可对接任意云端或本地模型。",
+      "category": "agent-eng",
+      "subcategory": "phone-computer-use",
+      "tags": [
+        "开源",
+        "computer-use",
+        "桌面操控",
+        "nvidia",
+        "python",
+        "apache-2.0"
+      ],
+      "source_url": "https://github.com/NVIDIA/NOCA",
+      "preview_url": "https://docs.nvidia.com/noca/docs/overview",
+      "post_url": "https://x.com/0xAIGOAT/status/2134670088070402357",
+      "author": "NVIDIA / 0xAIGOAT",
+      "models": [],
+      "first_seen": "2026-12-21",
+      "origin": "bookmark",
+      "stars": 4913,
+      "notes": "星标查询于 2026-12-21（483 forks，最近推送 2026-12-21，Apache-2.0）。原帖展示其完成街景定位、看视频重建 3D CAD 零件、KiCad 补全原理图与布线、预算内订多段火车票等案例；评论区 @ronnie_penhall 指出其订票演示中所谓“相邻座位”实际分属不同排，属演示细节瑕疵。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "模型无关的 Computer-Use Agent 与 CLI 框架（Python，Apache-2.0），将桌面 GUI、浏览器与终端操作统一封装并运行于隔离目标机。",
+        "method": "把模型推理与电脑执行层解耦，不强制托管应用或绑定自家闭源 API，用户可自由接入云端前沿模型或本地权重执行跨软件长链路任务。",
+        "features": [
+          "统一覆盖桌面 GUI、浏览器与终端三类执行面",
+          "强调隔离目标机安全沙箱，降低直接操控宿主机的风险",
+          "模型无关架构，支持任意 OpenAI 兼容或本地推理后端"
+        ],
+        "highlights": [
+          "NVIDIA 官方 Apache-2.0 开源，迅速突破 4,900★ 并配完整官方文档",
+          "跨专业桌面软件（CAD / KiCad / Overleaf）执行展示完整度高"
+        ],
+        "limitations": [
+          "长链路 GUI 操控仍受视觉定位与语义核对精度制约（评论区实锤订票选座并未真正相邻）",
+          "需自行准备隔离目标环境与高质量视觉推理模型"
+        ],
+        "comparison": "相比闭源托管型 Computer-Use 产品，NOCA 提供大厂背书的 Apache-2.0 开源执行框架；与 `deegolol/echo`（偏 Windows 本地实时视频模型语音助手）互补。",
+        "researched_at": "2026-12-21"
+      }
+    },
+    {
+      "id": "echo-windows-agent",
+      "name": "Echo (Echo Vision 1)",
+      "summary": "免费开源的 Windows 语音桌面操控 Agent（MIT）：不走每步上传截图的慢链路，而是使用本地 GPU 运行的实时视频模型 Echo Vision 1 持续观察屏幕并执行任务。",
+      "category": "agent-eng",
+      "subcategory": "phone-computer-use",
+      "tags": [
+        "开源",
+        "computer-use",
+        "windows",
+        "语音操控",
+        "本地视觉",
+        "python",
+        "mit"
+      ],
+      "source_url": "https://github.com/deegolol/echo",
+      "preview_url": "https://huggingface.co/deegoo/echo-vision-1",
+      "post_url": "https://x.com/deegolol/status/2134782265939075219",
+      "author": "deegolol",
+      "models": [
+        "Echo Vision 1"
+      ],
+      "first_seen": "2026-12-21",
+      "origin": "bookmark",
+      "stars": 93,
+      "notes": "星标查询于 2026-12-21（11 forks，最近推送 2026-12-21，MIT）；配套本地视觉权重托管于 HF deegoo/echo-vision-1，定位为 Windows 版开源 Skydive 替代品。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "Python + 本地 GPU 实时视频感知模型（Echo Vision 1）+ Windows 语音指令与桌面动作执行（MIT）。",
+        "method": "以持续本地视频流模型替代传统的“每步截屏上传云端 VLM”模式，在本地实时监控 Windows 屏幕状态并响应语音任务。",
+        "features": [
+          "语音驱动 Windows 桌面操作",
+          "自带开源本地视频视觉模型 Echo Vision 1，减少截图 Token 消耗与往返延迟"
+        ],
+        "highlights": [
+          "直击截图式 Computer-Use 延迟高、Token 贵的痛点，提供 MIT 开源端侧替代路线"
+        ],
+        "limitations": [
+          "仅面向 Windows 且依赖本地 GPU 算力，项目非常新（93★），稳定性与复杂软件泛化待验证"
+        ],
+        "comparison": "相比 `NVIDIA/NOCA`（隔离目标机 + 通用 CLI/桌面框架），Echo 更聚焦个人 Windows 桌面的低延迟语音 + 本地视频流实时伴随操控。",
+        "researched_at": "2026-12-21"
+      }
+    },
+    {
+      "id": "open-intelligent-ui",
+      "name": "Open Intelligent UI",
+      "summary": "Thesys 基于 OpenUI 开源的流式生成式界面实现（MIT）：让对话回答直接流式渲染为地图、图表、图片、绘图与可交互小工具，而不仅是纯文本。",
+      "category": "agent-eng",
+      "subcategory": "dev-efficiency",
+      "tags": [
+        "开源",
+        "generative-ui",
+        "前端",
+        "typescript",
+        "mit"
+      ],
+      "source_url": "https://github.com/thesysdev/open-intelligent-ui",
+      "preview_url": "https://www.openui.com/demo/intelligent-ui",
+      "post_url": "https://x.com/kamikaz1_k/status/2134902314339074264",
+      "author": "thesysdev",
+      "models": [],
+      "first_seen": "2026-12-21",
+      "origin": "bookmark",
+      "stars": 1223,
+      "notes": "星标查询于 2026-12-21（110 forks，最近推送 2026-11-26，TypeScript，MIT）。讨论串 @ruofeng_x 特别澄清：该项目是 Thesys 打造的开源复刻实现，并非 OpenAI 官方开源的 Intelligent UI。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "TypeScript + OpenUI 组件协议（MIT），将 LLM 流式输出解析并实时水合为交互式前端组件。",
+        "method": "在聊天流中动态编排地图、数据图表、图片画廊、绘图与可操作工具组件，提供类似 ChatGPT Intelligent UI 的开源替代方案。",
+        "features": [
+          "支持流式生成地图、图表、照片、绘图与可运行小工具",
+          "提供在线 Demo（openui.com/demo/intelligent-ui）"
+        ],
+        "highlights": [
+          "1,223★ MIT 开源，便于在自研 Agent 前端快速落地 Generative UI"
+        ],
+        "limitations": [
+          "并非 OpenAI 官方实现；流式 UI 稳定性受模型遵循组件 Schema 能力影响"
+        ],
+        "comparison": "属于 Generative UI / 流式富组件前端赛道，适合给现有文本对话 Agent 补齐可视化交互输出层。",
+        "researched_at": "2026-12-21"
+      }
+    },
+    {
+      "id": "google-gnm",
+      "name": "Google GNM (GNM Head)",
+      "summary": "Google 开源的参数化 3D 人体模型与感知技术栈生态（Apache-2.0），首发 GNM Head 专注高精度三维头部参数化建模与感知。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "数字人",
+        "3d人体",
+        "参数化模型",
+        "google",
+        "python",
+        "apache-2.0"
+      ],
+      "source_url": "https://github.com/google/GNM",
+      "preview_url": "https://google.github.io/GNM/",
+      "post_url": "https://x.com/EeAkkzdtv/status/2134529877860618656",
+      "author": "Google / EeAkkzdtv",
+      "models": [],
+      "first_seen": "2026-12-21",
+      "origin": "bookmark",
+      "stars": 5651,
+      "notes": "星标查询于 2026-12-21（5,651★，489 forks，最近推送 2026-12-21，Python，Apache-2.0）；从底层参数化 3D 人体与感知栈切入，区别于纯 2D 生成式换脸/视频数字人。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "参数化 3D 人体/头部几何与感知模型栈（Python，Apache-2.0），首个开放组件为 GNM Head。",
+        "method": "提供可商业友好的开源底层参数化三维人头表示与配套感知栈，便于接入渲染引擎、数字人驱动与表情重建管线。",
+        "features": [
+          "面向三维头部建模与感知的 GNM Head 开源实现",
+          "Apache-2.0 友好许可，配套项目主页 google.github.io/GNM/"
+        ],
+        "highlights": [
+          "Google 官方开源且采用 Apache-2.0（相比传统 SMPL/FLAME 商业授权受限痛点优势明显），上线即冲至 5,651★"
+        ],
+        "limitations": [
+          "当前率先开放头部（GNM Head），完整全身生态仍在陆续补齐"
+        ],
+        "comparison": "相比 2D 视频数字人（如 SenseNova-Realita），GNM 走可编辑、可驱动的底层 3D 参数化几何路线，与游戏引擎和实时渲染（如 Humanoit）高度契合。",
+        "researched_at": "2026-12-21"
+      }
+    },
+    {
+      "id": "lingbot-map",
+      "name": "LingBot-Map",
+      "summary": "ECCV 2026 最佳论文候选：基于几何上下文 Transformer 的实时流式 3D 重建开源项目（近 2 万星），用普通手机绕行即可实时扫描重建整栋建筑/商场 3D 模型。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "3d重建",
+        "slam",
+        "流式重建",
+        "python",
+        "apache-2.0"
+      ],
+      "source_url": "https://github.com/Robbyant/lingbot-map",
+      "preview_url": null,
+      "post_url": "https://x.com/LiuGuang710820/status/2134677400973975765",
+      "author": "Robbyant / LiuGuang710820",
+      "models": [],
+      "first_seen": "2026-12-21",
+      "origin": "bookmark",
+      "stars": 19683,
+      "notes": "星标查询于 2026-12-21（19,683★，2,029 forks，最近推送 2026-12-10，Python，Apache-2.0）。同组织已另开升级版仓库 Robbyant/lingbot-map-v2（816★，Reconsolidatable Streaming 3D Reconstruction）；与仓库内已收录的 LingBot-Navi 同属 Robbyant 具身/空间智能系列。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "Geometric Context Transformer 流式三维重建网络（Python，Apache-2.0）。",
+        "method": "对连续单目视频帧进行在线几何上下文聚合与流式重建，无需昂贵激光雷达或离线点云拼接即可构建大尺度室内外三维场景。",
+        "features": [
+          "面向大尺度建筑/商场的实时流式 3D 重建",
+          "ECCV 2026 最佳论文候选，配套升级版 lingbot-map-v2"
+        ],
+        "highlights": [
+          "19,683★ 现象级空间智能开源项目，Apache-2.0 协议便于游戏场景扫描与具身导航复用"
+        ],
+        "limitations": [
+          "大尺度实时推理仍对 GPU 显存与算力有要求，手机端通常需配合算力端或轻量化部署"
+        ],
+        "comparison": "与仓库已收录的 `LingBot-Navi` 同系列，LingBot-Map 补齐大尺度流式 3D 建图底座，可直接为游戏/仿真/机器人提供实景几何资产。",
+        "researched_at": "2026-12-21"
+      }
+    },
+    {
+      "id": "zerochrome",
+      "name": "ZeroChrome",
+      "summary": "用 Anthropic Rattle 编写的无浏览器程序化视频引擎实验：337 KB 可执行文件替代 1.02 GB Remotion，自报 720p 纯引擎 150.65 fps（30.6×）且含 502 项形式化证明。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "视频引擎",
+        "rattle",
+        "形式化验证",
+        "remotion替代"
+      ],
+      "source_url": "https://github.com/codejunkie99/zerochrome",
+      "preview_url": null,
+      "post_url": "https://x.com/Av1dlive/status/2134678942426796277",
+      "author": "codejunkie99 / Av1dlive",
+      "models": [
+        "Rattle"
+      ],
+      "first_seen": "2026-12-21",
+      "origin": "bookmark",
+      "stars": 191,
+      "notes": "星标查询于 2026-12-21（19 forks，最近推送 2026-12-21，license: NOASSERTION）。337 KB ELF、720p 150.65 fps（对比 Remotion 30.6×）、1080p 冷启动单帧 47.83 ms、9.25 MiB 峰值内存与 502/502 AnTT 形式化证明均为作者自报；作者在评论区致敬 Remotion 并强调本项目为实验性引擎。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "Rattle 语言 + AnTT 形式化证明 + 零 Headless Chrome 原生渲染管线（337 KB ELF）。",
+        "method": "彻底去除 Remotion 依赖的 Chromium/Node 重型栈，用编译到原生小体积二进制的无浏览器引擎直接合成程序化视频帧。",
+        "features": [
+          "极小二进制（337 KB）与极低内存占用（自报 9.25 MiB 峰值）",
+          "声称附带 502 项机器验证的 AnTT 形式化证明"
+        ],
+        "highlights": [
+          "精准切中程序化视频渲染中 Headless Chrome 体积大、冷启动慢与吞吐低的痛点"
+        ],
+        "limitations": [
+          "属于早期实验项目，无法像 Remotion 那样直接复用完整 Web/CSS/React 生态",
+          "仓库许可证为 NOASSERTION，商用前需核对授权"
+        ],
+        "comparison": "Remotion 胜在完整 Web/React 生态，ZeroChrome 则是极端轻量化与高性能原生渲染的探索方向。",
+        "researched_at": "2026-12-21"
+      }
+    },
+    {
+      "id": "weird-silicon",
+      "name": "weird-silicon (ShaperNet.otf)",
+      "summary": "异构“怪奇硅片”AI 实验合集：代表作 ShaperNet 把情感分析神经网络塞进 1.27 MiB 纯 OpenType `.otf` 字体里，零 JS/WASM 在浏览器关脚本状态实时输出 POS/NEG 徽章。",
+      "category": "other",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "黑客实验",
+        "opentype",
+        "神经网络",
+        "python"
+      ],
+      "source_url": "https://github.com/alesha-pro/weird-silicon",
+      "preview_url": null,
+      "post_url": "https://x.com/superalesha/status/2134697958025392410",
+      "author": "alesha-pro / superalesha",
+      "models": [],
+      "first_seen": "2026-12-21",
+      "origin": "bookmark",
+      "stars": 534,
+      "notes": "星标查询于 2026-12-21（75 forks，最近推送 2026-12-20，Python）。作者自报 ShaperNet.otf 体积 1.27 MiB、878 字形 + 779 个 OpenType GSUB 查找表，由 RoBERTa 蒸馏，在 1,821 条 SST-2 影评上达 85.83% 准确率；评论区 @Retrollolol 提及 2024 年同类趣味先驱 Llama.ttf。仓库还包含 H.264 解码器内跑神经网络、Linux MMU 页表微调、0-VRAM GPU SASS 查表网络等硬核实验。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "利用 1996 年 OpenType GSUB 连字替换状态机（Chrome / macOS CoreText 原生执行）编码蒸馏后的轻量情感分类网络，零 JS/WASM。",
+        "method": "把神经网络计算编译映射为字体连字查表规则，用户在任意支持 OpenType 的输入框键入影评加 `=>` 即可由字体排版引擎直接渲染出绿/红情感标签。",
+        "features": [
+          "ShaperNet.otf：纯字体文件执行影评情感分类（关闭 JS 仍可运行）",
+          "同仓收录 H.264 解码器神经网络、MMU 页表微调、7.4 kbps 数字人等硬核奇技淫巧"
+        ],
+        "highlights": [
+          "极富想象力的底层计算机系统与 AI 跨界实验，534★ 迅速走红"
+        ],
+        "limitations": [
+          "属于概念验证与极客艺术实验，非生产级推理方案"
+        ],
+        "comparison": "延续 Llama.ttf 的“把 AI 塞进非传统执行载体”思路，但进一步拓展到纯 GSUB 字体排版、视频解码器与页表等多个硬件/系统介质。",
+        "researched_at": "2026-12-21"
+      }
+    },
+    {
+      "id": "qwen4-8g-turbo",
+      "name": "Qwen4-8G-Turbo",
+      "summary": "面向 8GB 显存笔记本的 35B 本地推理便携发布与基准仓库：自报达 186.67 tok/s、1M 上下文与 99.80% Agent 前缀缓存命中，兼容 OpenAI API（完整源码待开源）。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "本地推理",
+        "量化",
+        "低显存",
+        "openai兼容",
+        "python"
+      ],
+      "source_url": "https://github.com/appergb/Qwen4-8G-Turbo",
+      "preview_url": null,
+      "post_url": "https://x.com/Cicada0001/status/2134601533564362933",
+      "author": "appergb",
+      "models": [
+        "Qwen4"
+      ],
+      "first_seen": "2026-12-21",
+      "origin": "bookmark",
+      "stars": 86,
+      "notes": "星标查询于 2026-12-21（6 forks，最近推送 2026-12-19，license: NOASSERTION）。注意：仓库当前主要提供便携二进制包（Google Drive 下载）与基准说明，描述注明 Full Source Coming Soon；186.67 tok/s、1M Context 与 99.80% Prefix Cache 均为作者自报，建议等源码开放后再做独立复核与安全审计。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "低显存（8GB VRAM）本地量化/卸载与前缀缓存优化推理引擎（OpenAI 兼容接口）。",
+        "method": "针对消费级 8GB 显存笔记本提供开箱即用的便携运行包，主打超长上下文与高前缀缓存命中率下的 Agent 本地加速。",
+        "features": [
+          "面向 8GB VRAM 笔记本的 35B 模型便携运行方案",
+          "提供 OpenAI 兼容接口与 Agent 前缀缓存优化"
+        ],
+        "highlights": [
+          "若实测属实，对低显存笔记本跑中大型本地 Agent 模型极具吸引力"
+        ],
+        "limitations": [
+          "完整源码尚未公开（仅便携包+基准），吞吐与上下文质量均为自报，运行第三方闭源二进制存在安全与复现风险"
+        ],
+        "comparison": "相比 llama.cpp / vLLM / MLX 等全开源推理引擎，Qwen4-8G-Turbo 目前属于高指标待验证的闭源预览态。",
+        "researched_at": "2026-12-21"
+      }
+    },
+    {
+      "id": "nemotron-labs-cascade-3-30b-a3b",
+      "name": "Nemotron-Labs-Cascade-3-30B-A3B",
+      "summary": "NVIDIA 在 Hugging Face 发布的 30B 总参 / 3B 激活（A3B）MoE 级联推理开放权重模型。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源权重",
+        "moe",
+        "nvidia",
+        "huggingface"
+      ],
+      "source_url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "preview_url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "post_url": "https://x.com/BaiZhongzh20198/status/2134805053274046968",
+      "author": "NVIDIA / BaiZhongzh20198",
+      "models": [
+        "Nemotron-Labs-Cascade-3-30B-A3B"
+      ],
+      "first_seen": "2026-12-21",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "2026-12-21 收录自 X 书签，官方模型卡托管于 Hugging Face（nvidia/Nemotron-Labs-Cascade-3-30B-A3B）；30B 总参、3B 激活的稀疏 MoE 规格适合高吞吐本地或边缘部署。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "NVIDIA Nemotron Labs 发布的 30B-A3B 稀疏混合专家（MoE）开放权重模型。",
+        "method": "通过仅激活 3B 参数的 MoE 结构平衡 30B 级知识容量与低推理延迟，面向高效本地/服务端推理与级联工作流。",
+        "features": [
+          "30B 总参数量、每 Token 仅激活 3B 参数，显存带宽开销低",
+          "托管于 NVIDIA 官方 Hugging Face 组织"
+        ],
+        "highlights": [
+          "30B-A3B 是单卡/统一内存（如 Mac Studio / 消费级显卡）本地部署的黄金甜点规格"
+        ],
+        "limitations": [
+          "本轮仅记录官方 HF 入口与规格，具体评测榜单与商用许可细则需以模型卡为准"
+        ],
+        "comparison": "与同规格 30B-A3B 稀疏 MoE 开源模型同台竞争，适合本地高速 Agent 与代码辅助场景。",
+        "researched_at": "2026-12-21"
       }
     }
   ]

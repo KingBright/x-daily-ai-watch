@@ -750,3 +750,17 @@
 | [tiny-voca](https://github.com/n4ze3m/tiny-voca) | `llm-tools` | 1051★ | Apache-2.0 | 4.5M/18MB 双音色英语端侧 TTS，4 核 CPU 70x 实时，支持 ONNX Runtime Web 与 ESP32-S3 移植 |
 | [Heretic](https://github.com/p-e-w/heretic) | `llm-tools` | 48354★ | AGPL-3.0 | 免训练 LLM 去拒绝/抑 slop/降迎合工具；注意主仓库已于 2026-11-28 归档（Codeberg 留镜像） |
 | [Awesome-Gaussian-Skills](https://github.com/jaccen/Awesome-Gaussian-Skills) | `agent-eng` / `dev-efficiency` | 227★ | Apache-2.0 | 1000+ arXiv 3DGS 论文 + 15 Agent Skills + 34 工具 MCP Server（发现于讨论串） |
+
+### 2026-12-21 晚间定时巡检增量
+
+| 项目 | 分类 | Stars | 协议 | 核心定位与讨论串要点 |
+|---|---|---|---|---|
+| [NVIDIA NOCA](https://github.com/NVIDIA/NOCA) | `agent-eng` / `phone-computer-use` | 4,913★ | Apache-2.0 | NVIDIA 模型无关 Computer-Use Agent & CLI，覆盖桌面/浏览器/终端；评论指出订票演示选座实际未相邻 |
+| [Echo (Echo Vision 1)](https://github.com/deegolol/echo) | `agent-eng` / `phone-computer-use` | 93★ | MIT | Windows 语音桌面 Agent，用本地 GPU 实时视频模型 Echo Vision 1 替代截屏上传 |
+| [Open Intelligent UI](https://github.com/thesysdev/open-intelligent-ui) | `agent-eng` / `dev-efficiency` | 1,223★ | MIT | Thesys 基于 OpenUI 的流式生成式 UI 复刻（评论澄清非 OpenAI 官方开源） |
+| [Google GNM](https://github.com/google/GNM) | `game` | 5,651★ | Apache-2.0 | Google 开源参数化 3D 人体模型与感知栈生态，首发 GNM Head |
+| [LingBot-Map](https://github.com/Robbyant/lingbot-map) | `game` | 19,683★ | Apache-2.0 | ECCV 2026 最佳论文候选，手机绕行实时流式 3D 重建（另有 `lingbot-map-v2` 816★） |
+| [ZeroChrome](https://github.com/codejunkie99/zerochrome) | `llm-tools` | 191★ | NOASSERTION | Rattle 编写的无浏览器程序化视频引擎实验（337 KB ELF，自报 150.65 fps / 502 项证明） |
+| [weird-silicon (ShaperNet.otf)](https://github.com/alesha-pro/weird-silicon) | `other` | 534★ | NOASSERTION | 1.27 MiB 纯 `.otf` OpenType GSUB 字体神经网络（关 JS 可跑），含多项怪奇硬件 AI 实验 |
+| [Qwen4-8G-Turbo](https://github.com/appergb/Qwen4-8G-Turbo) | `llm-tools` | 86★ | NOASSERTION | 8GB VRAM 35B 便携本地引擎发布（186.67 tok/s 自报；当前仅便携包，源码待开源） |
+| [Nemotron-Labs-Cascade-3-30B-A3B](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B) | `llm-tools` | HF | 见模型卡 | NVIDIA 30B 总参 / 3B 激活稀疏 MoE 开放权重 |
