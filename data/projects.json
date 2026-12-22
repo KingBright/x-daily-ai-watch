@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated_at": "2026-12-22",
+    "generated_at": "2026-12-23",
     "timezone": "Asia/Shanghai",
-    "projects_total": 536,
+    "projects_total": 537,
     "category_counts": {
-      "game": 111,
+      "game": 112,
       "agent-eng": 204,
       "llm-tools": 147,
       "other": 74
@@ -20,14 +20,14 @@
       "daily-digest": 232,
       "bookmark+daily-digest": 14,
       "daily-digest+reply-on-popular-post": 5,
-      "user-request": 1,
+      "user-request": 2,
       "user-request+bookmark": 1
     },
     "analysis_counts": {
-      "full": 420,
+      "full": 421,
       "light": 116
     },
-    "analysis_updated_at": "2026-12-22"
+    "analysis_updated_at": "2026-12-23"
   },
   "projects": [
     {
@@ -24847,6 +24847,56 @@
         ],
         "comparison": "相比社区中基于 Rattle 的实验项目（如 ZeroChrome），Anti-Rattle 走的是对抗与全栈替换路线，但目前生态与验证远不如主流 PyTorch/Rust 生态成熟。",
         "researched_at": "2026-12-22"
+      }
+    },
+    {
+      "id": "ashen-engine",
+      "name": "Ashen Engine",
+      "summary": "面向 AI 辅助程序化短片制作的可编程离屏 3D 渲染器（“描述镜头、验收单帧、渲染默片”），基于 Python 3.14 + moderngl（OpenGL 3.3 Core），内置每纹素 f16 投射体斜率阴影偏置图与 Agent 验收门禁。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "3d渲染器",
+        "离屏渲染",
+        "程序化影视",
+        "opengl",
+        "moderngl",
+        "阴影贴图",
+        "agent工作流",
+        "apache-2.0"
+      ],
+      "source_url": "https://github.com/nkieswetter/ashen-engine",
+      "preview_url": "https://github.com/nkieswetter/ashen-engine/releases",
+      "post_url": null,
+      "author": "nkieswetter",
+      "models": [],
+      "first_seen": "2026-12-23",
+      "origin": "user-request",
+      "stars": 10,
+      "notes": "用户于 2026-12-23 要求收录。2026-12-22 核对 GitHub 公开仓库：建仓于 2026-12-21，10 星 / 4 fork / 0 open issues，最新预发布 v0.1.0rc6。许可为双轨制：符合条件原创代码为 Apache-2.0，附带图片/纹理为 CC BY 4.0。源码以 Release ZIP 分发（Ashen-Core-0.1.0rc6.zip 约 2.68 MB，Ashen-Bridge-0.1.0rc6.zip 约 72.1 MB），仓库根目录保留 README.md 与 ONBOARDING.md。目标环境为 Windows x64 + Python >=3.14.10,<3.15 + moderngl 5.13.0（OpenGL 3.3 Core Profile）。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Apache-2.0（代码）/ CC BY 4.0（纹理图像）。面向 AI 辅助程序化短片的可编程离屏 3D 渲染管线，核心基于 Windows x64 + Python (>=3.14.10,<3.15) + moderngl 5.13.0（OpenGL 3.3 Core Profile），采用 1536×1536 深度阴影贴图配合每纹素 f16 投射体斜率阴影偏置图（caster-slope shadow bias map，结合 dFdx/dFdy(gl_FragCoord.z) 与 min(receiverSlope, casterSlope)）、半分辨率平面水面反射以及 ordered_v1.py 多 Pass 挂钩机制。",
+        "method": "以“描述镜头 → 验收单帧 hero frame → 渲染无声短片”作为 Agent 驱动的工作流闭环。仓库根目录提供面向编码 Agent 操作的 ONBOARDING.md 门禁规范：先产出关键帧并输出结构化 receipt.json 通过检查，再执行完整序列离屏渲染；发布包拆分为轻量核心包（Ashen-Core-0.1.0rc6.zip，约 2.68 MB）与资源/桥接包（Ashen-Bridge-0.1.0rc6.zip，约 72.1 MB）。",
+        "features": [
+          "针对 AI 辅助程序化短片优化的离屏 3D 渲染器，主打“先验单帧再渲全片”",
+          "每纹素 f16 投射体斜率阴影偏置图：dFdx/dFdy(gl_FragCoord.z) + min(receiverSlope, casterSlope)，配合 1536² 深度图缓解自阴影痤疮与漏光",
+          "半分辨率平面水面反射与 ordered_v1.py 多 Pass 渲染挂钩",
+          "内置面向 Agent 的 ONBOARDING.md hero-frame 验收门禁与 receipt.json 回执产物",
+          "发布产物拆分为 Ashen-Core（~2.68 MB）与 Ashen-Bridge（~72.1 MB）双 ZIP 包"
+        ],
+        "highlights": [
+          "用每纹素 f16 caster-slope shadow bias map 显式取接收面与投射面斜率最小值，是在轻量 OpenGL 3.3 离屏管线中兼顾薄膜接触阴影与防 acne 的巧妙工程技巧",
+          "直接把 Agent 执行规范（ONBOARDING.md）和可机器校验的 receipt.json 门禁写成一等公民，比纯 CLI 渲染器更契合 AI 代理闭环"
+        ],
+        "limitations": [
+          "目前仅针对 Windows x64 与极窄的 Python 版本区间（>=3.14.10,<3.15）发布，macOS/Linux 兼容性未验证",
+          "处于早期预发布阶段（v0.1.0rc6，10 星），且源码未直接平铺在 Git 树中，而是通过 Release ZIP 分发，不利于直接 git diff/审查代码",
+          "定位为无声程序化短片渲染器，不含内置音频与交互式实时编辑器"
+        ],
+        "comparison": "相比 3AGameFactory 等重型多引擎技能编排框架（依赖 UE5/Unity/Godot/Blender），Ashen Engine 走的是极轻量的自有 Python + moderngl 离屏管线路线，强项在于渲染可控性、阴影偏置技巧与 Agent 单帧门禁；但跨平台与生态成熟度远不及 Blender Python 或 Godot 无头渲染。",
+        "researched_at": "2026-12-23"
       }
     }
   ]
