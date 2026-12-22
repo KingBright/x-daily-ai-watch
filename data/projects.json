@@ -1,22 +1,22 @@
 {
   "meta": {
-    "generated_at": "2026-12-21",
+    "generated_at": "2026-12-22",
     "timezone": "Asia/Shanghai",
-    "projects_total": 525,
+    "projects_total": 536,
     "category_counts": {
-      "game": 108,
-      "agent-eng": 200,
-      "llm-tools": 143,
+      "game": 111,
+      "agent-eng": 204,
+      "llm-tools": 147,
       "other": 74
     },
     "subcategory_counts": {
-      "dev-efficiency": 100,
+      "dev-efficiency": 104,
       "phone-computer-use": 40,
       "agent-fleet": 60
     },
     "origin_counts": {
       "reply-on-popular-post": 41,
-      "bookmark": 231,
+      "bookmark": 242,
       "daily-digest": 232,
       "bookmark+daily-digest": 14,
       "daily-digest+reply-on-popular-post": 5,
@@ -24,10 +24,10 @@
       "user-request+bookmark": 1
     },
     "analysis_counts": {
-      "full": 413,
-      "light": 112
+      "full": 420,
+      "light": 116
     },
-    "analysis_updated_at": "2026-12-21"
+    "analysis_updated_at": "2026-12-22"
   },
   "projects": [
     {
@@ -3202,8 +3202,8 @@
       "models": [],
       "first_seen": "2026-11-03",
       "origin": "bookmark",
-      "stars": null,
-      "notes": null,
+      "stars": 305,
+      "notes": "增量刷新 2026-12-22：★305，最近推送 2026-11-02",
       "analysis": {
         "depth": "full",
         "core_tech": "单个 index.html，无依赖、无构建；影片以 base64 MP4 内嵌，加载时解码成 Blob 播放。README 称用 Fable 5.5 制作。",
@@ -3222,7 +3222,7 @@
           "仓库只有 README 和 index.html，生成过程未公开"
         ],
         "comparison": "和 portals 的区别在于 portals 全部实时程序化生成；moss-keeper 是预渲染视频。和 bee-x9 一样是 AI 内容展示，但本项目开源。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-22"
       }
     },
     {
@@ -5233,8 +5233,8 @@
       "models": [],
       "first_seen": "2026-11-03",
       "origin": "bookmark",
-      "stars": null,
-      "notes": null,
+      "stars": 918,
+      "notes": "增量刷新 2026-12-22：★918，最近推送 2026-12-22，最新 Release v0.157.0（2026-12-22）",
       "analysis": {
         "depth": "full",
         "core_tech": "TypeScript 库 @botiverse/oar，统一驱动 Claude Code、Codex、Cursor、Grok Build、Kimi Code、OpenCode、Pi、Qwen Code、DeepSeek Harness 等 12 种以上运行时；依赖 @cursor/sdk、pi-coding-agent 等；634 个测试文件，另有 sea-trial 实战测试。",
@@ -5254,7 +5254,7 @@
           "各运行时版本变化快，适配需要持续维护"
         ],
         "comparison": "和 t3-code、openduet-copilotkit 这类多 Agent 界面相比，OAR 是它们可以依赖的底层接口。和 borg 相比，OAR 驱动现成的编程 Agent，borg 编排原始 LLM 调用。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-22"
       }
     },
     {
@@ -5274,8 +5274,8 @@
       "models": [],
       "first_seen": "2026-10-25",
       "origin": "bookmark",
-      "stars": null,
-      "notes": null,
+      "stars": 1611,
+      "notes": "增量刷新 2026-12-22：★1611，最近推送 2026-12-22，最新 Release v0.1.3（2026-12-22）",
       "analysis": {
         "depth": "full",
         "core_tech": "Rust 内核约 4.5 万行（README 自述），Swift/JS 前端应用；registry/ 中以契约形式登记接口和执行环境；依赖 blake3、ed25519、json-patch、schemars；Codex CLI 作为其中一个 interface 移植进来。",
@@ -5295,7 +5295,7 @@
           "范围极大，主要面向 macOS"
         ],
         "comparison": "和 borg（嵌入式运行时）、oar-kanso（统一接口）相比，Octopus 是最「重」的完整系统。和 anymodelbot 都是常驻个人 Agent，但 Octopus 偏研究性质。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-22"
       }
     },
     {
@@ -5469,8 +5469,8 @@
       "models": [],
       "first_seen": "2026-11-04",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 6,
+      "notes": "增量刷新 2026-12-22：★6，最近推送 2026-12-22，最新 Release v0.32.0（2026-12-03）",
       "analysis": {
         "depth": "full",
         "core_tech": "单个 Rust 二进制（edition 2024），crates 包括 core、hosts、audit、proxy、cli、sdk、wasm；有 fuzz 测试；提供 Rust 和 JS SDK；MIT 或 Apache 双许可。",
@@ -5491,7 +5491,7 @@
           "需要较新的 Rust 版本（1.99）"
         ],
         "comparison": "和 stroq 同为 Agent 安全层：stroq 擅长回溯历史会话、追溯危险命令由哪段文本触发，openmoat 侧重运行时强制执行（沙箱、出网、密钥）。和 security-audit-skill 不同，后者审计代码本身。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-22"
       }
     },
     {
@@ -8831,8 +8831,8 @@
       "models": [],
       "first_seen": "2026-11-06",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 1574,
+      "notes": "增量刷新 2026-12-22：★1574，最近推送 2026-12-22，最新 Release v0.5.1（2026-12-17）",
       "analysis": {
         "depth": "full",
         "core_tech": "TypeScript；一个 Chromium 扩展（SolidJS UI）加一个 browse MCP 服务器和 CLI；用 Playwright 驱动标签页；按 SHA-256 校验下载的二进制，支持多发布渠道。",
@@ -8852,7 +8852,7 @@
           "只支持 Chromium 系浏览器"
         ],
         "comparison": "和 pointer、redraft 同为 Chrome 扩展：pointer 是人点选元素交给 Agent，redraft 是 Agent 改页面样式，browse 是 Agent 完整操作浏览器。和 windows-terminal 的隔离 VM 路线相反，browse 主打真实环境。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-22"
       }
     },
     {
@@ -11430,8 +11430,8 @@
       "models": [],
       "first_seen": "2026-11-03",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 7396,
+      "notes": "增量刷新 2026-12-22：★7396，最近推送 2026-12-22",
       "analysis": {
         "depth": "full",
         "core_tech": "Python 后端加 TypeScript 前端，有桌面端、移动端，可用 Docker 自托管；可选 Docker 隔离的 Agent 电脑；仓库现名 Suparagent。",
@@ -11451,7 +11451,7 @@
           "有商业托管版本"
         ],
         "comparison": "和 openmausbot、openduet-copilotkit、rerun 同属「开源 Grok Bot 替代」：openmausbot 最像聊天应用并自带 VM，OpenDuet（CopilotKit）主动性最强，本项目团队和审批功能较全。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-22"
       }
     },
     {
@@ -11576,8 +11576,8 @@
       "models": [],
       "first_seen": "2026-11-01",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 2259,
+      "notes": "增量刷新 2026-12-22：★2259，最近推送 2026-12-20",
       "analysis": {
         "depth": "full",
         "core_tech": "构建在 CopilotKit 的 OpenBot（自托管 Agent 平台）之上，TypeScript、Rust、Python；线程和记忆需要 CopilotKit Intelligence 项目（免费）；有 evals/ 评测。",
@@ -11597,7 +11597,7 @@
           "目前主要能读 Gmail 和日历"
         ],
         "comparison": "和 open-duet-anil-matcha 同名但不同项目：CopilotKit 版重主动性和个人事务，Anil-matcha 版重多 Agent 团队。和 dsh-superagent-prototype 的「少占注意力」理念相通。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-22"
       }
     },
     {
@@ -11618,8 +11618,8 @@
       "models": [],
       "first_seen": "2026-10-31",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 33069,
+      "notes": "增量刷新 2026-12-22：★33069，最近推送 2026-12-22，最新 Release v0.1.213（2026-12-20）",
       "analysis": {
         "depth": "full",
         "core_tech": "Electron 桌面应用加 127.0.0.1 上的 harness 服务器（server/ 下 2700+ 个文件）；bot 实际运行本机的 claude、codex、grok CLI；提供云端 Linux 桌面、隔离的本地 VM 或本机电脑三种执行环境；有 Cloudflare relay 和 companion。",
@@ -11639,7 +11639,7 @@
           "功能多、迭代快（0.1.151），稳定性待观察"
         ],
         "comparison": "和 open-duet-anil-matcha 相比，openmausbot 的聊天应用体验和 VM 更成熟。和 anymodelbot 相比，后者走模型网关加国内 IM，openmausbot 走本机 CLI 加虚拟电脑。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-22"
       }
     },
     {
@@ -15561,8 +15561,8 @@
       "models": [],
       "first_seen": "2026-11-07",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 716,
+      "notes": "增量刷新 2026-12-22：★716，最近推送 2026-12-22，最新 Release v0.25.1（2026-12-22）",
       "analysis": {
         "depth": "full",
         "core_tech": "Electron 加 TypeScript 的桌面 AI 视频工作台（macOS、Windows）；内置 MCP 服务器；可接 Seedance、Kling、Wan、Hailuo、Nano Banana、GPT Image 等，经 APIMart、Kie.ai、火山、ModelScope、OpenAI 兼容接口或本地 ComfyUI；AGPL-3.0（v0.18.1 及以前为 Apache）。",
@@ -15581,7 +15581,7 @@
           "有赞助商推广（README 已披露）"
         ],
         "comparison": "和 claude-make-an-anime、huashu-motion 相比，nomi 有 GUI 和时间线，更适合人机协作。和 jianying-ai-mcp 相比，一个自建编辑器，一个复用剪映。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-22"
       }
     },
     {
@@ -15603,8 +15603,8 @@
       "models": [],
       "first_seen": "2026-11-09",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 1232,
+      "notes": "增量刷新 2026-12-22：★1232，最近推送 2026-12-01，最新 Release compiled-skills-2026-12-02（2026-12-01）",
       "analysis": {
         "depth": "full",
         "core_tech": "技能集合（无代码语言标注）：norman-fig2ppt、norman-paper-reading、norman-research-idea、norman-paper2ppt、norman-humanize 等。",
@@ -15625,7 +15625,7 @@
           "个人维护，没有评测"
         ],
         "comparison": "和 catalex（论文写作 App）、janestreet-agent-skills（辅导）互补。和 teachable-figures 都偏教育和科研，但 Norman 偏研究生产力。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-22"
       }
     },
     {
@@ -15750,8 +15750,8 @@
       "models": [],
       "first_seen": "2026-10-31",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 251,
+      "notes": "增量刷新 2026-12-22：★251，最近推送 2026-12-19，最新 Release v0.3.1（2026-11-10）",
       "analysis": {
         "depth": "full",
         "core_tech": "Agent 插件和技能（Claude Code、Codex、Cursor、Copilot、Gemini 等），可在 ChatGPT Project 中使用，也可脱离 AI 使用（单个 Python 文件引擎）；有 evals 和 benchmarks；MIT。",
@@ -15771,7 +15771,7 @@
           "README 带有咨询预约链接（商业导流）"
         ],
         "comparison": "和 astryx（现成组件库）相比，OpenDesigner 为每个项目定制设计系统。和 unslop（agent-eng）都做 UI 审计，OpenDesigner 更系统化，unslop 更轻、更偏审美。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-22"
       }
     },
     {
@@ -17982,8 +17982,8 @@
       "models": [],
       "first_seen": "2026-11-01",
       "origin": "bookmark",
-      "stars": null,
-      "notes": null,
+      "stars": 2951,
+      "notes": "增量刷新 2026-12-22：★2951，最近推送 2026-12-22，最新 Release v26.12.6（2026-12-18）",
       "analysis": {
         "depth": "full",
         "core_tech": "Zig 后端（不依赖 Python）加 Swift macOS 应用，基于 MLX；兼容 OpenAI、Anthropic、Ollama API，监听 localhost:11234；也有 NVIDIA 的 Linux 构建和 iPhone 版。",
@@ -18003,7 +18003,7 @@
           "许可证在 GitHub 上标为 NOASSERTION（README 称 MIT）"
         ],
         "comparison": "和 ferrite、kimi-k3-in-c 相比，mlx-serve 最偏实用，覆盖模态也最广。和 nomi 等视频工具可以配合，做本地生成。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-22"
       }
     },
     {
@@ -18026,8 +18026,8 @@
       ],
       "first_seen": "2026-11-07",
       "origin": "bookmark",
-      "stars": null,
-      "notes": null,
+      "stars": 59,
+      "notes": "增量刷新 2026-12-22：★59，最近推送 2026-11-02",
       "analysis": {
         "depth": "full",
         "core_tech": "Claude Code 技能和插件（-noimage 分支）：用 Swift 的 Core Graphics、Core Text、Metal 着色器和粒子、AVFoundation 导出、Swift 合成器；用 Ruby 协调并写场景描述；用本地 Python 做音频分析、分轨、抠图和混音。",
@@ -18046,7 +18046,7 @@
           "作者自己说测试次数不多"
         ],
         "comparison": "和 huashu-motion 都是代码生成动效加配乐：本项目由音乐驱动画面，huashu 由画面驱动配乐。和 claude-make-an-anime（同作者、依赖生成模型）形成对照。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-22"
       }
     },
     {
@@ -18070,8 +18070,8 @@
       ],
       "first_seen": "2026-10-31",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 308,
+      "notes": "增量刷新 2026-12-22：★308，最近推送 2026-10-30",
       "analysis": {
         "depth": "full",
         "core_tech": "把 NES 的 6502 CPU、2KB 工作 RAM 和卡带程序 ROM 编译进标准 Qwen3_5ForCausalLM（Qwen3.5-4B）检查点；复用 Qwenputer 的 q35 编译器；Python、numpy、numba，可以在 transformers 中运行。",
@@ -18090,7 +18090,7 @@
           "许可证为 NOASSERTION（pyproject 写的是 MIT）"
         ],
         "comparison": "和权重空间编程-mit 同属「在权重里编程」的研究方向。和 axiom-stacks 一样是前沿研究展示，不是实用工具。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-22"
       }
     },
     {
@@ -20262,8 +20262,8 @@
       "models": [],
       "first_seen": "2026-10-26",
       "origin": "bookmark",
-      "stars": null,
-      "notes": null,
+      "stars": 644,
+      "notes": "增量刷新 2026-12-22：★644，最近推送 2026-12-10，最新 Release v2.24.0（2026-12-10）",
       "analysis": {
         "depth": "full",
         "core_tech": "Android TV 启动器（Java）加 LG webOS、Samsung Tizen 版本，另有 PC 插件（JS、Python）、手机伴侣 App 和原生 MCP 服务；APK 有签名；README 写的是 MIT，GitHub 识别为 NOASSERTION。",
@@ -20283,7 +20283,7 @@
           "库内摘要里的「AI TUI/MCP」只是附加功能，核心是电视启动器"
         ],
         "comparison": "库内没有同类项目。和 duodesk 都做多设备联动：duodesk 偏生产力，本项目偏客厅娱乐。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-22"
       }
     },
     {
@@ -24393,6 +24393,460 @@
         ],
         "comparison": "与同规格 30B-A3B 稀疏 MoE 开源模型同台竞争，适合本地高速 Agent 与代码辅助场景。",
         "researched_at": "2026-12-21"
+      }
+    },
+    {
+      "id": "google-gemini-skills",
+      "name": "Gemini API Skills (google-gemini/gemini-skills)",
+      "summary": "Google 官方开源的 Gemini API、SDK 与多模态交互 Agent Skills 仓库，覆盖 Gemini 4 Live、Nano Banana 3、Lyria 4 与 Genie 4，降低编码 Agent 调用过时 API 的错误率。",
+      "category": "agent-eng",
+      "subcategory": "dev-efficiency",
+      "tags": [
+        "开源",
+        "agent-skills",
+        "google",
+        "gemini",
+        "sdk规范"
+      ],
+      "source_url": "https://github.com/google-gemini/gemini-skills",
+      "preview_url": null,
+      "post_url": "https://x.com/leaf_sanren/status/2135002346195431880",
+      "author": "google-gemini / leaf_sanren",
+      "models": [
+        "Gemini 4"
+      ],
+      "first_seen": "2026-12-22",
+      "origin": "bookmark",
+      "stars": 7696,
+      "notes": "星标查询于 2026-12-22（765 forks，Python，Apache-2.0，最近推送 2026-12-18）。与已收录的 google-gemini/demolab 及 google/skills 构成 Google 官方 Agent Skills 三件套，按开放 Agent Skills 标准编写，可直接供其他编码智能体吸收适配。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "开放 Agent Skills 标准 + Gemini API / SDK 官方最佳实践与版本化交互指南。",
+        "method": "针对 LLM 训练截止日期导致的 API 知识滞后问题，将最新多模态模型（Gemini 4 Live、Nano Banana 3、Lyria 4、Genie 4）的调用规范与避坑点封装为可按需加载的模块化 Skill。",
+        "features": [
+          "覆盖 6 个官方 API 与多模态交互技能，同步最新 SDK 约定",
+          "遵循开放 Agent Skills 标准，可跨 Gemini 与其他编码智能体复用"
+        ],
+        "highlights": [
+          "由 Google 官方团队维护且采用 Apache-2.0 协议，直接解决编码 Agent 写错旧版 Gemini SDK 的高频痛点"
+        ],
+        "limitations": [
+          "技能内容强绑定 Google Gemini 生态 API，跨云或非 Gemini 项目需剥离专用工具调用部分"
+        ],
+        "comparison": "相较于偏重官方 Demo 工作流（deep-research、视差网页等）的 google-gemini/demolab，本库更聚焦底层 API 与 SDK 正确调用。",
+        "researched_at": "2026-12-22"
+      }
+    },
+    {
+      "id": "google-agent-skills",
+      "name": "Google Agent Skills (google/skills)",
+      "summary": "Google 全家桶官方 Agent Skills 总库（涵盖 Google Cloud 与 Vertex AI 等），支持通过 npx skills add google/skills 一键安装到多款编码智能体。",
+      "category": "agent-eng",
+      "subcategory": "dev-efficiency",
+      "tags": [
+        "开源",
+        "agent-skills",
+        "google",
+        "google-cloud",
+        "vertex-ai"
+      ],
+      "source_url": "https://github.com/google/skills",
+      "preview_url": "https://skills.sh/google/skills",
+      "post_url": "https://x.com/leaf_sanren/status/2135002346195431880",
+      "author": "google / leaf_sanren",
+      "models": [
+        "Gemini 4"
+      ],
+      "first_seen": "2026-12-22",
+      "origin": "bookmark",
+      "stars": 26544,
+      "notes": "星标查询于 2026-12-22（2,228 forks，Python，Apache-2.0，最近推送 2026-12-22）。原分散的 vertex-ai 等技能已整合迁移至此总库，支持项目级与全局级一键安装。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Agent Skills（agentskills.io）开放规范 + skills.sh CLI 分发体系。",
+        "method": "将 Google Cloud、Vertex AI 等产品的工程 SOP、配置约定与验收流程标准化为可发现、可按需安装的多智能体技能包。",
+        "features": [
+          "支持 npx skills add google/skills 交互式选择单个或全部技能并指定目标 Agent",
+          "涵盖 Google Cloud 与 Vertex AI 等核心云产品的官方维护技能"
+        ],
+        "highlights": [
+          "超 2.6 万星标且持续高频更新，代表大厂官方将产品文档升级为“Agent 可执行 SOP”的行业趋势"
+        ],
+        "limitations": [
+          "体量较大，按需挑选子技能比全量安装更节省上下文窗口"
+        ],
+        "comparison": "相比聚焦 Gemini SDK 的 google-gemini/gemini-skills，google/skills 是覆盖 Google 全栈云与产品生态的官方总目录。",
+        "researched_at": "2026-12-22"
+      }
+    },
+    {
+      "id": "gemini-pstack",
+      "name": "gemini-pstack",
+      "summary": "将 Poteto 的 pstack（v0.15.51）云端原生适配为 Gemini App 多文件用户技能，内置 24 条工程原则、4 类验证证据、持久化看板与 review-loop 常驻 PR 审查。",
+      "category": "agent-eng",
+      "subcategory": "dev-efficiency",
+      "tags": [
+        "开源",
+        "gemini-app",
+        "pstack",
+        "代码审查",
+        "工程工作流"
+      ],
+      "source_url": "https://github.com/klarkxy/gemini-pstack",
+      "preview_url": null,
+      "post_url": "https://x.com/klarkxy/status/2134946840466645479",
+      "author": "klarkxy",
+      "models": [
+        "Gemini"
+      ],
+      "first_seen": "2026-12-22",
+      "origin": "bookmark",
+      "stars": 163,
+      "notes": "星标查询于 2026-12-22（12 forks，Python，MIT，最近推送 2026-12-22）。支持在 Gemini App 对话中发一句话自动读取 INSTALL.md 完成 39 文件技能解包、5 项环境自检与安装，并可启动 review-loop 作为持续 PR Reviewer。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Gemini App 多文件用户技能体系 + 24 条 pstack 工程原则 + diff3 -m 三路无损技能升级。",
+        "method": "把原本面向 Cursor/本地 CLI 的 pstack 工程工作流改造为云端沙箱友好的 39 文件技能包，内置 Prove It Works 四类验证证据、跨回合会话看板与统一 PR/Issue 审查循环。",
+        "features": [
+          "对话内一句话自动解包安装 39 文件技能并执行 5 项环境自检",
+          "支持 review-loop 常驻 PR 审查与基于 diff3 -m 保留本地定制的技能升级"
+        ],
+        "highlights": [
+          "将低成本编码模型写代码与 Gemini App 任务模式长时审查解耦，形成实用的人机分工闭环"
+        ],
+        "limitations": [
+          "深度依赖 Gemini App 技能机制与沙箱环境，升级维护需跟踪上游 pstack 变更"
+        ],
+        "comparison": "相比原版 cursor/plugins pstack，本仓库专门解决了 Gemini App 云端沙箱持久化、自检安装与本地定制保留问题。",
+        "researched_at": "2026-12-22"
+      }
+    },
+    {
+      "id": "gaussian-splat-lite",
+      "name": "Gaussian Splat Lite 2.0",
+      "summary": "面向 Three.js 的开源高性能 3D Gaussian Splatting（3DGS）渲染器，支持 WebGPU/WebGL2、可编程着色器修改器、GPU 排序拾取与多级 LOD 流式 RAD/SOG 场景。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "3dgs",
+        "three.js",
+        "webgpu",
+        "渲染器"
+      ],
+      "source_url": "https://github.com/WilliamLiu-1997/Gaussian-Splat-Lite",
+      "preview_url": "https://gaussian-splat-lite.vercel.app/examples/",
+      "post_url": "https://x.com/lyzzz97/status/2134907850631921868",
+      "author": "WilliamLiu-1997 / lyzzz97",
+      "models": [],
+      "first_seen": "2026-12-22",
+      "origin": "bookmark",
+      "stars": 1070,
+      "notes": "星标查询于 2026-12-22（112 forks，JavaScript，Apache-2.0，最近推送 2026-12-22）。2.0 版本新增可编程着色器修改器、GPU 排序与拾取、程序化高斯泼溅及 WebGPU/WebGL2 双后端，并附带 RAD/SOG 多 LOD 场景转换器。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Three.js + WebGPU/WebGL2 双后端 + GPU 侧高斯排序/拾取 + 多级 LOD 流式 RAD/SOG 格式。",
+        "method": "将 3DGS 渲染管线深度融入 Three.js 生态，把排序与射线拾取下沉到 GPU，同时提供可编程 Shader Modifier 与离线流式转换工具以支撑大场景浏览器加载。",
+        "features": [
+          "支持 WebGPU 与 WebGL2 双渲染后端及 GPU 加速排序与交互拾取",
+          "提供可编程着色器修改器、程序化高斯泼溅与多 LOD 流式场景转换器"
+        ],
+        "highlights": [
+          "Apache-2.0 协议且原生契合 Three.js，兼顾交互拾取与流式 LOD，非常适合 Web 3D 游戏与虚拟空间展示"
+        ],
+        "limitations": [
+          "WebGPU 在老旧移动端浏览器兼容性仍有限，需依赖 WebGL2 回退路径并注意显存预算"
+        ],
+        "comparison": "相比早期仅支持静态点云展示的浏览器 3DGS 查看器，2.0 提供了面向游戏/互动应用的着色器扩展、拾取与流式 LOD 能力。",
+        "researched_at": "2026-12-22"
+      }
+    },
+    {
+      "id": "opengame-gui",
+      "name": "OpenGame Game UI (GUI)",
+      "summary": "面向新一代游戏创作者与编程智能体的游戏 UI 参考库，收录 15,000+ 条源自 1,500+ 经典游戏的界面与交互片段，免费免账号提供 MCP、CLI 与 API。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "游戏ui",
+        "mcp",
+        "cli",
+        "参考素材库",
+        "agent工具"
+      ],
+      "source_url": "https://opengame.io/gui",
+      "preview_url": "https://opengame.io/gui",
+      "post_url": "https://x.com/0xRishi/status/2135016470954271008",
+      "author": "0xRishi / OpenGame",
+      "models": [],
+      "first_seen": "2026-12-22",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "2026-12-22 收录自 X 书签（推文 2,564 赞）。主打解决“网页游戏 UI 过于像普通网站”的质感问题，免费无限制提供 MCP、CLI 与 API 供编程智能体直接检索游戏加载页、新手引导、菜单与 HUD 参考。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "大规模结构化游戏 UI 截图/片段索引 + 免鉴权 MCP / CLI / HTTP API 接口。",
+        "method": "将 1,500+ 款经典游戏的加载界面、菜单、HUD 与交互动效拆解为 15,000+ 可检索参考素材，并直接暴露为 Agent 可调用的 MCP/CLI 工具。",
+        "features": [
+          "15,000+ 游戏 UI 参考素材与交互片段，支持收藏夹整理",
+          "免费免注册、无调用限制的 MCP、CLI 与 API 接口"
+        ],
+        "highlights": [
+          "把传统美术/策划人肉翻参考图网站的流程直接 MCP 化，让编码 Agent 生成游戏 HUD 时有真实主机级参考基准"
+        ],
+        "limitations": [
+          "为在线托管服务而非开源自托管仓库，素材版权归属与长期免费可用性依赖平台维护"
+        ],
+        "comparison": "类似游戏界的 Mobbin / Game UI Database，但原生面向 Coding Agent 开放免费 MCP 与 CLI。",
+        "researched_at": "2026-12-22"
+      }
+    },
+    {
+      "id": "4trix-3dgs",
+      "name": "4trix 3DGS",
+      "summary": "单张人像照片实时生成 3DGS 人物模型服务，强调完整保留头发、衣物与真实几何结构，面向真实场景应用并提供在线免费体验。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "3dgs",
+        "单图3d",
+        "数字人",
+        "4dgs",
+        "在线工具"
+      ],
+      "source_url": "https://4trix.cn/model-release/",
+      "preview_url": "https://4trix.cn/#work",
+      "post_url": "https://x.com/iLtVG6W3MC77726/status/2135217079754367413",
+      "author": "4trix / iLtVG6W3MC77726",
+      "models": [],
+      "first_seen": "2026-12-22",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "2026-12-22 收录自 X 书签。展示从单张人像照片实时生成保留发丝、服饰褶皱与几何结构的 3DGS 人物资产，暂未公开 GitHub 开源权重或推理代码。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "单视图前馈 3D Gaussian Splatting 人体/人像重建管线。",
+        "method": "无需多视角摄影棚扫描，直接以单张肖像作为输入预测 3DGS 人物表示，以降低真实感数字人资产制作门槛。",
+        "features": [
+          "单张人像输入即可实时生成 3DGS 人物",
+          "支持在线免费体验并保留头发、衣物等高频细节"
+        ],
+        "highlights": [
+          "相比昂贵的多机位 3D 扫描阵，单图实时出 3DGS 人物对独立游戏 NPC 与虚拟形象原型极具吸引力"
+        ],
+        "limitations": [
+          "目前仅提供在线体验入口，未开源模型权重、拓扑绑定与商用导出协议需进一步确认"
+        ],
+        "comparison": "与开源参数化人体生态 Google GNM 不同，4trix 更偏重端到端单图 3DGS 视觉外观快速生成。",
+        "researched_at": "2026-12-22"
+      }
+    },
+    {
+      "id": "fxtwitter-api",
+      "name": "FxTwitter / FxEmbed",
+      "summary": "开源 X/Twitter 与 Bluesky 媒体嵌入服务及免费只读公开 API（每 IP 约 1000 req/min），免登录免 Cookie 即可让 Agent 读取推文正文、媒体直链与 X Article。",
+      "category": "agent-eng",
+      "subcategory": "dev-efficiency",
+      "tags": [
+        "开源",
+        "twitter-api",
+        "x-article",
+        "agent数据获取",
+        "typescript"
+      ],
+      "source_url": "https://github.com/FixTweet/FxTwitter",
+      "preview_url": "https://docs.fxembed.com/api/introduction/",
+      "post_url": "https://x.com/dotey/status/2134778081307173318",
+      "author": "FixTweet / dotey / GeekCatX",
+      "models": [],
+      "first_seen": "2026-12-22",
+      "origin": "bookmark",
+      "stars": 6389,
+      "notes": "星标查询于 2026-12-22（336 forks，TypeScript，MIT，最近推送 2026-12-22）。宝玉（@dotey，4,187 赞）与 @GeekCatX 均推荐作为 Agent 无登录、无 Cookie 安全读取公开 X 帖子及 X Article 的轻量方案（实测与 ffdm 搭配可下载文章视频）。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "TypeScript 边缘代理服务 + 结构化 JSON API（api.fxtwitter.com）+ 媒体/长文解析。",
+        "method": "最初用于修复 Discord/Telegram 上的 X/Bluesky 富媒体嵌入，同时暴露公开只读 JSON 接口，绕开昂贵的官方 X API 付费门槛与账号风控风险。",
+        "features": [
+          "免登录、免 Cookie 读取公开推文、引用帖、图片/视频直链与 X Article",
+          "公开接口限额宽松（据分享每 IP 每分钟约 1000 次请求），支持 MIT 协议自托管"
+        ],
+        "highlights": [
+          "几乎是当前 AI Agent 读取 X 链接最省心且不伤个人账号的只读方案"
+        ],
+        "limitations": [
+          "仅支持公开推文只读，无法读取私密书签、受保护账号或完整评论树"
+        ],
+        "comparison": "相比浏览器自动化抓取，FxTwitter API 极快且零账号风控；但遇到需要登录态的书签或深层评论串时仍需配合浏览器 MCP。",
+        "researched_at": "2026-12-22"
+      }
+    },
+    {
+      "id": "liquidlilly-stack",
+      "name": "LiquidLilly (LiquidLilly-stack)",
+      "summary": "基于 LFM3-Audio-2B + Caramel-2 的本地全双工语音对话栈，80ms 级音频处理并支持随时打断插嘴，INT8 量化实测仅需 5.2 GiB 显存即可离线运行。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "全双工语音",
+        "端侧模型",
+        "语音助手",
+        "int8量化"
+      ],
+      "source_url": "https://github.com/mahiatlinux/LiquidLilly-stack",
+      "preview_url": "https://huggingface.co/mahiatlinux/LiquidLilly1",
+      "post_url": "https://x.com/Lovislexus/status/2134907219011330356",
+      "author": "mahiatlinux / Lovislexus",
+      "models": [
+        "LFM3-Audio-2B",
+        "Caramel-2"
+      ],
+      "first_seen": "2026-12-22",
+      "origin": "bookmark",
+      "stars": 186,
+      "notes": "星标查询于 2026-12-22（14 forks，Python，MIT，最近推送 2026-12-21）。作者在 RTX 5060 Ti 实测 INT8 量化占用 5.2 GiB 显存、M4 MacBook Air 也可跑通；作者在原帖与 README 坦承 v1 属低预算实验版，可能漏接短问候、复述问题或截断词尾。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "LFM3-Audio-2B + Caramel-2 全双工端到端语音架构 + INT8 量化 + 浏览器实时语音客户端。",
+        "method": "以每 80 毫秒为单位流式处理双工音频帧，使模型在发声的同时持续监听用户打断与纠偏，并开源完整浏览器客户端、推理脚本、INT8 量化代码及 Hugging Face 权重。",
+        "features": [
+          "完全离线本地运行，无需 API 费用，支持边说边听与句中随时打断",
+          "INT8 量化显存低至约 5.2 GiB，附带浏览器对话界面与完整推理/量化代码"
+        ],
+        "highlights": [
+          "用消费级显卡和轻薄本就能复现端侧全双工语音通话体验，MIT 协议便于二次实验"
+        ],
+        "limitations": [
+          "作者明确标注 v1 为小算力实验版本，存在漏识别简短问候、重复提问或吞尾音等质量短板"
+        ],
+        "comparison": "相比传统 ASR + LLM + TTS 串行语音管线，LiquidLilly 直接探索端侧原生全双工打断，显存门槛远低于重型全双工大模型。",
+        "researched_at": "2026-12-22"
+      }
+    },
+    {
+      "id": "mozilla-translations",
+      "name": "Firefox Translations (mozilla/translations)",
+      "summary": "Mozilla 开源的端侧神经机器翻译训练管线与极速 CPU 推理引擎（兼容 Bergamot Translator），纯 CPU 本地离线运行即可提供高吞吐、高质量翻译。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "机器翻译",
+        "cpu推理",
+        "端侧ai",
+        "mozilla"
+      ],
+      "source_url": "https://github.com/mozilla/translations",
+      "preview_url": "https://mozilla.github.io/translations/model-registry/",
+      "post_url": "https://x.com/maruru_289/status/2134851450044067939",
+      "author": "mozilla / maruru_289",
+      "models": [
+        "Bergamot"
+      ],
+      "first_seen": "2026-12-22",
+      "origin": "bookmark",
+      "stars": 479,
+      "notes": "星标查询于 2026-12-22（74 forks，C++，MPL-2.0，最近推送 2026-11-27）。驱动 Firefox 内置离线翻译功能，提供公开 Model Registry 与兼容 bergamot-translator 的轻量高速模型。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "C++ / Marian 架构蒸馏神经机器翻译 + Bergamot CPU SIMD 极速推理 + MPL-2.0 公开模型注册表。",
+        "method": "通过教师-学生蒸馏与 INT8/SIMD CPU 算子优化，将多语种神经翻译模型压缩到浏览器与普通 CPU 可毫秒级离线推理的规模，并完整开源训练管线。",
+        "features": [
+          "纯 CPU 离线运行速度极快、零云端隐私泄露，覆盖多语种公开模型库",
+          "完整开源数据清洗、蒸馏训练管线与兼容 Bergamot 的本地推理权重"
+        ],
+        "highlights": [
+          "相比动辄需要 GPU 的大模型翻译，纯 CPU 极速推理非常适合高频网页/文档/本地 Agent 批量翻译前置步骤"
+        ],
+        "limitations": [
+          "专注常规句段翻译，在长文档上下文一致性、术语风格改写与复杂文学润色上不如大参数 LLM"
+        ],
+        "comparison": "相比云端翻译 API 或本地 7B+ LLM，Firefox Translations 在纯 CPU 吞吐、内存占用和隐私性上优势显著。",
+        "researched_at": "2026-12-22"
+      }
+    },
+    {
+      "id": "muse-glimmer-1-5-30b-gguf",
+      "name": "Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+      "summary": "面向低配显卡（如 8GB 显存 RTX 3060）优化的 30B 参数无审查模型 GGUF 量化权重发布，主打端侧低显存可运行与极低拒答率。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源权重",
+        "gguf",
+        "本地部署",
+        "量化模型",
+        "huggingface"
+      ],
+      "source_url": "https://huggingface.co/aimlapi/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+      "preview_url": "https://huggingface.co/aimlapi/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+      "post_url": "https://x.com/27_bishal/status/2134821068292637075",
+      "author": "aimlapi / 27_bishal",
+      "models": [
+        "Muse-Glimmer-1.5-30B"
+      ],
+      "first_seen": "2026-12-22",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "2026-12-22 收录自 X 书签。发布方与推文称已在 RTX 3060 上测试、提供适配 8GB 硬件的小体积量化版并几乎零拒答（相关效果与质量保留均为发布方自述）。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "30B 模型 GGUF 低比特量化（llama.cpp 生态兼容）。",
+        "method": "对 Muse-Glimmer-1.5-30B-Uncensored 进行多种低比特 GGUF 量化封装，使 8GB 级消费级 GPU/内存设备也能通过 llama.cpp / Ollama 等本地引擎加载。",
+        "features": [
+          "提供多档小体积 GGUF 量化，面向 RTX 3060 等 8GB 入门硬件",
+          "主打低拒答率（uncensored）与本地离线部署"
+        ],
+        "highlights": [
+          "降低了 30B 级模型在消费级单卡上的尝鲜门槛"
+        ],
+        "limitations": [
+          "极低比特量化在长上下文推理与代码精度上通常存在明显退化，且无审查权重需使用者自行做好合规与安全边界控制"
+        ],
+        "comparison": "与通用 Qwen/Llama GGUF 社区量化类似，差异点在于基于 Muse-Glimmer 1.5 Uncensored 变体并针对 8GB 档位打包。",
+        "researched_at": "2026-12-22"
+      }
+    },
+    {
+      "id": "anti-rattle",
+      "name": "Anti-Rattle & FerroTorch",
+      "summary": "针对 Anthropic Rattle/AnTT 推出的开源替代实验栈（含配套 Rust 深度学习框架 nanogenomic/ferrotorch），采用自定义限制性协议 NAO-Copyleft-1.3。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "rust",
+        "rattle替代",
+        "深度学习框架",
+        "实验项目"
+      ],
+      "source_url": "https://github.com/nanogenomic/anti-rattle",
+      "preview_url": "https://github.com/nanogenomic/ferrotorch",
+      "post_url": "https://x.com/nanogenomic/status/2134876654635749443",
+      "author": "nanogenomic / Ligandal",
+      "models": [],
+      "first_seen": "2026-12-22",
+      "origin": "bookmark",
+      "stars": 30,
+      "notes": "星标查询于 2026-12-22（2 forks，Python，license: NOASSERTION / LicenseRef-NAO-Copyleft-1.3，最近推送 2026-12-21）；配套仓库 nanogenomic/ferrotorch（25★，Rust）宣称作 PyTorch/TF 替代。注意其自定义协议对特定商业机构设限，不属于 OSI 标准开源协议。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "Anti-Rattle + e/accTT + FerroTorch（Rust 张量/训练栈）。",
+        "method": "作为对 Anthropic Rattle/AnTT 生态的针锋相对替代方案，试图提供不受限制的 Agent 编码优化与 Rust 深度学习替代栈。",
+        "features": [
+          "包含 Anti-Rattle 与配套 Rust 框架 FerroTorch（nanogenomic/ferrotorch）",
+          "主打高性能、无保守限制的 Agent 编码与训练工具链（作者自述）"
+        ],
+        "highlights": [
+          "反映了开源社区围绕 Rattle/AnTT 规范路线分歧的实时博弈"
+        ],
+        "limitations": [
+          "仓库尚处极早期（30★/25★），工程成熟度与真实基准尚待独立验证",
+          "采用自定义限制性协议 LicenseRef-NAO-Copyleft-1.3，商业或团队集成前需审慎评估法务风险"
+        ],
+        "comparison": "相比社区中基于 Rattle 的实验项目（如 ZeroChrome），Anti-Rattle 走的是对抗与全栈替换路线，但目前生态与验证远不如主流 PyTorch/Rust 生态成熟。",
+        "researched_at": "2026-12-22"
       }
     }
   ]

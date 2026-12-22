@@ -764,3 +764,19 @@
 | [weird-silicon (ShaperNet.otf)](https://github.com/alesha-pro/weird-silicon) | `other` | 534★ | NOASSERTION | 1.27 MiB 纯 `.otf` OpenType GSUB 字体神经网络（关 JS 可跑），含多项怪奇硬件 AI 实验 |
 | [Qwen4-8G-Turbo](https://github.com/appergb/Qwen4-8G-Turbo) | `llm-tools` | 86★ | NOASSERTION | 8GB VRAM 35B 便携本地引擎发布（186.67 tok/s 自报；当前仅便携包，源码待开源） |
 | [Nemotron-Labs-Cascade-3-30B-A3B](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B) | `llm-tools` | HF | 见模型卡 | NVIDIA 30B 总参 / 3B 激活稀疏 MoE 开放权重 |
+
+### 2026-12-22 晚间定时巡检增量
+
+| 项目 | 分类 | Stars | 协议 | 核心定位与要点 |
+| --- | --- | --- | --- | --- |
+| Google Agent Skills (google/skills) | agent-eng / dev-efficiency | 26544★ | Apache-2.0 | Google 全家桶 Agent Skills 官方总库（含 Cloud/Vertex AI） |
+| Gemini API Skills | agent-eng / dev-efficiency | 7696★ | Apache-2.0 | Gemini 4/Nano Banana 3/Lyria 4/Genie 4 官方 SDK 技能库 |
+| FxTwitter / FxEmbed | agent-eng / dev-efficiency | 6389★ | MIT | 免登录免 Cookie 读取公开 X 推文与 X Article 的开源 API |
+| Gaussian Splat Lite 2.0 | game | 1070★ | Apache-2.0 | Three.js WebGPU/WebGL2 3DGS 渲染器，支持着色器扩展与流式 LOD |
+| Firefox Translations | llm-tools | 479★ | MPL-2.0 | Mozilla 开源极速纯 CPU 离线神经机器翻译引擎与训练管线 |
+| LiquidLilly | llm-tools | 186★ | MIT | 5.2 GiB 显存本地全双工可打断语音助手（LFM3-Audio-2B + Caramel-2） |
+| gemini-pstack | agent-eng / dev-efficiency | 163★ | MIT | Poteto pstack 的 Gemini App 39 文件云端技能适配与常驻 PR 审查 |
+| Anti-Rattle & FerroTorch | llm-tools | 30★ | NAO-Copyleft-1.3 | Rattle/AnTT 开源替代实验栈及配套 Rust 框架（限制性协议） |
+| OpenGame Game UI (GUI) | game | - | 免费在线/MCP | 15,000+ 经典游戏 UI 参考库，免账号免费开放 MCP/CLI/API |
+| 4trix 3DGS | game | - | 在线体验 | 单张人像照片实时生成保留发丝与衣物的 3DGS 人物模型 |
+| Muse-Glimmer-1.5-30B-GGUF | llm-tools | - | Hugging Face | 面向 8GB 显存/RTX 3060 的 30B 无审查模型低比特 GGUF 量化 |
