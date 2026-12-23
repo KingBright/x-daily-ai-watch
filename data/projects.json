@@ -2,16 +2,16 @@
   "meta": {
     "generated_at": "2026-12-23",
     "timezone": "Asia/Shanghai",
-    "projects_total": 537,
+    "projects_total": 539,
     "category_counts": {
       "game": 112,
-      "agent-eng": 204,
-      "llm-tools": 147,
+      "agent-eng": 205,
+      "llm-tools": 148,
       "other": 74
     },
     "subcategory_counts": {
       "dev-efficiency": 104,
-      "phone-computer-use": 40,
+      "phone-computer-use": 41,
       "agent-fleet": 60
     },
     "origin_counts": {
@@ -20,11 +20,11 @@
       "daily-digest": 232,
       "bookmark+daily-digest": 14,
       "daily-digest+reply-on-popular-post": 5,
-      "user-request": 2,
+      "user-request": 4,
       "user-request+bookmark": 1
     },
     "analysis_counts": {
-      "full": 421,
+      "full": 423,
       "light": 116
     },
     "analysis_updated_at": "2026-12-23"
@@ -24896,6 +24896,101 @@
           "定位为无声程序化短片渲染器，不含内置音频与交互式实时编辑器"
         ],
         "comparison": "相比 3AGameFactory 等重型多引擎技能编排框架（依赖 UE5/Unity/Godot/Blender），Ashen Engine 走的是极轻量的自有 Python + moderngl 离屏管线路线，强项在于渲染可控性、阴影偏置技巧与 Agent 单帧门禁；但跨平台与生态成熟度远不及 Blender Python 或 Godot 无头渲染。",
+        "researched_at": "2026-12-23"
+      }
+    },
+    {
+      "id": "carryseed",
+      "name": "Carryseed / Modern Tweaks",
+      "summary": "在 Apple Silicon Mac 上无需 CPU 模拟原生运行未修改的 iOS 用户空间（Metal 直连 GPU），内置本地 MCP server 可让 Claude Code 等 Agent 看屏、读字并操作 iPhone/iPad/Watch/Vision Pro；配合 Modern Tweaks 提供免越狱 iOS tweak 开发测试闭环。",
+      "category": "agent-eng",
+      "subcategory": "phone-computer-use",
+      "tags": [
+        "开源",
+        "ios",
+        "apple-silicon",
+        "metal",
+        "mcp",
+        "computer-use",
+        "iphone控制",
+        "tweak开发",
+        "gpl-3.0"
+      ],
+      "source_url": "https://github.com/everettjf/carryseed",
+      "preview_url": "https://carryseed.com/",
+      "post_url": null,
+      "author": "everettjf",
+      "models": [],
+      "first_seen": "2026-12-23",
+      "origin": "user-request",
+      "stars": 581,
+      "notes": "用户于 2026-12-23 要求补录，来源：MBPM2MAX 桌面微信「我的收藏」· 2026-12-20（吃灰思考）。官网：https://carryseed.com/、https://moderntweaks.com/，安装：brew install --cask everettjf/tap/carryseed。2026-12-23 查询 GitHub API：581 星 / 36 fork，C++，GPL-3.0，建仓 2026-12-13，最新推送 2026-12-23（独立 fork 自 iDroid）。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "GPL-3.0，C++。在 Apple Silicon Mac 上通过原生 ARM64 指令执行未修改的 iOS 用户空间（无需 CPU 模拟），并通过 Metal 直连宿主机 GPU；内置本地 MCP Server 暴露屏幕观测、OCR 读字与多端交互接口（iPhone/iPad/Watch/Vision Pro）。",
+        "method": "基于 iDroid 独立演进，提供 Homebrew Cask 一键安装（brew install --cask everettjf/tap/carryseed）。配套 Modern Tweaks（moderntweaks.com）将免越狱 iOS tweak 的构建、注入与验证封装为闭环工作流，并直接通过 MCP 接入 Claude Code 等 Coding Agent 执行真机/容器级 UI 自动化操作。",
+        "features": [
+          "Apple Silicon Mac 原生运行未修改 iOS 用户空间，无 CPU 模拟开销，Metal 直连 GPU",
+          "内置本地 MCP server，让 Claude Code 等 Agent 看屏、读字并操作 iPhone/iPad/Watch/Vision Pro",
+          "配合 Modern Tweaks 实现免越狱的最新 iOS tweak 开发与测试闭环",
+          "支持 Homebrew Cask 快速安装（everettjf/tap/carryseed）"
+        ],
+        "highlights": [
+          "相比传统 iOS 模拟器或 Appium/WDA 截图方案，原生 ARM64 + Metal 直连与内置 MCP 原语同时打通了性能与 Agent 可操作性",
+          "将过去强依赖越狱设备的 iOS tweak 研发测试流直接带入现代免越狱环境，建仓仅 10 天即获 581 星"
+        ],
+        "limitations": [
+          "仅支持 Apple Silicon Mac 宿主机，跨平台不适用",
+          "GPL-3.0 协议对闭源商业集成有传染性约束，且处于高频早期演进阶段（建仓于 2026-12-13）"
+        ],
+        "comparison": "定位上连接了 iOS 容器/运行环境（类似 iDroid 分支）与移动端 Agent 操控（phone-computer-use），相比纯 ADB/WDA 驱动脚本，Carryseed 直接内置 MCP server 并覆盖 Watch/Vision Pro 等多苹果形态。",
+        "researched_at": "2026-12-23"
+      }
+    },
+    {
+      "id": "freetoken",
+      "name": "FreeToken",
+      "summary": "UC Berkeley 与 MIT 联合开源的端侧 MoE 大模型推理引擎，支持带宽自适应 CPU-GPU 协同、面向 Coding Agent 的语义感知缓存与弹性显存管理，可在消费级硬件上运行千亿参数 MoE 模型。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "moe推理",
+        "端侧部署",
+        "cpu-gpu协同",
+        "显存优化",
+        "agent缓存",
+        "apple-silicon",
+        "apache-2.0"
+      ],
+      "source_url": "https://github.com/FlashML-org/FreeToken",
+      "preview_url": "https://github.com/FlashML-org/FreeToken-Web",
+      "post_url": null,
+      "author": "FlashML-org（UC Berkeley / MIT）",
+      "models": [],
+      "first_seen": "2026-12-23",
+      "origin": "user-request",
+      "stars": 18133,
+      "notes": "用户于 2026-12-23 要求补录，来源：MBPM2MAX 桌面微信「我的收藏」· 2026-11-14（开源星探）。2026-12-23 查询 GitHub API：主仓 FlashML-org/FreeToken 为 18,133 星 / 1,799 fork，Python，Apache-2.0，建仓 2026-07-20，最新推送 2026-12-18；另有 Apple Silicon / Web 分发仓 https://github.com/FlashML-org/FreeToken-Web（96 星 / 21 fork，建仓 2026-07-14，最新推送 2026-12-16）。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Apache-2.0，Python。面向消费级桌面硬件的千亿参数级 MoE（Mixture-of-Experts）推理引擎，核心包括带宽自适应 CPU-GPU 协同调度、面向 Coding Agent 长上下文与多轮调用的语义感知缓存（semantic-aware caching），以及弹性显存管理（elastic VRAM management）。",
+        "method": "利用 MoE 架构稀疏激活特性，根据宿主机 PCIe/内存带宽动态在 CPU 与 GPU 之间切分专家权重与计算任务，并针对 Coding Agent 高重复前缀/工具上下文场景维护语义感知缓存，避免频繁重算与显存 OOM；同时提供 FreeToken-Web（Apple Silicon 生态）扩展分发。",
+        "features": [
+          "带宽自适应 CPU-GPU 协同推理，突破单卡显存容量瓶颈",
+          "面向 Coding Agent 工作流优化的语义感知缓存",
+          "弹性显存管理，支持消费级硬件运行千亿参数 MoE 模型",
+          "提供配套 Apple Silicon 方向仓 FreeToken-Web"
+        ],
+        "highlights": [
+          "主仓已达 18,133 星 / 1,799 fork，是桌面级 MoE 推理赛道高关注度开源项目（Apache-2.0 友好许可）",
+          "明确针对 Coding Agent 的缓存复用与弹性显存问题做系统级优化，契合本地主力编程模型部署场景"
+        ],
+        "limitations": [
+          "实际端到端吞吐高度依赖主机内存通道带宽、PCIe 拓扑与模型稀疏度，非所有 MoE 权重都能无损达到高 tok/s",
+          "FreeToken-Web 仓规模较小（96 星）且无显式 License 字段，选用时需留意版本与许可边界"
+        ],
+        "comparison": "与通用 CPU/GPU 混合推理引擎（llama.cpp、KTransformers 等）相比，FreeToken 更强调带宽自适应调度与面向 Coding Agent 的语义感知缓存，直接瞄准本地运行超大规模 MoE 编程助手的痛点。",
         "researched_at": "2026-12-23"
       }
     }
