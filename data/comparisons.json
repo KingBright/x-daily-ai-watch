@@ -3254,6 +3254,30 @@
         "【核心结论】做 AI 3D 视频首选 vork v0.9.5（更快更稳、自带曝光 QA 与内置 VideoToolbox MP4）；低面风格化阴影贴合可看 Ashen Core 0.1.0rc6（每纹素 f16 caster-slope shadow bias map）；做实时 3D 游戏应将 Sculta v0.4.7 的极速资产生成搭配 Rust + wgpu 等实时引擎；写实与 PBR 影视质量目前仍看 Blender 5.3.1。",
         "【实测环境与口径说明】本专题仅记录已核实的实机数据：vork v0.9.5 在 Mac-Studio（Metal）上完成 120 帧 720p24 湖畔桥景热跑（6.89 s，内置 VideoToolbox MP4 + 曝光 QA）；Ashen Core 0.1.0rc6 在 cube（Windows 11 x64 / Radeon 8060S / Python 3.14.7）上通过 12/12 单测，含 ffmpeg 端到端耗时 12.32 s，裸帧性能在 5.7K tris 为 79.2 FPS、在 60.9K tris 因每帧 CPU 重建缓冲降至 35.0 FPS；Sculta v0.4.7 实测 37 ms（CPU）生成 GLB 与影棚 PNG。因目标平台与产出形态不同，不对异构设备做强行统一排名，而按生产场景给出明确选型。"
       ]
+    },
+    {
+      "key": "daily-2026-12-23",
+      "title": "2026-12-23 每日书签增量对比",
+      "scope": "2026-12-23 X 书签增量项目",
+      "rows": [
+        {
+          "id": "tailfin",
+          "tech": "TypeScript（strict）+ Three.js + WebGPU + 桌面本地启动器",
+          "capability": "浏览器本地全球实景飞行模拟（322 目的地、动态天气、7 机位航拍）",
+          "maturity": "★622（2026-12-23），MIT，活跃迭代",
+          "license": "MIT",
+          "use_case": "WebGPU 大场景地形/大气渲染参考与浏览器轻度观光飞行"
+        },
+        {
+          "id": "vitrine",
+          "tech": "TypeScript + Three.js WebGPU + TSL + GPU 粒子计算 + Agent Skills",
+          "capability": "浏览器实时 3D 交互展馆（Jade Capital / Stormglass 等）与开源 3D Agent Skills",
+          "maturity": "★61（2026-12-23），MIT，在线展馆可玩",
+          "license": "MIT",
+          "use_case": "学习 Three.js WebGPU + TSL 程序化着色器或给编码 Agent 接入 3D 场景技能"
+        }
+      ],
+      "prose": []
     }
   ]
 }

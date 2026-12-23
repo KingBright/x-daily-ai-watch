@@ -795,3 +795,12 @@
 | Blender 5.3.1 | 工业级 DCC / PBR 管线（基准） | 写实/PBR 影视质量行业基准 | GPL | 写实/PBR 影视质量兜底首选 |
 
 注：上述实测数据分别来自对应项目的实际运行环境（Mac-Studio Metal 与 cube Win11 x64），用于按场景选型参考，不做跨硬件口径混比。
+
+## 2026-12-23 每日书签增量对比
+
+范围：2026-12-23 X 书签增量项目
+
+| 项目 id | 技术路线 | 核心能力 | 成熟度 | 开源 | 适用场景 |
+| --- | --- | --- | --- | --- | --- |
+| tailfin | TypeScript（strict）+ Three.js + WebGPU + 桌面本地启动器 | 浏览器本地全球实景飞行模拟（322 目的地、动态天气、7 机位航拍） | ★622（2026-12-23），MIT，活跃迭代 | MIT | WebGPU 大场景地形/大气渲染参考与浏览器轻度观光飞行 |
+| vitrine | TypeScript + Three.js WebGPU + TSL + GPU 粒子计算 + Agent Skills | 浏览器实时 3D 交互展馆（Jade Capital / Stormglass 等）与开源 3D Agent Skills | ★61（2026-12-23），MIT，在线展馆可玩 | MIT | 学习 Three.js WebGPU + TSL 程序化着色器或给编码 Agent 接入 3D 场景技能 |

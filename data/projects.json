@@ -2,9 +2,9 @@
   "meta": {
     "generated_at": "2026-12-23",
     "timezone": "Asia/Shanghai",
-    "projects_total": 539,
+    "projects_total": 541,
     "category_counts": {
-      "game": 112,
+      "game": 114,
       "agent-eng": 205,
       "llm-tools": 148,
       "other": 74
@@ -16,7 +16,7 @@
     },
     "origin_counts": {
       "reply-on-popular-post": 41,
-      "bookmark": 242,
+      "bookmark": 244,
       "daily-digest": 232,
       "bookmark+daily-digest": 14,
       "daily-digest+reply-on-popular-post": 5,
@@ -24,7 +24,7 @@
       "user-request+bookmark": 1
     },
     "analysis_counts": {
-      "full": 423,
+      "full": 425,
       "light": 116
     },
     "analysis_updated_at": "2026-12-23"
@@ -2326,8 +2326,8 @@
       ],
       "first_seen": "2026-11-09",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": "世界数与代码行数来自 README 自述",
+      "stars": 218,
+      "notes": "世界数与代码行数来自 README 自述 ｜ 增量刷新 2026-12-23：★218，最近推送 2026-11-10",
       "analysis": {
         "depth": "full",
         "core_tech": "three.js 加原生 JavaScript，约 140 万行（README 自述）；用 esbuild 压缩、构建纯静态站，无后端；src/ 下有 1230 个文件，对应 471 个世界。",
@@ -2346,7 +2346,7 @@
           "许可证标为 NOASSERTION；要流畅运行需要较好的显卡"
         ],
         "comparison": "和 solstice 对比：solstice 是人工主导的高质量渲染引擎（虚拟化几何加全局光照），portals 是 AI 量产的内容。和 moss-keeper、bee-x9 相比，portals 规模最大，开源也最完整。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-23"
       }
     },
     {
@@ -3294,8 +3294,8 @@
       "models": [],
       "first_seen": "2026-11-08",
       "origin": "bookmark",
-      "stars": null,
-      "notes": null,
+      "stars": 292,
+      "notes": "增量刷新 2026-12-23：★292，最近推送 2026-10-31",
       "analysis": {
         "depth": "full",
         "core_tech": "纯前端 JavaScript 渲染（零依赖、可 file:// 打开），由 Godot 插件 hd2d_scene_tools 移植；另有 Node 18+ 命令行 cli/tb.js 复用同一渲染管线，tools/ 下是 Python（Pillow）材质脚本。",
@@ -3315,7 +3315,7 @@
           "只做建筑这一类资产；atlases.js 约 7.6MB"
         ],
         "comparison": "和 3d-os-scenario-skills 相比，本项目确定性、离线、零成本，但只覆盖像素建筑。和 scenario-blender-plugin 相比，后者走云端生成和 3D 管线，本项目是程序化规则生成。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-23"
       }
     },
     {
@@ -5764,8 +5764,8 @@
       "models": [],
       "first_seen": "2026-11-03",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 48,
+      "notes": "增量刷新 2026-12-23：★48，最近推送 2026-12-23，最新 Release v0.17.0（2026-12-23）",
       "analysis": {
         "depth": "full",
         "core_tech": "Rust 原生桌面应用（GTK3 或 macOS），crates 包括 agent、knowledge、github、git、lsp、syntax、app；底层调用 gh、claude、codex 这几个 CLI。",
@@ -5785,7 +5785,7 @@
           "16 星，个人项目"
         ],
         "comparison": "和 aether 的 PR 审查相比，Perch 在本地、人主导；和 understand-anything 都帮助理解代码，Perch 以 PR 为中心，后者生成整库知识图谱。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-23"
       }
     },
     {
@@ -5810,8 +5810,8 @@
       ],
       "first_seen": "2026-11-09",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": "0.1 公开预览版",
+      "stars": 1,
+      "notes": "0.1 公开预览版 ｜ 增量刷新 2026-12-23：★1，最近推送 2026-12-23",
       "analysis": {
         "depth": "full",
         "core_tech": "SwiftUI 原生 macOS 应用加菜单栏面板；读取本地 Claude Code 和 Codex 会话日志；有 schemas/、hooks/、skills/。",
@@ -5831,7 +5831,7 @@
           "只支持 macOS，只读 Claude Code 和 Codex"
         ],
         "comparison": "和 tokeneconomizer 互补：Hub 负责看清花在哪，TokenEconomizer 负责自动省。和 stroq 都读本地会话，stroq 看安全，Hub 看效率。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-23"
       }
     },
     {
@@ -7878,8 +7878,8 @@
       "models": [],
       "first_seen": "2026-11-02",
       "origin": "bookmark",
-      "stars": null,
-      "notes": null,
+      "stars": 27299,
+      "notes": "增量刷新 2026-12-23：★27299，最近推送 2026-12-23",
       "analysis": {
         "depth": "full",
         "core_tech": "Cursor 官方插件仓库（cursor/plugins）里的 pstack 插件：一组 SKILL.md 技能和 agents（poteto-agent、comment-sicko），也为 Claude Code 生成适配版；作者 poteto（React 核心团队）。",
@@ -7899,7 +7899,7 @@
           "技能多，需要学习"
         ],
         "comparison": "和 superpowers 最像：superpowers 是 brainstorm、计划、TDD、子 Agent 的线性方法论；pstack 更强调验证、多模型对抗和原则。和 elephant-goldfish-model 的无记忆评审思路相通。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-23"
       }
     },
     {
@@ -8972,8 +8972,8 @@
       "models": [],
       "first_seen": "2026-11-08",
       "origin": "bookmark",
-      "stars": null,
-      "notes": null,
+      "stars": 3602,
+      "notes": "增量刷新 2026-12-23：★3602，最近推送 2026-12-23，最新 Release v2026.1223.9（2026-12-23）",
       "analysis": {
         "depth": "full",
         "core_tech": "Go 写的桌面应用，界面由 MyGo 在 GPU 上绘制（无 Electron、无 webview，体积 16–22MB）；用 go-ios 控制 iPhone，用 Kotlin 写安卓 helper；MCP Go SDK；用 gvisor 网络栈。",
@@ -8993,7 +8993,7 @@
           "刚发布一周，iOS 27 以下真机未测（README 自述）"
         ],
         "comparison": "和 poki（只支持 iPhone、AGPL）相比，Pinky 双平台且安全闸门更强。和 mika 的端侧路线相比，Pinky 是电脑端控制。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-23"
       }
     },
     {
@@ -9068,8 +9068,8 @@
       ],
       "first_seen": "2026-11-02",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 11,
+      "notes": "增量刷新 2026-12-23：★11，最近推送 2026-11-19，最新 Release v0.1.0（2026-11-02）",
       "analysis": {
         "depth": "full",
         "core_tech": "Swift macOS 应用（macOS 26+），常驻在刘海区；本地语音识别加约 350MB 的自然语音 TTS；调用 Claude Code 或 Anthropic API；有 explainer/、eval3d/ 等模块。",
@@ -9090,7 +9090,7 @@
           "需要 Claude 订阅或 API key，只有 9 星"
         ],
         "comparison": "和 hermes-voice 同为语音入口，poinky 能看屏并操作 UI。和 pointer 相比：pointer 是人指给 Agent 看，poinky 是 Agent 指给人看。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-23"
       }
     },
     {
@@ -9112,8 +9112,8 @@
       "models": [],
       "first_seen": "2026-11-07",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 1,
+      "notes": "增量刷新 2026-12-23：★1，最近推送 2026-11-22，最新 Release v0.1.0（2026-11-08）",
       "analysis": {
         "depth": "full",
         "core_tech": "TypeScript pnpm monorepo：Chrome 扩展、本地 bridge（npx pointer-bridge）、MCP 和 hook；用 esbuild 构建，happy-dom 测试。",
@@ -9133,7 +9133,7 @@
           "刚创建，只有 1 星"
         ],
         "comparison": "和 redraft、opencode-browse 同为浏览器桥接，pointer 方向是「人到 Agent」。和 stageshow、unslop 配合，可以精确指出要改哪里。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-23"
       }
     },
     {
@@ -9198,8 +9198,8 @@
       ],
       "first_seen": "2026-11-04",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 8,
+      "notes": "增量刷新 2026-12-23：★8，最近推送 2026-11-05，最新 Release v0.1.0（2026-11-05）",
       "analysis": {
         "depth": "full",
         "core_tech": "Chrome 扩展（JS），用 service worker 调度；通过本地 bridge 调用 Claude Code（不需要 key），或直接使用 Anthropic API key；用 puppeteer-core 测试。",
@@ -9219,7 +9219,7 @@
           "只支持 macOS 和 Linux 的 bridge，5 星"
         ],
         "comparison": "和 unslop 都在改界面风格：unslop 改源码，redraft 只改线上页面的 CSS，适合做探索。和 pointer 方向相反。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-23"
       }
     },
     {
@@ -9839,8 +9839,8 @@
       "models": [],
       "first_seen": "2026-11-02",
       "origin": "bookmark",
-      "stars": null,
-      "notes": null,
+      "stars": 362,
+      "notes": "增量刷新 2026-12-23：★362，最近推送 2026-11-02，最新 Release v1.0.13（2026-11-02）",
       "analysis": {
         "depth": "full",
         "core_tech": "基于 Mika 的分支；Kotlin 安卓端（app/、core/）加 Swift iOS 主控（ios/）；局域网发现和授权连接；有 eval/ 评测目录。",
@@ -9860,7 +9860,7 @@
           "群控内容分发的场景存在平台合规风险"
         ],
         "comparison": "和 mika 是上下游关系。和 Agent 军团类的 openmausbot 等相比，phongent 是手机设备层面的「军团」。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-23"
       }
     },
     {
@@ -12021,8 +12021,8 @@
       "models": [],
       "first_seen": "2026-11-06",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 2,
+      "notes": "增量刷新 2026-12-23：★2，最近推送 2026-11-08，最新 Release v0.1.1（2026-11-08）",
       "analysis": {
         "depth": "full",
         "core_tech": "零依赖的 Node CLI（relay-agents）加本地 MCP 和 hooks；状态存放在 ~/.relay；官网部署在 Cloudflare Worker。",
@@ -12042,7 +12042,7 @@
           "Gemini 和 Cursor 的实时同步较弱"
         ],
         "comparison": "和 coincide、t3-code（UI 里切换）不同，relay 让 Agent 互相直接调用。和 oar-kanso 的子 Agent 交接相比，relay 面向终端用户，开箱即用。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-23"
       }
     },
     {
@@ -15791,8 +15791,8 @@
       "models": [],
       "first_seen": "2026-11-04",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 9453,
+      "notes": "增量刷新 2026-12-23：★9453，最近推送 2026-12-23，最新 Release v0.10.1（2026-12-07）",
       "analysis": {
         "depth": "full",
         "core_tech": "Oumi 开源基础模型平台（Python，2024 年起）：SFT、DPO、GRPO（用 verl）、LoRA，评测、数据合成、部署；支持 Transformers v5、TRL、vLLM；有 oumi-mcp；FAiE 是其平台产品（platform.oumi.ai）。",
@@ -15812,7 +15812,7 @@
           "训练需要 GPU 资源"
         ],
         "comparison": "和 rsi-inference-bench、vybbench 等评测相比，Oumi 是训练和评测平台。和 twil-8b、sensenova-loop-9b-preview 等小模型相比，Oumi 是造这类模型的工具。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-23"
       }
     },
     {
@@ -16096,8 +16096,8 @@
       ],
       "first_seen": "2026-11-05",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 65,
+      "notes": "增量刷新 2026-12-23：★65，最近推送 2026-10-22",
       "analysis": {
         "depth": "light",
         "core_tech": "源码仓库是作者的 SwiftUI 演示合集（GeminiSTTLLMTTS、ClassifyDetectSegment 两个工程）；Phonic-1 是 Phonic 公司的语音模型（官方博客）。",
@@ -16113,7 +16113,7 @@
           "Phonic-1 的模型细节未深入研究"
         ],
         "comparison": "和 cicada-知了、hy-simulmt 相比，这只是演示级别。和 argument-cat 都是移动端语音小样例。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-23"
       }
     },
     {
@@ -16246,8 +16246,8 @@
       "models": [],
       "first_seen": "2026-10-26",
       "origin": "bookmark",
-      "stars": null,
-      "notes": null,
+      "stars": 219,
+      "notes": "增量刷新 2026-12-23：★219，最近推送 2026-12-21",
       "analysis": {
         "depth": "full",
         "core_tech": "Apple 研究团队的基准，运行在 Pier 上（兼容 Harbor 的编程 Agent 评测框架）；tasks/ 下约 2900 个文件；在真实 vLLM、SGLang 引擎和真实 GPU 上执行；使用 Apple Sample Code License。",
@@ -16266,7 +16266,7 @@
           "许可证限制较多（Apple Sample Code）"
         ],
         "comparison": "和 science-s-last-exam 同为长程 Agent 评测：RSI-Inference 面向系统工程，SLE 面向科研。和 vybbench（图像设计保真度）的评测对象完全不同。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-23"
       }
     },
     {
@@ -20436,8 +20436,8 @@
       "models": [],
       "first_seen": "2026-11-09",
       "origin": "bookmark",
-      "stars": null,
-      "notes": "主程序正在开源拆分；GitHub 仓库目前只有 README，PDF/EPUB 插件已开源（MIT）",
+      "stars": 0,
+      "notes": "主程序正在开源拆分；GitHub 仓库目前只有 README，PDF/EPUB 插件已开源（MIT） ｜ 增量刷新 2026-12-23：★0，最近推送 2026-12-17，最新 Release v0.1.003（2026-12-17）",
       "analysis": {
         "depth": "light",
         "core_tech": "Windows 桌面阅读器和编辑器，采用插件架构：宿主负责窗口、面板和大纲，每种格式是一个插件，经由 stdio 上的行分隔 JSON 协议（reader-sdk）通信，插件崩溃不会影响宿主；PDF 插件用 hayro 栅格化。",
@@ -20455,7 +20455,7 @@
           "只支持 Windows"
         ],
         "comparison": "和 terminus-notes（云端 Notion 替代）相对：本项目是本地阅读器。和 gr8r-studio 同属效率工具。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-23"
       }
     },
     {
@@ -24991,6 +24991,96 @@
           "FreeToken-Web 仓规模较小（96 星）且无显式 License 字段，选用时需留意版本与许可边界"
         ],
         "comparison": "与通用 CPU/GPU 混合推理引擎（llama.cpp、KTransformers 等）相比，FreeToken 更强调带宽自适应调度与面向 Coding Agent 的语义感知缓存，直接瞄准本地运行超大规模 MoE 编程助手的痛点。",
+        "researched_at": "2026-12-23"
+      }
+    },
+    {
+      "id": "tailfin",
+      "name": "Tailfin",
+      "summary": "基于 Three.js 与 WebGPU 的开源浏览器本地世界飞行模拟器，收录 322 个全球目的地、7 机位航拍摄影与实时天气切换，并提供 Windows/macOS 本地启动器与 AI Agent 一键源码启动指引。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "webgpu",
+        "three.js",
+        "飞行模拟",
+        "3d世界",
+        "浏览器游戏",
+        "typescript",
+        "mit"
+      ],
+      "source_url": "https://github.com/felixpy/tailfin",
+      "preview_url": "https://tailfin.felixpy.com",
+      "post_url": "https://x.com/gofelixpy/status/2132500264477491363",
+      "author": "gofelixpy / Felix Yang",
+      "models": [],
+      "first_seen": "2026-12-23",
+      "origin": "bookmark",
+      "stars": 622,
+      "notes": "2026-12-23 收录自 X 书签（@gofelixpy 2026-12-14 推文，213 赞）。2026-12-23 查询 GitHub API：622 星 / 90 fork，TypeScript（strict），MIT，建仓 2026-12-13，最新推送 2026-12-23。官网 https://tailfin.felixpy.com。作者说明偏向观光与航拍摄影（辅助操控），不适用于专业飞行训练；桌面安装包目前 Windows 未签名、macOS 未公证。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "MIT，TypeScript（strict）+ Three.js + WebGPU。面向桌面浏览器的本地实景飞行模拟与全球地形/地图流式加载管线，配套跨平台本地启动器（依次探测 Chrome/Edge/Safari/Firefox）以及面向 Codex / Claude Code 等编码 Agent 的源码拉起提示词。",
+        "method": "将 322 个全球地标目的地（瑞士阿尔卑斯、黄石温泉、曼哈顿黄昏等）、动态天气与 7 视角航拍相机封装为轻量 WebGPU 应用，用户可直接下载免 Node.js 桌面启动器或通过源码本地运行，实时连接地图服务在地球任意位置飞行拍照。",
+        "features": [
+          "基于 Three.js + WebGPU 的本地浏览器世界飞行模拟器，覆盖 322 个目的地",
+          "支持实时天气切换与 7 机位航拍摄影，辅助操控上手门槛低",
+          "提供 Windows x64 / macOS（Apple Silicon & Intel）免依赖桌面启动器，也支持 AI Coding Agent 一键从源码拉起"
+        ],
+        "highlights": [
+          "把 WebGPU 大场景真实地球飞行体验开源（MIT）并做到严格 TypeScript + CI 完整工程化，10 天内获 622 星",
+          "同作者还维护了 WebGPU+TSL 3D 展馆与 Agent Skills 仓库 Vitrine，形成可复用的 WebGPU 场景方法论"
+        ],
+        "limitations": [
+          "强依赖支持 WebGPU 与硬件加速的桌面浏览器及联网地图数据，移动浏览器支持受限",
+          "作者明确标注仅面向观光航拍，并非拟真飞行训练器；桌面发行包尚未做 Windows 签名与 macOS 公证"
+        ],
+        "comparison": "相比闭源商业飞行模拟或重型原生引擎，Tailfin 展示了纯浏览器 Three.js + WebGPU 在大规模实景地形与大气渲染上的可行性，适合 Web 3D 渲染学习与轻量观光体验。",
+        "researched_at": "2026-12-23"
+      }
+    },
+    {
+      "id": "vitrine",
+      "name": "Vitrine",
+      "summary": "基于 Three.js WebGPU + TSL 的交互式 3D 实时场景展馆与开源 3D Agent Skills 仓库，包含 Jade Capital、Stormglass、Cirrus SR22T G7 等独立程序化着色器、平面反射与 GPU 粒子计算作品。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "webgpu",
+        "three.js",
+        "tsl",
+        "3d场景",
+        "agent-skills",
+        "着色器",
+        "mit"
+      ],
+      "source_url": "https://github.com/felixpy/vitrine",
+      "preview_url": "https://felixpy.com/vitrine/scenes/three-jade-capital",
+      "post_url": "https://x.com/gofelixpy/status/2135377348631593174",
+      "author": "gofelixpy / Felix Yang",
+      "models": [],
+      "first_seen": "2026-12-23",
+      "origin": "bookmark",
+      "stars": 61,
+      "notes": "2026-12-23 收录自 X 书签（@gofelixpy 2026-12-22 推文展示 Jade Capital 实时场景）。2026-12-23 查询 GitHub API：61 星 / 11 fork，TypeScript，MIT，建仓 2026-12-07，最新推送 2026-12-23。在线展馆 https://felixpy.com/vitrine，配套 Agent Skills 页 https://felixpy.com/vitrine/skills。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "MIT，TypeScript + Three.js WebGPU + TSL（Three.js Shading Language）。聚焦自包含实时 3D 场景的程序化 TSL 着色器、平面反射与 GPU 粒子计算，同时将 3D 场景构建方法提炼为开源 Agent Skills。",
+        "method": "每个展品（如 Jade Capital 云上五重宫廷、Stormglass 菲涅尔灯塔月夜海浪、Cirrus SR22T G7 阿尔卑斯实景飞行）均为可在支持 WebGPU 的桌面浏览器中直接交互的独立 3D 场景，并附带可供 AI 编程智能体复用的 3D Agent Skills 规范。",
+        "features": [
+          "浏览器直跑的 WebGPU + TSL 实时 3D 交互展馆（Jade Capital / Stormglass / Cirrus Flight 等）",
+          "涵盖程序化 TSL 着色器、平面反射与 GPU Compute 粒子等现代 WebGPU 技法",
+          "内置开源 3D Agent Skills，供编码智能体直接复刻与构建高质量 Three.js WebGPU 场景"
+        ],
+        "highlights": [
+          "兼顾“可直接在线把玩的高美术度 WebGPU 示范作品”与“可安装的 3D Agent Skills”，对 AI 辅助 Web 3D 创作有直接参考价值"
+        ],
+        "limitations": [
+          "需要支持 WebGPU 的桌面浏览器才能正常体验；项目较新（61 星），生态与文档仍在持续扩展中"
+        ],
+        "comparison": "与通用 Three.js 示例库或 Blender-only Agent Skills（如 blender-skills）不同，Vitrine 专注浏览器原生 WebGPU + TSL 实时渲染与对应 Agent Skills，与同作者的 Tailfin 互为技术延伸。",
         "researched_at": "2026-12-23"
       }
     }
