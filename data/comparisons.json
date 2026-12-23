@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "sections": [
     {
       "key": "game",
@@ -3210,6 +3210,49 @@
           "Hugging Face",
           "面向 8GB 显存/RTX 3060 的 30B 无审查模型低比特 GGUF 量化"
         ]
+      ]
+    },
+    {
+      "key": "bench-2026-12-ai-3d-engines",
+      "title": "专题实测：2026-12 AI 3D 引擎横向测评",
+      "scope": "vork v0.9.5 / Ashen Core 0.1.0rc6 / Sculta v0.4.7 / Blender 5.3.1（基准）",
+      "rows": [
+        {
+          "id": "vork",
+          "tech": "Mac-Studio Metal + 内置 VideoToolbox MP4 + 曝光 QA",
+          "capability": "AI 3D 视频生成与程序化渲染：120 帧 720p24 湖畔桥景热跑 6.89 s，内置编码与曝光自动质检",
+          "maturity": "实测（v0.9.5，Mac-Studio Metal）",
+          "license": "以仓库为准",
+          "use_case": "AI 3D 视频生产首选（更快更稳、开箱即用 QA 与硬编输出）"
+        },
+        {
+          "id": "ashen-engine",
+          "tech": "Windows x64 + Python 3.14.7 + moderngl 5.13.0（OpenGL 3.3 Core）+ 每纹素 f16 caster-slope shadow bias map",
+          "capability": "离屏 3D 渲染与低面风格化阴影：cube 实测 12/12 单测通过；含 ffmpeg 端到端 12.32 s；5.7K tris 裸帧 79.2 FPS，60.9K tris 因每帧 CPU 重建缓冲降至 35.0 FPS",
+          "maturity": "实测（Ashen Core 0.1.0rc6，cube / Radeon 8060S）",
+          "license": "Apache-2.0（代码）/ CC BY 4.0（纹理）",
+          "use_case": "低面风格化阴影贴合与 AI 代理单帧门禁（ONBOARDING.md + receipt.json）"
+        },
+        {
+          "id": "sculta",
+          "tech": "CPU 程序化资产生成，直出 GLB + 影棚 PNG",
+          "capability": "极速几何资产生成：37 ms（CPU）完成 GLB 导出与影棚预览 PNG",
+          "maturity": "实测（v0.4.7）",
+          "license": "以仓库为准",
+          "use_case": "搭配 Rust + wgpu 等实时 3D 游戏引擎，负责资产极速生成"
+        },
+        {
+          "id": "Blender 5.3.1",
+          "tech": "成熟工业级 DCC / Cycles & EEVEE PBR 渲染管线",
+          "capability": "写实材质、复杂灯光、完整资产编辑与影视级 PBR 渲染基准",
+          "maturity": "行业基准（5.3.1）",
+          "license": "GPL",
+          "use_case": "写实 / PBR 影视质量输出仍作为最终兜底与上限基准"
+        }
+      ],
+      "prose": [
+        "【核心结论】做 AI 3D 视频首选 vork v0.9.5（更快更稳、自带曝光 QA 与内置 VideoToolbox MP4）；低面风格化阴影贴合可看 Ashen Core 0.1.0rc6（每纹素 f16 caster-slope shadow bias map）；做实时 3D 游戏应将 Sculta v0.4.7 的极速资产生成搭配 Rust + wgpu 等实时引擎；写实与 PBR 影视质量目前仍看 Blender 5.3.1。",
+        "【实测环境与口径说明】本专题仅记录已核实的实机数据：vork v0.9.5 在 Mac-Studio（Metal）上完成 120 帧 720p24 湖畔桥景热跑（6.89 s，内置 VideoToolbox MP4 + 曝光 QA）；Ashen Core 0.1.0rc6 在 cube（Windows 11 x64 / Radeon 8060S / Python 3.14.7）上通过 12/12 单测，含 ffmpeg 端到端耗时 12.32 s，裸帧性能在 5.7K tris 为 79.2 FPS、在 60.9K tris 因每帧 CPU 重建缓冲降至 35.0 FPS；Sculta v0.4.7 实测 37 ms（CPU）生成 GLB 与影棚 PNG。因目标平台与产出形态不同，不对异构设备做强行统一排名，而按生产场景给出明确选型。"
       ]
     }
   ]

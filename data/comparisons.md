@@ -8,6 +8,7 @@
 
 ## 目录
 
+- [专题实测：2026-12 AI 3D 引擎横向测评](#专题实测2026-12-ai-3d-引擎横向测评)
 - [游戏](#游戏)
 - [研发效率](#研发效率)
 - [Phone/Computer Use](#phonecomputer-use)
@@ -780,3 +781,17 @@
 | OpenGame Game UI (GUI) | game | - | 免费在线/MCP | 15,000+ 经典游戏 UI 参考库，免账号免费开放 MCP/CLI/API |
 | 4trix 3DGS | game | - | 在线体验 | 单张人像照片实时生成保留发丝与衣物的 3DGS 人物模型 |
 | Muse-Glimmer-1.5-30B-GGUF | llm-tools | - | Hugging Face | 面向 8GB 显存/RTX 3060 的 30B 无审查模型低比特 GGUF 量化 |
+## 专题实测：2026-12 AI 3D 引擎横向测评
+
+范围：vork v0.9.5 / Ashen Core 0.1.0rc6 / Sculta v0.4.7 / Blender 5.3.1（基准）
+
+- **测试结论**：做 AI 3D 视频首选 `vork v0.9.5`（更快更稳、带曝光 QA 与内置 VideoToolbox MP4）；低面风格化阴影贴合可看 `Ashen Core 0.1.0rc6`（per-texel `f16` caster-slope shadow bias map）；做实时 3D 游戏应把 `Sculta v0.4.7` 资产生成搭配 Rust + wgpu 等实时引擎，写实/PBR 影视质量仍看 `Blender 5.3.1`。
+
+| 项目 / 工具 | 实测环境 / 技术路线 | 核心实测数据 | 成熟度 / 许可 | 选型结论 |
+| --- | --- | --- | --- | --- |
+| vork（v0.9.5） | Mac-Studio Metal + 内置 VideoToolbox MP4 + 曝光 QA | 120 帧 720p24 湖畔桥景热跑 **6.89 s** | 实测版本 v0.9.5 | AI 3D 视频首选（更快更稳） |
+| ashen-engine（Ashen Core 0.1.0rc6） | cube（Win11 x64 / Radeon 8060S / Python 3.14.7），moderngl / OpenGL 3.3 Core，per-texel `f16` caster-slope shadow bias map | **12/12** 单测通过；含 ffmpeg 端到端 **12.32 s**；5.7K tris 裸帧 **79.2 FPS**，60.9K tris 因每帧 CPU 重建缓冲降至 **35.0 FPS** | Apache-2.0（代码）/ CC BY 4.0（纹理） | 低面风格化阴影贴合与 Agent 单帧门禁 |
+| sculta（v0.4.7） | CPU 程序化资产生成 | **37 ms**（CPU）生成 GLB + 影棚 PNG | 实测版本 v0.4.7 | 搭配 Rust + wgpu 等实时 3D 游戏引擎 |
+| Blender 5.3.1 | 工业级 DCC / PBR 管线（基准） | 写实/PBR 影视质量行业基准 | GPL | 写实/PBR 影视质量兜底首选 |
+
+注：上述实测数据分别来自对应项目的实际运行环境（Mac-Studio Metal 与 cube Win11 x64），用于按场景选型参考，不做跨硬件口径混比。
