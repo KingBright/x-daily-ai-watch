@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "sections": [
     {
       "key": "game",
@@ -3275,6 +3275,30 @@
           "maturity": "★61（2026-12-23），MIT，在线展馆可玩",
           "license": "MIT",
           "use_case": "学习 Three.js WebGPU + TSL 程序化着色器或给编码 Agent 接入 3D 场景技能"
+        }
+      ],
+      "prose": []
+    },
+    {
+      "key": "daily-2026-12-24",
+      "title": "2026-12-24 每日书签增量对比",
+      "scope": "2026-12-24 X 书签增量项目",
+      "rows": [
+        {
+          "id": "ajian-motion",
+          "tech": "程序化人体骨骼动画引擎 + WebGL 2 离线预览 + JSON/BVH 导出 + Codex Skill",
+          "capability": "无参考视频参数化动作生成与姿势重建，含 18 组预设动作与 Blender 兼容导出",
+          "maturity": "★17（2026-12-24 首发 v6.3.0）",
+          "license": "MIT（引擎）/ 独立角色条款",
+          "use_case": "用 AI 编码智能体快速程序化生成角色骨骼动作并导出 BVH/JSON"
+        },
+        {
+          "id": "daughter-eim1",
+          "tech": "2 层 2 头字符级 Transformer（63.9 万参数）+ PyTorch / safetensors",
+          "capability": "复现 OpenAI EIM1 报告中 AI Agent 训练的微型中文古诗模型，支持上下文复制机制",
+          "maturity": "HF 79 likes / 111 downloads（2026-12-24）",
+          "license": "未声明（源自公开网页）",
+          "use_case": "机械可解释性电路研究与微型字符级语言模型分析"
         }
       ],
       "prose": []

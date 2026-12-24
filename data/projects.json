@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generated_at": "2026-12-23",
+    "generated_at": "2026-12-24",
     "timezone": "Asia/Shanghai",
-    "projects_total": 541,
+    "projects_total": 543,
     "category_counts": {
-      "game": 114,
+      "game": 115,
       "agent-eng": 205,
-      "llm-tools": 148,
+      "llm-tools": 149,
       "other": 74
     },
     "subcategory_counts": {
@@ -16,7 +16,7 @@
     },
     "origin_counts": {
       "reply-on-popular-post": 41,
-      "bookmark": 244,
+      "bookmark": 246,
       "daily-digest": 232,
       "bookmark+daily-digest": 14,
       "daily-digest+reply-on-popular-post": 5,
@@ -24,10 +24,10 @@
       "user-request+bookmark": 1
     },
     "analysis_counts": {
-      "full": 425,
+      "full": 427,
       "light": 116
     },
-    "analysis_updated_at": "2026-12-23"
+    "analysis_updated_at": "2026-12-24"
   },
   "projects": [
     {
@@ -2466,8 +2466,8 @@
       "models": [],
       "first_seen": "2026-10-23",
       "origin": "bookmark",
-      "stars": null,
-      "notes": null,
+      "stars": 2045,
+      "notes": "增量刷新 2026-12-24：★2045，最近推送 2026-12-23，最新 Release blender-plugin-v0.14.0（2026-12-14）",
       "analysis": {
         "depth": "full",
         "core_tech": "Blender 5.0+ 的 Python 扩展，附带固定版本的 SDK wheel；内置本地 MCP 服务器；GPL-3.0；配套 TypeScript 测试和 vitest、fast-check 属性测试。",
@@ -2488,7 +2488,7 @@
           "需要 Scenario 账号并消耗额度，必须联网"
         ],
         "comparison": "与 3d-os-scenario-skills 互补：一个是 Agent 技能，一个是 Blender 内的入口。和 threepp 相比，后者是开源渲染和仿真库，不做 AI 生成。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-24"
       }
     },
     {
@@ -2601,8 +2601,8 @@
       "models": [],
       "first_seen": "2026-11-08",
       "origin": "bookmark",
-      "stars": null,
-      "notes": null,
+      "stars": 120,
+      "notes": "增量刷新 2026-12-24：★120，最近推送 2026-11-16",
       "analysis": {
         "depth": "full",
         "core_tech": "Rust 加 wgpu（WebGPU），着色器用 WGSL；Cargo workspace 拆成 render、procgen、physics、anim、asset、import 等 crate；离线烘焙器 bake 产出 .solstice 场景，浏览器流式加载。",
@@ -2622,7 +2622,7 @@
           "烘焙场景耗时数分钟、体积数百 MB；项目 11 月初才创建，成熟度有待观察"
         ],
         "comparison": "和 threepp 相比：threepp 是通用的 three.js 风格 C++ 库，solstice 专攻次世代渲染技术。和 portals 相比，portals 重内容数量，solstice 重渲染质量。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-24"
       }
     },
     {
@@ -6471,8 +6471,8 @@
       ],
       "first_seen": "2026-10-31",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 4796,
+      "notes": "增量刷新 2026-12-24：★4796，最近推送 2026-11-05，最新 Release stageshow-v1.1.1（2026-11-05）",
       "analysis": {
         "depth": "full",
         "core_tech": "Agent 技能（npx skills add），React 组件 kit、示例，以及录制工具（TypeScript/CSS），共 372 个文件。",
@@ -6491,7 +6491,7 @@
           "只做示意 UI，不是真实产品代码"
         ],
         "comparison": "和 unslop 都在去 AI 味：unslop 改已有界面，stageshow 从零做展示素材。和 huashu-motion、motion-graphics-music-video-skill（大模型工具类）在动效上有交集。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-24"
       }
     },
     {
@@ -6608,8 +6608,8 @@
       "models": [],
       "first_seen": "2026-11-07",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 264,
+      "notes": "增量刷新 2026-12-24：★264，最近推送 2026-12-23，最新 Release v0.33.0（2026-12-16）",
       "analysis": {
         "depth": "full",
         "core_tech": "TypeScript CLI（@stroq/cli，Node 22+），有 127.0.0.1 本地控制台、677 个规则文件、hooks，用 fast-check 做属性测试。",
@@ -6630,7 +6630,7 @@
           "主要覆盖 Claude Code 和 Codex"
         ],
         "comparison": "和 openmoat 对比：openmoat 偏运行时的强制隔离（沙箱、代理、密钥 broker），stroq 偏审计和溯源，两者可以叠加。和 playbasis-agent-hub 都读本地会话，目的不同。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-24"
       }
     },
     {
@@ -6650,8 +6650,8 @@
       "models": [],
       "first_seen": "2026-11-06",
       "origin": "bookmark",
-      "stars": null,
-      "notes": null,
+      "stars": 343140,
+      "notes": "增量刷新 2026-12-24：★343140，最近推送 2026-12-24，最新 Release v7.1.0（2026-12-12）",
       "analysis": {
         "depth": "full",
         "core_tech": "可组合技能集（skills/ 下 80 个文件）加初始指令和 hooks；为 Claude Code、Codex、Cursor、Gemini、Kimi、Qwen、Grok Build、Hermes、Muse 等十几种 harness 提供插件清单。",
@@ -6670,7 +6670,7 @@
           "有商业服务（Prime Radiant）"
         ],
         "comparison": "和 pstack、elephant-goldfish-model 构成方法论三强：superpowers 流程最完整，pstack 最重验证和多模型，EGM 最专注设计评审。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-24"
       }
     },
     {
@@ -7966,8 +7966,8 @@
       "models": [],
       "first_seen": "2026-11-06",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 89976,
+      "notes": "增量刷新 2026-12-24：★89976，最近推送 2026-12-17",
       "analysis": {
         "depth": "full",
         "core_tech": "单个 Agent 技能（SKILL.md 加阶段文档），配合 JS 校验脚本（validate-coverage-ledger.cjs、validate-findings.cjs）和 report-schema.json；Cloudflare 漏洞发现 harness 的起点版本。",
@@ -7986,7 +7986,7 @@
           "只是单仓库的起点版本，Cloudflare 内部的规模化系统未开源"
         ],
         "comparison": "和 elephant-goldfish-model 一样用「无记忆独立评审」，用在安全审计上。和 openmoat、stroq 相比：本项目审计代码，后两者管住 Agent 的行为。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-24"
       }
     },
     {
@@ -12314,8 +12314,8 @@
       "models": [],
       "first_seen": "2026-11-02",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 110408,
+      "notes": "增量刷新 2026-12-24：★110408，最近推送 2026-12-24，最新 Release v0.1.17（2026-12-19）",
       "analysis": {
         "depth": "full",
         "core_tech": "TypeScript monorepo：本地服务器、Web 应用、Electron 桌面版，以及 iOS 和 Android 远程 App；有自研 oxlint 插件和 evals；驱动 Codex、Claude、Cursor、Grok Build、OpenCode、Antigravity、fx。",
@@ -12334,7 +12334,7 @@
           "每个 provider 都要单独装 CLI 并登录"
         ],
         "comparison": "是本类基准：coincide 是它的原生版，tastecode 是创意向分支方向，relay、oar-kanso 是更底层的交接和接口。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-24"
       }
     },
     {
@@ -12355,8 +12355,8 @@
       "models": [],
       "first_seen": "2026-11-05",
       "origin": "bookmark",
-      "stars": null,
-      "notes": null,
+      "stars": 749,
+      "notes": "增量刷新 2026-12-24：★749，最近推送 2026-12-24，最新 Release v0.5.1（2026-11-04）",
       "analysis": {
         "depth": "full",
         "core_tech": "Electron 桌面应用（TS、Swift），本地服务器负责状态和编排；支持 Codex、Claude Code、Grok；Node 24 加 pnpm。",
@@ -12376,7 +12376,7 @@
           "只支持 3 家 provider"
         ],
         "comparison": "和 t3-code、coincide 相比，tastecode 多了 Design Mode，偏视觉创作。和 pointer、redraft 的网页编辑能力有交集。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-24"
       }
     },
     {
@@ -12402,8 +12402,8 @@
       ],
       "first_seen": "2026-11-09",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 5,
+      "notes": "增量刷新 2026-12-24：★5，最近推送 2026-12-17，最新 Release v1.0.4（2026-11-11）",
       "analysis": {
         "depth": "full",
         "core_tech": "Claude Code 插件（也有 Cursor、Antigravity 清单），用 three.js 加 Vite 渲染像素办公楼；读取各 Agent 本地已有的会话文件（~/.claude、~/.codex 等）；Node 24+。",
@@ -12423,7 +12423,7 @@
           "只有 1 星，新项目"
         ],
         "comparison": "和 playbasis-agent-hub 都读本地会话：Hub 偏数据分析，The Office 偏趣味可视化。和 t3-code 等控制台相比，它只做观察。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-24"
       }
     },
     {
@@ -16488,8 +16488,8 @@
       "models": [],
       "first_seen": "2026-11-04",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 47,
+      "notes": "增量刷新 2026-12-24：★47，最近推送 2026-12-23",
       "analysis": {
         "depth": "full",
         "core_tech": "评测框架：经 Harbor 运行 Claude Code 或 Codex；假设发现任务在 DiscoveryRSI 研究 harness 中运行；附带 GUI 和端到端环境；任务输入和隐藏参考资料放在 HF；代码 Apache-2.0。",
@@ -16508,7 +16508,7 @@
           "目前只有 21 星"
         ],
         "comparison": "和 rsi-inference-bench 互补（科研和系统工程）。和 archimedes-reynolds、hydrogen-1-0 这些被评测对象相比，SLE 是衡量标尺。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-24"
       }
     },
     {
@@ -16577,8 +16577,8 @@
       ],
       "first_seen": "2026-11-01",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 375,
+      "notes": "增量刷新 2026-12-24：★375，最近推送 2026-12-02",
       "analysis": {
         "depth": "full",
         "core_tech": "多模态解码器（输入文本和图像，输出文本）：32 个不同层，其中第 [4,28) 层这个连续块用共享权重执行两遍，共 56 次层执行；块内采用双流 manifold-constrained hyper-connections（mHC），线性注意力和全注意力按四层一组交错；约 9B 参数，推理时约等效 14.6B；Apache-2.0。",
@@ -16595,7 +16595,7 @@
           "基准数据属自述"
         ],
         "comparison": "和 latent-sparse-attention 在效率上的思路不同（一个做参数复用，一个做稀疏注意力）。和 twil-8b 同为约 8–9B 的开放小模型，SenseNova 有多模态并面向 Agent。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-24"
       }
     },
     {
@@ -16663,8 +16663,8 @@
       "models": [],
       "first_seen": "2026-10-31",
       "origin": "bookmark",
-      "stars": null,
-      "notes": null,
+      "stars": 359,
+      "notes": "增量刷新 2026-12-24：★359，最近推送 2026-11-03，最新 Release v0.3.0（2026-10-28）",
       "analysis": {
         "depth": "full",
         "core_tech": "Agent 技能，附渲染工具包、经人工评审的示例（examples/、reviews/）和 Playwright 浏览器检查；JS 和 TS 写成。",
@@ -16684,7 +16684,7 @@
           "需要 Playwright"
         ],
         "comparison": "和 lieflat-charts（数据图表）都是可视化技能，但目标是教学。和 deeptutor、janestreet-agent-skills 组成学习工具链。和 other 类的 wedulab、tongjiang-lab（成品教学实验室）相比，它是生成这类内容的工具。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-24"
       }
     },
     {
@@ -18311,8 +18311,8 @@
       "models": [],
       "first_seen": "2026-11-08",
       "origin": "bookmark",
-      "stars": null,
-      "notes": null,
+      "stars": 693,
+      "notes": "增量刷新 2026-12-24：★693，最近推送 2026-12-01",
       "analysis": {
         "depth": "full",
         "core_tech": "simcraft 技能合集（24 个 Claude Code 技能）中的 perspective-illusion 视频技能；依赖 Python 3.9+、Node 18+（Playwright 渲染）、ffmpeg。",
@@ -18332,7 +18332,7 @@
           "只有图像生成需要 API key"
         ],
         "comparison": "和 huashu-motion、motion-graphics-music-video-skill 同属代码驱动的视频技能，本项目更偏特定风格效果，以及拆解和粗剪这类工具活。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-24"
       }
     },
     {
@@ -18353,8 +18353,8 @@
       "models": [],
       "first_seen": "2026-11-04",
       "origin": "bookmark",
-      "stars": null,
-      "notes": null,
+      "stars": 723,
+      "notes": "增量刷新 2026-12-24：★723，最近推送 2026-12-24，最新 Release v1.3.0（2026-05-01）",
       "analysis": {
         "depth": "full",
         "core_tech": "技能合集（skills/ 下 27 个文件，Shell 校验脚本 validate-skills.sh），提供 Claude 插件清单；MIT。",
@@ -18374,7 +18374,7 @@
           "以英文平台为主"
         ],
         "comparison": "和 wewrite（公众号全流程，带 CLI 和发布）相比，本项目更轻、更通用。和 trendradar（热点监控）可以串成选题加写作。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-24"
       }
     },
     {
@@ -20802,8 +20802,8 @@
       "models": [],
       "first_seen": "2026-11-02",
       "origin": "bookmark",
-      "stars": null,
-      "notes": null,
+      "stars": 419,
+      "notes": "增量刷新 2026-12-24：★419，最近推送 2026-12-17，最新 Release v1.1.2（2026-12-12）",
       "analysis": {
         "depth": "full",
         "core_tech": "Electron 桌面应用（main.js 加 renderer），用 Playwright 测试；登录状态保留在本地会话里；发布在 GitHub Releases，自动更新；许可证为 NOASSERTION。",
@@ -20821,7 +20821,7 @@
           "依赖网页登录态抓取，平台改版或违反条款都有风险"
         ],
         "comparison": "和 trendradar（多平台热榜和 AI 简报）相比，本项目看指定账号，trendradar 看热榜。和 zhihu-mcp 同样依赖登录态，存在合规风险。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-24"
       }
     },
     {
@@ -25082,6 +25082,102 @@
         ],
         "comparison": "与通用 Three.js 示例库或 Blender-only Agent Skills（如 blender-skills）不同，Vitrine 专注浏览器原生 WebGPU + TSL 实时渲染与对应 Agent Skills，与同作者的 Tailfin 互为技术延伸。",
         "researched_at": "2026-12-23"
+      }
+    },
+    {
+      "id": "ajian-motion",
+      "name": "Ajian Motion",
+      "summary": "开源程序化人体角色动画引擎（v6.3.0），支持无参考视频参数化生成与基于少量姿势的动作重建、WebGL 2 离线预览器、JSON/BVH 导出，并原生附带 Codex Agent Skill。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "程序化动画",
+        "角色动作",
+        "bvh",
+        "webgl2",
+        "codex-skill",
+        "agent工具",
+        "mit"
+      ],
+      "source_url": "https://github.com/Ajian-Motion/ajian-motion",
+      "preview_url": "https://github.com/Ajian-Motion/ajian-motion/releases/tag/v6.3.0",
+      "post_url": "https://x.com/dycwjb5992363/status/2136080608002785525",
+      "author": "Ajian-Motion / @dycwjb5992363",
+      "models": [
+        "Codex"
+      ],
+      "first_seen": "2026-12-24",
+      "origin": "bookmark",
+      "stars": 17,
+      "notes": "2026-12-24 收录自 X 书签（@dycwjb5992363 2026-12-24 圣诞开源公告，33 赞）。2026-12-24 查询 GitHub API：17 星，HTML/JS，建仓 2026-12-24，首发 Full Kit v6.3.0（含 Ajian AC02 角色、18 组预设动作与离线预览器 Start.html）。许可区分：引擎代码为 MIT，Full Kit 内附角色资产适用单独的 licenses/AJIAN-CHARACTER.md 条款（GitHub 源码归档不含角色文件）。推文称演示动作由 Codex 一次性生成未手工精修（作者自述）。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "MIT（引擎代码）/ 独立角色许可（AJIAN-CHARACTER.md）。程序化人体骨骼动画引擎 + WebGL 2 浏览器离线预览器（Start.html）+ JSON/BVH 标准动作导出，并内置面向编码 Agent 的 AGENTS.md 与 .agents/skills/ajian-motion/SKILL.md 技能规范。",
+        "method": "用户或 AI 编码智能体（如 Codex）下载带 SHA256SUMS.txt 校验的 Full Kit ZIP 后，在隔离环境中按 SKILL.md 规范通过参数化步幅、挥手时序或少量关键姿势重建完整人体动作，输出 JSON 或通用 BVH 文件，并在本地 Chrome/Edge（WebGL 2）打开 Start.html 实时预览与导入 Blender 等管线。",
+        "features": [
+          "无需参考视频即可程序化生成可编辑人体动作，也支持结合参考姿势/视频做精准动作重建",
+          "支持导出 JSON 与行业通用 BVH 骨骼动画格式，便于接入 Blender 与游戏引擎",
+          "内置离线 WebGL 2 预览器（Start.html）与 18 组示例动作",
+          "原生提供 AGENTS.md 与 Codex Skill（SKILL.md）以及一键提示词闭环"
+        ],
+        "highlights": [
+          "把程序化骨骼动画工具直接按 Agent Skill 一等公民设计，连 ZIP 的 SHA-256 校验与隔离环境步骤都写入默认启动提示词",
+          "引擎与角色资产许可边界清晰，MIT 引擎可自由集成到开源/商业动画和游戏工具链"
+        ],
+        "limitations": [
+          "刚于 2026-12-24 首次公开发布（17 星），社区检验与复杂全身物理接触/多人交互边界尚待观察",
+          "Full Kit 中的 Ajian 角色资产不适用 MIT，商用或二次分发角色模型前需单独审阅 AJIAN-CHARACTER.md"
+        ],
+        "comparison": "相比依赖重型神经网络或视频动捕的动作生成方案，Ajian Motion 走轻量化程序化骨骼 + BVH 导出 + Codex Skill 路线，更适合与 Blender 或自有游戏引擎快速联动迭代。",
+        "researched_at": "2026-12-24"
+      }
+    },
+    {
+      "id": "daughter-eim1",
+      "name": "Daughter (EIM1) 中文古诗微型模型权重",
+      "summary": "从 OpenAI《Surprising agent behavior in EIM1》报告公开采样页完整解包并移植到 PyTorch/safetensors 的 63.9 万参数（49.2 万可训练）2 层字符级中文古诗微型模型（checkpoint step 400）。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源权重",
+        "huggingface",
+        "safetensors",
+        "pytorch",
+        "可解释性",
+        "微型模型",
+        "中文诗歌",
+        "eim1"
+      ],
+      "source_url": "https://huggingface.co/Sauers/daughter-eim1",
+      "preview_url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "post_url": "https://x.com/GBMilady/status/2135964438859760102",
+      "author": "Sauers / @GBMilady（原权重由 OpenAI EIM1 报告中 AI Agent 训练）",
+      "models": [
+        "Daughter-EIM1"
+      ],
+      "first_seen": "2026-12-24",
+      "origin": "bookmark",
+      "stars": 79,
+      "notes": "2026-12-24 收录自 X 书签（@GBMilady 推文，620 赞）。2026-12-24 查询 HuggingFace API：79 likes / 111 downloads，创建于 2026-12-24。权重原样解包自 OpenAI 公开 poetry sampler HTML（SHA-256 已在模型卡核验），原页面未声明许可证故未附 License。stars 字段暂记录 HuggingFace likes（79）。模型卡注明 PyTorch 移植与文档由 Claude Opus 5.6 编写。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "PyTorch + safetensors，2 层 Transformer 字符级语言模型（每层 2 个注意力头、128 个 ReLU 神经元），总计 638,976 个 float32 数值（其中 491,520 可训练），词表 384 汉字，上下文长度 128 字符，输出层在词表与上下文字符上联合做 next-character softmax（具备复制机制）。",
+        "method": "将 OpenAI EIM1 报告公开演示页面中的前端 JavaScript 权重无损提取为 model.safetensors，并提供纯 PyTorch 实现 daughter.py。模型卡自报在 1,800 个位置（含超上下文长度文本）上与原 JS 实现的对数概率最大误差不超过 6e-7。",
+        "features": [
+          "极小规模（约 64 万参数、2 层 2 头）即可用于可解释性与电路分析的中文诗歌字符模型",
+          "输出分布融合固定 384 字词表与上下文复制机制（copying softmax）",
+          "提供即用型 model.safetensors 与轻量 PyTorch 加载推理脚本 daughter.py"
+        ],
+        "highlights": [
+          "作为 OpenAI EIM1 报告中“AI Agent 自主训练出的微型中文诗歌模型”实证样本，极小的 2 层架构非常适合机械可解释性（mechanistic interpretability）逐头拆解研究"
+        ],
+        "limitations": [
+          "原网页未声明开源许可证，HuggingFace 仓库亦无显式 License，仅适合研究审阅，不具备明确商用授权",
+          "仅 384 字词表与 128 字符上下文，且随机采样器与原网页 JS 不同，同 seed 生成结果不完全一致"
+        ],
+        "comparison": "与通用大参数开源中文 LLM 不同，Daughter (EIM1) 属于亚百万级 toy/可解释性研究标本，价值在于复现与解剖 AI Agent 自发训练产物的内部电路。",
+        "researched_at": "2026-12-24"
       }
     }
   ]

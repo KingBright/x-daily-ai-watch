@@ -804,3 +804,12 @@
 | --- | --- | --- | --- | --- | --- |
 | tailfin | TypeScript（strict）+ Three.js + WebGPU + 桌面本地启动器 | 浏览器本地全球实景飞行模拟（322 目的地、动态天气、7 机位航拍） | ★622（2026-12-23），MIT，活跃迭代 | MIT | WebGPU 大场景地形/大气渲染参考与浏览器轻度观光飞行 |
 | vitrine | TypeScript + Three.js WebGPU + TSL + GPU 粒子计算 + Agent Skills | 浏览器实时 3D 交互展馆（Jade Capital / Stormglass 等）与开源 3D Agent Skills | ★61（2026-12-23），MIT，在线展馆可玩 | MIT | 学习 Three.js WebGPU + TSL 程序化着色器或给编码 Agent 接入 3D 场景技能 |
+
+## 2026-12-24 每日书签增量对比
+
+范围：2026-12-24 X 书签增量项目
+
+| 项目 id | 技术路线 | 核心能力 | 成熟度 | 开源 | 适用场景 |
+| --- | --- | --- | --- | --- | --- |
+| ajian-motion | 程序化人体骨骼动画引擎 + WebGL 2 离线预览 + JSON/BVH 导出 + Codex Skill | 无参考视频参数化动作生成与姿势重建，含 18 组预设动作与 Blender 兼容导出 | ★17（2026-12-24 首发 v6.3.0） | MIT（引擎）/ 独立角色条款 | 用 AI 编码智能体快速程序化生成角色骨骼动作并导出 BVH/JSON |
+| daughter-eim1 | 2 层 2 头字符级 Transformer（63.9 万参数）+ PyTorch / safetensors | 复现 OpenAI EIM1 报告中 AI Agent 训练的微型中文古诗模型，支持上下文复制机制 | HF 79 likes / 111 downloads（2026-12-24） | 未声明（源自公开网页） | 机械可解释性电路研究与微型字符级语言模型分析 |
