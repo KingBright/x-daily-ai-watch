@@ -2,21 +2,21 @@
   "meta": {
     "generated_at": "2026-12-25",
     "timezone": "Asia/Shanghai",
-    "projects_total": 544,
+    "projects_total": 551,
     "category_counts": {
-      "game": 115,
-      "agent-eng": 206,
-      "llm-tools": 149,
-      "other": 74
+      "game": 119,
+      "agent-eng": 207,
+      "llm-tools": 150,
+      "other": 75
     },
     "subcategory_counts": {
       "dev-efficiency": 104,
-      "phone-computer-use": 41,
+      "phone-computer-use": 42,
       "agent-fleet": 61
     },
     "origin_counts": {
       "reply-on-popular-post": 41,
-      "bookmark": 246,
+      "bookmark": 253,
       "daily-digest": 232,
       "bookmark+daily-digest": 14,
       "daily-digest+reply-on-popular-post": 5,
@@ -24,8 +24,8 @@
       "user-request+bookmark": 1
     },
     "analysis_counts": {
-      "full": 428,
-      "light": 116
+      "full": 432,
+      "light": 119
     },
     "analysis_updated_at": "2026-12-25"
   },
@@ -3561,8 +3561,8 @@
       ],
       "first_seen": "2026-11-03",
       "origin": "bookmark",
-      "stars": null,
-      "notes": null,
+      "stars": 1304,
+      "notes": "增量刷新 2026-12-25：★1304，最近推送 2026-12-24，最新 Release 2026-12-16（2026-12-16）",
       "analysis": {
         "depth": "full",
         "core_tech": "C++20 库，API 对齐 three.js r129（OpenGL 路径部分特性到 r186）；有 OpenGL 和延迟渲染 Vulkan 两套后端（光追阴影、反射、AO、GI，支持 DLSS 和 FSR 3.1）；用 pybind11 和 scikit-build-core 打包 Python wheel；集成 PhysX 5。",
@@ -3582,7 +3582,7 @@
           "帖子里的越野赛车演示由 Claude Code 制作，仓库本身不是 AI 项目"
         ],
         "comparison": "和 solstice 都是原生图形栈：threepp 更通用、更成熟，solstice 更前沿、更专一。对比网页向的 portals、viper-one-one，threepp 适合原生或仿真场景。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-25"
       }
     },
     {
@@ -4646,8 +4646,8 @@
       ],
       "first_seen": "2026-11-09",
       "origin": "daily-digest",
-      "stars": 882,
-      "notes": "stars 查询于 2026-11-09",
+      "stars": 6440,
+      "notes": "stars 查询于 2026-11-09 ｜ 增量刷新 2026-12-25：★6440，最近推送 2026-12-25，最新 Release exact2-final（2026-12-15）",
       "analysis": {
         "depth": "full",
         "core_tech": "跨平台应用运行时：界面用声明式语言 Contract，逻辑用 TypeScript 或 Rust；编译器把界面变成 plan，Web 端用约 20KB 运行时驱动 DOM，macOS、iOS、Linux 端由 Rust runner 执行，Rust 布局内核按 CSS 规则计算，用 AppKit、UIKit 或 GPU 绘制；仓库约 1 万个文件，含 Lean 形式化（semantics/）。",
@@ -4666,7 +4666,7 @@
           "需要 Mac、Xcode、Rust、Bun，首次构建约 13 分钟"
         ],
         "comparison": "和 windows-terminal 一样给 Agent 一个「可观察的运行环境」，但 Exact 面向应用开发。在研发效率类里，它是唯一改造应用框架本身的项目，其余多为技能或外挂工具。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-25"
       }
     },
     {
@@ -6736,8 +6736,8 @@
       "models": [],
       "first_seen": "2026-11-02",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 9700,
+      "notes": "增量刷新 2026-12-25：★9700，最近推送 2026-12-18，最新 Release v0.1.0（2026-10-26）",
       "analysis": {
         "depth": "full",
         "core_tech": "纯标准库 Python 包加 harness 插件（Claude Code、Codex、Copilot CLI、Pi，另有若干实验支持）；出自 Microsoft Research 与 UC Berkeley（Ion Stoica、Jianfeng Gao 等）。",
@@ -6756,7 +6756,7 @@
           "判官模型本身也有成本"
         ],
         "comparison": "和 playbasis-agent-hub（看用量）互补。和 landmine 都在给 Agent 注入外部知识：landmine 注入依赖 bug，本项目注入仓库经验。和 image-context-manager 同属上下文和成本治理。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-25"
       }
     },
     {
@@ -6777,8 +6777,8 @@
       "models": [],
       "first_seen": "2026-10-30",
       "origin": "bookmark",
-      "stars": null,
-      "notes": "星标数来自帖子自述约 5.6 万",
+      "stars": 97615,
+      "notes": "星标数来自帖子自述约 5.6 万 ｜ 增量刷新 2026-12-25：★97615，最近推送 2026-12-23，最新 Release v2.10.6（2026-12-17）",
       "analysis": {
         "depth": "full",
         "core_tech": "Claude Code 等多 harness 插件（TypeScript），用多 Agent 流水线分析代码，生成知识图谱和交互式看板（Astro 主页提供 demo）。",
@@ -6799,7 +6799,7 @@
           "图谱质量取决于 LLM 摘要的准确度"
         ],
         "comparison": "和 perch 都帮助理解代码，perch 以 PR 为单位，本项目以整库为单位。和 tokeneconomizer 的「仓库记忆」不同，本项目面向人，tokeneconomizer 面向 Agent。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-25"
       }
     },
     {
@@ -8209,8 +8209,8 @@
       "models": [],
       "first_seen": "2026-10-31",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 33710,
+      "notes": "增量刷新 2026-12-25：★33710，最近推送 2026-12-18",
       "analysis": {
         "depth": "full",
         "core_tech": "单个 Agent 技能（Claude Code、Codex、Antigravity），可选 Playwright 快照线上站点，ffmpeg 生成故事视频；CC-BY-4.0。",
@@ -8230,7 +8230,7 @@
           "CC-BY 许可，不是典型的代码许可"
         ],
         "comparison": "和 stageshow 都在去 AI 味（一个改现有界面，一个做展示素材）。和 opendesigner（大模型工具类）相比，后者生成设计稿，unslop 修改现有代码。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-25"
       }
     },
     {
@@ -8251,8 +8251,8 @@
       "models": [],
       "first_seen": "2026-11-06",
       "origin": "bookmark",
-      "stars": null,
-      "notes": null,
+      "stars": 447,
+      "notes": "增量刷新 2026-12-25：★447，最近推送 2026-12-24",
       "analysis": {
         "depth": "full",
         "core_tech": "索引仓库：.grok-plugin/marketplace.json（权威目录）加自动生成的 plugin-index.json；plugins/ 放 xAI 一方插件，external_plugins/ 放第三方插件。",
@@ -8271,7 +8271,7 @@
           "仓库未声明许可证"
         ],
         "comparison": "和 awesome-grok-bot（社区目录，面向 Grok Bot）互补。和 pstack 所在的 cursor/plugins 是同类的官方插件仓库。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-25"
       }
     },
     {
@@ -9882,8 +9882,8 @@
       "models": [],
       "first_seen": "2026-11-09",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 8,
+      "notes": "增量刷新 2026-12-25：★8，最近推送 2026-11-07，最新 Release v0.2.0（2026-11-06）",
       "analysis": {
         "depth": "full",
         "core_tech": "Python 包（windows-terminal-vm）驱动 QEMU（支持 HVF、KVM、TCG）；终端里用 Kitty graphics、iTerm2 inline 图像或半块字符显示画面；用 wimlib 和 xorriso 重建 ISO；提供 MCP 服务器。",
@@ -9903,7 +9903,7 @@
           "在终端里显示 GUI，性能和清晰度有限"
         ],
         "comparison": "和 opencode-browse（真实浏览器）相反，走的是隔离路线。和 openmausbot 自带的 bot 虚拟机相比，windows-terminal 专注 Windows 桌面，并可接任意 MCP Agent。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-25"
       }
     },
     {
@@ -14514,8 +14514,8 @@
       "models": [],
       "first_seen": "2026-11-09",
       "origin": "daily-digest",
-      "stars": 2134,
-      "notes": "README 未能读取，技能内容依据原帖；stars 查询于 2026-11-09",
+      "stars": 21655,
+      "notes": "README 未能读取，技能内容依据原帖；stars 查询于 2026-11-09 ｜ 增量刷新 2026-12-25：★21655，最近推送 2026-11-30",
       "analysis": {
         "depth": "full",
         "core_tech": "技能仓库，目前只有一个 socratic-tutor 技能（SKILL.md）；MIT。",
@@ -14533,7 +14533,7 @@
           "没有配套评测"
         ],
         "comparison": "和 deeptutor（完整学习平台）、teachable-figures（交互图示）组成学习类三件套：本项目最轻，只管提问方法。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-25"
       }
     },
     {
@@ -16793,8 +16793,8 @@
       "models": [],
       "first_seen": "2026-11-04",
       "origin": "bookmark",
-      "stars": null,
-      "notes": null,
+      "stars": 64778,
+      "notes": "增量刷新 2026-12-25：★64778，最近推送 2026-12-18",
       "analysis": {
         "depth": "full",
         "core_tech": "Python 3.12，依赖 litellm（多模型）、fastmcp（MCP 服务）、feedparser（RSS）、boto3（云存储）；多平台数据来自 newsnow API；可用 Docker 或 GitHub Actions 部署；GPL-3.0。",
@@ -16814,7 +16814,7 @@
           "GPL 许可"
         ],
         "comparison": "和 zhihu-mcp（单一平台的搜索 MCP）相比，trendradar 做多平台监控。和 wewrite 的热点抓取环节有重叠。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-25"
       }
     },
     {
@@ -16926,8 +16926,8 @@
       "models": [],
       "first_seen": "2026-11-05",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 5,
+      "notes": "增量刷新 2026-12-25：★5，最近推送 2026-11-05",
       "analysis": {
         "depth": "full",
         "core_tech": "Python 评测包：numpy、scikit-image 做像素比对，google-genai 作为编辑结果的评判，自带 GPT 和 Recraft 适配器；数据集在 HF；Apache-2.0。",
@@ -16945,7 +16945,7 @@
           "编辑评判依赖 Gemini"
         ],
         "comparison": "和 rsi-inference-bench、science-s-last-exam 同为评测，但评的是图像模型。和 opendesigner、astryx 的设计规范话题相关。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-25"
       }
     },
     {
@@ -16966,8 +16966,8 @@
       "models": [],
       "first_seen": "2026-11-04",
       "origin": "bookmark",
-      "stars": null,
-      "notes": null,
+      "stars": 3944,
+      "notes": "增量刷新 2026-12-25：★3944，最近推送 2026-12-21，最新 Release v4.2.0（2026-07-16）",
       "analysis": {
         "depth": "full",
         "core_tech": "Agent 技能（主入口加 9 个子技能）配合 Python CLI（wewrite），负责写作质量评分、排版转换、微信 API、生图和混合路由写作；可选 Playwright 或 camoufox 抓取；MIT。",
@@ -16987,7 +16987,7 @@
           "推送草稿箱需要公众号 API 权限"
         ],
         "comparison": "和 social-media-skills 相比，wewrite 是中文公众号的深度垂直方案。和 trendradar 在热点抓取上有重叠。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-25"
       }
     },
     {
@@ -17061,8 +17061,8 @@
       "models": [],
       "first_seen": "2026-11-05",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 27994,
+      "notes": "增量刷新 2026-12-25：★27994，最近推送 2026-12-25，最新 Release v1.0.0-rc.107（2026-12-13）",
       "analysis": {
         "depth": "full",
         "core_tech": "XERJ 是单个 Rust 二进制的搜索引擎和 MCP 服务器（BM25、向量、混合检索，兼容 Elasticsearch API，提供 Agent 记忆和 RAG）；Query-1 是其中的模型，在 4 核 CPU 上离线运行，不需要 embedding 和 GPU。",
@@ -17082,7 +17082,7 @@
           "只适合结构化事实问答，开放式问题不适用"
         ],
         "comparison": "和 zhihu-mcp、trendradar 都给 Agent 提供信息，但 XERJ 处理本地私有数据。和 ferrite、mlx-serve 不同，它不是生成模型服务，而是检索加程序执行。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-25"
       }
     },
     {
@@ -18529,8 +18529,8 @@
       "models": [],
       "first_seen": "2026-11-04",
       "origin": "bookmark",
-      "stars": null,
-      "notes": null,
+      "stars": 5,
+      "notes": "增量刷新 2026-12-25：★5，最近推送 2026-09-09",
       "analysis": {
         "depth": "full",
         "core_tech": "Python MCP 服务（FastMCP v1，MCP SDK 1.30），核心网络逻辑只用标准库；需要用户自己的知乎 Cookie；附带 zse 签名、验证码等逆向脚本（zse.py、captcha_solver.py）。",
@@ -18549,7 +18549,7 @@
           "未声明许可证，只有 4 星"
         ],
         "comparison": "和 trendradar（多平台热榜）互补：本项目深挖单一平台内容。和 xerj-query-1（本地事实库）相比，本项目取的是外部网络内容。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-25"
       }
     },
     {
@@ -21531,8 +21531,8 @@
       "models": [],
       "first_seen": "2026-10-31",
       "origin": "bookmark",
-      "stars": null,
-      "notes": null,
+      "stars": 1085,
+      "notes": "增量刷新 2026-12-25：★1085，最近推送 2026-12-25，最新 Release v2026.12.20（2026-12-20）",
       "analysis": {
         "depth": "full",
         "core_tech": "Next.js、React、Prisma 加 next-auth；多模型 SDK（OpenAI、Anthropic、Google GenAI），支持 MiniMax Code OAuth 免费渠道；KaTeX、pdfjs、docx 导出；有 Docker、桌面版、NAS 套件和安卓版；MIT（fork 自 wttwins/wrong-notebook）。",
@@ -21552,7 +21552,7 @@
           "演示站是共享账号"
         ],
         "comparison": "和 cn-math-taxonomy（知识图谱和诊断）可以互补。和 deeptutor（llm-tools 里的 AI 导师）相比，本项目更聚焦 K12 错题。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-25"
       }
     },
     {
@@ -25238,6 +25238,317 @@
           "原生移动端与部分扩展（如 Kimi、Pi）位于独立构建链或子模块中，本地全量开发需额外配置"
         ],
         "comparison": "与同处 agent-fleet 子类的 T3 Code（★110,408，偏向中心化多会话编码终端/调度面板）相比，Lody 在架构设计哲学与 SSOT 层面更具前瞻性：通过 Loro/Flock CRDT、E2EE 签名账本、iroh-native P2P 传输、content-addressed turn-diff-store 与统一 Rust 引擎将 local-first 贯彻到底，并以 ACP 作为多 Agent 标准总线；代价是系统复杂度更高、生态体量目前仍小于 T3 Code。",
+        "researched_at": "2026-12-25"
+      }
+    },
+    {
+      "id": "threert",
+      "name": "ThreeRT",
+      "summary": "开源（MIT）Three.js 原生跨平台运行时，将 JavaScriptCore 与原生 WebGPU 融合至单进程（安装包约 9.9 MB，较 Electron 小 45 倍），支持光追 GPU 上 60fps 实时路径追踪与原生桌面/移动端打包，并推出受 headless UI 启发的可组合 vfx 扩展包。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "threejs",
+        "webgpu",
+        "path-tracing",
+        "ray-tracing",
+        "native-runtime",
+        "vfx",
+        "mit"
+      ],
+      "source_url": "https://github.com/meshy-dev/ThreeRT",
+      "preview_url": "https://threert.dev",
+      "post_url": "https://x.com/ewind_dev/status/2136103999661060407",
+      "author": "meshy-dev / @ewind_dev",
+      "models": [
+        "Claude Opus"
+      ],
+      "first_seen": "2026-12-25",
+      "origin": "bookmark",
+      "stars": 1006,
+      "notes": "2026-12-25 查询 GitHub API：1,006 星 / 79 fork / 16 open issues，TypeScript，MIT，建仓 2026-11-10，最新推送 2026-12-25。官网 https://threert.dev。作者 @ewind_dev 介绍其新扩展包 vfx：借鉴前端 shadcn/headless UI 思路用原语建模可组合演化的美术风格与视觉效果，区别于传统参数化预设特效库，在 Opus 编码场景下表现更强；评论区反馈认可“原语比组件更对 Agent 胃口”。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "MIT，TypeScript + 原生光追/WebGPU 运行时（JavaScriptCore 与原生 WebGPU 同进程运行），包含 packages/{gameplay,scene,three,voxel} 等包。提供 @threert/three/path 的 PathTracedRenderer（直接替换 THREE.WebGLRenderer 保留 Three.js 场景图/加载器/控制器）以及 WebGPURenderer 的实验性混合光追（enableHybridRayTracing）。",
+        "method": "以 Three.js API 为上层兼容层，下沉至原生 GPU 渲染与跨平台打包管线（macOS/Linux/Windows/iOS/Android/Steam Deck/PS3），并提供 threert CLI 与热重载开发流；新 vfx 扩展以可组合原语而非黑盒预设组件的方式向编码 Agent 暴露特效能力。",
+        "features": [
+          "实时路径追踪（PathTracedRenderer）：官方称在支持光追的 macOS/Linux GPU 上可达 60fps",
+          "超轻量原生打包：官方实测桌面包体 9.9 MB（对比同项目 Electron 445 MB，缩小约 45 倍）",
+          "支持原生桌面能力（读系统图标/壁纸、桌面宠物悬浮窗口等）及 Android/iOS 原生热重载",
+          "新增 vfx 扩展包，采用类似 headless UI 的原语化设计便于 AI Agent 组合生成特效"
+        ],
+        "highlights": [
+          "既保留 Three.js 生态与 Agent 友好度，又突破浏览器沙箱与 Electron 体积瓶颈，实现硬件光追与移动端原生分发",
+          "vfx 扩展切中“AI 写不好传统参数化特效库”的痛点，以原语组合提升 Agent 生成上限"
+        ],
+        "limitations": [
+          "混合光追（enableHybridRayTracing）仍处实验阶段；完整路径追踪依赖 Apple Silicon 或带光追硬件的 GPU",
+          "跨平台原生构建需按平台配置对应工具链（如 Android SDK/Rust 路径追踪器构建）"
+        ],
+        "comparison": "相比标准浏览器 Three.js + Electron 打包大幅缩减体积并补齐硬件光追；相比从零用 Rust/wgpu 或 Unity 写原生引擎，更贴合当前 LLM/Agent 对 Three.js 代码的高熟悉度。",
+        "researched_at": "2026-12-25"
+      }
+    },
+    {
+      "id": "dh-live",
+      "name": "DH_live (mini)",
+      "summary": "超轻量开源 2D 实时数字人推理方案，DH_live_mini 单帧仅需 39 MFLOPs 与约 3 MB 压缩 Web 资源，无需 GPU 与单人训练即可在手机浏览器实时运行，并配套完整 VAD-ASR-LLM-TTS 实时对话服务。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "数字人",
+        "avatar",
+        "web-inference",
+        "mobile",
+        "realtime",
+        "python"
+      ],
+      "source_url": "https://github.com/kleinlee/DH_live",
+      "preview_url": "https://matesx.com",
+      "post_url": "https://x.com/crazyMLguy/status/2136293172389224939",
+      "author": "kleinlee / @crazyMLguy",
+      "models": [],
+      "first_seen": "2026-12-25",
+      "origin": "bookmark",
+      "stars": 2295,
+      "notes": "2026-12-25 查询 GitHub API：2,295 星 / 461 fork / 13 open issues，Python，建仓 2024-07-30，最新推送 2026-08-16（未声明 SPDX 协议）。README 同步关联其进化版多端数字人对话引擎 kleinlee/MatesX（Apache-2.0，174 星，覆盖桌面/APP/小程序，支持 mem0 级记忆与实时情绪/动作驱动）。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Python 后端处理 + 极轻量前端 Web 推理。DH_live_mini 单帧推理算力 39 MFLOPs（128 脸部分辨率，gzip 网页资源 <3 MB），mini2.0 为 52 MFLOPs（184 脸部分辨率），2026-08 去除 MediaPipe 依赖并改用 matanyone2 进行前背景分离抠图。",
+        "method": "通过单段驱动视频生成极轻量化资产包，在移动端浏览器 CPU/Web 端直接完成口型与面部实时推理，无需云端 GPU 推流；服务端提供 web_demo/server_realtime.py 串联 VAD → ASR → LLM → TTS → 数字人渲染全链路。",
+        "features": [
+          "作者实测单帧 39 MFLOPs（mini）/ 52 MFLOPs（mini2.0），低于常见手机端人脸检测算力",
+          "免单人训练，单段视频即可生成，支持一键切换形象与 iOS 17+ 长视频播放",
+          "内置完整实时语音对话链路（VAD-ASR-LLM-TTS-数字人）与前背景分离抠图",
+          "衍生开源项目 MatesX 扩展至跨端（Windows/macOS/iOS/Android/小程序）记忆与情绪驱动"
+        ],
+        "highlights": [
+          "把 2D 实时数字人从重 GPU 推理压缩至 3 MB 网页静态包，可在普通手机浏览器零 GPU 跑通，显著降低 C 端并发成本",
+          "相比 Ultralight-Digital-Human（1100 MFLOPs，需单人训练）与 duix.ai（1200 MFLOPs，需单人训练），算力门槛低一个数量级（作者自报对比）"
+        ],
+        "limitations": [
+          "Linux 与 macOS 仅支持视频数据处理与网页服务器，不支持离线视频合成（离线合成仅支持 Windows）",
+          "仓库未声明明确开源许可证（SPDX 为 null），商用前需核实授权；脸部分辨率（128/184）偏向轻量实时而非高清影视级"
+        ],
+        "comparison": "相比需要单人训练且单帧超 1000 MFLOPs 的移动端数字人方案，DH_live_mini 主打零训练与网页端极致轻量；若需完整多端对话与长期记忆可配合其 Apache-2.0 衍生项目 MatesX。",
+        "researched_at": "2026-12-25"
+      }
+    },
+    {
+      "id": "iauth",
+      "name": "iDroid Apple Auth (iauth)",
+      "summary": "开源（GPL-3.0）iDroid 独立无根 Sileo 插件，让运行于 arm64 Android 上的 iDroid 无需连接 Mac 即可直接在端侧登录 Apple 账户（含 2FA）、iCloud 并浏览下载安装 App Store 兼容应用。",
+      "category": "agent-eng",
+      "subcategory": "phone-computer-use",
+      "tags": [
+        "开源",
+        "idroid",
+        "android",
+        "ios",
+        "apple-account",
+        "sileo",
+        "gpl-3.0"
+      ],
+      "source_url": "https://github.com/tiann/iauth",
+      "preview_url": "https://iauth.cc/",
+      "post_url": "https://x.com/weishu1024/status/2136396751301169418",
+      "author": "tiann / @weishu1024",
+      "models": [],
+      "first_seen": "2026-12-25",
+      "origin": "bookmark",
+      "stars": 39,
+      "notes": "2026-12-25 查询 GitHub API：39 星 / 4 fork / 4 open issues，Objective-C++，GPL-3.0，建仓 2026-12-24，最新推送 2026-12-25。通过 Sileo 添加 https://iauth.cc 安装。作者在评论区补充：无线 CarPlay 应可正常工作，但有线 USB CarPlay 可能需要 root 权限。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "GPL-3.0，Objective-C++ 编写的独立 rootless `.deb` 扩展包（dev.idroid.ext.appleauth），与 iDroid 主仓库完全解耦，面向 arm64 Android 上的 iDroid（iOS 27.2.1）环境。",
+        "method": "插件本身不打包任何 Apple 二进制文件，而是在初始化时按需直接从 Apple 官方 CDN 拉取所需 macOS AppleAccount 组件并在端侧做 SHA-256 校验，实现无 Mac 中继的独立认证、iCloud 鉴权与 App Store 获取。",
+        "features": [
+          "支持在设置中直接登录 Apple 账户与 iCloud（含双因素认证 2FA）并可干净登出而不卡死",
+          "支持浏览、搜索 App Store 及获取安装兼容 Apple Silicon Mac 的免费/已购通用 `.ipa` 应用",
+          "端侧独立运行、零内置苹果二进制文件，不记录账号邮箱、密码、Cookie 或认证 Token"
+        ],
+        "highlights": [
+          "将 iDroid 最关键的生态缺口（Apple ID / iCloud / App Store）以解耦插件形态补齐，且通过官方 CDN + SHA-256 校验规避版权二进制分发风险",
+          "对跨系统移动测试与 Android 设备运行 iOS 用户空间的生态闭环具有直接实用价值"
+        ],
+        "limitations": [
+          "带 FairPlay DRM 加密的 App Store 应用（cryptid=1）虽可下载安装但无法在 iDroid 上启动（明确不做 DRM 绕过），仅未加密 IPA（cryptid=0）可正常启动",
+          "部分主动屏蔽 Apple Silicon Mac 可用性的纯 iOS 应用（如微信、QQ 邮箱、小红书）会提示“App Not Compatible”"
+        ],
+        "comparison": "作为 iDroid 主项目的独立官方风格扩展插件，聚焦 Apple 账号与商店认证层；与 macOS 上运行 iOS 用户空间的 Carryseed 形成跨平台互补。",
+        "researched_at": "2026-12-25"
+      }
+    },
+    {
+      "id": "three-swords",
+      "name": "Three Swords",
+      "summary": "开源（MIT）纯代码 Three.js 实时程序化 3D 短片：29 秒三剑对决中的模型、火焰、闪电、雨幕、湖面、树木、天空、月亮与配乐全部由代码实时生成，零外部模型/贴图/字体/音频文件。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "threejs",
+        "procedural-3d",
+        "webgl2",
+        "demoscene",
+        "procedural-audio",
+        "mit"
+      ],
+      "source_url": "https://github.com/ChetasLua/three-swords",
+      "preview_url": null,
+      "post_url": "https://x.com/chetaslua/status/2136038637536157976",
+      "author": "ChetasLua / @chetaslua",
+      "models": [],
+      "first_seen": "2026-12-25",
+      "origin": "bookmark",
+      "stars": 3,
+      "notes": "2026-12-25 查询 GitHub API：3 星 / 1 fork / 0 open issues，JavaScript，MIT，建仓与最新推送 2026-12-24。下载 dist/three-swords.html 即可在桌面 WebGL2 浏览器直接播放。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "MIT，JavaScript + Three.js（WebGL2）+ Node 22 构建 + Chrome/ffmpeg 离线成片管线。全片无外部 3D 模型、贴图、字体或音频素材，完全在页面打开时由代码程序化构建视觉与声音。",
+        "method": "实时播放模式按 GPU 性能自适应降分辨率以维持 24fps；离线渲染（npm run film）通过无头 Chrome 对每帧叠加 32–256 次不同快门时刻与镜头采样点（多曝光累加实现物理运动模糊与景深虚化），输出 696 帧 4K（3840×2160）MP4 并支持断点续渲。",
+        "features": [
+          "单文件可播放（dist/three-swords.html），全程序化几何、粒子（火/电/雨）、水天与程序化配乐",
+          "32–256 次多曝光累加实现电影级运动模糊与景深散景",
+          "内置可断点续渲的 4K（696 帧）离线渲染脚本，支持 macOS、Windows（d3d11）及 Linux/Colab（gl-egl）"
+        ],
+        "highlights": [
+          "极佳的“纯代码 AI/程序化电影”范例，展示无外部资产条件下 Three.js + 多曝光累加能达到的镜头质感",
+          "作者实测在免费 Colab T4 上双 Chrome 并行约 35 分钟即可渲完 4K 全片"
+        ],
+        "limitations": [
+          "实时交互需桌面浏览器 WebGL2 支持；4K 多曝光离线渲染耗时较长且依赖 Chrome + ffmpeg 环境",
+          "属于单作品技术演示与管线参考，并非通用可视化编辑器"
+        ],
+        "comparison": "相比依赖外部资产与专业 DCC 的 Blender 管线或离线 OpenGL 渲染器 Ashen Core，Three Swords 走纯 WebGL2 代码化 demoscene + 多曝光离线成片路线，分发与复现门槛极低。",
+        "researched_at": "2026-12-25"
+      }
+    },
+    {
+      "id": "glassdash",
+      "name": "GlassDash",
+      "summary": "面向任意车型的特斯拉风格车载仪表盘应用（公测），通过手机摄像头实时识别前方车辆、行人与红绿灯，集成 3D 车模道路视野、导航、音乐与测速提醒。",
+      "category": "other",
+      "subcategory": null,
+      "tags": [
+        "车载仪表盘",
+        "computer-vision",
+        "3d",
+        "ios",
+        "mobile",
+        "beta"
+      ],
+      "source_url": "https://oxdev.net/beta/glassdash",
+      "preview_url": "https://oxdev.net/beta/glassdash",
+      "post_url": "https://x.com/0xProbabillity/status/2136190546293010727",
+      "author": "@0xProbabillity",
+      "models": [],
+      "first_seen": "2026-12-25",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "免费公测应用（https://oxdev.net/beta/glassdash）。作者自报近期视觉更新将 iPhone 端远距离车辆识别率从 15% 提升至 41%。评论区实测用户（@dmkjr）称赞界面创意与红绿灯识别表现出色，但指出道路与车辆识别准确率仍不够理想；作者回复坦承目前受手机端硬件算力限制无法部署更重模型，正持续优化准确率。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "移动端（iPhone）实时视觉感知（车辆/行人/交通信号灯检测）+ 3D 车辆与道路可视化仪表盘 UI + 导航/测速提醒/媒体控制集成。",
+        "method": "将普通智能手机固定为车载副屏/仪表盘，利用手机后置摄像头端侧推理实时重建前方道路视野，并叠加导航与测速摄像头提示。",
+        "features": [
+          "特斯拉风格 3D 道路视野与自定义 3D 汽车模型",
+          "手机摄像头实时识别前方车辆、行人与交通信号灯",
+          "集成导航、音乐控制与测速摄像头提醒，开放免费公测"
+        ],
+        "highlights": [
+          "低成本把普通燃油/老款车型升级出类特斯拉视觉仪表盘体验，界面完成度获评论区好评",
+          "远距车辆检测率从 15% 提升至 41%（作者自报），且红绿灯识别获实测用户认可"
+        ],
+        "limitations": [
+          "受限于手机端算力与散热，无法运行更重视觉模型，复杂路况下的道路与车辆识别准确度仍有限（作者与评论区均已确认）",
+          "闭源公测阶段，且依赖手机前挡风玻璃支架角度与光线条件"
+        ],
+        "comparison": "相比昂贵的原厂车机或专用 ADAS 硬件，GlassDash 以纯手机 App 形态切入“视觉化车载仪表”细分场景，侧重交互观感与辅助提示而非安全关键级自动驾驶。",
+        "researched_at": "2026-12-25"
+      }
+    },
+    {
+      "id": "rivetland",
+      "name": "Rivetland",
+      "summary": "使用 Claude Opus 5.6 与提示词在数天内构建的浏览器可玩 Three.js MMORPG，主打 150,000 平方公里可探索程序化地形（仅限桌面浏览器）。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "threejs",
+        "mmorpg",
+        "web-game",
+        "procedural-terrain",
+        "ai-vibe-coding"
+      ],
+      "source_url": "https://rivetland.com/",
+      "preview_url": "https://rivetland.com/",
+      "post_url": "https://x.com/azakhary/status/2136170259744747854",
+      "author": "@azakhary",
+      "models": [
+        "Claude Opus 5.6"
+      ],
+      "first_seen": "2026-12-25",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "作者（20+ 年开发经验）分享使用 Claude Opus 5.6 结合 Three.js 在数天内通过提示词构建的浏览器 MMORPG，自报包含 150,000 平方公里独特可探索程序化地形，目前仅支持电脑端浏览器游玩。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "Three.js Web 3D 渲染 + 大尺度程序化地形生成 + 多人在线 Web MMORPG 架构，主要由 Claude Opus 5.6 提示词驱动生成。",
+        "method": "利用资深开发者的架构经验配合大语言模型高速迭代，在浏览器端直接实现超大面积地形流式探索与多人联机体验。",
+        "features": [
+          "浏览器即开即玩（https://rivetland.com/），无需下载客户端",
+          "作者自报提供 150,000 平方公里独特程序化可探索地形",
+          "展示前沿大模型在几天内搭建 3D 多人在线游戏原型的工程效率"
+        ],
+        "highlights": [
+          "以真实可玩线上网址而非仅视频 Demo 验证了 LLM + Three.js 构建超大世界 MMORPG 的可行性"
+        ],
+        "limitations": [
+          "当前仅限桌面端浏览器游玩，未适配移动端；源码未公开，长期玩法深度与并发承载仍有待观察"
+        ],
+        "comparison": "相比纯代码短片（Three Swords）或单机小游戏，Rivetland 聚焦“超大程序化开放世界 + 浏览器 MMORPG”验证 AI 辅助游戏开发边界。",
+        "researched_at": "2026-12-25"
+      }
+    },
+    {
+      "id": "darkest-under-the-lamp",
+      "name": "Darkest Under the Lamp",
+      "summary": "发布于 meshy.land 的公平推理向网页解谜游戏，支持电脑与手机浏览器即开即玩，采用本地浏览器存档。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "web-game",
+        "puzzle",
+        "detective",
+        "meshy"
+      ],
+      "source_url": "https://meshy.land/g/darkest-under-the-lamp-vsidcpbew7gj",
+      "preview_url": "https://meshy.land/g/darkest-under-the-lamp-vsidcpbew7gj",
+      "post_url": "https://x.com/Vanderinaa/status/2131242082430054523",
+      "author": "@Vanderinaa",
+      "models": [],
+      "first_seen": "2026-12-25",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "独立开发者 @Vanderinaa 发布的公平推理（fair-play detective）解谜网页游戏，托管于 meshy.land，电脑与手机浏览器均可直接游玩；存档仅存于当前浏览器本地，不跨设备同步。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "托管于 meshy.land 的轻量化跨端网页解谜游戏，使用浏览器本地存储（LocalStorage）持久化进度。",
+        "method": "以逻辑自洽的“公平推理”机制为核心，通过零安装网页链接向桌面与移动端玩家快速分发并收集试玩反馈。",
+        "features": [
+          "公平推理解谜玩法，桌面与手机浏览器均可免安装直玩",
+          "基于浏览器本地存档，开箱即玩无账号门槛"
+        ],
+        "highlights": [
+          "展示了 meshy.land 作为 AI/独立网页游戏分发平台的轻量化发布体验"
+        ],
+        "limitations": [
+          "存档仅限本地浏览器，不支持跨设备同步；非开源项目"
+        ],
+        "comparison": "属于轻量独立网页推理小游戏案例，区别于大型 3D 动作/MMORPG 方向，侧重推理谜题设计与极低试玩门槛。",
         "researched_at": "2026-12-25"
       }
     }
