@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24",
+  "updated_at": "2026-12-25",
   "sections": [
     {
       "key": "game",
@@ -2056,6 +2056,14 @@
           "maturity": "模板仓 ★52；238/630 周 PR 数为团队自报",
           "license": "声明 Apache-2.0（根目录未见 LICENSE 文件）",
           "use_case": "已在用 Mastra、想从看板或 Slack 开软件工厂的团队"
+        },
+        {
+          "id": "lody",
+          "tech": "TypeScript + Rust（cli-rs）+ Loro/Flock CRDT + E2EE/iroh + ACP（9 扩展）+ turn-diff-store",
+          "capability": "local-first 共享编码智能体工作台：跨桌面/原生移动/Web/CLI 调度，并行 Git worktree、跨会话委托与 PR/CI 审查",
+          "maturity": "★2,057（2026-12-25），lody-electron-v0.124.0（2026-12-22），活跃迭代（418 open issues）",
+          "license": "Apache-2.0",
+          "use_case": "重视 local-first、CRDT 同步、E2EE 与严谨 SSOT 契约的多端多 Agent 团队工作台"
         }
       ],
       "prose": [

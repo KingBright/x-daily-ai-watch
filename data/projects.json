@@ -1,18 +1,18 @@
 {
   "meta": {
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "timezone": "Asia/Shanghai",
-    "projects_total": 543,
+    "projects_total": 544,
     "category_counts": {
       "game": 115,
-      "agent-eng": 205,
+      "agent-eng": 206,
       "llm-tools": 149,
       "other": 74
     },
     "subcategory_counts": {
       "dev-efficiency": 104,
       "phone-computer-use": 41,
-      "agent-fleet": 60
+      "agent-fleet": 61
     },
     "origin_counts": {
       "reply-on-popular-post": 41,
@@ -20,14 +20,14 @@
       "daily-digest": 232,
       "bookmark+daily-digest": 14,
       "daily-digest+reply-on-popular-post": 5,
-      "user-request": 4,
+      "user-request": 5,
       "user-request+bookmark": 1
     },
     "analysis_counts": {
-      "full": 427,
+      "full": 428,
       "light": 116
     },
-    "analysis_updated_at": "2026-12-24"
+    "analysis_updated_at": "2026-12-25"
   },
   "projects": [
     {
@@ -25178,6 +25178,67 @@
         ],
         "comparison": "与通用大参数开源中文 LLM 不同，Daughter (EIM1) 属于亚百万级 toy/可解释性研究标本，价值在于复现与解剖 AI Agent 自发训练产物的内部电路。",
         "researched_at": "2026-12-24"
+      }
+    },
+    {
+      "id": "lody",
+      "name": "Lody",
+      "summary": "开源（Apache-2.0）多端共享编码智能体工作台，基于 Loro/Flock CRDT 与 E2EE 实现 local-first 同步，通过 ACP 协议接入 Claude Code / Codex / Kimi / OpenCode / DSH 等 Agent，覆盖桌面、原生移动、Web 与 CLI 并行 Git worktree 与跨会话编排。",
+      "category": "agent-eng",
+      "subcategory": "agent-fleet",
+      "tags": [
+        "开源",
+        "local-first",
+        "crdt",
+        "loro",
+        "acp",
+        "e2ee",
+        "ade",
+        "multi-agent",
+        "git-worktree",
+        "remote-control",
+        "apache-2.0"
+      ],
+      "source_url": "https://github.com/LodyAI/Lody",
+      "preview_url": "https://lody.ai",
+      "post_url": null,
+      "author": "LodyAI",
+      "models": [
+        "Claude Code",
+        "Codex",
+        "Kimi",
+        "OpenCode",
+        "Devin",
+        "Grok",
+        "DeepSeek Harness",
+        "Pi"
+      ],
+      "first_seen": "2026-12-25",
+      "origin": "user-request",
+      "stars": 2057,
+      "notes": "用户于 2026-12-25 要求收录。2026-12-25 查询 GitHub API：2,057 星 / 237 fork / 418 open issues，TypeScript（含 Rust CLI/daemon 与原生移动端），Apache-2.0，建仓 2026-08-07，最新推送 2026-12-25，最新稳定桌面发版 lody-electron-v0.124.0（2026-12-22）。官网 https://lody.ai，已上架 App Store 与 Google Play。用户观察备注：认为 Lody 在架构设计哲学与 SSOT（单一事实来源）层面领先 T3 Code 一整代，核心在于对 local-first 精神的彻底贯彻。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Apache-2.0，TypeScript + Rust（apps/cli-rs 统一引擎与 daemon）+ 原生 iOS/Android。底层采用 Loro Stack（Loro + Flock + packages/loro-streams-rpc）CRDT 状态同步与 E2EE 端到端加密（packages/e2ee-core、签名 ledger、密钥分发及 packages/iroh-native P2P 加密传输）；通过标准 ACP（Agent Client Protocol）与 9 个内置扩展（claude/codex/core/devin/dsh/grok/kimi/minimax-code/pi）接入多类编码智能体；另设 packages/turn-diff-store 做内容寻址（content-addressed）的逐轮快照差异存储。",
+        "method": "各台机器（笔记本、工作站、服务器、云 VM）通过官方单行脚本或 npm CLI 安装无系统 Node 依赖的 Lody runtime/daemon，保留本机原有订阅、登录态、模型与权限模式。工作台围绕共享契约（packages/shared）与双语架构规格（specs/*.md + *.zh.md）维护 SSOT；每个并行会话拥有独立 Git worktree，支持桌面（Electron）、原生移动（iOS Live Activities 权限审批）、Web 与 CLI（--json 输出）多端调度、会话间委托协作与 @ 引用，以及内置 PR/CI 审查与网页元素级可视化批注。",
+        "features": [
+          "local-first + Loro/Flock CRDT 协同状态同步，结合 E2EE 签名账本与 iroh P2P 传输，目标在云端故障下仍可继续本地运行与加密协作",
+          "ACP 协议生态完整，内置 claude、codex、devin、dsh、grok、kimi、minimax-code、pi 等多套扩展，复用本机已有订阅与权限",
+          "跨桌面（macOS/Windows/Linux）、原生 iOS/Android（含 Live Activities 审批）、Web 与 CLI 的多会话调度与团队共享",
+          "并行 Git worktree 隔离、packages/turn-diff-store 内容寻址逐轮快照、PR/CI 面板、行级代码评注与网页预览元素级批注",
+          "Agent 可跨会话创建/读取/发指令/取消子会话并保留血缘关系，实现主从 Coordinator 编排"
+        ],
+        "highlights": [
+          "架构契约与 SSOT 工程化程度极高：仓库内置上百份中英文双语 specs/ 规范与 scoped AGENTS.md，把 E2EE、Loro Streams、原生 Rust 引擎切换与会话契约彻底写实",
+          "真正贯彻 local-first 哲学：用 CRDT（Loro/Flock）+ 内容寻址快照 + E2EE/iroh 将团队会话与工作区状态收敛到本地可控的单一事实来源，而非简单中心化云端中转"
+        ],
+        "limitations": [
+          "README 明确提示“仍在向完全 local-first 演进中”（still moving toward full local-first support），部分云端/迁移链路仍处于双轨过渡期",
+          "工程体量与复杂度远高于轻量终端/包装器，open issues 达 418 个，且跨端（Electron + Rust CLI + 原生 iOS/Android + 多个 ACP 扩展子模块）构建与维护门槛较高",
+          "原生移动端与部分扩展（如 Kimi、Pi）位于独立构建链或子模块中，本地全量开发需额外配置"
+        ],
+        "comparison": "与同处 agent-fleet 子类的 T3 Code（★110,408，偏向中心化多会话编码终端/调度面板）相比，Lody 在架构设计哲学与 SSOT 层面更具前瞻性：通过 Loro/Flock CRDT、E2EE 签名账本、iroh-native P2P 传输、content-addressed turn-diff-store 与统一 Rust 引擎将 local-first 贯彻到底，并以 ACP 作为多 Agent 标准总线；代价是系统复杂度更高、生态体量目前仍小于 T3 Code。",
+        "researched_at": "2026-12-25"
       }
     }
   ]
