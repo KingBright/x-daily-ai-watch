@@ -2,12 +2,12 @@
   "meta": {
     "generated_at": "2026-12-26",
     "timezone": "Asia/Shanghai",
-    "projects_total": 566,
+    "projects_total": 573,
     "category_counts": {
-      "game": 118,
+      "game": 124,
       "agent-eng": 216,
       "llm-tools": 156,
-      "other": 76
+      "other": 77
     },
     "subcategory_counts": {
       "dev-efficiency": 110,
@@ -16,7 +16,7 @@
     },
     "origin_counts": {
       "reply-on-popular-post": 43,
-      "bookmark": 246,
+      "bookmark": 253,
       "daily-digest": 247,
       "user-request": 10,
       "bookmark+daily-digest": 14,
@@ -25,7 +25,7 @@
     },
     "analysis_counts": {
       "full": 450,
-      "light": 116
+      "light": 123
     },
     "analysis_updated_at": "2026-12-26"
   },
@@ -26348,6 +26348,306 @@
           "外链图床若配置不当可能存在公众号防盗链或加载失败问题"
         ],
         "comparison": "聚焦图文生产的“排版与渲染”环节，与偏发布的 Wechatsync / social-auto-upload 及偏 MCP 操作的 xiaohongshu-mcp 互补。",
+        "researched_at": "2026-12-26"
+      }
+    },
+    {
+      "id": "charakuru",
+      "name": "Charakuru (きゃらくる)",
+      "summary": "开源 AI 3D 角色全流程制作工具（4.1k 星）：文字/立绘输入即可自动完成 3D 建模、骨骼绑定、权重绘制与面部表情，将数月上手的角色生产周期压缩至约 1.5 小时（社区实测自报）。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "3d",
+        "建模",
+        "自动绑骨",
+        "权重",
+        "面部表情",
+        "vrm",
+        "角色制作"
+      ],
+      "source_url": "https://github.com/nanocle/Charakuru",
+      "preview_url": null,
+      "post_url": "https://x.com/aoteman1can/status/2136592322225733793",
+      "author": "nanocle / @aoteman1can",
+      "models": [],
+      "first_seen": "2026-12-26",
+      "origin": "bookmark",
+      "stars": 4139,
+      "notes": "2026-12-26 通过 GitHub Search API 核实：nanocle/Charakuru，4,139 星，最新推送 2026-12-06，license=NOASSERTION。评论/生态衍生项目：kokushin/charakuru-claude-code（MIT，40 星，非官方 Claude Code Skill 驱动 Charakuru 从角色立绘出 3D 模型）与 tegnike/deepseek-chan-vrm（59 星，用 Charakuru 制作的 VRM 1.0 模型）。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "AI 驱动的 3D 角色建模、自动骨骼绑定（auto-rigging）、蒙皮权重与面部表情/BlendShape 生成管线，可导出 VRM 1.0 等标准角色格式。",
+        "method": "以文本描述或角色立绘作为输入，串联建模、绑骨、权重与表情阶段，显著降低二次元/游戏角色资产制作门槛；社区已封装 Claude Code Skill（charakuru-claude-code）实现 Agent 化调用。",
+        "features": [
+          "支持从文本/角色插画生成完整 3D 角色模型，自动完成骨骼绑定、蒙皮权重与面部表情",
+          "已有社区实际产出的 VRM 1.0 成品案例（deepseek-chan-vrm）与非官方 Claude Code Skill",
+          "帖子称可将新手数月上手周期压缩至约 1.5 小时产出成品（博主自报）"
+        ],
+        "highlights": [
+          "直接命中 3D 游戏生产核心痛点（建模 + 绑骨 + 权重 + 表情一体化），社区热度高（4.1k 星）"
+        ],
+        "limitations": [
+          "仓库许可证字段为 NOASSERTION，商用前需人工核对协议条款",
+          "自动权重与复杂服饰/头发穿模在生产级项目中通常仍需 DCC 人工修整"
+        ],
+        "comparison": "相比仅输出静态网格的图生 3D 工具，Charakuru 覆盖到绑定与表情阶段；与偏参数化可动硬表面的 sculta-gen 互补。",
+        "researched_at": "2026-12-26"
+      }
+    },
+    {
+      "id": "mannequin-master",
+      "name": "mannequin-master",
+      "summary": "开源（MIT）白模动作母版制作工具（agent skill + 脚本）：将电影或实拍视频片段自动转化为红白模绿幕动作母版，用于 AI 视频与游戏动作参考复用。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "3d",
+        "动作母版",
+        "白模",
+        "动捕",
+        "agent-skill",
+        "动画",
+        "mit"
+      ],
+      "source_url": "https://github.com/DASungta/mannequin-master",
+      "preview_url": null,
+      "post_url": "https://x.com/preMarketAi_/status/2136621664347820122",
+      "author": "DASungta / @preMarketAi_",
+      "models": [],
+      "first_seen": "2026-12-26",
+      "origin": "bookmark",
+      "stars": 392,
+      "notes": "2026-12-26 通过 GitHub Search API 核实：DASungta/mannequin-master，392 星，MIT，最新推送 2026-12-20。原帖自报相关白模玩法 12 月 20 日发布当天达到 35.1 万播放。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "MIT 开源，采用 Agent Skill + 自动化脚本工作流，从实拍视频/电影片段提取角色运动并重建为红白模绿幕动作母版。",
+        "method": "把真实镜头动作解耦为干净的几何白模与绿幕背景，便于下游作为角色动画参考、重绘母版或跨角色动作迁移输入。",
+        "features": [
+          "将电影/视频片段自动转换为标准化红白模绿幕动作母版",
+          "内置 Agent Skill + 可复用脚本，可接入编码 Agent 自动化批处理",
+          "MIT 开源（392 星），社区反馈活跃"
+        ],
+        "highlights": [
+          "切中独立游戏与 AI 短片制作中“高质量动作资产获取难、购买现成白模模板贵”的痛点"
+        ],
+        "limitations": [
+          "视频提取动作在遮挡、高速运动和多人交叉镜头下容易抖动或穿插，通常需要二次清理"
+        ],
+        "comparison": "聚焦“实拍视频 → 白模动作母版”环节，与主打角色建模绑骨的 Charakuru、纯代码动画库及运动学重定向流程互补。",
+        "researched_at": "2026-12-26"
+      }
+    },
+    {
+      "id": "stream-3d",
+      "name": "Stream",
+      "summary": "开源（MIT）Rust 编写的 Houdini 风格程序化 3D 编辑器，节点网络、节点与参数命名对齐 Houdini，探索轻量开源的程序化资产生成管线。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "3d",
+        "rust",
+        "程序化建模",
+        "houdini",
+        "节点编辑器",
+        "mit"
+      ],
+      "source_url": "https://github.com/opencodepers/Stream",
+      "preview_url": null,
+      "post_url": "https://x.com/dextune/status/2136507271135846677",
+      "author": "opencodepers / @dextune",
+      "models": [],
+      "first_seen": "2026-12-26",
+      "origin": "bookmark",
+      "stars": 25,
+      "notes": "2026-12-26 通过 GitHub Search API 核实：opencodepers/Stream，25 星，MIT，最新推送 2026-12-26。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "MIT 开源，Rust 原生实现节点图（node graph）程序化 3D 编辑器，节点与参数命名沿用 Houdini 体系。",
+        "method": "让熟悉 Houdini 思维的程序化美术/技术美术和 AI Agent 能够以零商业授权成本在轻量 Rust 编辑器中搭建可复用程序化建模节点网络。",
+        "features": [
+          "Rust 编写的开源程序化 3D 编辑器，MIT 协议",
+          "节点网络、节点名称与参数尽量与 Houdini 保持一致，降低学习迁移成本",
+          "项目持续活跃（2026-12-26 当日仍有推送）"
+        ],
+        "highlights": [
+          "稀缺的“Rust + Houdini 风格节点图”开源探索，契合自研 3D 游戏引擎与程序化资产管线需求"
+        ],
+        "limitations": [
+          "处于极早期阶段（25 星），功能完备度、解算器与生态插件远不及成熟商业 Houdini"
+        ],
+        "comparison": "相比商业昂贵的 Houdini 和偏通用多边形编辑的 Blender，Stream 走极致轻量的 Rust 开源程序化节点编辑器路线。",
+        "researched_at": "2026-12-26"
+      }
+    },
+    {
+      "id": "synth-6k",
+      "name": "Synth-6K",
+      "summary": "开源（MIT）统一三层神经 PBR 材质合成与纹理压缩工具（v6.0）：可将 4K PBR 扫描材质压缩为 5 KiB 无限地形至 ~520 KiB 主角级神经 GPU 配方。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "3d",
+        "pbr",
+        "神经材质",
+        "纹理压缩",
+        "shader",
+        "mit"
+      ],
+      "source_url": "https://github.com/IanCadle/synth-6k",
+      "preview_url": null,
+      "post_url": "https://x.com/Ian_cadle/status/2136633440829120858",
+      "author": "IanCadle / @Ian_cadle",
+      "models": [],
+      "first_seen": "2026-12-26",
+      "origin": "bookmark",
+      "stars": 78,
+      "notes": "2026-12-26 通过 GitHub Search API 核实：IanCadle/synth-6k，78 星，MIT，最新推送 2026-12-26，描述标注 v6.0。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "MIT 开源，三层统一神经 PBR 材质合成与压缩管线（Synth-6K v6.0），输出轻量 GPU 神经配方。",
+        "method": "将体积庞大的 4K PBR 扫描贴图压缩为极小的神经参数配方（作者自报：5 KiB 无限地形 → ~520 KiB 接近 1:1 主角级细节），在 GPU 端实时合成渲染。",
+        "features": [
+          "三层分级神经 PBR 合成与压缩（面向无限地形到主角级资产的不同预算档位）",
+          "极大幅度压缩材质包体（5 KiB–520 KiB 量级，作者自报），利好 WebGPU/端侧游戏分发",
+          "MIT 开源且当日仍在持续迭代（2026-12-26）"
+        ],
+        "highlights": [
+          "对浏览器/WebGPU 游戏（贴图带宽与包体极度敏感）和大规模开放世界材质流式加载很有启发价值"
+        ],
+        "limitations": [
+          "作者坦承“还不够完美”；神经材质在极端特写或非标准光照下的保真度及各 GPU 端推理耗时仍需实测验证"
+        ],
+        "comparison": "相比传统 KTX2/Basis 静态块压缩贴图，Synth-6K 尝试用神经配方实现更激进的压缩比与无限平铺能力。",
+        "researched_at": "2026-12-26"
+      }
+    },
+    {
+      "id": "sculta-gen",
+      "name": "sculta-gen",
+      "summary": "开源（MIT）图生 3D GLB 生成器：将单/多视图图像转换为参数化 Python CAD，并经无头 Blender 后处理输出保留独立可动部件与 PBR 材质的 GLB。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "3d",
+        "cad",
+        "glb",
+        "blender",
+        "pbr",
+        "可动部件",
+        "mit"
+      ],
+      "source_url": "https://github.com/matrunchyk/sculta-gen",
+      "preview_url": null,
+      "post_url": "https://x.com/dextune/status/2136522367144726789",
+      "author": "matrunchyk / @dextune",
+      "models": [],
+      "first_seen": "2026-12-26",
+      "origin": "bookmark",
+      "stars": 15,
+      "notes": "2026-12-26 通过 GitHub Search API 核实：matrunchyk/sculta-gen，15 星，MIT，最新推送 2026-12-26。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "MIT 开源，串联参数化 Python CAD、无头（headless）Blender PBR 材质处理与 Three.js 预览导出管线。",
+        "method": "把单/多视图参考图编译为参数化 CAD 脚本，自动校验分离的可动部件几何结构，再由 headless Blender 后处理而不合并对象，最终导出层级清晰的 GLB。",
+        "features": [
+          "保留独立可动部件层级，避免常规图生 3D 合并为“一坨死网格”",
+          "结合参数化 Python CAD 与无头 Blender PBR 管线，适合机械/道具硬表面资产",
+          "MIT 开源且当日有推送（2026-12-26）"
+        ],
+        "highlights": [
+          "直击 AI 3D 资产“能看但不能动/没法拆件”的生产级硬伤，与本项目此前追踪的 Sculta 一脉相承"
+        ],
+        "limitations": [
+          "仓库尚处早期（15 星），更偏机械/硬表面参数化资产，不适合有机生物或布料角色"
+        ],
+        "comparison": "相比黑盒网格生成工具，sculta-gen 走“可编辑参数化 CAD + Blender 无合并后处理”路线，更便于游戏引擎内做关节动画与物理碰撞体拆分。",
+        "researched_at": "2026-12-26"
+      }
+    },
+    {
+      "id": "opencities",
+      "name": "OpenCities",
+      "summary": "开源（MIT）真实世界 3D 城市、小镇与国家公园地图项目，可供游戏开发者直接复用真实城市地理 3D 场景而无需从头搭建。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "3d",
+        "城市地图",
+        "开放世界",
+        "场景资产",
+        "mit"
+      ],
+      "source_url": "https://github.com/william-wei-zhu/opencities",
+      "preview_url": null,
+      "post_url": "https://x.com/WilliamZhu3541/status/2136276660970242515",
+      "author": "william-wei-zhu / @WilliamZhu3541",
+      "models": [],
+      "first_seen": "2026-12-26",
+      "origin": "bookmark",
+      "stars": 90,
+      "notes": "2026-12-26 通过 GitHub Search API 核实：william-wei-zhu/opencities，90 星，MIT，最新推送 2026-12-26。同日还发现基于 OpenCities 的衍生开源项目 maldoteth/world-walk（MIT）。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "MIT 开源，面向全球真实城市、小镇与国家公园的协作式 3D 地图与场景基础设施。",
+        "method": "社区共建并开源真实地理尺度的 3D 城市/自然公园模型数据，供游戏原型与 3D 应用直接取用。",
+        "features": [
+          "覆盖城市、小镇与国家公园的 100% 开源 3D 地图资产",
+          "MIT 协议允许免费用于个人及商业项目二次创作",
+          "已出现衍生探索项目 world-walk"
+        ],
+        "highlights": [
+          "解决独立游戏开发“每次想做真实城市背景都要从零搭城”的重复劳动问题"
+        ],
+        "limitations": [
+          "项目尚在早期共建阶段（90 星），不同城市/区域的细节密度与室内可达性差异较大"
+        ],
+        "comparison": "相比商业 3D 地图 API（高昂配额与闭源许可限制），OpenCities 主打完全开源可离线的游戏场景底座。",
+        "researched_at": "2026-12-26"
+      }
+    },
+    {
+      "id": "cuedesign",
+      "name": "cuedesign",
+      "summary": "开源免费 React UI 组件库（75+ 高质量组件，214 星），面向独立开发者与团队快速构建高质量现代界面。",
+      "category": "other",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "react",
+        "ui组件库",
+        "前端"
+      ],
+      "source_url": "https://github.com/madewithcue/cuedesign",
+      "preview_url": "https://cuedesign.space",
+      "post_url": "https://x.com/Alok619308/status/2136514671033331735",
+      "author": "madewithcue / @Alok619308",
+      "models": [],
+      "first_seen": "2026-12-26",
+      "origin": "bookmark",
+      "stars": 214,
+      "notes": "2026-12-26 通过 GitHub API 核实：madewithcue/cuedesign，214 星，最新推送 2026-12-26，license=NOASSERTION，官网 https://cuedesign.space。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "开源 React 组件库（75+ 组件）。",
+        "method": "打包提供开箱即用的现代前端交互与展示组件，降低独立产品 UI 开发与付费模板采购成本。",
+        "features": [
+          "75+ 免费 React 组件，支持官网在线预览（cuedesign.space）",
+          "持续活跃（2026-12-26 当日仍有推送）"
+        ],
+        "highlights": [
+          "为独立开发者和 AI Coding Agent 提供更多高质量可复制 UI 组件选型"
+        ],
+        "limitations": [
+          "许可证字段为 NOASSERTION，商业项目集成前需人工确认许可协议"
+        ],
+        "comparison": "作为 shadcn/UI 生态之外的新晋免费 React 组件集合补充。",
         "researched_at": "2026-12-26"
       }
     }
