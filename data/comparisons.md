@@ -105,6 +105,10 @@
 | raysynapse | C++23，Windows Direct3D 12 + 浏览器 WebGPU，共用 Slang 着色器，可选 DXR | 通用实时 3D 渲染器：PBR、阴影、间接光、动画、粒子，附模型查看器和两个示例游戏 | ★40，v0.1.0-alpha.3；只在 RTX 4090 上测试 | MIT | 想要 D3D12/WebGPU 双后端的自研渲染底座 |
 | neon-brass | Godot 4.7（GDScript），统一动作表生成界面操作和模型工具 schema，无头确定性对局 | 人、脚本机器人和 LLM 通过工具调用对战的 1v1 RTS，兼作训练和评测框架 | ★3；训练结果为作者自报 | MIT | 玩 RTS 或研究 LLM 实时决策与后训练 |
 2026-11-27 每日精选补入 opengame：它不是再做一个 Agent，而是给已有编码 Agent 配游戏工作室工具链。和 ohmygame 的一体化桌面应用不同，这里强调 25 个模板和上架路径；传播帖里的「一键复刻 GTA6 / 黑神话」与 README 不符，应按模板 remix 理解。
+| slashfx | Rust 软件渲染器，材质特征 TOML + 刀刃路径，输出透明 flipbook | 程序化生成刀光序列帧，浏览器可调参，导出 Unity / Godot | ★35（2026-12-25），2026-12-24 建仓，MIT | MIT | 给 Unity 或 Godot 做可定制的刀光特效 |
+| fuji-drift | TypeScript + Three.js，120 Hz 驾驶模拟，服务端重放校验排行榜 | 富士山脚土路赛道的浏览器漂移赛车，含漂移分和计时赛 | ★95（2026-12-25），MIT，可在线玩 | MIT | 玩或研究带校验排行榜的浏览器赛车 |
+
+| black-pine | Three.js + WebGL 2，单文件 HTML | 浏览器雨中座舱拉力，雨刷和泥水互动 | ★0（2026-12-26），评论区发现，可在线玩 | 代码 MIT；部分植物图 CC BY-NC 4.0 | 看或玩短的浏览器雨天赛车小品 |
 
 ### 分析
 
@@ -245,6 +249,10 @@
 | habit | Python CLI，轨迹审计 → 封存孪生沙箱 → 五段验证器 | 把生产轨迹和人工纠正变成可训练的离线环境，对接 TRL/Harbor | ★1，2026-12-14 建仓；效果为自报 | Apache-2.0 | 想用生产日志训练更便宜的小模型 Agent |
 | sakana-code | Rust 核心 + CLI，控制循环、工具、中间件、界面可插件替换，支持 Wasm 插件 | 围绕 Fugu Max v2 调优的可扩展编码 Agent，可写代码、整理文档报告 | ★148，官方标注实验性；基准为官方自报 | Apache-2.0 | 想要可深度定制、默认搭配 Sakana Fugu 的编码 Agent |
 | rattle | 类 Rust 依赖类型语言 + AnTT 证明助手 + x86/Linux 形式化模型，Bazel 构建，附 Agent Skill | 用 requires/ensures 契约证明程序正确性，一直覆盖到 x86 Linux 可执行文件字节 | ★9.0k，研究预览，不维护；性能为自报 | Apache-2.0 | 研究 AI 写代码后的形式化验证 |
+| openfactory | 零依赖 JavaScript CLI，把九行软件工厂标准写成仓库内文件 | 一条消息配置发现、构建、独立审查和交付，高风险决定留给人 | ★37（2026-12-25），MIT，测量为自报 | MIT | 给现有编码 Agent 补一套可审计的交付约定 |
+
+| shared-agent-memory | Node + SQLite 向量库 + Ollama 嵌入 + gitleaks + MCP | 收集 Claude Code、Codex、Gemini CLI 的记忆文件并跨工具搜索 | ★2（2026-12-26），MIT | MIT | 多个编码 Agent 之间共享已有记忆文件 |
+| token-defrag | Go 本地代理，工具输出压缩和旧轮次摘要 | 减少 Claude Code / OpenCode 重复发送的上下文 | ★25（2026-12-26），MIT；46.5% 为合成基准自报 | MIT | 长会话里想少付重复上下文费用 |
 
 ### 分析
 2026-11-30 每日精选补入 ratchet、popcorn、herd-sdlc、stepfork、mcp-shelf 和 tagteam。Ratchet 是当天最受关注的项目：它把技能和 AGENTS.md 写成确定性 hook，执行时不调用模型，也明确默认 fail-open。Popcorn 和 Herd 都在 Claude Code 里强化流程，前者管 YAML 阶段和批准，后者管红灯先行与收工证据（基准为自报）。Stepfork 补上了库内几乎没有的「录制并导出 pytest」层。MCP Shelf 是共享 MCP 目录的网关，和 OpenMoat / Panel 的安全闸门不是同一件事。tagteam 对准额度用尽后的可验证交接。
@@ -366,7 +374,6 @@
 
 | 项目 id | 技术路线 | 核心能力 | 成熟度 | 开源 | 适用场景 |
 | --- | --- | --- | --- | --- | --- |
-| lody | TypeScript + Rust（cli-rs）+ Loro/Flock CRDT + E2EE/iroh + ACP（9 扩展）+ turn-diff-store | local-first 共享编码智能体工作台：跨桌面/原生移动/Web/CLI 调度，并行 Git worktree、跨会话委托与 PR/CI 审查 | ★2,057（2026-12-25），lody-electron-v0.124.0（2026-12-22），活跃迭代（418 open issues） | Apache-2.0 | 重视 local-first、CRDT 同步、E2EE 与严谨 SSOT 契约的多端多 Agent 团队工作台 |
 | mingle | 本机桌面应用/CLI，把已有编码 Agent 接到聊天软件和 GitHub | 多应用一份记忆，无云端中转，数据留在本机 | ★204，早期；飞书已在真实租户验证 | MIT | 把 Claude Code/Codex 请进现有飞书或微信群 |
 | left-to-solve | Lean 4 命题库 + 本机 Agent 领题协议 + 检查器，站点与工具同仓 | 开放数学题由 Lean 判定是否算数，不靠人工改卷 | ★117，fork/issue 很多；许可证未查到；官网数字会变 | 未查到许可证 | 把自己的编码 Agent 指向可检查的开放数学题 |
 | icons8-hub | 自托管 Python 调度器，浏览器/Telegram 入口，执行器占独立 worktree | 把一个目标拆到多路 Claude Code 或 Codex，只把决定送回来 | ★62，2026-11-19 建仓，实验性，无逐步确认 | Apache-2.0 | 要在自己的机器上并行推进一个大目标 |
@@ -433,6 +440,12 @@
 | openbot-copilotkit | TypeScript 后端 + AG-UI + MCP，每个 Bot 独立容器电脑，Docker Compose / Kubernetes 部署 | 可自托管的 AI 同事工作区，多前端接入，带权限、审批和审计 | ★16.0k，仓库 2026-08 建仓，2026-12-17 发布；Intelligence 单独授权 | MIT（CopilotKit Intelligence 单独授权） | 团队自托管 AI 同事并接入已有 Agent 平台 |
 
 2026-11-30 每日精选补入 forgebraid：桌面端项目树加 Agent 资料中心，重点是看清仓库和会话/记忆，并安全搬家，而不是并行调度。和 icons8-hub、paradev、coincide 不互相替代；和 sessionly、swarmy 也不是同一层。
+| alma | Go 桌面 + Node/Go 后端 + iOS/Android，herdr GUI，legion 与 swarm | 统一查看和回复多个编程 Agent，并用小队阵型和共享看板协作 | ★1307（2026-12-25），2026-12-24 建仓 | MIT | 在桌面和手机上管理 Claude Code、Codex、pi 等 Agent |
+| n8n-werk | TypeScript 桌面 monorepo，自有 harness，worktree 线程和自主机器人 | 并行 Agent 工作台，可视化图表、评论式修改和例程机器人 | ★664（2026-12-25），研究预览 | Apache-2.0 | 需要 worktree 和可视化评审的多 Agent 桌面工作区 |
+
+| t3os | Ubuntu 26.04 上的安装与配置，Bash，按线程虚拟屏幕 | 把闲置 PC 变成给编码 Agent 用的无头机器 | ★697（2026-12-26），Alpha 0.0.5；性能为作者自报 | MIT | 有闲置电脑、要并行跑 Claude Code 或 Codex |
+| qingos | Linux 内核 + Rust 用户态 + Wasm 应用 + MCP 动作 | 小设备上的系统级 Agent，应用只暴露允许的动作 | ★0，v0.2，Apache-2.0 | Apache-2.0 | 平板、掌机、电子纸等小设备的 Agent 系统实验 |
+| t3os-adopt | Python CLI，plan/apply/undo | 在已有 Ubuntu 上就地加入 t3os 的 Agent 屏幕和工具，不清盘 | ★0，第三方，当天新建 | MIT | 已有资料的 Ubuntu Agent 机器，不想被官方安装清空 |
 
 ### 分析
 2026-11-27 补入 icons8-hub、andon、cospan，以及评论区发现的 ccc。Hub 把一个目标拆到多路 worktree 上的 Claude Code / Codex；Andon 是单人 Docker 工厂，管 issue 到合并的纪律；Cospan 则让宿主之间异步互派，自己不当控制面。CCC 把同一类「只把决定送给你」的思路用在产品值班和缺陷队列上，许可证是 FSL 而不是一经发布的 MIT。
@@ -607,6 +620,13 @@
 | qvac-grid | SGLang 的 C++20/LibTorch 移植，服务进程无 Python，内核提前编译 | NVIDIA GPU 服务器上的多模型 LLM 推理，OpenAI 兼容接口 | ★64，2026-12-17 建仓；性能为官方自报 | Apache-2.0 | 在 GPU 服务器上部署 DeepSeek、GLM、Qwen 等模型 |
 | mtva-bench | Python，模拟来电者完成整通电话，裁判按四项能力打分 | 评估级联式语音 Agent 中的 LLM：质量、延迟、成本和拟人程度 | ★99；测试集私有；排行榜为自报 | Apache-2.0 | 为电话语音 Agent 挑选 LLM |
 | oxil | Rust + C++20，libmlx 加手写 Metal 内核，TQ4 KV 缓存，NVMe 会话恢复 | Apple Silicon 上运行 Qwen4-35B-A3B 和 Mistral 5 Nano 的长上下文推理 | ★75，v0.1.9，评论区发现；性能为自报 | Apache-2.0 | 在 Mac 上本地跑长上下文编码 Agent |
+| hy4-1-flash | 220B 级多模态 MoE，约 12B 激活，混合注意力、LatentMoE、Engram，1M 上下文 | 开放权重，面向办公文档、前端生成和电脑操作 | GitHub ★51（2026-12-25）；基准为官方自报 | Tencent Hy License | 服务器上自托管的低成本多模态与电脑操作模型 |
+| loyal-puli-1-5 | Muse Glimmer 1.5 30B 的三值权重，约 6.9 GB，MLX / CUDA 打包运行 | 本地助手与工具调用，131K 上下文，仅文本 | HF 41 likes（2026-12-25）；分数为自报 | No Anthropic License v1.0 | 在普通笔记本上跑压缩后的本地助手模型 |
+| opentv | Electron + 本地文件夹 + MCP，编码 Agent 驱动短剧流程 | 短剧和动态漫的模板化制作、改编和成片 | ★2465（2026-12-25），Apache-2.0 | Apache-2.0 | 用编码 Agent 做竖屏短剧工作流 |
+
+| ling-3-3-flash | 混合线性 MoE，560B 总参 / 25B 激活，KDA + CSA，1M 上下文 | 文本、图像、视频多模态开放权重 | HF likes 204（2026-12-26）；基准为模型卡自报 | MIT | 多卡服务器上自托管的多模态与长任务模型 |
+| braintoken | 模态卷积 + 24 层 Transformer + 8 组码本量化 | 把跨物种神经和行为信号变成离散 token 并可重建 | ★43（2026-12-26），评测未完成 | Apache-2.0 | 神经科学信号的统一 tokenization |
+| brainmu-mcp | Python MCP，BrainToken + BrainRosetta | 让编码 Agent 用自然语言做脑信号编码、对齐和对照 | ★11（2026-12-26） | Apache-2.0 | 用 Codex 或 Claude Code 做神经数据分析 |
 
 ### 分析
 2026-11-29 每日精选补入 llm.asm、Sage-Med-Preview、OS-Omni、Songe、demo-studio、openset-llm 和 FLYX。llm.asm 把小模型推理压到纯汇编和裸机，和 llama.cpp 不是同一类日常引擎；openset-llm 是 llama.cpp 分支上专攻无 GPU、8GB 跑三值 27B 的补丁，标题速度绑定 AVX-512 且为自报；FLYX 则是面向 NVIDIA 的单文件 GPU 引擎。Songe 补上「在本机 Agent 使用中持续改进本地模型」这一层，效果还没有公开基准。demo-studio 和已有的 product-demo-agent-toolkit 一样录真实产品，但更强调计划、预演和镜头质检。Sage-Med-Preview 是实验室医学多模态权重，成绩为自报，和 LingSante 系列对照时要注意它几乎没有可查源码。OS-Omni 是跨平台 Computer-Use 评测，和库内那些操控工具不是一类。
@@ -814,3 +834,39 @@
 | --- | --- | --- | --- | --- | --- |
 | ajian-motion | 程序化人体骨骼动画引擎 + WebGL 2 离线预览 + JSON/BVH 导出 + Codex Skill | 无参考视频参数化动作生成与姿势重建，含 18 组预设动作与 Blender 兼容导出 | ★17（2026-12-24 首发 v6.3.0） | MIT（引擎）/ 独立角色条款 | 用 AI 编码智能体快速程序化生成角色骨骼动作并导出 BVH/JSON |
 | daughter-eim1 | 2 层 2 头字符级 Transformer（63.9 万参数）+ PyTorch / safetensors | 复现 OpenAI EIM1 报告中 AI Agent 训练的微型中文古诗模型，支持上下文复制机制 | HF 79 likes / 111 downloads（2026-12-24） | 未声明（源自公开网页） | 机械可解释性电路研究与微型字符级语言模型分析 |
+
+## 2026-12-24 每日精选
+
+范围：2026-12-24（太平洋时间）每日精选新增项目。日期按太平洋时间记录 first_seen。
+
+| 项目 id | 技术路线 | 核心能力 | 成熟度 | 开源 | 适用场景 |
+| --- | --- | --- | --- | --- | --- |
+| hy4-1-flash | 多模态 MoE，混合注意力 + LatentMoE + Engram | 办公、前端和电脑操作的开放权重 Flash 模型 | 官方发布；OSWorld 为自报 | Tencent Hy License | 服务器自托管 |
+| loyal-puli-1-5 | Muse Glimmer 1.5 的三值压缩 | 约 6.9 GB 的本地文本助手 | 权重已发布；分数为自报 | NAL v1.0 | 笔记本本地运行 |
+| alma | herdr GUI + 自有 harness + legion/swarm | 桌面和手机管理多个编程 Agent | ★1307，当天开源 | MIT | Agent 军团和移动端值守 |
+| slashfx | Rust 程序化刀光 flipbook | 按材质和轨迹生成 Unity/Godot 序列帧 | ★35，有浏览器预览 | MIT | 游戏刀光特效 |
+| fuji-drift | Three.js 浏览器赛车 | 漂移、圈速和校验排行榜 | ★95，可在线玩 | MIT | 浏览器漂移小游戏 |
+| n8n-werk | 自有 harness 的桌面 Agent 工作台 | worktree、机器人和可视化评审 | ★664，研究预览 | Apache-2.0 | 多 Agent 桌面协作 |
+| openfactory | 仓库内软件工厂标准 | 构建与独立审查分离 | ★37，测量为自报 | MIT | 给编码 Agent 加交付约定 |
+| opentv | Electron + MCP 短剧工作流 | 模板化短剧和动态漫制作 | ★2465 | Apache-2.0 | 本地短剧制作 |
+
+这批里，Hy4.1 flash 是当天最明确的开放权重发布。Puli 1.5 是它的本地压缩对照：前者要多卡服务器，后者面向笔记本，但只输出文本。Alma 和 n8n Werk 都是多 Agent 工作台，Alma 多了手机和军团编制，Werk 多了自有 harness 和可视化评审。slashfx 和 Fuji Drift 都是可打开的游戏向作品，前者是特效工具，后者是可玩赛车。
+
+## 2026-12-25 每日精选
+
+范围：2026-12-25（太平洋时间）每日精选。新收录项目之外，更新了已有的 nanolize，补入同仓库新开源的 nano-code2video。
+
+| 项目 id | 技术路线 | 核心能力 | 成熟度 | 开源 | 适用场景 |
+| --- | --- | --- | --- | --- | --- |
+| t3os | Ubuntu 26.04 改造，按 Agent 线程开独立屏幕 | 闲置电脑上的无头 Agent 运行环境 | ★697，Alpha；性能为作者自报 | MIT | 并行编码 Agent 的专用机器 |
+| ling-3-3-flash | 560B/25B 多模态 MoE，1M 上下文 | 开放权重的多模态与长任务模型 | 官方发布；基准为自报 | MIT | 多卡服务器自托管 |
+| nanolize / nano-code2video | Slurm 调度 + Blender Cycles + 编码 Agent | 从文字 brief 生成可编辑 3D 影片 | 研究预览 v0.1.0；成本为自报 | Apache-2.0 | 有 GPU 集群的代码生成影片 |
+| qingos | Rust 用户态 + Wasm 应用 + 系统 Agent | 小设备上的 Agent 操作系统 | v0.2，★0 | Apache-2.0 | 小屏设备和掌机系统实验 |
+| braintoken | 统一神经信号 tokenizer | 跨物种、多模态脑信号离散化 | ★43，系统评测未完成 | Apache-2.0 | 神经科学研究 |
+| brainmu-mcp | MCP 连接 BrainToken | Agent 驱动的脑信号分析 | ★11 | Apache-2.0 | 用编码 Agent 做神经数据分析 |
+| black-pine | Three.js 单文件浏览器游戏 | 雨中座舱拉力 | ★0，评论区发现 | 代码 MIT | 浏览器小品 |
+| t3os-adopt | 就地安装脚本 | 不清盘地加入 t3os 能力 | ★0，评论区发现，第三方 | MIT | 已有 Ubuntu Agent 机器 |
+| shared-agent-memory | SQLite 向量库 + MCP | 跨编码工具共享记忆文件 | ★2 | MIT | 多工具记忆互通 |
+| token-defrag | Go 本地代理 | 压缩重复上下文 | ★25；节省比例为自报 | MIT | 降低编码 Agent 上下文费用 |
+
+这批里，t3os 是讨论度最高的 Agent 运行环境，Ling-3.3-flash 是正式的开放权重发布。nano-code2video 没有单独建条目，因为它和已入库的 nanolize 是同一仓库。QingOS 和 t3os 都叫 Agent 系统，但一个面向小设备，一个面向编码 Agent 的闲置 PC。Black Pine 和 t3os-adopt 来自热门帖评论。
