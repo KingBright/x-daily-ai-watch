@@ -5095,8 +5095,8 @@
       ],
       "first_seen": "2026-11-03",
       "origin": "bookmark",
-      "stars": null,
-      "notes": null,
+      "stars": 1304,
+      "notes": "增量刷新 2026-12-26：★1304，最近推送 2026-12-26，最新 Release 2026-12-16（2026-12-16）",
       "analysis": {
         "depth": "full",
         "core_tech": "C++20 库，API 对齐 three.js r129（OpenGL 路径部分特性到 r186）；有 OpenGL 和延迟渲染 Vulkan 两套后端（光追阴影、反射、AO、GI，支持 DLSS 和 FSR 3.1）；用 pybind11 和 scikit-build-core 打包 Python wheel；集成 PhysX 5。",
@@ -5116,7 +5116,7 @@
           "帖子里的越野赛车演示由 Claude Code 制作，仓库本身不是 AI 项目"
         ],
         "comparison": "和 solstice 都是原生图形栈：threepp 更通用、更成熟，solstice 更前沿、更专一。对比网页向的 portals、viper-one-one，threepp 适合原生或仿真场景。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-26"
       }
     },
     {
@@ -6307,8 +6307,8 @@
       ],
       "first_seen": "2026-11-09",
       "origin": "daily-digest",
-      "stars": 882,
-      "notes": "stars 查询于 2026-11-09",
+      "stars": 6459,
+      "notes": "stars 查询于 2026-11-09 ｜ 增量刷新 2026-12-26：★6459，最近推送 2026-12-26，最新 Release exact2-final（2026-12-15）",
       "analysis": {
         "depth": "full",
         "core_tech": "跨平台应用运行时：界面用声明式语言 Contract，逻辑用 TypeScript 或 Rust；编译器把界面变成 plan，Web 端用约 20KB 运行时驱动 DOM，macOS、iOS、Linux 端由 Rust runner 执行，Rust 布局内核按 CSS 规则计算，用 AppKit、UIKit 或 GPU 绘制；仓库约 1 万个文件，含 Lean 形式化（semantics/）。",
@@ -6327,7 +6327,7 @@
           "需要 Mac、Xcode、Rust、Bun，首次构建约 13 分钟"
         ],
         "comparison": "和 windows-terminal 一样给 Agent 一个「可观察的运行环境」，但 Exact 面向应用开发。在研发效率类里，它是唯一改造应用框架本身的项目，其余多为技能或外挂工具。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-26"
       }
     },
     {
@@ -8662,8 +8662,8 @@
       "models": [],
       "first_seen": "2026-11-02",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 9716,
+      "notes": "增量刷新 2026-12-26：★9716，最近推送 2026-12-18，最新 Release v0.1.0（2026-10-26）",
       "analysis": {
         "depth": "full",
         "core_tech": "纯标准库 Python 包加 harness 插件（Claude Code、Codex、Copilot CLI、Pi，另有若干实验支持）；出自 Microsoft Research 与 UC Berkeley（Ion Stoica、Jianfeng Gao 等）。",
@@ -8682,7 +8682,7 @@
           "判官模型本身也有成本"
         ],
         "comparison": "和 playbasis-agent-hub（看用量）互补。和 landmine 都在给 Agent 注入外部知识：landmine 注入依赖 bug，本项目注入仓库经验。和 image-context-manager 同属上下文和成本治理。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-26"
       }
     },
     {
@@ -8703,8 +8703,8 @@
       "models": [],
       "first_seen": "2026-10-30",
       "origin": "bookmark",
-      "stars": null,
-      "notes": "星标数来自帖子自述约 5.6 万",
+      "stars": 97728,
+      "notes": "星标数来自帖子自述约 5.6 万 ｜ 增量刷新 2026-12-26：★97728，最近推送 2026-12-23，最新 Release v2.10.6（2026-12-17）",
       "analysis": {
         "depth": "full",
         "core_tech": "Claude Code 等多 harness 插件（TypeScript），用多 Agent 流水线分析代码，生成知识图谱和交互式看板（Astro 主页提供 demo）。",
@@ -8725,7 +8725,7 @@
           "图谱质量取决于 LLM 摘要的准确度"
         ],
         "comparison": "和 perch 都帮助理解代码，perch 以 PR 为单位，本项目以整库为单位。和 tokeneconomizer 的「仓库记忆」不同，本项目面向人，tokeneconomizer 面向 Agent。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-26"
       }
     },
     {
@@ -10409,8 +10409,8 @@
       "models": [],
       "first_seen": "2026-10-31",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 33971,
+      "notes": "增量刷新 2026-12-26：★33971，最近推送 2026-12-18",
       "analysis": {
         "depth": "full",
         "core_tech": "单个 Agent 技能（Claude Code、Codex、Antigravity），可选 Playwright 快照线上站点，ffmpeg 生成故事视频；CC-BY-4.0。",
@@ -10430,7 +10430,7 @@
           "CC-BY 许可，不是典型的代码许可"
         ],
         "comparison": "和 stageshow 都在去 AI 味（一个改现有界面，一个做展示素材）。和 opendesigner（大模型工具类）相比，后者生成设计稿，unslop 修改现有代码。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-26"
       }
     },
     {
@@ -10451,8 +10451,8 @@
       "models": [],
       "first_seen": "2026-11-06",
       "origin": "bookmark",
-      "stars": null,
-      "notes": null,
+      "stars": 450,
+      "notes": "增量刷新 2026-12-26：★450，最近推送 2026-12-25",
       "analysis": {
         "depth": "full",
         "core_tech": "索引仓库：.grok-plugin/marketplace.json（权威目录）加自动生成的 plugin-index.json；plugins/ 放 xAI 一方插件，external_plugins/ 放第三方插件。",
@@ -10471,7 +10471,7 @@
           "仓库未声明许可证"
         ],
         "comparison": "和 awesome-grok-bot（社区目录，面向 Grok Bot）互补。和 pstack 所在的 cursor/plugins 是同类的官方插件仓库。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-26"
       }
     },
     {
@@ -12388,8 +12388,8 @@
       "models": [],
       "first_seen": "2026-11-09",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 8,
+      "notes": "增量刷新 2026-12-26：★8，最近推送 2026-11-07，最新 Release v0.2.0（2026-11-06）",
       "analysis": {
         "depth": "full",
         "core_tech": "Python 包（windows-terminal-vm）驱动 QEMU（支持 HVF、KVM、TCG）；终端里用 Kitty graphics、iTerm2 inline 图像或半块字符显示画面；用 wimlib 和 xorriso 重建 ISO；提供 MCP 服务器。",
@@ -12409,7 +12409,7 @@
           "在终端里显示 GUI，性能和清晰度有限"
         ],
         "comparison": "和 opencode-browse（真实浏览器）相反，走的是隔离路线。和 openmausbot 自带的 bot 虚拟机相比，windows-terminal 专注 Windows 桌面，并可接任意 MCP Agent。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-26"
       }
     },
     {
@@ -17958,8 +17958,8 @@
       "models": [],
       "first_seen": "2026-11-09",
       "origin": "daily-digest",
-      "stars": 2134,
-      "notes": "README 未能读取，技能内容依据原帖；stars 查询于 2026-11-09",
+      "stars": 21727,
+      "notes": "README 未能读取，技能内容依据原帖；stars 查询于 2026-11-09 ｜ 增量刷新 2026-12-26：★21727，最近推送 2026-11-30",
       "analysis": {
         "depth": "full",
         "core_tech": "技能仓库，目前只有一个 socratic-tutor 技能（SKILL.md）；MIT。",
@@ -17977,7 +17977,7 @@
           "没有配套评测"
         ],
         "comparison": "和 deeptutor（完整学习平台）、teachable-figures（交互图示）组成学习类三件套：本项目最轻，只管提问方法。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-26"
       }
     },
     {
@@ -20746,8 +20746,8 @@
       "models": [],
       "first_seen": "2026-11-04",
       "origin": "bookmark",
-      "stars": null,
-      "notes": null,
+      "stars": 64814,
+      "notes": "增量刷新 2026-12-26：★64814，最近推送 2026-12-26",
       "analysis": {
         "depth": "full",
         "core_tech": "Python 3.12，依赖 litellm（多模型）、fastmcp（MCP 服务）、feedparser（RSS）、boto3（云存储）；多平台数据来自 newsnow API；可用 Docker 或 GitHub Actions 部署；GPL-3.0。",
@@ -20767,7 +20767,7 @@
           "GPL 许可"
         ],
         "comparison": "和 zhihu-mcp（单一平台的搜索 MCP）相比，trendradar 做多平台监控。和 wewrite 的热点抓取环节有重叠。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-26"
       }
     },
     {
@@ -20963,8 +20963,8 @@
       "models": [],
       "first_seen": "2026-11-05",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 5,
+      "notes": "增量刷新 2026-12-26：★5，最近推送 2026-11-05",
       "analysis": {
         "depth": "full",
         "core_tech": "Python 评测包：numpy、scikit-image 做像素比对，google-genai 作为编辑结果的评判，自带 GPT 和 Recraft 适配器；数据集在 HF；Apache-2.0。",
@@ -20982,7 +20982,7 @@
           "编辑评判依赖 Gemini"
         ],
         "comparison": "和 rsi-inference-bench、science-s-last-exam 同为评测，但评的是图像模型。和 opendesigner、astryx 的设计规范话题相关。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-26"
       }
     },
     {
@@ -21003,8 +21003,8 @@
       "models": [],
       "first_seen": "2026-11-04",
       "origin": "bookmark",
-      "stars": null,
-      "notes": null,
+      "stars": 3949,
+      "notes": "增量刷新 2026-12-26：★3949，最近推送 2026-12-21，最新 Release v4.2.0（2026-07-16）",
       "analysis": {
         "depth": "full",
         "core_tech": "Agent 技能（主入口加 9 个子技能）配合 Python CLI（wewrite），负责写作质量评分、排版转换、微信 API、生图和混合路由写作；可选 Playwright 或 camoufox 抓取；MIT。",
@@ -21024,7 +21024,7 @@
           "推送草稿箱需要公众号 API 权限"
         ],
         "comparison": "和 social-media-skills 相比，wewrite 是中文公众号的深度垂直方案。和 trendradar 在热点抓取上有重叠。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-26"
       }
     },
     {
@@ -21098,8 +21098,8 @@
       "models": [],
       "first_seen": "2026-11-05",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 28007,
+      "notes": "增量刷新 2026-12-26：★28007，最近推送 2026-12-26，最新 Release v1.0.0-rc.107（2026-12-13）",
       "analysis": {
         "depth": "full",
         "core_tech": "XERJ 是单个 Rust 二进制的搜索引擎和 MCP 服务器（BM25、向量、混合检索，兼容 Elasticsearch API，提供 Agent 记忆和 RAG）；Query-1 是其中的模型，在 4 核 CPU 上离线运行，不需要 embedding 和 GPU。",
@@ -21119,7 +21119,7 @@
           "只适合结构化事实问答，开放式问题不适用"
         ],
         "comparison": "和 zhihu-mcp、trendradar 都给 Agent 提供信息，但 XERJ 处理本地私有数据。和 ferrite、mlx-serve 不同，它不是生成模型服务，而是检索加程序执行。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-26"
       }
     },
     {
@@ -22746,8 +22746,8 @@
       "models": [],
       "first_seen": "2026-11-04",
       "origin": "bookmark",
-      "stars": null,
-      "notes": null,
+      "stars": 5,
+      "notes": "增量刷新 2026-12-26：★5，最近推送 2026-09-09",
       "analysis": {
         "depth": "full",
         "core_tech": "Python MCP 服务（FastMCP v1，MCP SDK 1.30），核心网络逻辑只用标准库；需要用户自己的知乎 Cookie；附带 zse 签名、验证码等逆向脚本（zse.py、captcha_solver.py）。",
@@ -22766,7 +22766,7 @@
           "未声明许可证，只有 4 星"
         ],
         "comparison": "和 trendradar（多平台热榜）互补：本项目深挖单一平台内容。和 xerj-query-1（本地事实库）相比，本项目取的是外部网络内容。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-26"
       }
     },
     {
@@ -25910,8 +25910,8 @@
       "models": [],
       "first_seen": "2026-10-31",
       "origin": "bookmark",
-      "stars": null,
-      "notes": null,
+      "stars": 1090,
+      "notes": "增量刷新 2026-12-26：★1090，最近推送 2026-12-26，最新 Release v2026.12.26（2026-12-26）",
       "analysis": {
         "depth": "full",
         "core_tech": "Next.js、React、Prisma 加 next-auth；多模型 SDK（OpenAI、Anthropic、Google GenAI），支持 MiniMax Code OAuth 免费渠道；KaTeX、pdfjs、docx 导出；有 Docker、桌面版、NAS 套件和安卓版；MIT（fork 自 wttwins/wrong-notebook）。",
@@ -25931,7 +25931,7 @@
           "演示站是共享账号"
         ],
         "comparison": "和 cn-math-taxonomy（知识图谱和诊断）可以互补。和 deeptutor（llm-tools 里的 AI 导师）相比，本项目更聚焦 K12 错题。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-26"
       }
     },
     {
