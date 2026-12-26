@@ -2,15 +2,15 @@
   "meta": {
     "generated_at": "2026-12-26",
     "timezone": "Asia/Shanghai",
-    "projects_total": 560,
+    "projects_total": 566,
     "category_counts": {
       "game": 118,
-      "agent-eng": 213,
-      "llm-tools": 155,
-      "other": 74
+      "agent-eng": 216,
+      "llm-tools": 156,
+      "other": 76
     },
     "subcategory_counts": {
-      "dev-efficiency": 107,
+      "dev-efficiency": 110,
       "phone-computer-use": 41,
       "agent-fleet": 65
     },
@@ -18,13 +18,13 @@
       "reply-on-popular-post": 43,
       "bookmark": 246,
       "daily-digest": 247,
-      "user-request": 4,
+      "user-request": 10,
       "bookmark+daily-digest": 14,
       "daily-digest+reply-on-popular-post": 5,
       "user-request+bookmark": 1
     },
     "analysis_counts": {
-      "full": 444,
+      "full": 450,
       "light": 116
     },
     "analysis_updated_at": "2026-12-26"
@@ -26071,6 +26071,284 @@
         ],
         "comparison": "和 wowtype 都是开源拼音输入法，且都强调整句连打、双拼和本地习惯学习。wowtype 只做 Linux x86_64 的 fcitx5，引擎是 Rust，并带离线语音；言泉覆盖 Windows / Linux / macOS，用 Pascal/Delphi 引擎加本地语言模型，没有语音输入。言泉更接近传统桌面输入法全家桶，wowtype 更接近在 Linux 上追赶商业输入法手感。",
         "researched_at": "2026-11-12"
+      }
+    },
+    {
+      "id": "social-auto-upload",
+      "name": "social-auto-upload",
+      "summary": "开源（MIT）多平台社交媒体自动化发布工具，覆盖抖音、小红书、视频号、TikTok、YouTube 与 B 站等平台，提供统一 CLI 与 19 个供 Codex、OpenClaw、Claude Code 调用的 Agent Skills。",
+      "category": "agent-eng",
+      "subcategory": "dev-efficiency",
+      "tags": [
+        "开源",
+        "国内社媒",
+        "自动发布",
+        "cli",
+        "agent-skills",
+        "抖音",
+        "小红书",
+        "视频号",
+        "bilibili",
+        "mit"
+      ],
+      "source_url": "https://github.com/dreammis/social-auto-upload",
+      "preview_url": "https://sap-doc.nasdaddy.com/",
+      "post_url": null,
+      "author": "dreammis",
+      "models": [
+        "Claude Code",
+        "Codex",
+        "OpenClaw"
+      ],
+      "first_seen": "2026-12-26",
+      "origin": "user-request",
+      "stars": 17820,
+      "notes": "2026-12-26 查询 GitHub API：17,820 星 / 3,007 fork / 106 open issues，Python，MIT，建仓 2023-12-04，最新推送 2026-11-27，最新 release 为 v1.0.0-skills.2（2026-10-22），未归档。文档站 https://sap-doc.nasdaddy.com/。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "MIT，Python 3.10–3.12。按平台维护统一 CLI 上传命令，并打包分发 19 个 Agent Skills（已上架 skills.sh），可直接接入 Codex、OpenClaw、Claude Code 等智能体工作流。",
+        "method": "围绕本地账号会话/Cookie 与平台网页创作者后台自动化完成视频、文章、图文的跨平台发布编排，将重复的上传、填表、定时操作封装为 CLI 与 Skill 接口。",
+        "features": [
+          "覆盖抖音、小红书、视频号、B 站、TikTok、YouTube 等国内外主流视频/图文平台",
+          "提供统一 CLI 与 19 个 Agent Skills，便于直接由 AI Coding Agent 编排发布",
+          "支持视频、文章与图文多种内容形态的自动化分发"
+        ],
+        "highlights": [
+          "国内社媒多平台自动发布领域星标最高且持续活跃的开源项目之一（17.8k 星），并已率先完成 Agent Skill 化改造",
+          "将多平台发布抽象为可组合的 Skills，契合创作者自动化内容流水线"
+        ],
+        "limitations": [
+          "依赖网页创作者后台 DOM 与本地 Cookie/登录态，平台改版易导致脚本失效，Cookie 过期需重新扫码维护",
+          "高频自动化操作存在触发各平台风控、验证码、限流或违反 ToS 导致封号的风险，需严格控制频率并保留人工复核"
+        ],
+        "comparison": "相比单平台工具（如 biliup 或 xiaohongshu-mcp），优势在于一站式多平台覆盖与现成 Agent Skills；相比浏览器扩展方案（Wechatsync），更侧重视频与 CLI/无人值守流水线，但风控与会话维护成本相对更高。",
+        "researched_at": "2026-12-26"
+      }
+    },
+    {
+      "id": "mediacrawler",
+      "name": "MediaCrawler（已归档下线）",
+      "summary": "曾拥有 7.1 万星的知名国内社媒多平台数据采集开源项目，已于 2026-12-08 因收到相关平台合规通知永久停止维护并删除全部历史代码，仅保留下线公告作为行业合规风险档案。",
+      "category": "other",
+      "subcategory": null,
+      "tags": [
+        "已归档",
+        "国内社媒",
+        "合规风险",
+        "数据采集",
+        "历史档案"
+      ],
+      "source_url": "https://github.com/NanmiCoder/MediaCrawler",
+      "preview_url": null,
+      "post_url": null,
+      "author": "NanmiCoder",
+      "models": [],
+      "first_seen": "2026-12-26",
+      "origin": "user-request",
+      "stars": 71746,
+      "notes": "2026-12-26 查询 GitHub API：71,746 星 / 13,578 fork / 170 open issues，language=null，license=null，archived=true，建仓 2023-06-09，最新推送 2026-12-08。仓库 README 已替换为《MediaCrawler 项目停止维护与代码删除公告》，声明因收到相关平台合规通知，永久停止维护并删除全部历史源代码与文档，反对另建公开仓库或违规采集。作者目前转向维护 cc-haha 与 ModelDial 等合规 AI 项目。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "原项目为多平台社媒公开内容与评论采集工具（现已彻底删库归档，仓库内无可用源代码）。",
+        "method": "当前仅保留静态停止维护与合规提醒公告，明确不支持任何形式的公开 Fork 传播或绕过平台访问控制的数据采集。",
+        "features": [
+          "作为国内社媒自动化/采集生态的重要历史节点与合规风向标",
+          "README 清晰记录了平台合规通知触发开源项目删库归档的完整声明"
+        ],
+        "highlights": [
+          "具有极高的行业警示价值：明确展示了针对国内主流社媒大规模爬虫开源项目的合规边界与下线现实"
+        ],
+        "limitations": [
+          "已永久停止维护并删除全部源代码，不可部署使用；严禁用于违规采集、侵犯隐私或破坏平台访问控制",
+          "已无开源许可证与维护者支持"
+        ],
+        "comparison": "与仍活跃的官方/半官方接口发布工具（如 Wechatsync、biliup）相比，强采集类开源项目面临显著更高的平台法务与合规风险。",
+        "researched_at": "2026-12-26"
+      }
+    },
+    {
+      "id": "xiaohongshu-mcp",
+      "name": "xiaohongshu-mcp",
+      "summary": "开源（Apache-2.0）小红书 MCP（Model Context Protocol）服务端，基于 Go 编写，支持 Docker 部署与 AI 助手直接访问及操作小红书，社区热度极高（17.9k 星）。",
+      "category": "agent-eng",
+      "subcategory": "dev-efficiency",
+      "tags": [
+        "开源",
+        "国内社媒",
+        "小红书",
+        "mcp",
+        "go",
+        "docker",
+        "apache-2.0"
+      ],
+      "source_url": "https://github.com/xpzouying/xiaohongshu-mcp",
+      "preview_url": "https://www.haha.ai/xiaohongshu-mcp",
+      "post_url": null,
+      "author": "xpzouying",
+      "models": [],
+      "first_seen": "2026-12-26",
+      "origin": "user-request",
+      "stars": 17950,
+      "notes": "2026-12-26 查询 GitHub API：17,950 星 / 2,622 fork / 106 open issues，Go，Apache-2.0，建仓 2025-08-03，最新推送 2026-12-21，最新 release 为 v2.8.1（2026-12-20），未归档。官方介绍页 https://www.haha.ai/xiaohongshu-mcp，提供 Docker 镜像与 45 位贡献者生态。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Apache-2.0，Go 语言编写，支持标准 MCP 协议与 Docker 容器化部署（Docker Hub 镜像 xpzouying/xiaohongshu-mcp），可作为插件直接接入各类支持 MCP 的 AI 客户端。",
+        "method": "将小红书数据访问与交互操作抽象为标准化 MCP Tool，使 LLM/Agent 无需手写脚本即可在对话或工作流中调用小红书能力。",
+        "features": [
+          "标准 MCP 服务端接口，开箱对接 Claude / Codex / 各类 MCP 客户端",
+          "提供 Go 原生二进制与 Docker 镜像，部署轻量且社区迭代迅速（v2.8.1）",
+          "围绕项目已衍生出 xiaohongshu-mcp-skills 等周边生态"
+        ],
+        "highlights": [
+          "小红书垂直领域目前星标最高（17.9k）、更新最频繁的开源 MCP 项目，发布节奏稳定（2026-12-20 仍发版）",
+          "Go + Docker 架构相比纯 Python Playwright 脚本更便于长期后台托管"
+        ],
+        "limitations": [
+          "仅聚焦小红书单一平台，多平台需搭配 social-auto-upload 或 Wechatsync",
+          "小红书反爬、风控与 ToS 约束严格，Cookie 失效、设备指纹检测及高频自动化可能导致账号受限或封禁，且需留意国内平台合规要求"
+        ],
+        "comparison": "相比 social-auto-upload 的多平台 CLI/Skills，xiaohongshu-mcp 在小红书单平台 MCP 协议集成与 Go/Docker 工程化上更专精。",
+        "researched_at": "2026-12-26"
+      }
+    },
+    {
+      "id": "biliup",
+      "name": "biliup",
+      "summary": "开源（MIT）自动直播录制与 B 站命令行投稿工具，基于 Rust 核心重写并支持多 P 上传、Twitch/YouTube 频道搬运及“边录边传 0 落盘”，长期活跃维护（5.7k 星）。",
+      "category": "other",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "国内社媒",
+        "bilibili",
+        "rust",
+        "自动投稿",
+        "直播录制",
+        "cli",
+        "mit"
+      ],
+      "source_url": "https://github.com/biliup/biliup",
+      "preview_url": "https://biliup.github.io/biliup/",
+      "post_url": null,
+      "author": "biliup",
+      "models": [],
+      "first_seen": "2026-12-26",
+      "origin": "user-request",
+      "stars": 5779,
+      "notes": "2026-12-26 查询 GitHub API：5,779 星 / 715 fork / 289 open issues，Rust（兼 Python 生态 PyPI 包），MIT，建仓 2018-01-07，最新推送 2026-12-23，最新 release 为 v1.5.1（2026-12-21），未归档。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "MIT，Rust 核心（兼顾 Python 3.9+ / PyPI 安装分发），提供命令行投稿、多种登录方式（含 Cookie/扫码等）与视频下载能力。",
+        "method": "围绕 B 站投稿接口与直播流捕获建立自动化管道，支持多 P 分片投稿及“边录边传 0 落盘”以降低磁盘 IO 与存储占用。",
+        "features": [
+          "支持 B 站命令行自动投稿与多 P 上传，适合脚本化与 CI/自动化流水线集成",
+          "支持自动直播录制及 Twitch、YouTube 等频道搬运",
+          "支持“边录边传 0 落盘”与多种账号登录方式"
+        ],
+        "highlights": [
+          "自 2018 年起持续维护近 9 年，Rust 化后稳定性与性能出色，发版非常活跃（v1.5.1 @ 2026-12-21）",
+          "是国内 B 站视频投稿自动化最成熟的基础设施级 CLI 工具之一"
+        ],
+        "limitations": [
+          "主要面向 B 站生态与直播录制/搬运，不覆盖小红书、抖音等图文/短视频平台",
+          "频道搬运与高频自动投稿需严格遵守版权授权与 B 站社区规则/接口风控限制，防止限流或封禁"
+        ],
+        "comparison": "相比 social-auto-upload 这类偏浏览器自动化的多平台工具，biliup 在 B 站单平台投稿稳定性、大文件/多 P 与流式上传方面明显更成熟。",
+        "researched_at": "2026-12-26"
+      }
+    },
+    {
+      "id": "wechatsync",
+      "name": "文章同步助手 (Wechatsync)",
+      "summary": "开源（GPL-3.0）Chrome 浏览器扩展，复用浏览器本地登录态与各平台官方 Web API，一键将公众号文章同步至知乎、头条、掘金、小红书、CSDN 等 30+ 平台，并已支持 Anthropic MCP 协议。",
+      "category": "agent-eng",
+      "subcategory": "dev-efficiency",
+      "tags": [
+        "开源",
+        "国内社媒",
+        "多平台同步",
+        "chrome扩展",
+        "mcp",
+        "公众号",
+        "gpl-3.0"
+      ],
+      "source_url": "https://github.com/wechatsync/Wechatsync",
+      "preview_url": "https://www.wechatsync.com",
+      "post_url": null,
+      "author": "wechatsync",
+      "models": [
+        "Claude Desktop",
+        "Claude Code"
+      ],
+      "first_seen": "2026-12-26",
+      "origin": "user-request",
+      "stars": 6801,
+      "notes": "2026-12-26 查询 GitHub API：6,801 星 / 1,153 fork / 43 open issues，TypeScript，GPL-3.0，建仓 2020-09-01，最新推送 2026-12-19，GitHub Releases 页面最新 tag 为 1.0.10（2021-04-28，仓库持续通过主分支提交更新），未归档。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "GPL-3.0，TypeScript 编写的 Chrome 浏览器扩展，无中间服务器；现已支持 Anthropic MCP 协议，可配合 Claude Desktop / Claude Code 调用。",
+        "method": "直接复用用户在浏览器中已有的 Cookie 登录态，从本地浏览器直接调用各内容平台 Web 编辑器使用的官方 API 进行草稿同步与发布，不模拟登录也不上传凭据至第三方服务器。",
+        "features": [
+          "一键同步微信公众号等长文章至知乎、今日头条、掘金、小红书、CSDN、WordPress 等 30+ 平台",
+          "数据与 Cookie 不离开本地设备，无第三方中转服务器，源代码开源可审计",
+          "支持 Anthropic MCP 协议，可在 Claude Desktop / Claude Code 中触发 AI 发布"
+        ],
+        "highlights": [
+          "架构上显著区别于传统爬虫/无头浏览器脚本：走本地浏览器真实会话与编辑器同源 API，隐私安全性与抗风控表现更好",
+          "以“草稿优先”思路降低误发与平台封号风险，适合个人创作者高频长文分发"
+        ],
+        "limitations": [
+          "依赖桌面端 Chrome 浏览器运行与手动登录各平台，不适合完全无头的服务器无人值守批处理",
+          "个别平台编辑器 API 变动可能导致适配器需要跟进修复；GitHub Release tag 停留在 2021 年，需关注主分支或商店版本"
+        ],
+        "comparison": "相比 social-auto-upload（偏视频、Playwright/CLI 无人值守），Wechatsync 主攻图文长文多平台分发，且通过复用本地真实浏览器降低账号风控与 Cookie 泄露风险。",
+        "researched_at": "2026-12-26"
+      }
+    },
+    {
+      "id": "doocs-md",
+      "name": "doocs/md",
+      "summary": "开源（WTFPL）高度简洁的微信公众号 Markdown 编辑器（13.6k 星），支持自定义主题样式、多图床、内容管理、内置 AI 助手与 CLI（@doocs/md-cli），补齐图文排版生产上游环节。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "国内社媒",
+        "公众号",
+        "markdown",
+        "排版",
+        "ai写作",
+        "cli",
+        "wtfpl"
+      ],
+      "source_url": "https://github.com/doocs/md",
+      "preview_url": "https://md.doocs.org",
+      "post_url": null,
+      "author": "doocs",
+      "models": [],
+      "first_seen": "2026-12-26",
+      "origin": "user-request",
+      "stars": 13673,
+      "notes": "2026-12-26 查询 GitHub API：13,673 星 / 2,266 fork / 11 open issues，TypeScript，WTFPL，建仓 2019-11-01，最新推送 2026-12-25，最新 release 为 @doocs/md-cli@2.3.0（2026-12-23），未归档。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "WTFPL，TypeScript Web 应用 + @doocs/md-cli 命令行工具，支持实时渲染 Markdown 为微信公众号兼容内联样式 HTML，并集成多图床与 AI 助手能力。",
+        "method": "将开发者与创作者习惯的 Markdown 写作流直接对接微信公众号富文本粘贴格式，通过主题 CSS 注入、自动图床上传与 AI 辅助润色缩短排版耗时。",
+        "features": [
+          "支持标准 Markdown 语法、自定义主题样式与实时预览，一键复制至微信公众号编辑器",
+          "内置多图床管理、本地内容管理与 AI 助手集成",
+          "提供 @doocs/md-cli（v2.3.0）支持本地与自动化管线接入"
+        ],
+        "highlights": [
+          "极度活跃（13.6k 星，2026-12-25 仍有提交），且采用极宽松的 WTFPL 协议，零商用顾虑",
+          "与 Wechatsync 形成黄金搭档：doocs/md 负责高质量排版与 AI 辅助写作，Wechatsync 负责跨 30+ 平台同步分发"
+        ],
+        "limitations": [
+          "本质是排版编辑器与格式转换器，本身不负责自动发布或多平台账号分发，需配合 Wechatsync 等工具使用",
+          "外链图床若配置不当可能存在公众号防盗链或加载失败问题"
+        ],
+        "comparison": "聚焦图文生产的“排版与渲染”环节，与偏发布的 Wechatsync / social-auto-upload 及偏 MCP 操作的 xiaohongshu-mcp 互补。",
+        "researched_at": "2026-12-26"
       }
     }
   ]
