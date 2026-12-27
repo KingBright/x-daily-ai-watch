@@ -1,12 +1,13 @@
 {
   "meta": {
-    "generated_at": "2026-12-27",
+    "generated_at": "2026-12-28",
     "timezone": "Asia/Shanghai",
-    "projects_total": 570,
+    "projects_total": 573,
     "category_counts": {
       "game": 119,
       "agent-eng": 217,
       "llm-tools": 160,
+      "insights": 3,
       "other": 74
     },
     "subcategory_counts": {
@@ -16,7 +17,7 @@
     },
     "origin_counts": {
       "reply-on-popular-post": 43,
-      "bookmark": 247,
+      "bookmark": 250,
       "daily-digest": 256,
       "user-request": 4,
       "bookmark+daily-digest": 14,
@@ -24,10 +25,10 @@
       "user-request+bookmark": 1
     },
     "analysis_counts": {
-      "full": 454,
+      "full": 457,
       "light": 116
     },
-    "analysis_updated_at": "2026-12-27"
+    "analysis_updated_at": "2026-12-28"
   },
   "projects": [
     {
@@ -26591,6 +26592,142 @@
         ],
         "comparison": "相比 Browser Use、Stagehand、OpenAI Skydive 等每次执行都依赖视觉/DOM 模型决策的通用浏览器 Agent，Pomerado 更接近「用 Agent 写一次性适配器、之后走确定性 MCP」的编译型思路，适合高频重复的遗留系统与消费网站集成；相比 WebMCP 不需要目标网站主动接入协议；相比 cli-printing-press 侧重针对单一具体任务生成 MCP Server 而非整站 CLI。",
         "researched_at": "2026-12-27"
+      }
+    },
+    {
+      "id": "insight-chrisdemeke-verifiable-evals",
+      "name": "没有可衡量标准时，让前沿模型互评是徒劳的（ChrisDemeke）",
+      "summary": "用“证明给我看（Show me）”的可验证结果替代主观模型互评：声称有漏洞就给可复现的失败回归测试，声称有性能问题就给双实现基准测试数据。",
+      "category": "insights",
+      "subcategory": null,
+      "tags": [
+        "观点",
+        "方法论",
+        "评测",
+        "llm-as-a-judge",
+        "基准测试",
+        "工程实践"
+      ],
+      "source_url": null,
+      "preview_url": null,
+      "post_url": "https://x.com/ChrisDemeke/status/2136885763455529148",
+      "author": "ChrisDemeke（@ChrisDemeke）",
+      "models": [],
+      "first_seen": "2026-12-26",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "2026-12-27 书签抓取并补开原帖核对全文（原文时间线显示 2026-12-26T18:04:02Z，内嵌/页面时间 2026-12-25T22:08:00Z）。属于纯观点/工程方法论帖，无配套仓库；2026-12-28 按新规则归入 insights（观点与洞察）分类。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "核心命题：让一个前沿模型去评判另一个模型的工作（LLM-as-a-Judge），如果没有提前定义“什么才算成功”的可衡量标准，就会退化为无休止的偏好争论——就像苹果地图说谷歌地图走榆树街不如走主街，却不告诉你是否封路、是否省 10 分钟。",
+        "method": "提高抽象层次，把评审基准从“实现细节偏好”抬升为“与具体实现无关、可衡量且可验证的结果（outcomes）”。要求模型在给出批评时提交客观证据（“证明给我看”）。",
+        "features": [
+          "漏洞评审：不接受空泛指控，必须给出能稳定复现该漏洞的失败测试（可留作回归测试）",
+          "性能评审：不对写法争论，必须对两种实现运行基准测试，量化节省的时间、金钱或算力",
+          "循环熔断：用客观指标阻断多 Agent 互评在无实际收益的偏好差异上空转烧 Token"
+        ],
+        "highlights": [
+          "直击当下多 Agent 代码审查与自动化验收中最常见的“评审空转 / 风格党”痛点",
+          "可直接落地为仓库 PR / 自主迭代流水线的硬性门禁（无复现测试或基准对比不予立案）"
+        ],
+        "limitations": [
+          "适用于漏洞复现、性能、吞吐等可量化任务；对审美、文案风格、产品体验等主观维度仍需人工判断或明确 Rubric 评分细则",
+          "构造高质量复现测试和公平基准本身也有成本，需防止测试与真实生产分布脱节"
+        ],
+        "comparison": "可与库内自动化评审、Agent 闭环测试工具（dev-efficiency 分类）配合阅读；其思路强调先定客观验收器再跑多模型互评。",
+        "researched_at": "2026-12-28"
+      }
+    },
+    {
+      "id": "insight-0xapexai-grokbot-6-agent-team",
+      "name": "Lauren Tan 6 角色 Grok Bot 多智能体团队架构拆解（0xApexAi）",
+      "summary": "逆向拆解单入口零人工协调的 6 智能体协作拓扑：幕僚长路由、研究员核实、工程师隔离分支提 PR、设计师给 3 方案、审核员独立把关、夜班跑长任务并告警用量。",
+      "category": "insights",
+      "subcategory": null,
+      "tags": [
+        "观点",
+        "多智能体",
+        "agent架构",
+        "组织架构",
+        "grok-bot",
+        "工作流"
+      ],
+      "source_url": null,
+      "preview_url": null,
+      "post_url": "https://x.com/0xApexAi/status/2136571536676958286",
+      "author": "0xApexAi（@0xApexAi）",
+      "models": [
+        "Grok Bot"
+      ],
+      "first_seen": "2026-12-25",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "2026-12-27 书签抓取并补开原帖核对全文（原文时间线 2026-12-25T21:15:24Z）。系第三方博主 @0xApexAi 对 Lauren Tan 工作流的逆向拆解（原帖引用/关联时间 2026-12-09），架构细节为作者转述整理，未附公开仓库或官方源码。2026-12-28 按新规则归入 insights（观点与洞察）分类。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "核心命题：“她管理的不是六个对话，而是一个连接整个 AI 团队的界面。”通过单入口路由器 + 明确职能切分，把多聊天窗口升级为低人工协调成本的轻量 Agent 组织。",
+        "method": "采用“1 个统一入口（幕僚长）+ 5 个专业执行/保障角色”的星型分工：幕僚长接单分发，研究员查资料核实出简报，工程师做计划并在隔离分支构建提 PR，设计师出 3 个方向按获批方案执行，审核员在交付人类前独立审阅，夜班通宵跑长任务并在额度达 50%/80% 时告警。",
+        "features": [
+          "幕僚长（Chief of Staff）：统一接入需求并按职能派发，消除人类在多窗口间搬运上下文",
+          "隔离执行与独立审核：工程师在隔离分支提交 PR，审核员在人类介入前先过一道独立检查",
+          "夜班机制（Night Shift）：把耗时任务放到后台夜间执行，并内置 50% / 80% 用量阈值提醒"
+        ],
+        "highlights": [
+          "角色切分清晰且克制（6 个角色刚好覆盖需求→调研→实现→设计→审核→异步执行全链路）",
+          "50%/80% 额度告警与“独立审核门禁”都是可直接搬进个人 Agent 军团的实用设计"
+        ],
+        "limitations": [
+          "为第三方逆向拆解观点帖，缺乏实际失败率、Token 成本、人工返工率与并发冲突数据",
+          "“智能体之间零人工协调”在复杂跨领域任务中仍高度依赖幕僚长路由准确率与交接文档质量"
+        ],
+        "comparison": "与同日收录的 Lauren Tan 170 智能体发布集群（insight-0xapexai-grokbot-launch-swarm）互为日常研发态与集中发布态对照，也可与库内 agent-fleet 多智能体编排工具相互印证。",
+        "researched_at": "2026-12-28"
+      }
+    },
+    {
+      "id": "insight-0xapexai-grokbot-launch-swarm",
+      "name": "170 个 Grok Bot 智能体协作发布复盘：人类只做 2 个决定（0xApexAi）",
+      "summary": "拆解“文案/设计/网站/审核/发布”五组并行集群如何在 24 项素材、48 项检查、12 条帖子全自动备齐后停在人类审批点，让操盘手一天只决定“选标题”和“是否上线”。",
+      "category": "insights",
+      "subcategory": null,
+      "tags": [
+        "观点",
+        "多智能体",
+        "agent架构",
+        "grok-bot",
+        "发布流程",
+        "工作流"
+      ],
+      "source_url": null,
+      "preview_url": null,
+      "post_url": "https://x.com/0xApexAi/status/2136928915734057359",
+      "author": "0xApexAi（@0xApexAi）",
+      "models": [
+        "Grok Bot"
+      ],
+      "first_seen": "2026-12-26",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "2026-12-27 书签抓取并补开原帖核对全文（原文时间线 2026-12-26T20:55:30Z）。170 个智能体、24 项素材、48 项检查、12 条帖子均为原帖自述数字，未经独立核实；原帖提到回复中有完整提示词，但当前页面未展开回复列表。2026-12-28 按新规则归入 insights（观点与洞察）分类。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "核心命题：把人类注意力严格收敛到高杠杆决策点（Human-in-the-Loop），其余全量生产、检查与上线前准备交由多组并行 Agent 集群完成——“没有她的‘可以’，什么都不会上线。”",
+        "method": "按发布流水线拆成 5 个目标明确的并行小组：文案组（3 个标题选 1 个 → 写 12 条不同角度帖子）、设计组（logo、OG 图、12 张配图、20 秒演示，统一品牌风格）、网站组（搭建落地页、跑 48 项检查、修死链）、审核组（以首次访客视角删含糊文案、只留单一行动按钮）、发布组（万事俱备等待批准后上线）。",
+        "features": [
+          "明确的单向审批闸门：24 项素材全部备妥并过 48 项检查，未获人类明确批准前绝不自动对外发布",
+          "极窄决策界面：人类全天仅做 2 个不可替代的判断（选标题 + 最终上线确认）",
+          "新访客视角独立审核组：专门负责“删冗余、留唯一按钮”，对抗 AI 容易堆砌信息的问题"
+        ],
+        "highlights": [
+          "为产品发布与内容运营提供了极清晰的“五组并行 + 最终人工点头”模板",
+          "把审核指令写成可执行的行为准则（“像第一次访问的用户一样打开它，只留一个按钮”）比泛泛要求“优化体验”更有效"
+        ],
+        "limitations": [
+          "170 个智能体规模属于原帖叙事表述，未披露总 Token 开销、实际耗时、失败重试次数或去重机制",
+          "跨文案/设计/网站的视觉与口径一致性在多组并行时容易漂移，仍需要强品牌规范文件兜底"
+        ],
+        "comparison": "可与 insight-0xapexai-grokbot-6-agent-team（日常 6 角色架构）以及库内社媒自动化发布工具结合参考：自动化负责“备齐到发射台”，人工只负责“按点火键”。",
+        "researched_at": "2026-12-28"
       }
     }
   ]

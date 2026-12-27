@@ -13,6 +13,7 @@
 | 游戏（`game`） | 游戏成品、引擎、游戏资产流水线、游戏向 3D / 像素工具 |
 | Agent 工程（`agent-eng`） | 围绕 Agent 工程，下分三个子类 |
 | 大模型工具（`llm-tools`） | 模型、推理引擎、评测基准，以及多模态 / 语音 / 可视化等周边工具 |
+| 观点与洞察（`insights`） | 值得留档的方法论、架构拆解、评测观点与长推洞察（无独立开源仓库） |
 | 其他（`other`） | 教育站、笔记、效率工具等其余项目 |
 
 Agent 工程的子类：
@@ -41,7 +42,7 @@ Agent 工程的子类：
 | `id` | 唯一 slug，也是网站锚点 |
 | `name` | 项目名 |
 | `summary` | 中文一句话简介 |
-| `category` | `game` / `agent-eng` / `llm-tools` / `other` |
+| `category` | `game` / `agent-eng` / `llm-tools` / `insights` / `other` |
 | `subcategory` | 仅 `agent-eng` 使用：`dev-efficiency` / `phone-computer-use` / `agent-fleet` |
 | `tags` | 自由标签，如 `mcp`、`skill`、`开源` |
 | `source_url` | 源码仓库 |

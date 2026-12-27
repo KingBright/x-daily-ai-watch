@@ -3,6 +3,7 @@
     game: "游戏",
     "agent-eng": "Agent 工程",
     "llm-tools": "大模型工具",
+    insights: "观点与洞察",
     other: "其他",
   };
   const SUB_LABEL = {
@@ -15,7 +16,7 @@
     "daily-digest": "每日精选",
     "bookmark+daily-digest": "书签与每日精选",
   };
-  const CAT_ORDER = ["game", "agent-eng", "llm-tools", "other"];
+  const CAT_ORDER = ["game", "agent-eng", "llm-tools", "insights", "other"];
   const SUB_ORDER = ["dev-efficiency", "phone-computer-use", "agent-fleet"];
 
   const state = {
@@ -28,7 +29,7 @@
     ck: "",
     sel: null,
     hist: [],
-    expanded: new Set(["cat:game", "cat:agent-eng", "cat:llm-tools", "cat:other"]),
+    expanded: new Set(["cat:game", "cat:agent-eng", "cat:llm-tools", "cat:insights", "cat:other"]),
   };
 
   const CLUSTER_RULES = {
@@ -60,6 +61,11 @@
       ["llm-media-3d", "视觉 / 视频 / 3D 生成", (t, hay) => t.some((x) => ["视频", "多模态", "3d", "图像", "生成"].includes(x)) || /视频|video|3d|图像|image|vidu|短剧|gaussian/.test(hay)],
       ["llm-model-quant", "模型 / 权重 / 量化", (t, hay) => t.some((x) => ["模型", "量化", "本地模型", "推理"].includes(x)) || /模型|model|量化|quant|权重|ollama|2b|4b|9b/.test(hay)],
       ["llm-other", "其他大模型工具", () => true],
+    ],
+    insights: [
+      ["ins-agent-arch", "Agent 架构 / 团队模式", (t, hay) => t.some((x) => ["多智能体", "agent架构", "组织架构", "grok-bot"].includes(x)) || /多智能体|智能体团队|grok bot|编排|swarm|发布集群/.test(hay)],
+      ["ins-eval-method", "方法论 / 评测标准", (t, hay) => t.some((x) => ["评测", "方法论", "llm-as-a-judge", "基准测试"].includes(x)) || /评测|judge|基准|可衡量|可验证|回归测试/.test(hay)],
+      ["ins-other", "行业洞察 / 其他", () => true],
     ],
     other: [
       ["other-robotics-hw", "机器人 / 硬件 / 仿真", (t, hay) => t.some((x) => ["机器人", "硬件", "仿真", "pcb"].includes(x)) || /机器人|robot|pcb|cad|硬件|仿真|unitree|g1/.test(hay)],
@@ -100,7 +106,7 @@
   }
 
   function countsOf(list) {
-    const cat = { game: 0, "agent-eng": 0, "llm-tools": 0, other: 0 };
+    const cat = { game: 0, "agent-eng": 0, "llm-tools": 0, insights: 0, other: 0 };
     const sub = { "dev-efficiency": 0, "phone-computer-use": 0, "agent-fleet": 0 };
     const depth = { full: 0, light: 0, none: 0 };
     for (const p of list) {
@@ -185,6 +191,7 @@
       { n: c.cat.game || 0, l: "游戏" },
       { n: c.cat["agent-eng"] || 0, l: "Agent 工程" },
       { n: c.cat["llm-tools"] || 0, l: "大模型工具" },
+      { n: c.cat.insights || 0, l: "观点与洞察" },
       { n: c.cat.other || 0, l: "其他" },
     ];
     $("metrics").innerHTML = items
@@ -204,6 +211,7 @@
       { v: "game", l: "游戏", n: c.cat.game || 0 },
       { v: "agent-eng", l: "Agent 工程", n: c.cat["agent-eng"] || 0 },
       { v: "llm-tools", l: "大模型工具", n: c.cat["llm-tools"] || 0 },
+      { v: "insights", l: "观点与洞察", n: c.cat.insights || 0 },
       { v: "other", l: "其他", n: c.cat.other || 0 },
     ];
     $("cat-seg").innerHTML = opts
@@ -333,7 +341,7 @@
   }
 
   function sectionProjects(sec) {
-    if (sec.key === "game" || sec.key === "llm-tools" || sec.key === "other") {
+    if (sec.key === "game" || sec.key === "llm-tools" || sec.key === "insights" || sec.key === "other") {
       return projects.filter((p) => p.category === (sec.key === "other" ? "other" : sec.key));
     }
     return projects.filter((p) => p.subcategory === sec.key);
