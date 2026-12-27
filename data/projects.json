@@ -2,21 +2,21 @@
   "meta": {
     "generated_at": "2026-12-27",
     "timezone": "Asia/Shanghai",
-    "projects_total": 569,
+    "projects_total": 570,
     "category_counts": {
       "game": 119,
-      "agent-eng": 216,
+      "agent-eng": 217,
       "llm-tools": 160,
       "other": 74
     },
     "subcategory_counts": {
       "dev-efficiency": 108,
-      "phone-computer-use": 43,
+      "phone-computer-use": 44,
       "agent-fleet": 65
     },
     "origin_counts": {
       "reply-on-popular-post": 43,
-      "bookmark": 246,
+      "bookmark": 247,
       "daily-digest": 256,
       "user-request": 4,
       "bookmark+daily-digest": 14,
@@ -24,7 +24,7 @@
       "user-request+bookmark": 1
     },
     "analysis_counts": {
-      "full": 453,
+      "full": 454,
       "light": 116
     },
     "analysis_updated_at": "2026-12-27"
@@ -5148,8 +5148,8 @@
       ],
       "first_seen": "2026-11-03",
       "origin": "bookmark",
-      "stars": null,
-      "notes": null,
+      "stars": 1305,
+      "notes": "增量刷新 2026-12-27：★1305，最近推送 2026-12-27，最新 Release 2026-12-16（2026-12-16）",
       "analysis": {
         "depth": "full",
         "core_tech": "C++20 库，API 对齐 three.js r129（OpenGL 路径部分特性到 r186）；有 OpenGL 和延迟渲染 Vulkan 两套后端（光追阴影、反射、AO、GI，支持 DLSS 和 FSR 3.1）；用 pybind11 和 scikit-build-core 打包 Python wheel；集成 PhysX 5。",
@@ -5169,7 +5169,7 @@
           "帖子里的越野赛车演示由 Claude Code 制作，仓库本身不是 AI 项目"
         ],
         "comparison": "和 solstice 都是原生图形栈：threepp 更通用、更成熟，solstice 更前沿、更专一。对比网页向的 portals、viper-one-one，threepp 适合原生或仿真场景。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-27"
       }
     },
     {
@@ -6360,8 +6360,8 @@
       ],
       "first_seen": "2026-11-09",
       "origin": "daily-digest",
-      "stars": 882,
-      "notes": "stars 查询于 2026-11-09",
+      "stars": 6499,
+      "notes": "stars 查询于 2026-11-09 ｜ 增量刷新 2026-12-27：★6499，最近推送 2026-12-27，最新 Release exact2-final（2026-12-15）",
       "analysis": {
         "depth": "full",
         "core_tech": "跨平台应用运行时：界面用声明式语言 Contract，逻辑用 TypeScript 或 Rust；编译器把界面变成 plan，Web 端用约 20KB 运行时驱动 DOM，macOS、iOS、Linux 端由 Rust runner 执行，Rust 布局内核按 CSS 规则计算，用 AppKit、UIKit 或 GPU 绘制；仓库约 1 万个文件，含 Lean 形式化（semantics/）。",
@@ -6380,7 +6380,7 @@
           "需要 Mac、Xcode、Rust、Bun，首次构建约 13 分钟"
         ],
         "comparison": "和 windows-terminal 一样给 Agent 一个「可观察的运行环境」，但 Exact 面向应用开发。在研发效率类里，它是唯一改造应用框架本身的项目，其余多为技能或外挂工具。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-27"
       }
     },
     {
@@ -8767,8 +8767,8 @@
       "models": [],
       "first_seen": "2026-11-02",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 9731,
+      "notes": "增量刷新 2026-12-27：★9731，最近推送 2026-12-18，最新 Release v0.1.0（2026-10-26）",
       "analysis": {
         "depth": "full",
         "core_tech": "纯标准库 Python 包加 harness 插件（Claude Code、Codex、Copilot CLI、Pi，另有若干实验支持）；出自 Microsoft Research 与 UC Berkeley（Ion Stoica、Jianfeng Gao 等）。",
@@ -8787,7 +8787,7 @@
           "判官模型本身也有成本"
         ],
         "comparison": "和 playbasis-agent-hub（看用量）互补。和 landmine 都在给 Agent 注入外部知识：landmine 注入依赖 bug，本项目注入仓库经验。和 image-context-manager 同属上下文和成本治理。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-27"
       }
     },
     {
@@ -8808,8 +8808,8 @@
       "models": [],
       "first_seen": "2026-10-30",
       "origin": "bookmark",
-      "stars": null,
-      "notes": "星标数来自帖子自述约 5.6 万",
+      "stars": 97864,
+      "notes": "星标数来自帖子自述约 5.6 万 ｜ 增量刷新 2026-12-27：★97864，最近推送 2026-12-27，最新 Release v2.10.6（2026-12-17）",
       "analysis": {
         "depth": "full",
         "core_tech": "Claude Code 等多 harness 插件（TypeScript），用多 Agent 流水线分析代码，生成知识图谱和交互式看板（Astro 主页提供 demo）。",
@@ -8830,7 +8830,7 @@
           "图谱质量取决于 LLM 摘要的准确度"
         ],
         "comparison": "和 perch 都帮助理解代码，perch 以 PR 为单位，本项目以整库为单位。和 tokeneconomizer 的「仓库记忆」不同，本项目面向人，tokeneconomizer 面向 Agent。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-27"
       }
     },
     {
@@ -10514,8 +10514,8 @@
       "models": [],
       "first_seen": "2026-10-31",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 34236,
+      "notes": "增量刷新 2026-12-27：★34236，最近推送 2026-12-26",
       "analysis": {
         "depth": "full",
         "core_tech": "单个 Agent 技能（Claude Code、Codex、Antigravity），可选 Playwright 快照线上站点，ffmpeg 生成故事视频；CC-BY-4.0。",
@@ -10535,7 +10535,7 @@
           "CC-BY 许可，不是典型的代码许可"
         ],
         "comparison": "和 stageshow 都在去 AI 味（一个改现有界面，一个做展示素材）。和 opendesigner（大模型工具类）相比，后者生成设计稿，unslop 修改现有代码。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-27"
       }
     },
     {
@@ -10556,8 +10556,8 @@
       "models": [],
       "first_seen": "2026-11-06",
       "origin": "bookmark",
-      "stars": null,
-      "notes": null,
+      "stars": 450,
+      "notes": "增量刷新 2026-12-27：★450，最近推送 2026-12-25",
       "analysis": {
         "depth": "full",
         "core_tech": "索引仓库：.grok-plugin/marketplace.json（权威目录）加自动生成的 plugin-index.json；plugins/ 放 xAI 一方插件，external_plugins/ 放第三方插件。",
@@ -10576,7 +10576,7 @@
           "仓库未声明许可证"
         ],
         "comparison": "和 awesome-grok-bot（社区目录，面向 Grok Bot）互补。和 pstack 所在的 cursor/plugins 是同类的官方插件仓库。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-27"
       }
     },
     {
@@ -12594,8 +12594,8 @@
       "models": [],
       "first_seen": "2026-11-09",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 8,
+      "notes": "增量刷新 2026-12-27：★8，最近推送 2026-11-07，最新 Release v0.2.0（2026-11-06）",
       "analysis": {
         "depth": "full",
         "core_tech": "Python 包（windows-terminal-vm）驱动 QEMU（支持 HVF、KVM、TCG）；终端里用 Kitty graphics、iTerm2 inline 图像或半块字符显示画面；用 wimlib 和 xorriso 重建 ISO；提供 MCP 服务器。",
@@ -12615,7 +12615,7 @@
           "在终端里显示 GUI，性能和清晰度有限"
         ],
         "comparison": "和 opencode-browse（真实浏览器）相反，走的是隔离路线。和 openmausbot 自带的 bot 虚拟机相比，windows-terminal 专注 Windows 桌面，并可接任意 MCP Agent。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-27"
       }
     },
     {
@@ -18272,8 +18272,8 @@
       "models": [],
       "first_seen": "2026-11-09",
       "origin": "daily-digest",
-      "stars": 2134,
-      "notes": "README 未能读取，技能内容依据原帖；stars 查询于 2026-11-09",
+      "stars": 21794,
+      "notes": "README 未能读取，技能内容依据原帖；stars 查询于 2026-11-09 ｜ 增量刷新 2026-12-27：★21794，最近推送 2026-11-30",
       "analysis": {
         "depth": "full",
         "core_tech": "技能仓库，目前只有一个 socratic-tutor 技能（SKILL.md）；MIT。",
@@ -18291,7 +18291,7 @@
           "没有配套评测"
         ],
         "comparison": "和 deeptutor（完整学习平台）、teachable-figures（交互图示）组成学习类三件套：本项目最轻，只管提问方法。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-27"
       }
     },
     {
@@ -21162,8 +21162,8 @@
       "models": [],
       "first_seen": "2026-11-04",
       "origin": "bookmark",
-      "stars": null,
-      "notes": null,
+      "stars": 64850,
+      "notes": "增量刷新 2026-12-27：★64850，最近推送 2026-12-26",
       "analysis": {
         "depth": "full",
         "core_tech": "Python 3.12，依赖 litellm（多模型）、fastmcp（MCP 服务）、feedparser（RSS）、boto3（云存储）；多平台数据来自 newsnow API；可用 Docker 或 GitHub Actions 部署；GPL-3.0。",
@@ -21183,7 +21183,7 @@
           "GPL 许可"
         ],
         "comparison": "和 zhihu-mcp（单一平台的搜索 MCP）相比，trendradar 做多平台监控。和 wewrite 的热点抓取环节有重叠。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-27"
       }
     },
     {
@@ -21379,8 +21379,8 @@
       "models": [],
       "first_seen": "2026-11-05",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 5,
+      "notes": "增量刷新 2026-12-27：★5，最近推送 2026-11-05",
       "analysis": {
         "depth": "full",
         "core_tech": "Python 评测包：numpy、scikit-image 做像素比对，google-genai 作为编辑结果的评判，自带 GPT 和 Recraft 适配器；数据集在 HF；Apache-2.0。",
@@ -21398,7 +21398,7 @@
           "编辑评判依赖 Gemini"
         ],
         "comparison": "和 rsi-inference-bench、science-s-last-exam 同为评测，但评的是图像模型。和 opendesigner、astryx 的设计规范话题相关。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-27"
       }
     },
     {
@@ -21419,8 +21419,8 @@
       "models": [],
       "first_seen": "2026-11-04",
       "origin": "bookmark",
-      "stars": null,
-      "notes": null,
+      "stars": 3952,
+      "notes": "增量刷新 2026-12-27：★3952，最近推送 2026-12-21，最新 Release v4.2.0（2026-07-16）",
       "analysis": {
         "depth": "full",
         "core_tech": "Agent 技能（主入口加 9 个子技能）配合 Python CLI（wewrite），负责写作质量评分、排版转换、微信 API、生图和混合路由写作；可选 Playwright 或 camoufox 抓取；MIT。",
@@ -21440,7 +21440,7 @@
           "推送草稿箱需要公众号 API 权限"
         ],
         "comparison": "和 social-media-skills 相比，wewrite 是中文公众号的深度垂直方案。和 trendradar 在热点抓取上有重叠。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-27"
       }
     },
     {
@@ -21514,8 +21514,8 @@
       "models": [],
       "first_seen": "2026-11-05",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": null,
+      "stars": 28025,
+      "notes": "增量刷新 2026-12-27：★28025，最近推送 2026-12-27，最新 Release v1.0.0-rc.107（2026-12-13）",
       "analysis": {
         "depth": "full",
         "core_tech": "XERJ 是单个 Rust 二进制的搜索引擎和 MCP 服务器（BM25、向量、混合检索，兼容 Elasticsearch API，提供 Agent 记忆和 RAG）；Query-1 是其中的模型，在 4 核 CPU 上离线运行，不需要 embedding 和 GPU。",
@@ -21535,7 +21535,7 @@
           "只适合结构化事实问答，开放式问题不适用"
         ],
         "comparison": "和 zhihu-mcp、trendradar 都给 Agent 提供信息，但 XERJ 处理本地私有数据。和 ferrite、mlx-serve 不同，它不是生成模型服务，而是检索加程序执行。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-27"
       }
     },
     {
@@ -23215,8 +23215,8 @@
       "models": [],
       "first_seen": "2026-11-04",
       "origin": "bookmark",
-      "stars": null,
-      "notes": null,
+      "stars": 5,
+      "notes": "增量刷新 2026-12-27：★5，最近推送 2026-09-09",
       "analysis": {
         "depth": "full",
         "core_tech": "Python MCP 服务（FastMCP v1，MCP SDK 1.30），核心网络逻辑只用标准库；需要用户自己的知乎 Cookie；附带 zse 签名、验证码等逆向脚本（zse.py、captcha_solver.py）。",
@@ -23235,7 +23235,7 @@
           "未声明许可证，只有 4 星"
         ],
         "comparison": "和 trendradar（多平台热榜）互补：本项目深挖单一平台内容。和 xerj-query-1（本地事实库）相比，本项目取的是外部网络内容。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-27"
       }
     },
     {
@@ -26379,8 +26379,8 @@
       "models": [],
       "first_seen": "2026-10-31",
       "origin": "bookmark",
-      "stars": null,
-      "notes": null,
+      "stars": 1101,
+      "notes": "增量刷新 2026-12-27：★1101，最近推送 2026-12-26，最新 Release v2026.12.26（2026-12-26）",
       "analysis": {
         "depth": "full",
         "core_tech": "Next.js、React、Prisma 加 next-auth；多模型 SDK（OpenAI、Anthropic、Google GenAI），支持 MiniMax Code OAuth 免费渠道；KaTeX、pdfjs、docx 导出；有 Docker、桌面版、NAS 套件和安卓版；MIT（fork 自 wttwins/wrong-notebook）。",
@@ -26400,7 +26400,7 @@
           "演示站是共享账号"
         ],
         "comparison": "和 cn-math-taxonomy（知识图谱和诊断）可以互补。和 deeptutor（llm-tools 里的 AI 导师）相比，本项目更聚焦 K12 错题。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-27"
       }
     },
     {
@@ -26540,6 +26540,57 @@
         ],
         "comparison": "和 wowtype 都是开源拼音输入法，且都强调整句连打、双拼和本地习惯学习。wowtype 只做 Linux x86_64 的 fcitx5，引擎是 Rust，并带离线语音；言泉覆盖 Windows / Linux / macOS，用 Pascal/Delphi 引擎加本地语言模型，没有语音输入。言泉更接近传统桌面输入法全家桶，wowtype 更接近在 Linux 上追赶商业输入法手感。",
         "researched_at": "2026-11-12"
+      }
+    },
+    {
+      "id": "pomerado",
+      "name": "Pomerado",
+      "summary": "YC F26 开源的网站转确定性 API / MCP 工具：用自然语言描述任务后由 Agent 在真实 Chromium 中探索并「铸造（mint）」可复用的本地 MCP Server，运行时零大模型调用。",
+      "category": "agent-eng",
+      "subcategory": "phone-computer-use",
+      "tags": [
+        "开源",
+        "typescript",
+        "mcp",
+        "浏览器",
+        "playwright",
+        "mit",
+        "网站转api",
+        "yc"
+      ],
+      "source_url": "https://github.com/Pomerado/pomerado",
+      "preview_url": "https://pomerado.ai",
+      "post_url": "https://x.com/akshay_manglik/status/2136882696479805643",
+      "author": "Pomerado / Akshay Manglik（@akshay_manglik）& Alan Ma（YC F26）",
+      "models": [
+        "OpenAI（仅 mint 铸造与审核阶段需 OPENAI_API_KEY，运行时不调模型）"
+      ],
+      "first_seen": "2026-12-27",
+      "origin": "bookmark",
+      "stars": 1956,
+      "notes": "2026-12-27 查询 GitHub API：1,956 星、180 fork，2026-10-05 建仓，TypeScript，MIT（0.1.2 之前曾为 AGPL-3.0-only），最新推送 2026-12-27，最新 release v0.4.0-canary.1557（2026-12-27）。作者在 X 帖子中自报相比 OpenAI Skydive 快 10 倍、成本低 100 倍（YC/PH 页自报相比通用 browser use 快 2–4x、便宜 10–1000x、可靠性 +30%，均为官方自报数据）。官方另配套发布 gemini-cli-extension、cursor-plugin、antigravity-plugin 等客户端扩展；社区已有基于 Pomerado 的衍生项目 bahira/browser-bot-mcp。HN 讨论区用户将其与 cli-printing-press（生成 CLI vs MCP Server）及 WebMCP（无需目标站方配合）对比，普遍关注网站改版后的自动修复与反爬/验证码处理。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "TypeScript + Node 24.21+（<25）+ Playwright/Chromium + MCP stdio 服务，MIT 许可。核心由四部分组成：在真实 Chromium 中探索网站的 Minter、提示词与任务编排 Harness、在铸造阶段逐条审查浏览器操作与生成源码的 Guardian，以及将生成代码作为本地 MCP Server 运行的独立宿主（standalone host）。mint 阶段暴露 mint、get_job、provide_input、cancel_job 四个 MCP 工具。",
+        "method": "将昂贵且脆弱的在线 Computer Use 拆成「离线铸造（mint）+ 在线确定性执行」两阶段：首次由 Agent 根据自然语言任务（无需 HAR 抓包或录制）操作真实浏览器走通示例流程并泛化为直接 HTTP 请求或 Playwright 脚本，经 Guardian 审查后落盘为本地源码与独立 MCP Server；后续所有 Agent 调用直接执行确定性脚本，零 LLM 推理开销，同时支持登录态与 2FA 交互。",
+        "features": [
+          "仅凭自然语言描述即可把无官方 API 的网站（含登录和 2FA 站点）铸造为确定性本地 MCP Server 或 CLI/代码调用",
+          "铸造过程内置 Guardian 审查每一步浏览器动作与最终生成源码，并支持只读/写权限边界声明",
+          "运行时完全不调用大模型，生成的集成源码保存在用户指定本地目录（--root），开箱适配 Claude Code、Codex、Cursor、VS Code、Claude Desktop、Gemini CLI",
+          "Pomerado Cloud 托管版在此基础上补充 REST API、OAuth/登录凭据与 2FA 保管库、反爬/验证码浏览器代理栈以及执行期失败触发的自动修复（self-healing）"
+        ],
+        "highlights": [
+          "把重复性网页自动化从「每次看图点按钮」降维为「一次生成确定性 MCP、后续零 Token 复用」，显著改善延迟与稳定性",
+          "开源核心（MIT）不强制绑定云端账号，本地即可完整铸造与托管源码，并兼顾官方托管云与多款主流编码 Agent 扩展",
+          "活跃度高：近两个月内增长至 1,956 星、180 fork，canary 版本持续高频发布"
+        ],
+        "limitations": [
+          "本地开源版目前仅支持 macOS 与 Linux，且要求较新的 Node 24.21+（<25）环境",
+          "mint 铸造与 Guardian 审查阶段强依赖 OPENAI_API_KEY（尽管运行时可接任意模型）",
+          "自动修复（self-healing）、OAuth/2FA 托管、反爬隐身浏览器与访问控制仅包含在 Pomerado Cloud 中，开源本地版遇到网站改版或强验证码时仍需手动重新 mint 或自行维护"
+        ],
+        "comparison": "相比 Browser Use、Stagehand、OpenAI Skydive 等每次执行都依赖视觉/DOM 模型决策的通用浏览器 Agent，Pomerado 更接近「用 Agent 写一次性适配器、之后走确定性 MCP」的编译型思路，适合高频重复的遗留系统与消费网站集成；相比 WebMCP 不需要目标网站主动接入协议；相比 cli-printing-press 侧重针对单一具体任务生成 MCP Server 而非整站 CLI。",
+        "researched_at": "2026-12-27"
       }
     }
   ]
