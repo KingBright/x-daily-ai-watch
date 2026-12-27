@@ -110,6 +110,8 @@
 
 | black-pine | Three.js + WebGL 2，单文件 HTML | 浏览器雨中座舱拉力，雨刷和泥水互动 | ★0（2026-12-26），评论区发现，可在线玩 | 代码 MIT；部分植物图 CC BY-NC 4.0 | 看或玩短的浏览器雨天赛车小品 |
 
+| pixelart-studio-engine | Rust 桌面引擎 + Lua 游戏 + MCP，外部编码 Agent 写游戏 | 像素游戏的运行、预览和多平台打包，引擎不内置模型 | ★141（2026-12-27），引擎仍年轻 | The Unlicense | 用自己的编码 Agent 做像素小游戏 |
+
 ### 分析
 
 这一类分成三条技术路线：一是「AI 资产流水线」，包括 3d-os-scenario-skills、scenario-blender-plugin、parametric-topdown-pixel-architecture，以及后来的 pixelfx（代码像素特效）和 guizang-game-skill（可玩网页动作游戏技能）；二是「渲染引擎和技术底座」，包括 threepp、solstice，以及重写商业游戏运行时的 iw4l，外加与 AI 无关的成熟关卡编辑器 LDtk；三是「AI 直接写出的成品或演示」，包括 portals、poke-bonk、书桌之上，以及 dread-and-district、earth-on-spawn、voxel-engine、the-quiet-elevation，再加上后来在热门帖评论里见到的 a-little-earth、our-3d-reality、fable-contra、sapper-minesweeper，大多是网页 3D。
@@ -254,6 +256,8 @@
 | shared-agent-memory | Node + SQLite 向量库 + Ollama 嵌入 + gitleaks + MCP | 收集 Claude Code、Codex、Gemini CLI 的记忆文件并跨工具搜索 | ★2（2026-12-26），MIT | MIT | 多个编码 Agent 之间共享已有记忆文件 |
 | token-defrag | Go 本地代理，工具输出压缩和旧轮次摘要 | 减少 Claude Code / OpenCode 重复发送的上下文 | ★25（2026-12-26），MIT；46.5% 为合成基准自报 | MIT | 长会话里想少付重复上下文费用 |
 
+| spark-ace-harness | JavaScript 端侧 harness，声明式技能 + 落盘校验 + 本地脱敏 | 让约 1.7B 本地模型完成办公文件任务 | ★195（2026-12-27）；办公可用率等为自报 | Apache-2.0 | 笔记本上离线跑小模型办公 Agent |
+
 ### 分析
 2026-11-30 每日精选补入 ratchet、popcorn、herd-sdlc、stepfork、mcp-shelf 和 tagteam。Ratchet 是当天最受关注的项目：它把技能和 AGENTS.md 写成确定性 hook，执行时不调用模型，也明确默认 fail-open。Popcorn 和 Herd 都在 Claude Code 里强化流程，前者管 YAML 阶段和批准，后者管红灯先行与收工证据（基准为自报）。Stepfork 补上了库内几乎没有的「录制并导出 pytest」层。MCP Shelf 是共享 MCP 目录的网关，和 OpenMoat / Panel 的安全闸门不是同一件事。tagteam 对准额度用尽后的可验证交接。
 
@@ -336,6 +340,9 @@
 | icode-dive | Electron 界面 + Go sidecar，Qwen-Omni-Realtime 或 Gemini Live 实时会话 | 语音操控桌面，同一循环调用多种编码 Agent，目标旁确认和回放 | ★508，v0.3.0 | Apache-2.0 | 想用一个语音循环同时操作桌面和编码 Agent |
 | stardive | Swift，iPhone 本机运行，Soniox 流式识别 + OpenRouter 视觉模型 + iCTRL runner | 语音操作 iPhone 应用，边说边做，风险操作三秒倒计时可取消 | ★112，2026-12-16 建仓；实验性，需自行签名 | Apache-2.0 | 研究手机本机运行的语音 Agent |
 | localdive | Python，本地决策模型 + Deixis 定位 + Moonshine 听写，MCP 与 Hermes 插件 | 全本地语音操控 Mac/Windows/Linux，Do 和 Show me 两种模式 | ★316 | Apache-2.0 | 想要全本地、跨平台的 Skydive 替代 |
+
+| blood-browser | Blood 从零实现的无头浏览器，CLI / CDP / WebDriver / MCP | 低内存抓取、截图和 Agent 浏览，不含 Chromium | ★2119（2026-12-27）；速度内存为自报 | MIT | Agent 抓取和轻量浏览器自动化 |
+| bloodwright | Blood 驱动 + Node 执行 Playwright 风格测试，支持三种浏览器引擎 | 部分兼容 Playwright 的测试运行器和 Agent 浏览器协议 | ★21（2026-12-27），Alpha；速度为自报 | Apache-2.0 | 想用更轻的运行器跑浏览器测试或给 Agent 操作页面 |
 
 ### 分析
 
@@ -628,6 +635,12 @@
 | braintoken | 模态卷积 + 24 层 Transformer + 8 组码本量化 | 把跨物种神经和行为信号变成离散 token 并可重建 | ★43（2026-12-26），评测未完成 | Apache-2.0 | 神经科学信号的统一 tokenization |
 | brainmu-mcp | Python MCP，BrainToken + BrainRosetta | 让编码 Agent 用自然语言做脑信号编码、对齐和对照 | ★11（2026-12-26） | Apache-2.0 | 用 Codex 或 Claude Code 做神经数据分析 |
 
+| bloodshot | Blood 代码制片，路径追踪 + 模拟 + 剪辑 + 声音 | 用代码和编码 Agent 制作确定性逐帧影片 | ★2982（2026-12-27），0.1.0 | MIT | 用代码做 3D 和动效成片 |
+| horizonkv | MLX/Python 分层 KV，冷 int8 块放到 NVMe | 冻结模型的长上下文，GPU 活动 KV 近似恒定 | ★383（2026-12-27），v0.2.1；数字为自报 | MIT | 本地长上下文推理和会话恢复 |
+| llama-blood | Blood 推理引擎，Metal/CUDA，共享前缀多 Agent 解码 | 多个本地 Agent 共用长提示，提供 OpenAI/Anthropic 接口 | ★143（2026-12-27）；倍率为自报 | MIT | 本机并发 Agent 共享系统提示 |
+| pixrenderer | Wan2.2-TI2V-5B 改造，推理无 VAE，流式结构到视频 | 把灰盒、骨架等结构视频渲染成成片 | ★152（2026-12-27）；速度显存为自报 | Apache-2.0 | 游戏预演和结构控制的视频生成 |
+| shipvoice | Python 工具包，LiveKit Agents 外围组件 | 语音隔离、记忆、检索、SFU 适配和业务插件 | ★17（2026-12-27） | MIT | 给已有 LiveKit 语音 Agent 补工程组件 |
+
 ### 分析
 2026-11-29 每日精选补入 llm.asm、Sage-Med-Preview、OS-Omni、Songe、demo-studio、openset-llm 和 FLYX。llm.asm 把小模型推理压到纯汇编和裸机，和 llama.cpp 不是同一类日常引擎；openset-llm 是 llama.cpp 分支上专攻无 GPU、8GB 跑三值 27B 的补丁，标题速度绑定 AVX-512 且为自报；FLYX 则是面向 NVIDIA 的单文件 GPU 引擎。Songe 补上「在本机 Agent 使用中持续改进本地模型」这一层，效果还没有公开基准。demo-studio 和已有的 product-demo-agent-toolkit 一样录真实产品，但更强调计划、预演和镜头质检。Sage-Med-Preview 是实验室医学多模态权重，成绩为自报，和 LingSante 系列对照时要注意它几乎没有可查源码。OS-Omni 是跨平台 Computer-Use 评测，和库内那些操控工具不是一类。
 
@@ -870,3 +883,21 @@
 | token-defrag | Go 本地代理 | 压缩重复上下文 | ★25；节省比例为自报 | MIT | 降低编码 Agent 上下文费用 |
 
 这批里，t3os 是讨论度最高的 Agent 运行环境，Ling-3.3-flash 是正式的开放权重发布。nano-code2video 没有单独建条目，因为它和已入库的 nanolize 是同一仓库。QingOS 和 t3os 都叫 Agent 系统，但一个面向小设备，一个面向编码 Agent 的闲置 PC。Black Pine 和 t3os-adopt 来自热门帖评论。
+
+## 2026-12-26 每日精选
+
+范围：2026-12-26（太平洋时间）每日精选。看过 Bloodshot 发布帖和 Blood Browser 基准帖的评论；评论里出现的同名 Linux 截图工具和 Slide-Browser 分别因为不是大模型项目、完成度偏低而未收录。
+
+| 项目 id | 技术路线 | 核心能力 | 成熟度 | 开源 | 适用场景 |
+| --- | --- | --- | --- | --- | --- |
+| bloodshot | Blood 代码制片工作室 | 3D、路径追踪、剪辑和声音写在同一套代码里 | ★2982，0.1.0 | MIT | 编码 Agent 做代码影片 |
+| horizonkv | NVMe 分层 KV | 长上下文下压低 GPU 活动 KV | ★383；指标为自报 | MIT | 本地百万 token 级上下文 |
+| blood-browser | Blood 无头浏览器 | 小体积抓取、自动化和 MCP | ★2119；基准为自报 | MIT | Agent 浏览和抓取 |
+| llama-blood | Blood 本地推理引擎 | 多 Agent 共享前缀解码 | ★143；倍率为自报 | MIT | 本机多 Agent 推理 |
+| pixrenderer | 5B 无 VAE 流式视频模型 | 结构视频转成片 | ★152；速度为自报 | Apache-2.0 | 游戏灰盒到视频 |
+| pixelart-studio-engine | Rust + Lua + MCP | 编码 Agent 写像素游戏 | ★141 | The Unlicense | 像素小游戏制作 |
+| spark-ace-harness | 端侧 Agent harness | 小模型办公交付和本地脱敏 | ★195；基准为自报 | Apache-2.0 | 离线办公 Agent |
+| bloodwright | Blood 版 Playwright 风格驱动 | 浏览器测试和 Agent 操作 | ★21，Alpha | Apache-2.0 | 轻量浏览器测试 |
+| shipvoice | LiveKit 语音 Agent 工具包 | 通话前后的工程组件 | ★17 | MIT | 语音 Agent 工程 |
+
+这批里，Bloodshot 和 Blood Browser 是 Blood 语言生态里讨论度最高的两个作品：前者把制片做成代码，后者把无头浏览器做成小体积引擎。HorizonKV 和 llama.blood 都碰本地推理的内存，但一个把冷 KV 放到 NVMe，一个减少多 Agent 重复读取共享前缀。PixRenderer 和 Bloodshot 都能服务影片，前者是生成模型，后者是确定性渲染引擎。Pixelart Studio Engine 把像素游戏交给使用者自己的编码 Agent 来写。

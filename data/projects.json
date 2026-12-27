@@ -1,33 +1,33 @@
 {
   "meta": {
-    "generated_at": "2026-12-26",
+    "generated_at": "2026-12-27",
     "timezone": "Asia/Shanghai",
-    "projects_total": 573,
+    "projects_total": 569,
     "category_counts": {
-      "game": 124,
+      "game": 119,
       "agent-eng": 216,
-      "llm-tools": 156,
-      "other": 77
+      "llm-tools": 160,
+      "other": 74
     },
     "subcategory_counts": {
-      "dev-efficiency": 110,
-      "phone-computer-use": 41,
+      "dev-efficiency": 108,
+      "phone-computer-use": 43,
       "agent-fleet": 65
     },
     "origin_counts": {
       "reply-on-popular-post": 43,
-      "bookmark": 253,
-      "daily-digest": 247,
-      "user-request": 10,
+      "bookmark": 246,
+      "daily-digest": 256,
+      "user-request": 4,
       "bookmark+daily-digest": 14,
       "daily-digest+reply-on-popular-post": 5,
       "user-request+bookmark": 1
     },
     "analysis_counts": {
-      "full": 450,
-      "light": 123
+      "full": 453,
+      "light": 116
     },
-    "analysis_updated_at": "2026-12-26"
+    "analysis_updated_at": "2026-12-27"
   },
   "projects": [
     {
@@ -3213,6 +3213,59 @@
       }
     },
     {
+      "id": "pixelart-studio-engine",
+      "name": "Pixelart Studio Engine",
+      "summary": "pixelart.studio 开源的像素游戏引擎：使用者自己的编码 Agent 通过 MCP 用 Lua 写游戏，引擎负责运行、给双方看画面，并打包到 Linux、Windows 和网页。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "unlicense",
+        "rust",
+        "像素",
+        "mcp",
+        "lua",
+        "游戏引擎"
+      ],
+      "source_url": "https://github.com/LegoFighter/pixelart-studio-engine",
+      "preview_url": "https://pixelart.studio",
+      "post_url": "https://x.com/JarvissRadar/status/2136644083678396567",
+      "author": "LegoFighter / pixelart.studio",
+      "models": [
+        "Claude Code",
+        "Codex",
+        "Cursor"
+      ],
+      "first_seen": "2026-12-26",
+      "origin": "daily-digest",
+      "stars": 141,
+      "notes": "2026-12-27（上海）查询 GitHub：141 星，The Unlicense，Rust。展示帖不是作者本人，约 2 赞。官网返回 200；在线编辑器会跳到登录页。引擎本身不内置模型。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "自有代码使用 The Unlicense。Rust 桌面应用，游戏逻辑用 Lua。crates 包括编辑器、播放器、站点 API 和示例书 pxs-book。架构文档写明绘制资源来自 pixelart.studio 的精灵表和 .pxm，绘制引擎另有一个不在本仓库的 Go 程序。",
+        "method": "不把模型做进引擎。人提出想玩什么，自己的编码 Agent 通过本地 MCP 写 Lua，引擎运行游戏并把画面同时给人和 Agent 看，再打包发布。游戏说明放在文档和示例“书”里，供 Agent 参考。",
+        "features": [
+          "桌面编辑器中制作和运行像素游戏",
+          "通过 MCP 连接 Claude、Codex、Cursor 等编码 Agent",
+          "把游戏打包到 Linux、Windows 和网页",
+          "提供在线编辑器和站点上的示例游戏"
+        ],
+        "highlights": [
+          "引擎不持有模型密钥，也不向模型发请求",
+          "示例项目带 Lua 和分帧 PNG，方便 Agent 对照",
+          "许可非常宽松"
+        ],
+        "limitations": [
+          "README 写明引擎还年轻，有些功能尚不可用",
+          "macOS 构建脚本尚未在 Mac 上实际跑过",
+          "在线编辑器需要账号，本次打开后进入登录页",
+          "未实际连接 Agent 做一款游戏"
+        ],
+        "comparison": "和库内 ashen-engine、opengame-gui 都和用 AI 做游戏有关。Pixelart Studio Engine 限定像素风，由外部编码 Agent 写 Lua，引擎负责运行和打包。它不是一句话直接生成完整游戏的托管网站。",
+        "researched_at": "2026-12-27"
+      }
+    },
+    {
       "id": "poke-bonk",
       "name": "Poke Bonk",
       "summary": "AI coding 做出的网页游戏，商业化表现很强。",
@@ -5095,8 +5148,8 @@
       ],
       "first_seen": "2026-11-03",
       "origin": "bookmark",
-      "stars": 1304,
-      "notes": "增量刷新 2026-12-26：★1304，最近推送 2026-12-26，最新 Release 2026-12-16（2026-12-16）",
+      "stars": null,
+      "notes": null,
       "analysis": {
         "depth": "full",
         "core_tech": "C++20 库，API 对齐 three.js r129（OpenGL 路径部分特性到 r186）；有 OpenGL 和延迟渲染 Vulkan 两套后端（光追阴影、反射、AO、GI，支持 DLSS 和 FSR 3.1）；用 pybind11 和 scikit-build-core 打包 Python wheel；集成 PhysX 5。",
@@ -5116,7 +5169,7 @@
           "帖子里的越野赛车演示由 Claude Code 制作，仓库本身不是 AI 项目"
         ],
         "comparison": "和 solstice 都是原生图形栈：threepp 更通用、更成熟，solstice 更前沿、更专一。对比网页向的 portals、viper-one-one，threepp 适合原生或仿真场景。",
-        "researched_at": "2026-12-26"
+        "researched_at": "2026-11-10"
       }
     },
     {
@@ -6307,8 +6360,8 @@
       ],
       "first_seen": "2026-11-09",
       "origin": "daily-digest",
-      "stars": 6459,
-      "notes": "stars 查询于 2026-11-09 ｜ 增量刷新 2026-12-26：★6459，最近推送 2026-12-26，最新 Release exact2-final（2026-12-15）",
+      "stars": 882,
+      "notes": "stars 查询于 2026-11-09",
       "analysis": {
         "depth": "full",
         "core_tech": "跨平台应用运行时：界面用声明式语言 Contract，逻辑用 TypeScript 或 Rust；编译器把界面变成 plan，Web 端用约 20KB 运行时驱动 DOM，macOS、iOS、Linux 端由 Rust runner 执行，Rust 布局内核按 CSS 规则计算，用 AppKit、UIKit 或 GPU 绘制；仓库约 1 万个文件，含 Lean 形式化（semantics/）。",
@@ -6327,7 +6380,7 @@
           "需要 Mac、Xcode、Rust、Bun，首次构建约 13 分钟"
         ],
         "comparison": "和 windows-terminal 一样给 Agent 一个「可观察的运行环境」，但 Exact 面向应用开发。在研发效率类里，它是唯一改造应用框架本身的项目，其余多为技能或外挂工具。",
-        "researched_at": "2026-12-26"
+        "researched_at": "2026-11-10"
       }
     },
     {
@@ -8326,6 +8379,58 @@
       }
     },
     {
+      "id": "spark-ace-harness",
+      "name": "SparkACEHarness",
+      "summary": "SparkLLM 开源的端侧 Agent harness，面向约 1.7B 的本地模型：用解码约束、声明式技能和落盘校验，让小模型完成办公文件任务，并在需要上云前做本地脱敏。",
+      "category": "agent-eng",
+      "subcategory": "dev-efficiency",
+      "tags": [
+        "开源",
+        "apache-2.0",
+        "harness",
+        "端侧",
+        "skill",
+        "办公",
+        "小模型"
+      ],
+      "source_url": "https://github.com/XHToken/spark-ace-harness",
+      "preview_url": null,
+      "post_url": "https://x.com/SparkLLM/status/2136773646886531340",
+      "author": "SparkLLM / XHToken",
+      "models": [
+        "Spark-X2.6-1.7B"
+      ],
+      "first_seen": "2026-12-26",
+      "origin": "daily-digest",
+      "stars": 195,
+      "notes": "2026-12-27（上海）查询 GitHub：195 星，Apache-2.0。仓库建于 2026-12-17，12 月 26 日由官方发文介绍。官方帖约 17 赞。基准和脱敏指标为自报。没有单独产品官网。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Apache-2.0，JavaScript/TypeScript 工作区。packages/core 含引擎、预算、流式重复守卫、上下文卸载、交付门禁和技能工具。可接 Spark-X2.6-1.7B，也可接其他本地 GGUF 或 OpenAI 兼容接口。支持 MCP 和 Agent Skills。",
+        "method": "作者认为云端 harness 依赖长试错和频繁工具调用，不适合小模型。做法是让模型决定意图，把计算、排版和校验交给确定性脚本。云端大模型可先把复杂流程编译成技能，端侧再离线重复执行。超出范围、必须上云时，先用同底座的本地脱敏模型处理文本。",
+        "features": [
+          "在本地小模型上执行文档、表格、幻灯片和文件任务",
+          "用声明式技能和脚本生成并核对落盘文件",
+          "限制失控推理、重复输出和错误参数",
+          "提供 Spark-ACE OfficeBench，按磁盘上的交付物评分",
+          "可选本地脱敏后再把任务交给云端"
+        ],
+        "highlights": [
+          "把 harness 设计成端侧约束，而不是照搬云端 Agent 循环",
+          "评测看文件是否合格，而不是只看模型自述",
+          "附中英文 README 和基准说明"
+        ],
+        "limitations": [
+          "项目方自报：M4 Pro 上 Spark-X2.6-1.7B 完全离线跑 20 个办公任务，办公可用率 90%，严格通过率 70%",
+          "项目方自报：脱敏在 9,000 份文档上实体精确率 97.23%、实体 F1 95.37%",
+          "仓库早于本次窗口建立，12 月 26 日才集中介绍",
+          "办公任务不等于通用编程或电脑操作，未独立复测"
+        ],
+        "comparison": "和库内 token-defrag、openfactory 都约束 Agent 行为。SparkACEHarness 针对端侧小模型的办公交付，用技能脚本和落盘检查托底；TokenDefrag 只压缩编码 Agent 的上下文，OpenFactory 管的是软件交付流程。",
+        "researched_at": "2026-12-27"
+      }
+    },
+    {
       "id": "stageshow",
       "name": "Stageshow",
       "summary": "给编程 Agent 的界面示意与动效技能，先定风格再录屏自改，减少 AI 味。",
@@ -8662,8 +8767,8 @@
       "models": [],
       "first_seen": "2026-11-02",
       "origin": "daily-digest",
-      "stars": 9716,
-      "notes": "增量刷新 2026-12-26：★9716，最近推送 2026-12-18，最新 Release v0.1.0（2026-10-26）",
+      "stars": null,
+      "notes": null,
       "analysis": {
         "depth": "full",
         "core_tech": "纯标准库 Python 包加 harness 插件（Claude Code、Codex、Copilot CLI、Pi，另有若干实验支持）；出自 Microsoft Research 与 UC Berkeley（Ion Stoica、Jianfeng Gao 等）。",
@@ -8682,7 +8787,7 @@
           "判官模型本身也有成本"
         ],
         "comparison": "和 playbasis-agent-hub（看用量）互补。和 landmine 都在给 Agent 注入外部知识：landmine 注入依赖 bug，本项目注入仓库经验。和 image-context-manager 同属上下文和成本治理。",
-        "researched_at": "2026-12-26"
+        "researched_at": "2026-11-10"
       }
     },
     {
@@ -8703,8 +8808,8 @@
       "models": [],
       "first_seen": "2026-10-30",
       "origin": "bookmark",
-      "stars": 97728,
-      "notes": "星标数来自帖子自述约 5.6 万 ｜ 增量刷新 2026-12-26：★97728，最近推送 2026-12-23，最新 Release v2.10.6（2026-12-17）",
+      "stars": null,
+      "notes": "星标数来自帖子自述约 5.6 万",
       "analysis": {
         "depth": "full",
         "core_tech": "Claude Code 等多 harness 插件（TypeScript），用多 Agent 流水线分析代码，生成知识图谱和交互式看板（Astro 主页提供 demo）。",
@@ -8725,7 +8830,7 @@
           "图谱质量取决于 LLM 摘要的准确度"
         ],
         "comparison": "和 perch 都帮助理解代码，perch 以 PR 为单位，本项目以整库为单位。和 tokeneconomizer 的「仓库记忆」不同，本项目面向人，tokeneconomizer 面向 Agent。",
-        "researched_at": "2026-12-26"
+        "researched_at": "2026-11-10"
       }
     },
     {
@@ -10409,8 +10514,8 @@
       "models": [],
       "first_seen": "2026-10-31",
       "origin": "daily-digest",
-      "stars": 33971,
-      "notes": "增量刷新 2026-12-26：★33971，最近推送 2026-12-18",
+      "stars": null,
+      "notes": null,
       "analysis": {
         "depth": "full",
         "core_tech": "单个 Agent 技能（Claude Code、Codex、Antigravity），可选 Playwright 快照线上站点，ffmpeg 生成故事视频；CC-BY-4.0。",
@@ -10430,7 +10535,7 @@
           "CC-BY 许可，不是典型的代码许可"
         ],
         "comparison": "和 stageshow 都在去 AI 味（一个改现有界面，一个做展示素材）。和 opendesigner（大模型工具类）相比，后者生成设计稿，unslop 修改现有代码。",
-        "researched_at": "2026-12-26"
+        "researched_at": "2026-11-10"
       }
     },
     {
@@ -10451,8 +10556,8 @@
       "models": [],
       "first_seen": "2026-11-06",
       "origin": "bookmark",
-      "stars": 450,
-      "notes": "增量刷新 2026-12-26：★450，最近推送 2026-12-25",
+      "stars": null,
+      "notes": null,
       "analysis": {
         "depth": "full",
         "core_tech": "索引仓库：.grok-plugin/marketplace.json（权威目录）加自动生成的 plugin-index.json；plugins/ 放 xAI 一方插件，external_plugins/ 放第三方插件。",
@@ -10471,7 +10576,7 @@
           "仓库未声明许可证"
         ],
         "comparison": "和 awesome-grok-bot（社区目录，面向 Grok Bot）互补。和 pstack 所在的 cursor/plugins 是同类的官方插件仓库。",
-        "researched_at": "2026-12-26"
+        "researched_at": "2026-11-10"
       }
     },
     {
@@ -10568,6 +10673,107 @@
         ],
         "comparison": "和 windows-terminal、pinky 同属「给 Agent 一个可操作的环境」，但目标环境是游戏引擎。和游戏类的 3d-os-scenario-skills 构成「生成内容 → 自动试玩」的闭环。",
         "researched_at": "2026-12-19"
+      }
+    },
+    {
+      "id": "blood-browser",
+      "name": "Blood Browser",
+      "summary": "Context.dev 用 Blood 从零写的无头浏览器，单文件约 26 MB，不含 Chromium，面向抓取、自动化和 Agent，并内置 MCP、CDP 与 WebDriver。",
+      "category": "agent-eng",
+      "subcategory": "phone-computer-use",
+      "tags": [
+        "开源",
+        "mit",
+        "blood",
+        "browser-use",
+        "mcp",
+        "无头浏览器"
+      ],
+      "source_url": "https://github.com/context-dot-dev/blood-browser",
+      "preview_url": "https://bloodbrowser.context.dev",
+      "post_url": "https://x.com/athrix_codes/status/2136812199146647675",
+      "author": "Context.dev",
+      "models": [
+        "Claude Code",
+        "Codex",
+        "Cursor"
+      ],
+      "first_seen": "2026-12-26",
+      "origin": "daily-digest",
+      "stars": 2119,
+      "notes": "2026-12-27（上海）查询 GitHub：2119 星，MIT。原帖是第三方基准，约 242 赞、31 条回复，不是官方发布帖。官网返回 200。性能数字来自项目 README，属自报。评论区有人推荐基于它的 Slide-Browser，仓库 0 星、仅 Windows 11 图形外壳，完成度偏低，未单独收录。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "MIT。引擎在 pkg/ 下用 Blood 实现，包括 HTML 解析、JavaScript 字节码解释器、CDP、BiDi、MCP 和 Agent 相关模块。文档站在 apps/web。不捆绑 Chromium。支持 Linux、macOS Apple silicon，Windows x64 需要 AVX2。",
+        "method": "自己实现浏览器流水线：独立 I/O 线程处理网络、代理和 Cookie，解析 HTML，用解释器执行页面脚本，再按任务做文本、布局、截图或 PDF。对外提供 CLI、HTTP、CDP 和 WebDriver，让已有 Playwright、Puppeteer、Selenium 脚本改一行连接地址。Agent 通过内置 MCP 调用。",
+        "features": [
+          "抓取执行脚本后的 HTML、Markdown、链接或按选择器抽取的数据",
+          "截图和 PDF，以及点击、输入等自动化",
+          "通过 CDP 或 WebDriver 接入 Playwright、Puppeteer、Selenium",
+          "内置 MCP，供 Claude Code、Codex、Cursor 浏览网页"
+        ],
+        "highlights": [
+          "单文件分发，不必先下载 Chrome",
+          "第三方基准帖把它排在 Obscura、Lightpanda 和 Chromium 之前，但该综合分不是官方结论",
+          "文档单独写了兼容性缺口，没有只给速度数字"
+        ],
+        "limitations": [
+          "项目方自报：933 页爬取内存 29 MB，对照 headless Chromium 的 1,011 MB；同一组测试耗时 3.8 秒对 14.5 秒。文档也写明重页面上差距缩小，Chrome 有时更快",
+          "JavaScript、DOM、CSS 和布局不完整，CDP 与 WebDriver 只是部分实现",
+          "JavaScript 是解释执行，没有 JIT；音视频不播放",
+          "文档写明 Blood 仍是预发布，TLS 未经审计，worker 不是安全边界"
+        ],
+        "comparison": "和库内 obscura、moli、karpo-browser 都面向 Agent 浏览网页。Blood Browser 的差异是用 Blood 从零实现引擎，强调小体积和低内存，并兼容现有 CDP 脚本；代价是网页兼容性不如 Chromium。",
+        "researched_at": "2026-12-27"
+      }
+    },
+    {
+      "id": "bloodwright",
+      "name": "Bloodwright",
+      "summary": "Thimorrow 用 Blood 写的实验性浏览器驱动和测试运行器，部分兼容 Playwright，可驱动 Chromium、Firefox 和 WebKit，并给 Agent 提供 MCP 或 JSON 行协议。",
+      "category": "agent-eng",
+      "subcategory": "phone-computer-use",
+      "tags": [
+        "开源",
+        "apache-2.0",
+        "blood",
+        "playwright",
+        "browser-use",
+        "mcp",
+        "测试"
+      ],
+      "source_url": "https://github.com/Thimorrow/bloodwright",
+      "preview_url": "https://bloodwright.thimofej.de",
+      "post_url": "https://x.com/thimorrowr/status/2136869712935924174",
+      "author": "thimorrowr / Thimorrow",
+      "models": [],
+      "first_seen": "2026-12-26",
+      "origin": "daily-digest",
+      "stars": 21,
+      "notes": "2026-12-27（上海）查询 GitHub：21 星，Apache-2.0。作者帖约 167 赞。官网返回 200。同一天另有 raihankhan-rk/bloodwright，是另一个同名 Playwright 替代，未并入本条。性能数字为作者自报。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Apache-2.0，Alpha。驱动和调度用 Blood，测试回调仍由 Node 执行 TypeScript。目标对齐 Playwright 1.66.1，兼容是部分的。可安装 Chromium、Firefox、WebKit。运行已发布包不需要 Blood 编译器。",
+        "method": "Blood 负责调度尝试、管理浏览器进程并讲浏览器协议，DOM 查询在页面内执行。现有测试仍从 @playwright/test 导入，由测试宿主在子进程里重定向该导入。Agent 侧可用一个 browser_step 工具，按元素引用操作，并只取相对上次观察的变化。",
+        "features": [
+          "运行部分现有 Playwright 风格的 TypeScript 测试",
+          "在 Chromium、Firefox 和 WebKit 上执行",
+          "为 Agent 提供 MCP 或 JSON 行会话",
+          "支持并行 worker、浏览器复用和失败重试"
+        ],
+        "highlights": [
+          "不是只包一层 Blood Browser，而是自己的多引擎驱动",
+          "文档区分了测试运行器和 Agent 协议",
+          "作者公开了兼容范围和基准说明"
+        ],
+        "limitations": [
+          "README 标明 Alpha，不是完整 Playwright 移植",
+          "作者自报：在 32 个不启动浏览器的 TypeScript 测试上，运行器快 4.3 倍、内存少 82%。评论指出 Playwright 会在动作后等待 500 ms，Bloodwright 把等待交给断言，Agent 若跳过检查可能看到旧页面",
+          "Windows 需要 WSL2 一类 Linux 环境",
+          "同名项目不止一个，引用时要核对仓库"
+        ],
+        "comparison": "和库内 blood-browser 同属 Blood 生态的浏览器工具，但 Blood Browser 是自研无头引擎，Bloodwright 是 Playwright 风格的驱动和测试运行器，并且继续使用 Chromium、Firefox、WebKit。和 opencode-browse 相比，它更偏测试兼容，而不是给编码 Agent 的浏览技能。",
+        "researched_at": "2026-12-27"
       }
     },
     {
@@ -12388,8 +12594,8 @@
       "models": [],
       "first_seen": "2026-11-09",
       "origin": "daily-digest",
-      "stars": 8,
-      "notes": "增量刷新 2026-12-26：★8，最近推送 2026-11-07，最新 Release v0.2.0（2026-11-06）",
+      "stars": null,
+      "notes": null,
       "analysis": {
         "depth": "full",
         "core_tech": "Python 包（windows-terminal-vm）驱动 QEMU（支持 HVF、KVM、TCG）；终端里用 Kitty graphics、iTerm2 inline 图像或半块字符显示画面；用 wimlib 和 xorriso 重建 ISO；提供 MCP 服务器。",
@@ -12409,7 +12615,7 @@
           "在终端里显示 GUI，性能和清晰度有限"
         ],
         "comparison": "和 opencode-browse（真实浏览器）相反，走的是隔离路线。和 openmausbot 自带的 bot 虚拟机相比，windows-terminal 专注 Windows 桌面，并可接任意 MCP Agent。",
-        "researched_at": "2026-12-26"
+        "researched_at": "2026-11-10"
       }
     },
     {
@@ -15965,6 +16171,59 @@
       }
     },
     {
+      "id": "bloodshot",
+      "name": "Bloodshot",
+      "summary": "Anomaly 用 Blood 写的代码优先影片工作室：把 3D 建模、路径追踪、模拟、二维动效、剪辑和声音放进同一套代码，影片编译成约 5 MB 的本地二进制，方便编码 Agent 逐帧检查和改参数。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "mit",
+        "blood",
+        "视频",
+        "路径追踪",
+        "agent",
+        "代码生成影片"
+      ],
+      "source_url": "https://github.com/anomalyco/bloodshot",
+      "preview_url": "https://anoma.ly/release/bloodshot/cli/stable.json",
+      "post_url": "https://x.com/kitlangton/status/2136585468942893119",
+      "author": "Kit Langton / anomalyco",
+      "models": [
+        "Claude Opus 5.6"
+      ],
+      "first_seen": "2026-12-26",
+      "origin": "daily-digest",
+      "stars": 2982,
+      "notes": "2026-12-27（上海）查询 GitHub：2982 星，MIT。发布帖约 2499 赞、100 条回复。版本 0.1.0，面向 Blood 0.0.23。预览链接是官方 CLI 发布通道 JSON，返回 200，不是影片播放页。未观看发布视频。评论里有人自荐同名 Linux 截图工具 eduardozf/bloodshot，与影片工作室无关，且不是大模型项目，未收录。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "MIT，早期 0.1.0。用 Blood 编写。源码按 audio、character、以及建模、渲染、剪辑等模块组织，并带 skills/bloodshot 给编码 Agent 的制片说明。Apple Silicon 上用 MetalRT 做硬件路径追踪，Linux 可走 CPU/WGSL。支持 OpenPBR、glTF/GLB、H.264、HEVC、ProRes 和 EXR。",
+        "method": "影片本身是 Blood 程序，而不是时间线工程文件。建模、灯光、模拟、二维合成、剪辑和混音共用一套节拍时钟。每一帧可独立、确定性渲染，因此可以拆到多台机器或按任意顺序预览。Agent 可用 CPU 快速检查穿插和跳变，用 --pick 查看像素，用 --set 改类型化参数而不重新编译。",
+        "features": [
+          "用代码完成 3D 建模、程序化 PBR 贴图和路径追踪",
+          "流体、火焰、破碎、毛发和角色绑定等模拟",
+          "二维动效、遮罩、跟踪和多轨剪辑",
+          "画面与声音共用节拍网格，并按 BS.1770-4 做响度母带",
+          "导出独立原生二进制，并提供面向 Agent 的检查命令"
+        ],
+        "highlights": [
+          "Kit Langton 的发布帖约 2499 赞，是这轮 Blood 生态里讨论度最高的作品之一",
+          "把原先分散在多个影视软件里的步骤收进一个可版本管理的代码库",
+          "确定性逐帧渲染适合 Agent 反复改参数再核对",
+          "提供 macOS arm64 和 Linux x86_64 的独立 CLI，以及 Homebrew、AUR"
+        ],
+        "limitations": [
+          "README 标明 0.1.0，1.0 之前不保证兼容",
+          "评论中有人反映 Windows 上光线追踪偏慢，低多边形场景也可能到每帧数秒，属用户反馈",
+          "Blood 语言本身仍是预发布，工具链绑定特定版本",
+          "未独立渲染样片，画面质量只来自发布演示和文档"
+        ],
+        "comparison": "和库内 nanolize 都能从代码生成影片。nanolize 走 Blender Cycles 和集群调度；Bloodshot 是用 Blood 写成的一体化制片引擎，路径追踪、剪辑和声音在同一程序里。和 cinetic、hyperframes 相比，它更偏 3D 路径追踪和声音，而不是网页动效。",
+        "researched_at": "2026-12-27"
+      }
+    },
+    {
       "id": "braintoken",
       "name": "BrainToken",
       "summary": "智源开源的跨物种、多模态神经与行为信号 tokenizer：把脑电、功能磁共振、锋电位等记录变成离散 token，人、猴、小鼠共用一套架构。",
@@ -17506,6 +17765,61 @@
       }
     },
     {
+      "id": "horizonkv",
+      "name": "HorizonKV",
+      "summary": "把冻结模型的冷 KV 以 int8 分页放到 NVMe，让 GPU 上的活动 KV 工作集保持近似恒定，从而在本地跑很长的上下文，且不重新训练权重。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "mit",
+        "kv-cache",
+        "nvme",
+        "mlx",
+        "长上下文",
+        "推理"
+      ],
+      "source_url": "https://github.com/ashhart/HKV",
+      "preview_url": null,
+      "post_url": "https://x.com/NFT_Chen/status/2136842842530259278",
+      "author": "ashhart / 传播帖 @NFT_Chen",
+      "models": [
+        "Qwen4-35B-A3B",
+        "DeepSeek-V2",
+        "DeepSeek-V3",
+        "Llama",
+        "Qwen3"
+      ],
+      "first_seen": "2026-12-26",
+      "origin": "daily-digest",
+      "stars": 383,
+      "notes": "2026-12-27（上海）查询 GitHub：383 星，MIT，Python，v0.2.1。传播帖约 807 赞、25 条回复。帖中“25 GiB 降到 10 MiB”与 README 表格不完全一致：README 写活动全注意力 GPU KV 为 51.01 MiB，含 30 层线性注意力状态后为 112.56 MiB。数字均为项目方自报。没有单独官网。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "MIT，Python。horizonkv/ 提供 attach、CLI、GQA/MLA 缓存和实验性 vLLM KVConnector；palimpsest/ 含 MLX 引擎、NVMe L4 归档和评测。Apple Silicon 走 MLX，另有 PyTorch/CUDA MLA 适配。冷块用 int8 存在 NVMe，并绕过部分系统页缓存。",
+        "method": "不改模型权重。GPU 只保留热环和解码工作集，被换出的 KV 以 int8 块落到 NVMe。检索冷块时用 Dual-Channel Box-Midpoint 剪枝，Qwen4 则结合其原生 4-token QSAIndexer 和二级 Super-Box。目标是 GPU KV 占用不随上下文线性涨到数十 GiB。",
+        "features": [
+          "为 MLX 上的稠密 GQA、稀疏 MoE、混合 Qwen4 和 MLA 模型挂接分层 KV",
+          "把冷 KV 分页到 NVMe，并保存可重新打开的会话",
+          "提供 hkv CLI，可运行、对话或起本地服务",
+          "实验性接入 PyTorch CUDA MLA 和 vLLM v1 KVConnector"
+        ],
+        "highlights": [
+          "README 给出可核对的 reports/ 回执，并写明速度与精度的取舍",
+          "面向已经冻结的开源模型，不要求重新训练",
+          "传播帖约 807 赞，是当天本地长上下文方向讨论较多的开源项目"
+        ],
+        "limitations": [
+          "项目方自报：Qwen4-35B-A3B 在 1,048,576 token 时，活动全注意力 GPU KV 从 25.00 GiB 降到 51.01 MiB，8 针召回仍为 8/8；预填充从 554.3 tok/s 降到 276.1 tok/s",
+          "逐步从 NVMe 刷新时，解码可比常驻 GPU 的索引慢；README 写匹配节奏下 12.7 对 36.4 tok/s",
+          "CUDA MLA 尚无仓库内的 GPU 墙钟回执，vLLM 连接器也还没在多卡集群上实测",
+          "传播帖把降幅写成约 10 MiB，和 README 的 51.01 MiB 不一致，引用时应以仓库表格为准"
+        ],
+        "comparison": "和库内 latent-sparse-attention 都处理长上下文注意力成本。后者是注意力结构本身；HorizonKV 是给冻结模型外挂的 NVMe 分层 KV。和 llama.blood 不同，它不重写推理引擎，而是管理 KV 放在哪一层存储。",
+        "researched_at": "2026-12-27"
+      }
+    },
+    {
       "id": "hy-nomas",
       "name": "Hy-Nomas（腾讯混元）",
       "summary": "腾讯混元开源的交互式世界生成模型：按视频片段续写同一世界，可用文本指令和相机轨迹多轮引导。",
@@ -17958,8 +18272,8 @@
       "models": [],
       "first_seen": "2026-11-09",
       "origin": "daily-digest",
-      "stars": 21727,
-      "notes": "README 未能读取，技能内容依据原帖；stars 查询于 2026-11-09 ｜ 增量刷新 2026-12-26：★21727，最近推送 2026-11-30",
+      "stars": 2134,
+      "notes": "README 未能读取，技能内容依据原帖；stars 查询于 2026-11-09",
       "analysis": {
         "depth": "full",
         "core_tech": "技能仓库，目前只有一个 socratic-tutor 技能（SKILL.md）；MIT。",
@@ -17977,7 +18291,7 @@
           "没有配套评测"
         ],
         "comparison": "和 deeptutor（完整学习平台）、teachable-figures（交互图示）组成学习类三件套：本项目最轻，只管提问方法。",
-        "researched_at": "2026-12-26"
+        "researched_at": "2026-11-10"
       }
     },
     {
@@ -19941,6 +20255,57 @@
       }
     },
     {
+      "id": "pixrenderer",
+      "name": "PixRenderer",
+      "summary": "基于 Wan2.2 的 5B 开源视频模型：输入灰盒、语义图、深度、线稿、点云或骨架等结构视频，在推理时不用 VAE，流式输出完成画面。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "apache-2.0",
+        "视频",
+        "wan",
+        "游戏",
+        "流式生成"
+      ],
+      "source_url": "https://github.com/Enderfga/PixRenderer",
+      "preview_url": "https://huggingface.co/spaces/Enderfga/PixRenderer",
+      "post_url": "https://x.com/Enderfga/status/2136321263681569196",
+      "author": "Enderfga / Guian Fang 等",
+      "models": [
+        "Wan2.2-TI2V-5B",
+        "PixRenderer 5B"
+      ],
+      "first_seen": "2026-12-26",
+      "origin": "daily-digest",
+      "stars": 152,
+      "notes": "2026-12-27（上海）查询 GitHub：152 星，Apache-2.0。作者原帖在 2026-12-25 04:40 UTC，约 410 赞；12 月 26 日仍有转发展示。项目页和 Hugging Face Space 均返回 200。速度和显存数字为自报。论文 arXiv 2612.41443。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Apache-2.0，Python。基于 Wan2.2-TI2V-5B。pixrenderer/models 含结构编码器、readout、transformer 和 refiner。推理不用 VAE：约 5.5M 参数的编码器读结构，约 26.7M 的 readout 把隐状态变成像素。提供 ComfyUI 节点和编码 Agent 用的 skill。",
+        "method": "把游戏引擎或 Agent 给出的结构视频当成条件，再用提示词和可选首帧决定外观。每 12 帧一块、每块四步生成，结构还在到达时就可以往外流式出画。结构编码器训练时做随机色相旋转，减少草稿颜色泄漏到成片。",
+        "features": [
+          "把灰盒、语义分割、深度、线稿、点云、骨架或人体网格变成成片视频",
+          "流式按块输出，显存不随视频变长而持续增加",
+          "用首帧固定角色外形，让积木人或火柴人只提供动作",
+          "提供浏览器演示、命令行、ComfyUI，以及可选 4K 二次放大"
+        ],
+        "highlights": [
+          "针对游戏灰盒和结构预演，而不是纯文本生成视频",
+          "有在线 Space，不必先准备 24 GB 显卡也能看演示",
+          "仓库包含训练、评测和流式接口说明"
+        ],
+        "limitations": [
+          "项目方自报：流式推理比同模型加 3D VAE 快 2.1 倍、峰值显存少 46%；角色头身比误差比同为 5B 的流式 EdenLive 低 61%",
+          "本地运行需要 24 GB CUDA 显存，离线高质量版本需要 32 GB",
+          "作者原帖早于本次约 24 小时窗口的起点，但 12 月 26 日仍被转发讨论",
+          "未独立复现画质或速度"
+        ],
+        "comparison": "和库内 hyperframes、cinetic 都和视频制作有关，但那两个是代码或技能驱动的动效工具。PixRenderer 是生成模型，把结构预演渲染成写实或指定风格的视频。和 nanolize 的代码渲染影片也不同，它不输出可编辑工程，而是生成像素。",
+        "researched_at": "2026-12-27"
+      }
+    },
+    {
       "id": "pocora",
       "name": "PoCoRA",
       "summary": "单张图片生成便携、跨平台兼容的 3D 写实虚拟形象，支持 Web/Unity/UE/Blender。",
@@ -20552,6 +20917,57 @@
       }
     },
     {
+      "id": "shipvoice",
+      "name": "ShipVoice",
+      "summary": "围绕 LiveKit 语音 Agent 的开源工具包：把来电隔离、说话人区分、记忆、知识库、向量库和业务插件做成可选组件，并可把通话接到 Cloudflare 或 Daily 的 SFU。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "mit",
+        "语音",
+        "livekit",
+        "voice-agent",
+        "python"
+      ],
+      "source_url": "https://github.com/shipvoicekit/shipvoice",
+      "preview_url": "https://docs.shipvoice.dev",
+      "post_url": "https://x.com/mahimaica/status/2136670868042326197",
+      "author": "mahimaica / shipvoicekit",
+      "models": [
+        "LiveKit"
+      ],
+      "first_seen": "2026-12-26",
+      "origin": "daily-digest",
+      "stars": 17,
+      "notes": "2026-12-27（上海）查询 GitHub：17 星，MIT，Python。原帖是作者的长文“Voice AI Infrastructure”，约 119 赞，文中给出该仓库。文档站返回 200。仓库建于 2026-12-18。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "MIT，Python 包，按 extra 安装。集成 LiveKit Agents，以及 Silero、Deepgram、Mem0、Zep、多家向量库和业务插件。源码含 src、integrations、examples、skills 和文档。",
+        "method": "不替换用户自己的语音 Agent，而是把各团队反复重写的外围能力拆成可选模块。音频进入模型前可做隔离和端点检测；通话媒体可以不走 LiveKit 自己的 SFU。记忆、检索和订票、短信等动作按需接入。",
+        "features": [
+          "来电语音隔离、语音活动检测和说话人区分",
+          "按来电者调整说话方式，并在多次通话间保留记忆",
+          "从文档和多种向量库检索知识",
+          "把 Agent 接到 Cloudflare 或 Daily 的 SFU",
+          "用插件处理预约、短信、邮件和 CRM"
+        ],
+        "highlights": [
+          "按 extra 安装，不必引入全部集成",
+          "作者长文从一次 SFU 适配写到线上通话中断，偏工程经验而不是模型发布",
+          "文档站可访问"
+        ],
+        "limitations": [
+          "语音隔离依赖 LiveKit Cloud，不能和 Any SFU 一起用",
+          "17 星，仍是较新的集成工具包，不是新的语音模型",
+          "大量能力来自 LiveKit 和第三方服务，本身不是独立推理栈",
+          "未实际部署通话验证"
+        ],
+        "comparison": "和库内 hermes-voice 都涉及语音 Agent。ShipVoice 是 LiveKit 周边的工程组件包；它不提供新的语音模型。和 freefall 等实时电脑操作项目不同，它处理的是电话语音链路，而不是屏幕操作。",
+        "researched_at": "2026-12-27"
+      }
+    },
+    {
       "id": "songe",
       "name": "Songe",
       "summary": "跑在本机的持续学习引擎：作为 OpenAI 兼容代理挡在本地模型和编码 Agent 之间，空闲时从「行动之后发生了什么」里学，只有通过对照检查的新版本才会被换上。",
@@ -20746,8 +21162,8 @@
       "models": [],
       "first_seen": "2026-11-04",
       "origin": "bookmark",
-      "stars": 64814,
-      "notes": "增量刷新 2026-12-26：★64814，最近推送 2026-12-26",
+      "stars": null,
+      "notes": null,
       "analysis": {
         "depth": "full",
         "core_tech": "Python 3.12，依赖 litellm（多模型）、fastmcp（MCP 服务）、feedparser（RSS）、boto3（云存储）；多平台数据来自 newsnow API；可用 Docker 或 GitHub Actions 部署；GPL-3.0。",
@@ -20767,7 +21183,7 @@
           "GPL 许可"
         ],
         "comparison": "和 zhihu-mcp（单一平台的搜索 MCP）相比，trendradar 做多平台监控。和 wewrite 的热点抓取环节有重叠。",
-        "researched_at": "2026-12-26"
+        "researched_at": "2026-11-10"
       }
     },
     {
@@ -20963,8 +21379,8 @@
       "models": [],
       "first_seen": "2026-11-05",
       "origin": "daily-digest",
-      "stars": 5,
-      "notes": "增量刷新 2026-12-26：★5，最近推送 2026-11-05",
+      "stars": null,
+      "notes": null,
       "analysis": {
         "depth": "full",
         "core_tech": "Python 评测包：numpy、scikit-image 做像素比对，google-genai 作为编辑结果的评判，自带 GPT 和 Recraft 适配器；数据集在 HF；Apache-2.0。",
@@ -20982,7 +21398,7 @@
           "编辑评判依赖 Gemini"
         ],
         "comparison": "和 rsi-inference-bench、science-s-last-exam 同为评测，但评的是图像模型。和 opendesigner、astryx 的设计规范话题相关。",
-        "researched_at": "2026-12-26"
+        "researched_at": "2026-11-10"
       }
     },
     {
@@ -21003,8 +21419,8 @@
       "models": [],
       "first_seen": "2026-11-04",
       "origin": "bookmark",
-      "stars": 3949,
-      "notes": "增量刷新 2026-12-26：★3949，最近推送 2026-12-21，最新 Release v4.2.0（2026-07-16）",
+      "stars": null,
+      "notes": null,
       "analysis": {
         "depth": "full",
         "core_tech": "Agent 技能（主入口加 9 个子技能）配合 Python CLI（wewrite），负责写作质量评分、排版转换、微信 API、生图和混合路由写作；可选 Playwright 或 camoufox 抓取；MIT。",
@@ -21024,7 +21440,7 @@
           "推送草稿箱需要公众号 API 权限"
         ],
         "comparison": "和 social-media-skills 相比，wewrite 是中文公众号的深度垂直方案。和 trendradar 在热点抓取上有重叠。",
-        "researched_at": "2026-12-26"
+        "researched_at": "2026-11-10"
       }
     },
     {
@@ -21098,8 +21514,8 @@
       "models": [],
       "first_seen": "2026-11-05",
       "origin": "daily-digest",
-      "stars": 28007,
-      "notes": "增量刷新 2026-12-26：★28007，最近推送 2026-12-26，最新 Release v1.0.0-rc.107（2026-12-13）",
+      "stars": null,
+      "notes": null,
       "analysis": {
         "depth": "full",
         "core_tech": "XERJ 是单个 Rust 二进制的搜索引擎和 MCP 服务器（BM25、向量、混合检索，兼容 Elasticsearch API，提供 Agent 记忆和 RAG）；Query-1 是其中的模型，在 4 核 CPU 上离线运行，不需要 embedding 和 GPU。",
@@ -21119,7 +21535,7 @@
           "只适合结构化事实问答，开放式问题不适用"
         ],
         "comparison": "和 zhihu-mcp、trendradar 都给 Agent 提供信息，但 XERJ 处理本地私有数据。和 ferrite、mlx-serve 不同，它不是生成模型服务，而是检索加程序执行。",
-        "researched_at": "2026-12-26"
+        "researched_at": "2026-11-10"
       }
     },
     {
@@ -21991,6 +22407,59 @@
       }
     },
     {
+      "id": "llama-blood",
+      "name": "llama.blood",
+      "summary": "用 Blood 重写的本地推理引擎，自带 Metal 和 CUDA 内核，面向多个本地 Agent 共享同一段长提示，并提供无网络 CLI 以及 OpenAI、Anthropic 兼容接口。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "mit",
+        "blood",
+        "推理引擎",
+        "gguf",
+        "metal",
+        "cuda"
+      ],
+      "source_url": "https://github.com/Heman10x-NGU/llama.blood",
+      "preview_url": "https://heman10x-ngu.github.io/llama.blood/",
+      "post_url": "https://x.com/heman10x/status/2136878123862069631",
+      "author": "heman10x / Heman10x-NGU",
+      "models": [
+        "Llama 3.2",
+        "Llama 3.1",
+        "Qwen3"
+      ],
+      "first_seen": "2026-12-26",
+      "origin": "daily-digest",
+      "stars": 143,
+      "notes": "2026-12-27（上海）查询 GitHub：143 星，MIT。作者帖约 127 赞。官网返回 200。作者帖写的 3.92 倍是 HTTP 口径；README 的引擎对引擎数字更低。全部性能为自报。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "MIT。推理主体是 Blood 0.0.22，GPU 内核在 src/kernels 的 Metal 和 CUDA 文件中，另有 Objective-C 与 C 桥。读取常见 GGUF 量化。CLI 的 Blood 代码不声明网络能力，服务端 llama-blood-server 才提供 HTTP。",
+        "method": "多个 Agent 共享长提示时，一个 GPU 线程组同时处理最多 8 个 Agent 的查询行，使 1 到 8 个 Agent 每步只读一次共享 KV，9 到 16 个读两次。每个 Agent 的私有回复放在自己的小缓存里。提示 KV 还可落到 SSD，重启后不必重新预填充。",
+        "features": [
+          "命令行加载 GGUF 并对话",
+          "在本机提供 OpenAI 和 Anthropic 兼容接口",
+          "最多 16 个本地 Agent 共享一段提示",
+          "可选把 KV 存到磁盘，供重启后复用"
+        ],
+        "highlights": [
+          "作者强调二进制很小：macOS CLI 约 685 KB",
+          "README 把单请求和多 Agent 的结果分开，并承认单路对话仍是 llama-server 更快",
+          "内核结果与 NumPy、贪心 token 与 llama-server 做过对照"
+        ],
+        "limitations": [
+          "作者自报：H100 上 Llama 3.2 3B、16 个共享提示请求时，HTTP 吞吐约为 llama.cpp 的 3.92 倍；引擎对引擎只有 1.31 倍",
+          "单请求以及 Qwen3 32B 的多数引擎对比中，llama.cpp 更快；32B、16 Agent 的引擎对引擎为 0.65 倍",
+          "目前支持 Apple Silicon 和带 NVIDIA GPU 的 x86-64 Linux，Windows、Vulkan 仍在请求列表里",
+          "SSD 缓存的 21.6 倍首 token 加速是在操作系统页缓存仍热的情况下测得，作者在回复中承认尚未做冷读"
+        ],
+        "comparison": "和库内 mlx-serve、edge0 都做本地推理。llama.blood 的重点不是通用最快，而是多个 Agent 共享前缀时减少重复读取 KV。HorizonKV 则是把长上下文 KV 放到 NVMe，两者可以对照，但解决的不是同一层问题。",
+        "researched_at": "2026-12-27"
+      }
+    },
+    {
       "id": "llama-cpp",
       "name": "llama.cpp v1.0.0",
       "summary": "本地大模型推理基础库 llama.cpp 与 ggml 同步发布 v1.0.0，开始严格语义化版本，对公共 C API 的破坏性改动必升主版本号。",
@@ -22746,8 +23215,8 @@
       "models": [],
       "first_seen": "2026-11-04",
       "origin": "bookmark",
-      "stars": 5,
-      "notes": "增量刷新 2026-12-26：★5，最近推送 2026-09-09",
+      "stars": null,
+      "notes": null,
       "analysis": {
         "depth": "full",
         "core_tech": "Python MCP 服务（FastMCP v1，MCP SDK 1.30），核心网络逻辑只用标准库；需要用户自己的知乎 Cookie；附带 zse 签名、验证码等逆向脚本（zse.py、captcha_solver.py）。",
@@ -22766,7 +23235,7 @@
           "未声明许可证，只有 4 星"
         ],
         "comparison": "和 trendradar（多平台热榜）互补：本项目深挖单一平台内容。和 xerj-query-1（本地事实库）相比，本项目取的是外部网络内容。",
-        "researched_at": "2026-12-26"
+        "researched_at": "2026-11-10"
       }
     },
     {
@@ -25910,8 +26379,8 @@
       "models": [],
       "first_seen": "2026-10-31",
       "origin": "bookmark",
-      "stars": 1090,
-      "notes": "增量刷新 2026-12-26：★1090，最近推送 2026-12-26，最新 Release v2026.12.26（2026-12-26）",
+      "stars": null,
+      "notes": null,
       "analysis": {
         "depth": "full",
         "core_tech": "Next.js、React、Prisma 加 next-auth；多模型 SDK（OpenAI、Anthropic、Google GenAI），支持 MiniMax Code OAuth 免费渠道；KaTeX、pdfjs、docx 导出；有 Docker、桌面版、NAS 套件和安卓版；MIT（fork 自 wttwins/wrong-notebook）。",
@@ -25931,7 +26400,7 @@
           "演示站是共享账号"
         ],
         "comparison": "和 cn-math-taxonomy（知识图谱和诊断）可以互补。和 deeptutor（llm-tools 里的 AI 导师）相比，本项目更聚焦 K12 错题。",
-        "researched_at": "2026-12-26"
+        "researched_at": "2026-11-10"
       }
     },
     {
@@ -26071,584 +26540,6 @@
         ],
         "comparison": "和 wowtype 都是开源拼音输入法，且都强调整句连打、双拼和本地习惯学习。wowtype 只做 Linux x86_64 的 fcitx5，引擎是 Rust，并带离线语音；言泉覆盖 Windows / Linux / macOS，用 Pascal/Delphi 引擎加本地语言模型，没有语音输入。言泉更接近传统桌面输入法全家桶，wowtype 更接近在 Linux 上追赶商业输入法手感。",
         "researched_at": "2026-11-12"
-      }
-    },
-    {
-      "id": "social-auto-upload",
-      "name": "social-auto-upload",
-      "summary": "开源（MIT）多平台社交媒体自动化发布工具，覆盖抖音、小红书、视频号、TikTok、YouTube 与 B 站等平台，提供统一 CLI 与 19 个供 Codex、OpenClaw、Claude Code 调用的 Agent Skills。",
-      "category": "agent-eng",
-      "subcategory": "dev-efficiency",
-      "tags": [
-        "开源",
-        "国内社媒",
-        "自动发布",
-        "cli",
-        "agent-skills",
-        "抖音",
-        "小红书",
-        "视频号",
-        "bilibili",
-        "mit"
-      ],
-      "source_url": "https://github.com/dreammis/social-auto-upload",
-      "preview_url": "https://sap-doc.nasdaddy.com/",
-      "post_url": null,
-      "author": "dreammis",
-      "models": [
-        "Claude Code",
-        "Codex",
-        "OpenClaw"
-      ],
-      "first_seen": "2026-12-26",
-      "origin": "user-request",
-      "stars": 17820,
-      "notes": "2026-12-26 查询 GitHub API：17,820 星 / 3,007 fork / 106 open issues，Python，MIT，建仓 2023-12-04，最新推送 2026-11-27，最新 release 为 v1.0.0-skills.2（2026-10-22），未归档。文档站 https://sap-doc.nasdaddy.com/。",
-      "analysis": {
-        "depth": "full",
-        "core_tech": "MIT，Python 3.10–3.12。按平台维护统一 CLI 上传命令，并打包分发 19 个 Agent Skills（已上架 skills.sh），可直接接入 Codex、OpenClaw、Claude Code 等智能体工作流。",
-        "method": "围绕本地账号会话/Cookie 与平台网页创作者后台自动化完成视频、文章、图文的跨平台发布编排，将重复的上传、填表、定时操作封装为 CLI 与 Skill 接口。",
-        "features": [
-          "覆盖抖音、小红书、视频号、B 站、TikTok、YouTube 等国内外主流视频/图文平台",
-          "提供统一 CLI 与 19 个 Agent Skills，便于直接由 AI Coding Agent 编排发布",
-          "支持视频、文章与图文多种内容形态的自动化分发"
-        ],
-        "highlights": [
-          "国内社媒多平台自动发布领域星标最高且持续活跃的开源项目之一（17.8k 星），并已率先完成 Agent Skill 化改造",
-          "将多平台发布抽象为可组合的 Skills，契合创作者自动化内容流水线"
-        ],
-        "limitations": [
-          "依赖网页创作者后台 DOM 与本地 Cookie/登录态，平台改版易导致脚本失效，Cookie 过期需重新扫码维护",
-          "高频自动化操作存在触发各平台风控、验证码、限流或违反 ToS 导致封号的风险，需严格控制频率并保留人工复核"
-        ],
-        "comparison": "相比单平台工具（如 biliup 或 xiaohongshu-mcp），优势在于一站式多平台覆盖与现成 Agent Skills；相比浏览器扩展方案（Wechatsync），更侧重视频与 CLI/无人值守流水线，但风控与会话维护成本相对更高。",
-        "researched_at": "2026-12-26"
-      }
-    },
-    {
-      "id": "mediacrawler",
-      "name": "MediaCrawler（已归档下线）",
-      "summary": "曾拥有 7.1 万星的知名国内社媒多平台数据采集开源项目，已于 2026-12-08 因收到相关平台合规通知永久停止维护并删除全部历史代码，仅保留下线公告作为行业合规风险档案。",
-      "category": "other",
-      "subcategory": null,
-      "tags": [
-        "已归档",
-        "国内社媒",
-        "合规风险",
-        "数据采集",
-        "历史档案"
-      ],
-      "source_url": "https://github.com/NanmiCoder/MediaCrawler",
-      "preview_url": null,
-      "post_url": null,
-      "author": "NanmiCoder",
-      "models": [],
-      "first_seen": "2026-12-26",
-      "origin": "user-request",
-      "stars": 71746,
-      "notes": "2026-12-26 查询 GitHub API：71,746 星 / 13,578 fork / 170 open issues，language=null，license=null，archived=true，建仓 2023-06-09，最新推送 2026-12-08。仓库 README 已替换为《MediaCrawler 项目停止维护与代码删除公告》，声明因收到相关平台合规通知，永久停止维护并删除全部历史源代码与文档，反对另建公开仓库或违规采集。作者目前转向维护 cc-haha 与 ModelDial 等合规 AI 项目。",
-      "analysis": {
-        "depth": "full",
-        "core_tech": "原项目为多平台社媒公开内容与评论采集工具（现已彻底删库归档，仓库内无可用源代码）。",
-        "method": "当前仅保留静态停止维护与合规提醒公告，明确不支持任何形式的公开 Fork 传播或绕过平台访问控制的数据采集。",
-        "features": [
-          "作为国内社媒自动化/采集生态的重要历史节点与合规风向标",
-          "README 清晰记录了平台合规通知触发开源项目删库归档的完整声明"
-        ],
-        "highlights": [
-          "具有极高的行业警示价值：明确展示了针对国内主流社媒大规模爬虫开源项目的合规边界与下线现实"
-        ],
-        "limitations": [
-          "已永久停止维护并删除全部源代码，不可部署使用；严禁用于违规采集、侵犯隐私或破坏平台访问控制",
-          "已无开源许可证与维护者支持"
-        ],
-        "comparison": "与仍活跃的官方/半官方接口发布工具（如 Wechatsync、biliup）相比，强采集类开源项目面临显著更高的平台法务与合规风险。",
-        "researched_at": "2026-12-26"
-      }
-    },
-    {
-      "id": "xiaohongshu-mcp",
-      "name": "xiaohongshu-mcp",
-      "summary": "开源（Apache-2.0）小红书 MCP（Model Context Protocol）服务端，基于 Go 编写，支持 Docker 部署与 AI 助手直接访问及操作小红书，社区热度极高（17.9k 星）。",
-      "category": "agent-eng",
-      "subcategory": "dev-efficiency",
-      "tags": [
-        "开源",
-        "国内社媒",
-        "小红书",
-        "mcp",
-        "go",
-        "docker",
-        "apache-2.0"
-      ],
-      "source_url": "https://github.com/xpzouying/xiaohongshu-mcp",
-      "preview_url": "https://www.haha.ai/xiaohongshu-mcp",
-      "post_url": null,
-      "author": "xpzouying",
-      "models": [],
-      "first_seen": "2026-12-26",
-      "origin": "user-request",
-      "stars": 17950,
-      "notes": "2026-12-26 查询 GitHub API：17,950 星 / 2,622 fork / 106 open issues，Go，Apache-2.0，建仓 2025-08-03，最新推送 2026-12-21，最新 release 为 v2.8.1（2026-12-20），未归档。官方介绍页 https://www.haha.ai/xiaohongshu-mcp，提供 Docker 镜像与 45 位贡献者生态。",
-      "analysis": {
-        "depth": "full",
-        "core_tech": "Apache-2.0，Go 语言编写，支持标准 MCP 协议与 Docker 容器化部署（Docker Hub 镜像 xpzouying/xiaohongshu-mcp），可作为插件直接接入各类支持 MCP 的 AI 客户端。",
-        "method": "将小红书数据访问与交互操作抽象为标准化 MCP Tool，使 LLM/Agent 无需手写脚本即可在对话或工作流中调用小红书能力。",
-        "features": [
-          "标准 MCP 服务端接口，开箱对接 Claude / Codex / 各类 MCP 客户端",
-          "提供 Go 原生二进制与 Docker 镜像，部署轻量且社区迭代迅速（v2.8.1）",
-          "围绕项目已衍生出 xiaohongshu-mcp-skills 等周边生态"
-        ],
-        "highlights": [
-          "小红书垂直领域目前星标最高（17.9k）、更新最频繁的开源 MCP 项目，发布节奏稳定（2026-12-20 仍发版）",
-          "Go + Docker 架构相比纯 Python Playwright 脚本更便于长期后台托管"
-        ],
-        "limitations": [
-          "仅聚焦小红书单一平台，多平台需搭配 social-auto-upload 或 Wechatsync",
-          "小红书反爬、风控与 ToS 约束严格，Cookie 失效、设备指纹检测及高频自动化可能导致账号受限或封禁，且需留意国内平台合规要求"
-        ],
-        "comparison": "相比 social-auto-upload 的多平台 CLI/Skills，xiaohongshu-mcp 在小红书单平台 MCP 协议集成与 Go/Docker 工程化上更专精。",
-        "researched_at": "2026-12-26"
-      }
-    },
-    {
-      "id": "biliup",
-      "name": "biliup",
-      "summary": "开源（MIT）自动直播录制与 B 站命令行投稿工具，基于 Rust 核心重写并支持多 P 上传、Twitch/YouTube 频道搬运及“边录边传 0 落盘”，长期活跃维护（5.7k 星）。",
-      "category": "other",
-      "subcategory": null,
-      "tags": [
-        "开源",
-        "国内社媒",
-        "bilibili",
-        "rust",
-        "自动投稿",
-        "直播录制",
-        "cli",
-        "mit"
-      ],
-      "source_url": "https://github.com/biliup/biliup",
-      "preview_url": "https://biliup.github.io/biliup/",
-      "post_url": null,
-      "author": "biliup",
-      "models": [],
-      "first_seen": "2026-12-26",
-      "origin": "user-request",
-      "stars": 5779,
-      "notes": "2026-12-26 查询 GitHub API：5,779 星 / 715 fork / 289 open issues，Rust（兼 Python 生态 PyPI 包），MIT，建仓 2018-01-07，最新推送 2026-12-23，最新 release 为 v1.5.1（2026-12-21），未归档。",
-      "analysis": {
-        "depth": "full",
-        "core_tech": "MIT，Rust 核心（兼顾 Python 3.9+ / PyPI 安装分发），提供命令行投稿、多种登录方式（含 Cookie/扫码等）与视频下载能力。",
-        "method": "围绕 B 站投稿接口与直播流捕获建立自动化管道，支持多 P 分片投稿及“边录边传 0 落盘”以降低磁盘 IO 与存储占用。",
-        "features": [
-          "支持 B 站命令行自动投稿与多 P 上传，适合脚本化与 CI/自动化流水线集成",
-          "支持自动直播录制及 Twitch、YouTube 等频道搬运",
-          "支持“边录边传 0 落盘”与多种账号登录方式"
-        ],
-        "highlights": [
-          "自 2018 年起持续维护近 9 年，Rust 化后稳定性与性能出色，发版非常活跃（v1.5.1 @ 2026-12-21）",
-          "是国内 B 站视频投稿自动化最成熟的基础设施级 CLI 工具之一"
-        ],
-        "limitations": [
-          "主要面向 B 站生态与直播录制/搬运，不覆盖小红书、抖音等图文/短视频平台",
-          "频道搬运与高频自动投稿需严格遵守版权授权与 B 站社区规则/接口风控限制，防止限流或封禁"
-        ],
-        "comparison": "相比 social-auto-upload 这类偏浏览器自动化的多平台工具，biliup 在 B 站单平台投稿稳定性、大文件/多 P 与流式上传方面明显更成熟。",
-        "researched_at": "2026-12-26"
-      }
-    },
-    {
-      "id": "wechatsync",
-      "name": "文章同步助手 (Wechatsync)",
-      "summary": "开源（GPL-3.0）Chrome 浏览器扩展，复用浏览器本地登录态与各平台官方 Web API，一键将公众号文章同步至知乎、头条、掘金、小红书、CSDN 等 30+ 平台，并已支持 Anthropic MCP 协议。",
-      "category": "agent-eng",
-      "subcategory": "dev-efficiency",
-      "tags": [
-        "开源",
-        "国内社媒",
-        "多平台同步",
-        "chrome扩展",
-        "mcp",
-        "公众号",
-        "gpl-3.0"
-      ],
-      "source_url": "https://github.com/wechatsync/Wechatsync",
-      "preview_url": "https://www.wechatsync.com",
-      "post_url": null,
-      "author": "wechatsync",
-      "models": [
-        "Claude Desktop",
-        "Claude Code"
-      ],
-      "first_seen": "2026-12-26",
-      "origin": "user-request",
-      "stars": 6801,
-      "notes": "2026-12-26 查询 GitHub API：6,801 星 / 1,153 fork / 43 open issues，TypeScript，GPL-3.0，建仓 2020-09-01，最新推送 2026-12-19，GitHub Releases 页面最新 tag 为 1.0.10（2021-04-28，仓库持续通过主分支提交更新），未归档。",
-      "analysis": {
-        "depth": "full",
-        "core_tech": "GPL-3.0，TypeScript 编写的 Chrome 浏览器扩展，无中间服务器；现已支持 Anthropic MCP 协议，可配合 Claude Desktop / Claude Code 调用。",
-        "method": "直接复用用户在浏览器中已有的 Cookie 登录态，从本地浏览器直接调用各内容平台 Web 编辑器使用的官方 API 进行草稿同步与发布，不模拟登录也不上传凭据至第三方服务器。",
-        "features": [
-          "一键同步微信公众号等长文章至知乎、今日头条、掘金、小红书、CSDN、WordPress 等 30+ 平台",
-          "数据与 Cookie 不离开本地设备，无第三方中转服务器，源代码开源可审计",
-          "支持 Anthropic MCP 协议，可在 Claude Desktop / Claude Code 中触发 AI 发布"
-        ],
-        "highlights": [
-          "架构上显著区别于传统爬虫/无头浏览器脚本：走本地浏览器真实会话与编辑器同源 API，隐私安全性与抗风控表现更好",
-          "以“草稿优先”思路降低误发与平台封号风险，适合个人创作者高频长文分发"
-        ],
-        "limitations": [
-          "依赖桌面端 Chrome 浏览器运行与手动登录各平台，不适合完全无头的服务器无人值守批处理",
-          "个别平台编辑器 API 变动可能导致适配器需要跟进修复；GitHub Release tag 停留在 2021 年，需关注主分支或商店版本"
-        ],
-        "comparison": "相比 social-auto-upload（偏视频、Playwright/CLI 无人值守），Wechatsync 主攻图文长文多平台分发，且通过复用本地真实浏览器降低账号风控与 Cookie 泄露风险。",
-        "researched_at": "2026-12-26"
-      }
-    },
-    {
-      "id": "doocs-md",
-      "name": "doocs/md",
-      "summary": "开源（WTFPL）高度简洁的微信公众号 Markdown 编辑器（13.6k 星），支持自定义主题样式、多图床、内容管理、内置 AI 助手与 CLI（@doocs/md-cli），补齐图文排版生产上游环节。",
-      "category": "llm-tools",
-      "subcategory": null,
-      "tags": [
-        "开源",
-        "国内社媒",
-        "公众号",
-        "markdown",
-        "排版",
-        "ai写作",
-        "cli",
-        "wtfpl"
-      ],
-      "source_url": "https://github.com/doocs/md",
-      "preview_url": "https://md.doocs.org",
-      "post_url": null,
-      "author": "doocs",
-      "models": [],
-      "first_seen": "2026-12-26",
-      "origin": "user-request",
-      "stars": 13673,
-      "notes": "2026-12-26 查询 GitHub API：13,673 星 / 2,266 fork / 11 open issues，TypeScript，WTFPL，建仓 2019-11-01，最新推送 2026-12-25，最新 release 为 @doocs/md-cli@2.3.0（2026-12-23），未归档。",
-      "analysis": {
-        "depth": "full",
-        "core_tech": "WTFPL，TypeScript Web 应用 + @doocs/md-cli 命令行工具，支持实时渲染 Markdown 为微信公众号兼容内联样式 HTML，并集成多图床与 AI 助手能力。",
-        "method": "将开发者与创作者习惯的 Markdown 写作流直接对接微信公众号富文本粘贴格式，通过主题 CSS 注入、自动图床上传与 AI 辅助润色缩短排版耗时。",
-        "features": [
-          "支持标准 Markdown 语法、自定义主题样式与实时预览，一键复制至微信公众号编辑器",
-          "内置多图床管理、本地内容管理与 AI 助手集成",
-          "提供 @doocs/md-cli（v2.3.0）支持本地与自动化管线接入"
-        ],
-        "highlights": [
-          "极度活跃（13.6k 星，2026-12-25 仍有提交），且采用极宽松的 WTFPL 协议，零商用顾虑",
-          "与 Wechatsync 形成黄金搭档：doocs/md 负责高质量排版与 AI 辅助写作，Wechatsync 负责跨 30+ 平台同步分发"
-        ],
-        "limitations": [
-          "本质是排版编辑器与格式转换器，本身不负责自动发布或多平台账号分发，需配合 Wechatsync 等工具使用",
-          "外链图床若配置不当可能存在公众号防盗链或加载失败问题"
-        ],
-        "comparison": "聚焦图文生产的“排版与渲染”环节，与偏发布的 Wechatsync / social-auto-upload 及偏 MCP 操作的 xiaohongshu-mcp 互补。",
-        "researched_at": "2026-12-26"
-      }
-    },
-    {
-      "id": "charakuru",
-      "name": "Charakuru (きゃらくる)",
-      "summary": "开源 AI 3D 角色全流程制作工具（4.1k 星）：文字/立绘输入即可自动完成 3D 建模、骨骼绑定、权重绘制与面部表情，将数月上手的角色生产周期压缩至约 1.5 小时（社区实测自报）。",
-      "category": "game",
-      "subcategory": null,
-      "tags": [
-        "开源",
-        "3d",
-        "建模",
-        "自动绑骨",
-        "权重",
-        "面部表情",
-        "vrm",
-        "角色制作"
-      ],
-      "source_url": "https://github.com/nanocle/Charakuru",
-      "preview_url": null,
-      "post_url": "https://x.com/aoteman1can/status/2136592322225733793",
-      "author": "nanocle / @aoteman1can",
-      "models": [],
-      "first_seen": "2026-12-26",
-      "origin": "bookmark",
-      "stars": 4139,
-      "notes": "2026-12-26 通过 GitHub Search API 核实：nanocle/Charakuru，4,139 星，最新推送 2026-12-06，license=NOASSERTION。评论/生态衍生项目：kokushin/charakuru-claude-code（MIT，40 星，非官方 Claude Code Skill 驱动 Charakuru 从角色立绘出 3D 模型）与 tegnike/deepseek-chan-vrm（59 星，用 Charakuru 制作的 VRM 1.0 模型）。",
-      "analysis": {
-        "depth": "light",
-        "core_tech": "AI 驱动的 3D 角色建模、自动骨骼绑定（auto-rigging）、蒙皮权重与面部表情/BlendShape 生成管线，可导出 VRM 1.0 等标准角色格式。",
-        "method": "以文本描述或角色立绘作为输入，串联建模、绑骨、权重与表情阶段，显著降低二次元/游戏角色资产制作门槛；社区已封装 Claude Code Skill（charakuru-claude-code）实现 Agent 化调用。",
-        "features": [
-          "支持从文本/角色插画生成完整 3D 角色模型，自动完成骨骼绑定、蒙皮权重与面部表情",
-          "已有社区实际产出的 VRM 1.0 成品案例（deepseek-chan-vrm）与非官方 Claude Code Skill",
-          "帖子称可将新手数月上手周期压缩至约 1.5 小时产出成品（博主自报）"
-        ],
-        "highlights": [
-          "直接命中 3D 游戏生产核心痛点（建模 + 绑骨 + 权重 + 表情一体化），社区热度高（4.1k 星）"
-        ],
-        "limitations": [
-          "仓库许可证字段为 NOASSERTION，商用前需人工核对协议条款",
-          "自动权重与复杂服饰/头发穿模在生产级项目中通常仍需 DCC 人工修整"
-        ],
-        "comparison": "相比仅输出静态网格的图生 3D 工具，Charakuru 覆盖到绑定与表情阶段；与偏参数化可动硬表面的 sculta-gen 互补。",
-        "researched_at": "2026-12-26"
-      }
-    },
-    {
-      "id": "mannequin-master",
-      "name": "mannequin-master",
-      "summary": "开源（MIT）白模动作母版制作工具（agent skill + 脚本）：将电影或实拍视频片段自动转化为红白模绿幕动作母版，用于 AI 视频与游戏动作参考复用。",
-      "category": "game",
-      "subcategory": null,
-      "tags": [
-        "开源",
-        "3d",
-        "动作母版",
-        "白模",
-        "动捕",
-        "agent-skill",
-        "动画",
-        "mit"
-      ],
-      "source_url": "https://github.com/DASungta/mannequin-master",
-      "preview_url": null,
-      "post_url": "https://x.com/preMarketAi_/status/2136621664347820122",
-      "author": "DASungta / @preMarketAi_",
-      "models": [],
-      "first_seen": "2026-12-26",
-      "origin": "bookmark",
-      "stars": 392,
-      "notes": "2026-12-26 通过 GitHub Search API 核实：DASungta/mannequin-master，392 星，MIT，最新推送 2026-12-20。原帖自报相关白模玩法 12 月 20 日发布当天达到 35.1 万播放。",
-      "analysis": {
-        "depth": "light",
-        "core_tech": "MIT 开源，采用 Agent Skill + 自动化脚本工作流，从实拍视频/电影片段提取角色运动并重建为红白模绿幕动作母版。",
-        "method": "把真实镜头动作解耦为干净的几何白模与绿幕背景，便于下游作为角色动画参考、重绘母版或跨角色动作迁移输入。",
-        "features": [
-          "将电影/视频片段自动转换为标准化红白模绿幕动作母版",
-          "内置 Agent Skill + 可复用脚本，可接入编码 Agent 自动化批处理",
-          "MIT 开源（392 星），社区反馈活跃"
-        ],
-        "highlights": [
-          "切中独立游戏与 AI 短片制作中“高质量动作资产获取难、购买现成白模模板贵”的痛点"
-        ],
-        "limitations": [
-          "视频提取动作在遮挡、高速运动和多人交叉镜头下容易抖动或穿插，通常需要二次清理"
-        ],
-        "comparison": "聚焦“实拍视频 → 白模动作母版”环节，与主打角色建模绑骨的 Charakuru、纯代码动画库及运动学重定向流程互补。",
-        "researched_at": "2026-12-26"
-      }
-    },
-    {
-      "id": "stream-3d",
-      "name": "Stream",
-      "summary": "开源（MIT）Rust 编写的 Houdini 风格程序化 3D 编辑器，节点网络、节点与参数命名对齐 Houdini，探索轻量开源的程序化资产生成管线。",
-      "category": "game",
-      "subcategory": null,
-      "tags": [
-        "开源",
-        "3d",
-        "rust",
-        "程序化建模",
-        "houdini",
-        "节点编辑器",
-        "mit"
-      ],
-      "source_url": "https://github.com/opencodepers/Stream",
-      "preview_url": null,
-      "post_url": "https://x.com/dextune/status/2136507271135846677",
-      "author": "opencodepers / @dextune",
-      "models": [],
-      "first_seen": "2026-12-26",
-      "origin": "bookmark",
-      "stars": 25,
-      "notes": "2026-12-26 通过 GitHub Search API 核实：opencodepers/Stream，25 星，MIT，最新推送 2026-12-26。",
-      "analysis": {
-        "depth": "light",
-        "core_tech": "MIT 开源，Rust 原生实现节点图（node graph）程序化 3D 编辑器，节点与参数命名沿用 Houdini 体系。",
-        "method": "让熟悉 Houdini 思维的程序化美术/技术美术和 AI Agent 能够以零商业授权成本在轻量 Rust 编辑器中搭建可复用程序化建模节点网络。",
-        "features": [
-          "Rust 编写的开源程序化 3D 编辑器，MIT 协议",
-          "节点网络、节点名称与参数尽量与 Houdini 保持一致，降低学习迁移成本",
-          "项目持续活跃（2026-12-26 当日仍有推送）"
-        ],
-        "highlights": [
-          "稀缺的“Rust + Houdini 风格节点图”开源探索，契合自研 3D 游戏引擎与程序化资产管线需求"
-        ],
-        "limitations": [
-          "处于极早期阶段（25 星），功能完备度、解算器与生态插件远不及成熟商业 Houdini"
-        ],
-        "comparison": "相比商业昂贵的 Houdini 和偏通用多边形编辑的 Blender，Stream 走极致轻量的 Rust 开源程序化节点编辑器路线。",
-        "researched_at": "2026-12-26"
-      }
-    },
-    {
-      "id": "synth-6k",
-      "name": "Synth-6K",
-      "summary": "开源（MIT）统一三层神经 PBR 材质合成与纹理压缩工具（v6.0）：可将 4K PBR 扫描材质压缩为 5 KiB 无限地形至 ~520 KiB 主角级神经 GPU 配方。",
-      "category": "game",
-      "subcategory": null,
-      "tags": [
-        "开源",
-        "3d",
-        "pbr",
-        "神经材质",
-        "纹理压缩",
-        "shader",
-        "mit"
-      ],
-      "source_url": "https://github.com/IanCadle/synth-6k",
-      "preview_url": null,
-      "post_url": "https://x.com/Ian_cadle/status/2136633440829120858",
-      "author": "IanCadle / @Ian_cadle",
-      "models": [],
-      "first_seen": "2026-12-26",
-      "origin": "bookmark",
-      "stars": 78,
-      "notes": "2026-12-26 通过 GitHub Search API 核实：IanCadle/synth-6k，78 星，MIT，最新推送 2026-12-26，描述标注 v6.0。",
-      "analysis": {
-        "depth": "light",
-        "core_tech": "MIT 开源，三层统一神经 PBR 材质合成与压缩管线（Synth-6K v6.0），输出轻量 GPU 神经配方。",
-        "method": "将体积庞大的 4K PBR 扫描贴图压缩为极小的神经参数配方（作者自报：5 KiB 无限地形 → ~520 KiB 接近 1:1 主角级细节），在 GPU 端实时合成渲染。",
-        "features": [
-          "三层分级神经 PBR 合成与压缩（面向无限地形到主角级资产的不同预算档位）",
-          "极大幅度压缩材质包体（5 KiB–520 KiB 量级，作者自报），利好 WebGPU/端侧游戏分发",
-          "MIT 开源且当日仍在持续迭代（2026-12-26）"
-        ],
-        "highlights": [
-          "对浏览器/WebGPU 游戏（贴图带宽与包体极度敏感）和大规模开放世界材质流式加载很有启发价值"
-        ],
-        "limitations": [
-          "作者坦承“还不够完美”；神经材质在极端特写或非标准光照下的保真度及各 GPU 端推理耗时仍需实测验证"
-        ],
-        "comparison": "相比传统 KTX2/Basis 静态块压缩贴图，Synth-6K 尝试用神经配方实现更激进的压缩比与无限平铺能力。",
-        "researched_at": "2026-12-26"
-      }
-    },
-    {
-      "id": "sculta-gen",
-      "name": "sculta-gen",
-      "summary": "开源（MIT）图生 3D GLB 生成器：将单/多视图图像转换为参数化 Python CAD，并经无头 Blender 后处理输出保留独立可动部件与 PBR 材质的 GLB。",
-      "category": "game",
-      "subcategory": null,
-      "tags": [
-        "开源",
-        "3d",
-        "cad",
-        "glb",
-        "blender",
-        "pbr",
-        "可动部件",
-        "mit"
-      ],
-      "source_url": "https://github.com/matrunchyk/sculta-gen",
-      "preview_url": null,
-      "post_url": "https://x.com/dextune/status/2136522367144726789",
-      "author": "matrunchyk / @dextune",
-      "models": [],
-      "first_seen": "2026-12-26",
-      "origin": "bookmark",
-      "stars": 15,
-      "notes": "2026-12-26 通过 GitHub Search API 核实：matrunchyk/sculta-gen，15 星，MIT，最新推送 2026-12-26。",
-      "analysis": {
-        "depth": "light",
-        "core_tech": "MIT 开源，串联参数化 Python CAD、无头（headless）Blender PBR 材质处理与 Three.js 预览导出管线。",
-        "method": "把单/多视图参考图编译为参数化 CAD 脚本，自动校验分离的可动部件几何结构，再由 headless Blender 后处理而不合并对象，最终导出层级清晰的 GLB。",
-        "features": [
-          "保留独立可动部件层级，避免常规图生 3D 合并为“一坨死网格”",
-          "结合参数化 Python CAD 与无头 Blender PBR 管线，适合机械/道具硬表面资产",
-          "MIT 开源且当日有推送（2026-12-26）"
-        ],
-        "highlights": [
-          "直击 AI 3D 资产“能看但不能动/没法拆件”的生产级硬伤，与本项目此前追踪的 Sculta 一脉相承"
-        ],
-        "limitations": [
-          "仓库尚处早期（15 星），更偏机械/硬表面参数化资产，不适合有机生物或布料角色"
-        ],
-        "comparison": "相比黑盒网格生成工具，sculta-gen 走“可编辑参数化 CAD + Blender 无合并后处理”路线，更便于游戏引擎内做关节动画与物理碰撞体拆分。",
-        "researched_at": "2026-12-26"
-      }
-    },
-    {
-      "id": "opencities",
-      "name": "OpenCities",
-      "summary": "开源（MIT）真实世界 3D 城市、小镇与国家公园地图项目，可供游戏开发者直接复用真实城市地理 3D 场景而无需从头搭建。",
-      "category": "game",
-      "subcategory": null,
-      "tags": [
-        "开源",
-        "3d",
-        "城市地图",
-        "开放世界",
-        "场景资产",
-        "mit"
-      ],
-      "source_url": "https://github.com/william-wei-zhu/opencities",
-      "preview_url": null,
-      "post_url": "https://x.com/WilliamZhu3541/status/2136276660970242515",
-      "author": "william-wei-zhu / @WilliamZhu3541",
-      "models": [],
-      "first_seen": "2026-12-26",
-      "origin": "bookmark",
-      "stars": 90,
-      "notes": "2026-12-26 通过 GitHub Search API 核实：william-wei-zhu/opencities，90 星，MIT，最新推送 2026-12-26。同日还发现基于 OpenCities 的衍生开源项目 maldoteth/world-walk（MIT）。",
-      "analysis": {
-        "depth": "light",
-        "core_tech": "MIT 开源，面向全球真实城市、小镇与国家公园的协作式 3D 地图与场景基础设施。",
-        "method": "社区共建并开源真实地理尺度的 3D 城市/自然公园模型数据，供游戏原型与 3D 应用直接取用。",
-        "features": [
-          "覆盖城市、小镇与国家公园的 100% 开源 3D 地图资产",
-          "MIT 协议允许免费用于个人及商业项目二次创作",
-          "已出现衍生探索项目 world-walk"
-        ],
-        "highlights": [
-          "解决独立游戏开发“每次想做真实城市背景都要从零搭城”的重复劳动问题"
-        ],
-        "limitations": [
-          "项目尚在早期共建阶段（90 星），不同城市/区域的细节密度与室内可达性差异较大"
-        ],
-        "comparison": "相比商业 3D 地图 API（高昂配额与闭源许可限制），OpenCities 主打完全开源可离线的游戏场景底座。",
-        "researched_at": "2026-12-26"
-      }
-    },
-    {
-      "id": "cuedesign",
-      "name": "cuedesign",
-      "summary": "开源免费 React UI 组件库（75+ 高质量组件，214 星），面向独立开发者与团队快速构建高质量现代界面。",
-      "category": "other",
-      "subcategory": null,
-      "tags": [
-        "开源",
-        "react",
-        "ui组件库",
-        "前端"
-      ],
-      "source_url": "https://github.com/madewithcue/cuedesign",
-      "preview_url": "https://cuedesign.space",
-      "post_url": "https://x.com/Alok619308/status/2136514671033331735",
-      "author": "madewithcue / @Alok619308",
-      "models": [],
-      "first_seen": "2026-12-26",
-      "origin": "bookmark",
-      "stars": 214,
-      "notes": "2026-12-26 通过 GitHub API 核实：madewithcue/cuedesign，214 星，最新推送 2026-12-26，license=NOASSERTION，官网 https://cuedesign.space。",
-      "analysis": {
-        "depth": "light",
-        "core_tech": "开源 React 组件库（75+ 组件）。",
-        "method": "打包提供开箱即用的现代前端交互与展示组件，降低独立产品 UI 开发与付费模板采购成本。",
-        "features": [
-          "75+ 免费 React 组件，支持官网在线预览（cuedesign.space）",
-          "持续活跃（2026-12-26 当日仍有推送）"
-        ],
-        "highlights": [
-          "为独立开发者和 AI Coding Agent 提供更多高质量可复制 UI 组件选型"
-        ],
-        "limitations": [
-          "许可证字段为 NOASSERTION，商业项目集成前需人工确认许可协议"
-        ],
-        "comparison": "作为 shadcn/UI 生态之外的新晋免费 React 组件集合补充。",
-        "researched_at": "2026-12-26"
       }
     }
   ]
