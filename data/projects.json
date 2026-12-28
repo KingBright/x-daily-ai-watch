@@ -2184,8 +2184,8 @@
       "models": [],
       "first_seen": "2026-11-12",
       "origin": "bookmark",
-      "stars": 1200,
-      "notes": "2026-11-12 查询 GitHub 1200 星（会变化）。README 写「整个项目由 LLM 写成」。需要自备正版 MW2 数据，不随仓库分发素材。开发中使用了 Ghidra 阅读官方二进制，并参考了 IW4x 等项目。存在商标与逆向工程方面的法律风险，需用户自行判断。发行包有口令保护。",
+      "stars": 1236,
+      "notes": "2026-11-12 查询 GitHub 1200 星（会变化）。README 写「整个项目由 LLM 写成」。需要自备正版 MW2 数据，不随仓库分发素材。开发中使用了 Ghidra 阅读官方二进制，并参考了 IW4x 等项目。存在商标与逆向工程方面的法律风险，需用户自行判断。发行包有口令保护。 ｜ 增量刷新 2026-12-28：★1236，最近推送 2026-12-22",
       "analysis": {
         "depth": "full",
         "core_tech": "Rust 运行时，Apache-2.0，基于 Bevy 与 wgpu。用自写的 FastFile 读取器把已安装游戏的地图、模型和贴图转成中间表示；把零售版 Direct3D 9 Shader Model 3 字节码翻译成 WGSL。服务器权威、客户端预测和回放共用同一套仿真步进。联网为自定义 UDP，另有 QUIC master 做浏览和中继。仓库含多 crate、详细文档、Nix flake 和 xtask。不附带任何游戏素材。",
@@ -2209,7 +2209,7 @@
           "本次未构建或运行"
         ],
         "comparison": "和 solstice、threepp 同属可查源码的引擎/运行时工作，但本项目目标是兼容一套已有商业游戏资产，而不是通用渲染器或程序化场景。和 viper-one-one、hard-rock-hero 等网页游戏展示不同，这是长期重写的原生运行时。库内没有第二个同类射击游戏源码移植。",
-        "researched_at": "2026-11-12"
+        "researched_at": "2026-12-28"
       }
     },
     {
@@ -2428,8 +2428,8 @@
       "models": [],
       "first_seen": "2026-11-10",
       "origin": "bookmark",
-      "stars": 4904,
-      "notes": "2026-11-12 查询 GitHub 4904 星（会变化）。这是成熟的关卡编辑器，不是大模型项目；因本窗口书签和新的介绍帖收录。介绍帖附视频，本次未观看。",
+      "stars": 5241,
+      "notes": "2026-11-12 查询 GitHub 4904 星（会变化）。这是成熟的关卡编辑器，不是大模型项目；因本窗口书签和新的介绍帖收录。介绍帖附视频，本次未观看。 ｜ 增量刷新 2026-12-28：★5241，最近推送 2026-11-24，最新 Release v1.5.3（2024-01-15）",
       "analysis": {
         "depth": "full",
         "core_tech": "用 Haxe 编写的 2D 关卡编辑器，界面基于 Heaps.io，桌面端用 Electron（也可在 Hide 插件或 NW.js 里跑）。许可证为 MIT。官网 ldtk.io 提供发行版。项目自 2020 年起维护，介绍帖称四年多已有五十多个版本。",
@@ -2450,7 +2450,7 @@
           "介绍帖视频本次未观看"
         ],
         "comparison": "和 parametric-topdown-pixel-architecture 都服务 2D 关卡生产：后者偏程序化出建筑，LDtk 是通用手工关卡编辑器。和 3d-os-scenario-skills、scenario-blender-plugin 比，那些是 3D/DCC 的 AI 流水线。在游戏工具里，LDtk 属于少有的、与模型无关的成熟底座。",
-        "researched_at": "2026-11-12"
+        "researched_at": "2026-12-28"
       }
     },
     {
@@ -5438,8 +5438,8 @@
       ],
       "first_seen": "2026-11-12",
       "origin": "bookmark+daily-digest",
-      "stars": 73,
-      "notes": "2026-11-12 查询 GitHub 73 星（会变化）。公告帖写「45 亿 token」，README 写约 6 小时、4.5 亿 Token（部分为 Opus 5.5 测试），两处自报不一致，均未独立验证。公告帖附演示视频，本次未观看。",
+      "stars": 694,
+      "notes": "2026-11-12 查询 GitHub 73 星（会变化）。公告帖写「45 亿 token」，README 写约 6 小时、4.5 亿 Token（部分为 Opus 5.5 测试），两处自报不一致，均未独立验证。公告帖附演示视频，本次未观看。 ｜ 增量刷新 2026-12-28：★694，最近推送 2026-11-11",
       "analysis": {
         "depth": "full",
         "core_tech": "Agent Skill（SKILL.md 加 references/ 与 scripts/）。演示游戏用 three.js 自搭渲染，只用兼容性较好的 WebGL；角色与场景先由即梦出设定图，再经 Tripo 转 3D 和绑定骨骼。技能本身为 AGPL-3.0；《雾锁山门》的美术、模型、配音和配乐在 gh-pages 分支，版权归歸藏，保留所有权利。需要 Node.js 18+。",
@@ -5463,7 +5463,7 @@
           "公告帖演示视频本次未观看；本次也未完整通关试玩"
         ],
         "comparison": "和 portals、bee-x9、moss-keeper 同属 AI 写出的网页 3D 作品，但本项目把流程收成可安装的 skill，并提供三种打包方式。和 3d-os-scenario-skills、scenario-blender-plugin 比，那些走 DCC/引擎资产流水线，本项目目标是直接产出可玩的单页游戏。和 claude-make-an-anime、motion-graphics-music-video-skill 同为创作向技能，题材分别是动画、音乐视频和 3D 动作游戏。",
-        "researched_at": "2026-11-12"
+        "researched_at": "2026-12-28"
       }
     },
     {
@@ -5822,8 +5822,8 @@
       ],
       "first_seen": "2026-11-12",
       "origin": "bookmark",
-      "stars": 72,
-      "notes": "2026-11-12 查询 GitHub 72 星（会变化）。README 中的通过率和耗时均为作者自报的 v1（v0.4.0）结果，并写明 v2 尚未重复该实验。",
+      "stars": 87,
+      "notes": "2026-11-12 查询 GitHub 72 星（会变化）。README 中的通过率和耗时均为作者自报的 v1（v0.4.0）结果，并写明 v2 尚未重复该实验。 ｜ 增量刷新 2026-12-28：★87，最近推送 2026-12-27，最新 Release v0.17.0（2026-12-24）",
       "analysis": {
         "depth": "full",
         "core_tech": "TypeScript 单仓，MIT，用 Bun（文档写 1.4.4）。以 pi 的编程 Agent 为底座搭建可交接的 harness 目录（操作说明、自有工具和安装的程序），另有 Examiner 出题、Verifier 在隔离单元跑检查、Referee 裁决。运行证据追加写入日志。仓库含 packages/、docs/、studies/ 和测试。",
@@ -5845,7 +5845,7 @@
           "依赖 Bun 和 pi，运行成本高，本次未复现结果"
         ],
         "comparison": "和 frontier-harness-eval 都关心 harness 质量：前者是固定任务上的公开对照赛，anabasis 是为新领域自动造 harness 和考题。和 elephant-goldfish-model、security-audit-skill 一样强调「先定验收再改」，但对象是领域 harness 而不是设计评审或安全审计。和 borg、oar-kanso 比，那些是运行时抽象，本项目是自动改进 harness 的研究系统。",
-        "researched_at": "2026-11-12"
+        "researched_at": "2026-12-28"
       }
     },
     {
@@ -9718,8 +9718,8 @@
       "models": [],
       "first_seen": "2026-11-12",
       "origin": "reply-on-popular-post",
-      "stars": 138,
-      "notes": "2026-11-12 查询 GitHub 138 星（会变化）；最新发行版 v0.1.119。发现于 FrontierHarness Eval 原帖的引用帖。作者自述已自费跑 v1.1，成绩以附图为准，本次未复跑。同作者另有 kwwk-computer-use-core（macOS Accessibility 计算机使用运行时，查询时 68 星）。作者帖文称适合嵌入 iOS 和 macOS 原生应用；仓库 README 重点写的是 macOS 14+ CLI 与 SwiftPM SDK，本次未逐一核对 iOS 目标支持。",
+      "stars": 148,
+      "notes": "2026-11-12 查询 GitHub 138 星（会变化）；最新发行版 v0.1.119。发现于 FrontierHarness Eval 原帖的引用帖。作者自述已自费跑 v1.1，成绩以附图为准，本次未复跑。同作者另有 kwwk-computer-use-core（macOS Accessibility 计算机使用运行时，查询时 68 星）。作者帖文称适合嵌入 iOS 和 macOS 原生应用；仓库 README 重点写的是 macOS 14+ CLI 与 SwiftPM SDK，本次未逐一核对 iOS 目标支持。 ｜ 增量刷新 2026-12-28：★148，最近推送 2026-12-28，最新 Release v0.1.181（2026-12-25）",
       "analysis": {
         "depth": "full",
         "core_tech": "Swift 6.1（源码构建需 Xcode 16.3 或对应工具链）。产品分两层：Homebrew 发布的 kwwk 编码 CLI（TUI，瓶子面向 macOS 15+ 的 Apple Silicon 和 Intel，运行时要求 macOS 14+），以及可作为 SwiftPM 依赖的 KWWKAgent / KWWKAI / KWWKAuth 库。内置对接 Anthropic、ChatGPT（Codex）、GitHub Copilot、Cursor、Devin、Kimi For Coding、xAI Grok、Z.AI GLM Coding Plan、OpenRouter，以及 Anthropic / OpenAI / Gemini / OpenCode 或 OpenAI 兼容接口的 API Key。MCP 支持 stdio 和 Streamable HTTP（不支持仅 SSE），HTTP 可用 MCP OAuth（文档日期 2025-11-25）。许可证 MIT。相关仓库 kwwk-computer-use-core 是从中抽出的 macOS Accessibility 计算机使用核心，不依赖 Agent 框架。",
@@ -9742,7 +9742,7 @@
           "本次未实际安装或跑评测"
         ],
         "comparison": "和 anabasis、agav、minimax-code、optiq-code 同属编程 Agent harness。anabasis 自动改进 harness，kwwk 是可嵌入的 Swift 运行时；minimax-code 是厂商维护的跨平台终端 Agent，体量更大；optiq-code 针对本机小模型。电脑操控部分可与 poinky、windows-terminal 对照，但 kwwk-computer-use-core 更像可嵌入的 Accessibility 运行时，而不是完整桌面助手。",
-        "researched_at": "2026-11-12"
+        "researched_at": "2026-12-28"
       }
     },
     {
@@ -11743,8 +11743,8 @@
       "models": [],
       "first_seen": "2026-11-06",
       "origin": "bookmark+daily-digest",
-      "stars": 1356,
-      "notes": "2026-11-16 书签补充：@openmys 发帖宣布 Poki 0.4.0 Beta（https://x.com/openmys/status/2121298524730167576），支持一定条件下的后台任务、不抢占前台焦点，前端完全重做（帖子自述）；星标 1356（2026-11-15 美西查询）。该帖评论区有作者自荐的同类项目 xphoneuse。",
+      "stars": 2956,
+      "notes": "2026-11-16 书签补充：@openmys 发帖宣布 Poki 0.4.0 Beta（https://x.com/openmys/status/2121298524730167576），支持一定条件下的后台任务、不抢占前台焦点，前端完全重做（帖子自述）；星标 1356（2026-11-15 美西查询）。该帖评论区有作者自荐的同类项目 xphoneuse。 ｜ 增量刷新 2026-12-28：★2956，最近推送 2026-12-28，最新 Release app-0.5.7（2026-12-27）",
       "analysis": {
         "depth": "full",
         "core_tech": "Swift 和 Objective-C 写的 iPhone 端应用（借助 UI Automation 开发者模式）、Rust 加 TS 写的 Mac 端本地 MCP 服务器和 Agent；需要手机上的 VPN 类 App 把 10.7.0.1 路由回手机；AGPL-3.0。",
@@ -11763,7 +11763,7 @@
           "环境要求多：iOS 18+、Node 24、Xcode、Rust、ffmpeg"
         ],
         "comparison": "和 pinky 相比，Poki 只做 iPhone，依赖更多，安全闸门较弱。和 mika 相比，iOS 无法在本机运行 Agent，只能由电脑端驱动。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-28"
       }
     },
     {
@@ -14883,8 +14883,8 @@
       "models": [],
       "first_seen": "2026-11-03",
       "origin": "bookmark",
-      "stars": 930,
-      "notes": "星标查询于 2026-11-10",
+      "stars": 1269,
+      "notes": "星标查询于 2026-11-10 ｜ 增量刷新 2026-12-28：★1269，最近推送 2026-12-28，最新 Release v0.47.1（2026-12-27）",
       "analysis": {
         "depth": "full",
         "core_tech": "TypeScript pnpm monorepo（apps/、packages/），后端用 Supabase，可用 docker-compose 自托管；AGPL-3.0；模型可接 API key、Claude 或 ChatGPT 订阅，或经 Ollama、LM Studio、vLLM 等任意 OpenAI 兼容服务；工具接入有 200+ 现成集成、任意 MCP 和 Composio（2000+ App）。",
@@ -14904,7 +14904,7 @@
           "官网上的用户证言属自述"
         ],
         "comparison": "和 open-duet-anil-matcha、openmausbot 同为开源 Grok Bot 替代：rerun 偏商业运营岗位，并有 Foreman 编排；openmausbot 偏个人聊天加虚拟机。和 bot-teams 的「装一个团队」相比，rerun 由 Foreman 动态组建团队。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-28"
       }
     },
     {
@@ -17354,8 +17354,8 @@
       ],
       "first_seen": "2026-11-11",
       "origin": "bookmark+daily-digest",
-      "stars": 356,
-      "notes": "2026-11-12 查询 GitHub 356 星（会变化）。仓库 README 与徽章仍是 v1.0（同一 Kimi K3、9 个 harness、30 个任务、360 次运行）。v1.1 是 2026-11-11 公告的扩展矩阵（21×5×62×4，自报最多约 1000 亿 token），当时仍在出结果，不能把 v1.0 表当成 v1.1 成绩。GitHub 未登记许可证。",
+      "stars": 437,
+      "notes": "2026-11-12 查询 GitHub 356 星（会变化）。仓库 README 与徽章仍是 v1.0（同一 Kimi K3、9 个 harness、30 个任务、360 次运行）。v1.1 是 2026-11-11 公告的扩展矩阵（21×5×62×4，自报最多约 1000 亿 token），当时仍在出结果，不能把 v1.0 表当成 v1.1 成绩。GitHub 未登记许可证。 ｜ 增量刷新 2026-12-28：★437，最近推送 2026-12-18",
       "analysis": {
         "depth": "full",
         "core_tech": "公开结果与任务定义仓库（JavaScript），网站 frontierharness.org 展示排行榜。v1.0：同一 Kimi K3，9 个 harness、12 种配置、30 个软件工程/终端任务（21 个 Terminal-Bench + 9 个 DeepSWE），每对一次计分，共 360 次。评分只认校验器通过，模型失败和超时记 0，基础设施故障单独跟踪。仓库提供复现工作流和 skill，便于评其他 harness。GitHub 未登记许可证。",
@@ -17378,7 +17378,7 @@
           "排行榜数字来自项目方评测，本次未复跑"
         ],
         "comparison": "和 science-s-last-exam、vybbench、rsi-inference-bench 同属评测，但本项目测的是 harness 而不是模型或推理引擎。和 agav、dsh-superagent-prototype 等具体 harness 形成对照：那些是被测对象，本项目是裁判。库内没有第二个同等规模的多 harness 对照基准。",
-        "researched_at": "2026-11-12"
+        "researched_at": "2026-12-28"
       }
     },
     {
@@ -18452,8 +18452,8 @@
       "models": [],
       "first_seen": "2026-11-11",
       "origin": "bookmark",
-      "stars": 37,
-      "notes": "2026-11-12 查询 GitHub 37 星（会变化）。作者明确写这是非商用、源码可见的预览，不是 OSI 意义上的开源（PolyForm Noncommercial 1.0.0）。示意片中的音乐、字体和品牌不在软件许可范围内。",
+      "stars": 202,
+      "notes": "2026-11-12 查询 GitHub 37 星（会变化）。作者明确写这是非商用、源码可见的预览，不是 OSI 意义上的开源（PolyForm Noncommercial 1.0.0）。示意片中的音乐、字体和品牌不在软件许可范围内。 ｜ 增量刷新 2026-12-28：★202，最近推送 2026-11-29",
       "analysis": {
         "depth": "full",
         "core_tech": "代码驱动的镜头/转场起步项目加制作指南，许可为 PolyForm Noncommercial 1.0.0。文档展示多组镜头运动、转场、物理与节奏、产品界面和字体案例，并提供可运行的示例短片流程。作者称为非商用公开预览，而不是 OSI 开源。",
@@ -18474,7 +18474,7 @@
           "本次未渲染示例片"
         ],
         "comparison": "和 motion-graphics-music-video-skill、gif-factory、huashu-motion 同属影像生成向工具：那些偏音乐视频、动态绘本或动作迁移，本项目偏产品发布片的镜头语言。和 claude-make-an-anime 比，本项目不是长动画流程。",
-        "researched_at": "2026-11-12"
+        "researched_at": "2026-12-28"
       }
     },
     {
@@ -24163,8 +24163,8 @@
       "models": [],
       "first_seen": "2026-11-10",
       "origin": "bookmark",
-      "stars": 17620,
-      "notes": "2026-11-12 查询 GitHub 17620 星（会变化）。这是规则/引擎型语法检查器，不是大模型应用。传播帖里的「毫秒级、永不上传」等说法需对照官方文档；帖中视频本次未观看。",
+      "stars": 18656,
+      "notes": "2026-11-12 查询 GitHub 17620 星（会变化）。这是规则/引擎型语法检查器，不是大模型应用。传播帖里的「毫秒级、永不上传」等说法需对照官方文档；帖中视频本次未观看。 ｜ 增量刷新 2026-12-28：★18656，最近推送 2026-12-28，最新 Release v3.4.0（2026-12-08）",
       "analysis": {
         "depth": "full",
         "core_tech": "Rust 语法检查引擎，Apache-2.0。提供 harper-ls 语言服务器、harper.js（可走 WebAssembly）、桌面端（Tauri，文档仍不完整）以及 VS Code、Neovim、Helix、Emacs、Zed、Obsidian 和浏览器扩展等集成。当前只官方支持英语，核心可扩展到其他语言。由 Automattic 维护。",
@@ -24187,7 +24187,7 @@
           "桌面版能力有限；帖中视频未观看"
         ],
         "comparison": "库内没有同类离线语法检查器。和 wewrite、lieflat-less-ai-tone 都与写作有关，但后两者依赖大模型做改写或去 AI 味，Harper 是本机规则引擎。和 wowtype 同为「本机处理文本」的工具，领域分别是输入法和语法检查。",
-        "researched_at": "2026-11-12"
+        "researched_at": "2026-12-28"
       }
     },
     {
@@ -25496,8 +25496,8 @@
       "models": [],
       "first_seen": "2026-11-11",
       "origin": "daily-digest",
-      "stars": null,
-      "notes": "课程组织还有 assignment2-harness 等仓库，见 https://github.com/cs329z 。讲义与阅读材料在课程网站公开；讲座录像在 Canvas 上，面向已选课学生。学分版在 Stanford Online，学费等信息以学校页面为准。作业入门仓为 MIT。",
+      "stars": 326,
+      "notes": "课程组织还有 assignment2-harness 等仓库，见 https://github.com/cs329z 。讲义与阅读材料在课程网站公开；讲座录像在 Canvas 上，面向已选课学生。学分版在 Stanford Online，学费等信息以学校页面为准。作业入门仓为 MIT。 ｜ 增量刷新 2026-12-28：★326，最近推送 2026-11-10",
       "analysis": {
         "depth": "full",
         "core_tech": "2026 年秋季斯坦福课程 CS 329Z Engineering AI Agents，课程网站 cs329z.stanford.edu 公开日程、讲义和阅读。GitHub 组织 cs329z 提供作业入门仓（assignment1-harness、assignment2-harness 等），作业仓为 MIT。教学上先让学生从零实现 RAG、工具调用和 Agent 循环，再引入 DSPy 等框架，并配两次应用作业和学期项目。HW2 入门仓使用 uv 与 Harbor，并需 Docker。",
@@ -25519,7 +25519,7 @@
           "日程可能调整；本次未观看任何讲座录像"
         ],
         "comparison": "和 lex-fridman-中文学习站、atlas-of-physics、cn-math-taxonomy 同属教育向公开材料，本课程专攻 Agent 工程。和 janestreet-agent-skills、superpowers、agents-md 等实践技能库是互补关系：课程讲原理和作业，那些是可直接装上的工作流。和 frontier-harness-eval 都涉及评测，一个是课内作业，一个是公开排行榜。",
-        "researched_at": "2026-11-12"
+        "researched_at": "2026-12-28"
       }
     },
     {
@@ -25818,8 +25818,8 @@
       "models": [],
       "first_seen": "2026-11-10",
       "origin": "user-request+bookmark",
-      "stars": 336,
-      "notes": "2026-11-10 查询 GitHub 336 星（会变化）。由用户主动提交收录，不是书签或每日精选自动扫描。公告帖附 38 秒演示视频，本次未观看，功能描述以仓库文档、源码目录和帖文为准。仓库根目录未查到独立 LICENSE 文件，README 与 core/Cargo.toml 声明代码为 MIT 或 Apache-2.0。 2026-11-12 书签扫描中再次见到同一公告帖，已把来源合并为 user-request+bookmark。",
+      "stars": 1629,
+      "notes": "2026-11-10 查询 GitHub 336 星（会变化）。由用户主动提交收录，不是书签或每日精选自动扫描。公告帖附 38 秒演示视频，本次未观看，功能描述以仓库文档、源码目录和帖文为准。仓库根目录未查到独立 LICENSE 文件，README 与 core/Cargo.toml 声明代码为 MIT 或 Apache-2.0。 2026-11-12 书签扫描中再次见到同一公告帖，已把来源合并为 user-request+bookmark。 ｜ 增量刷新 2026-12-28：★1629，最近推送 2026-12-19，最新 Release v0.7.18（2026-12-06）",
       "analysis": {
         "depth": "full",
         "core_tech": "Rust 拼音引擎 wowtype-core（音节图 graph.rs、束搜索 beam.rs、词频 / 语言模型 / 用户习惯打分）编成静态库，经 C ABI 链进 C++ 的 fcitx5 插件（文档要求 fcitx5 5.1 或更新）；设置界面是 Python、GTK 4、libadwaita。语音在 voice/，推理代码来自 voicekey 的 wtlocal（NOTICE.md 称经上游作者同意）；模型是微信输入法离线包，不随仓库分发，首次使用时从腾讯 CDN 下载约 100MB。词库来自开源雾凇拼音 rime-ice（GPL-3.0）。当前最新发行版为 v0.3.9（2026-11-10 发布，GitHub Releases）。代码许可证见 README 与 Cargo.toml：MIT 或 Apache-2.0。",
@@ -25846,7 +25846,7 @@
           "仓库含对微信输入法专有二进制的分析；语音模型为腾讯资产。存在条款与再分发风险，需用户自行判断。公告帖 38 秒演示视频本次未观看"
         ],
         "comparison": "库内没有同类系统拼音输入法。语音能力可对照 cicada-知了、hy-simulmt、phonic-1-语音演示、argument-cat，那些是会议同传、模型或演示，不是桌面输入法。和传统 Linux 方案比：Rime / 雾凇可高度定制但要写配置，WowType 用同一开源词库，但换成 Rust 引擎、纠错、横排候选和图形设置；作者自述比雾凇更少卡死，未经独立验证。和官方微信输入法比，缺云候选、账号与手机同步以及官方神经网络排序。和 fcitx5-wetypex（在 Linux 上封装 macOS 微信输入法；该项目自标早期、提示可能含官方遥测并须遵守官方条款）相比，WowType 是重写引擎、使用开源词库，同步和官方模型能力更少，但分发路径更清晰。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-28"
       }
     },
     {
@@ -26470,8 +26470,8 @@
       "models": [],
       "first_seen": "2026-11-02",
       "origin": "bookmark",
-      "stars": 5111,
-      "notes": "星标查询于 2026-11-10",
+      "stars": 11284,
+      "notes": "星标查询于 2026-11-10 ｜ 增量刷新 2026-12-28：★11284，最近推送 2026-12-28，最新 Release v1.7.0（2026-12-13）",
       "analysis": {
         "depth": "full",
         "core_tech": "纯静态前端（JS、CSS、HTML，可用 nginx 镜像部署），几何数据采用拓扑去重的 VLQ 压缩包，可导出 RFC 7946 GeoJSON（兼容 Leaflet、MapLibre、QGIS）；自有数据为 GPL-3.0，州郡层来自 CHGIS V6，禁止再分发。",
@@ -26492,7 +26492,7 @@
           "州郡层只能非商用"
         ],
         "comparison": "和 cn-math-taxonomy 同属中文教育开放数据。和 ring-city、3d-periodic-table 同为交互可视化，但本项目有严肃的史料支撑。",
-        "researched_at": "2026-11-10"
+        "researched_at": "2026-12-28"
       }
     },
     {
@@ -26516,8 +26516,8 @@
       "models": [],
       "first_seen": "2026-11-12",
       "origin": "reply-on-popular-post",
-      "stars": 324,
-      "notes": "2026-11-12 查询：Windows 主仓 cassotis-ime 324 星、15 个 fork；Linux 仓 cassotis-ime-linux 13 星（官网 https://www.yanquan.org/linux）；macOS 仓 cassotis-ime-mac 16 星（官网 https://www.yanquan.org/mac）。三仓均为 GPL-3.0，最新发行版均为 v2.7.0（Windows 发行说明时间为 2026-11-11）。发现于 WowType 公告帖评论，作者向多种桌面环境的提问者分别给出 Linux / macOS 仓库。官网基准和模型体积数字为项目方自述。评论里推荐的是 Linux 与 macOS 仓，主仓链接来自其文档互相引用。",
+      "stars": 363,
+      "notes": "2026-11-12 查询：Windows 主仓 cassotis-ime 324 星、15 个 fork；Linux 仓 cassotis-ime-linux 13 星（官网 https://www.yanquan.org/linux）；macOS 仓 cassotis-ime-mac 16 星（官网 https://www.yanquan.org/mac）。三仓均为 GPL-3.0，最新发行版均为 v2.7.0（Windows 发行说明时间为 2026-11-11）。发现于 WowType 公告帖评论，作者向多种桌面环境的提问者分别给出 Linux / macOS 仓库。官网基准和模型体积数字为项目方自述。评论里推荐的是 Linux 与 macOS 仓，主仓链接来自其文档互相引用。 ｜ 增量刷新 2026-12-28：★363，最近推送 2026-12-27，最新 Release v2.13.0（2026-12-25）",
       "analysis": {
         "depth": "full",
         "core_tech": "跨平台开源拼音输入法，词库由 Cassotis Lexicon 生成，候选排序在本地 CPU 上完成。Windows 版（主仓）用 Delphi 加 TSF，支持 Windows 10/11 的 64 位和 32 位程序；Linux 版用 Free Pascal 引擎，经 IBus 和 Fcitx 5 适配器接入；macOS 版同样是 Free Pascal 引擎，前端为 InputMethodKit / AppKit，面向 Apple Silicon，文档写明 macOS 14+。官网称自 v2.0.0 起改为单个约 1.5 亿参数的字符级语言模型（项目自训、随包装、量化后由外部 Host 加载），选词不联网。三仓均为 GPL-3.0，官网 yanquan.org。",
@@ -26540,7 +26540,7 @@
           "Linux / macOS 是从 Windows 引擎移植，三端体验不必视为完全一致"
         ],
         "comparison": "和 wowtype 都是开源拼音输入法，且都强调整句连打、双拼和本地习惯学习。wowtype 只做 Linux x86_64 的 fcitx5，引擎是 Rust，并带离线语音；言泉覆盖 Windows / Linux / macOS，用 Pascal/Delphi 引擎加本地语言模型，没有语音输入。言泉更接近传统桌面输入法全家桶，wowtype 更接近在 Linux 上追赶商业输入法手感。",
-        "researched_at": "2026-11-12"
+        "researched_at": "2026-12-28"
       }
     },
     {
