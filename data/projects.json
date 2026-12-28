@@ -1,14 +1,15 @@
 {
   "meta": {
-    "generated_at": "2026-12-28",
+    "generated_at": "2026-12-29",
     "timezone": "Asia/Shanghai",
-    "projects_total": 576,
+    "projects_total": 598,
     "category_counts": {
       "game": 119,
       "agent-eng": 217,
-      "llm-tools": 162,
-      "other": 74,
-      "insights": 4
+      "llm-tools": 148,
+      "voice": 36,
+      "insights": 4,
+      "other": 74
     },
     "subcategory_counts": {
       "dev-efficiency": 108,
@@ -19,16 +20,16 @@
       "reply-on-popular-post": 43,
       "bookmark": 253,
       "daily-digest": 256,
-      "user-request": 4,
+      "user-request": 26,
       "bookmark+daily-digest": 14,
       "daily-digest+reply-on-popular-post": 5,
       "user-request+bookmark": 1
     },
     "analysis_counts": {
       "full": 460,
-      "light": 116
+      "light": 138
     },
-    "analysis_updated_at": "2026-12-28"
+    "analysis_updated_at": "2026-12-29"
   },
   "projects": [
     {
@@ -15915,7 +15916,7 @@
       "id": "amphionlive",
       "name": "AmphionLive",
       "summary": "Amphion 团队开源的全双工语音交互 Agent：边听边说，可随时打断；能把较长的任务交给 Claude Code、Codex CLI、Pi 和 DeepSeek Harness，模型、训练数据和 harness 都已开源。",
-      "category": "llm-tools",
+      "category": "voice",
       "subcategory": null,
       "tags": [
         "开源",
@@ -16384,7 +16385,7 @@
       "id": "caramel-2",
       "name": "Caramel-2",
       "summary": "naklecha 发布的 11 亿参数开源文本转语音模型，在 Apple Silicon Mac 上用 MLX 离线运行：两个英语声音、六种语气，能表现犹豫、停顿、笑和呼吸。",
-      "category": "llm-tools",
+      "category": "voice",
       "subcategory": null,
       "tags": [
         "开源",
@@ -16440,7 +16441,7 @@
       "id": "cicada-知了",
       "name": "Cicada / 知了",
       "summary": "开源会议纪要与同声传译客户端，读系统声音、实时字幕与本地纪要，支持多会议平台。",
-      "category": "llm-tools",
+      "category": "voice",
       "subcategory": null,
       "tags": [
         "开源",
@@ -17006,7 +17007,7 @@
       "id": "everos-voiceprint",
       "name": "EverOS-VoicePrint",
       "summary": "端侧 3D-Speaker 声纹识别 + FunASR 转写 + EverOS 多人独立长期记忆方案。",
-      "category": "llm-tools",
+      "category": "voice",
       "subcategory": null,
       "tags": [
         "开源",
@@ -17188,7 +17189,7 @@
       "id": "realtime1-mini-thinker",
       "name": "FishAudio Realtime1-Mini-Thinker",
       "summary": "开源权重全双工端到端语音模型，支持随时打断、边听边想与情绪感知。",
-      "category": "llm-tools",
+      "category": "voice",
       "subcategory": null,
       "tags": [
         "开源",
@@ -17873,7 +17874,7 @@
       "id": "hy-simulmt",
       "name": "Hy-SimulMT",
       "summary": "腾讯开源的实时中英同传模型（流式约 3 秒延迟）。",
-      "category": "llm-tools",
+      "category": "voice",
       "subcategory": null,
       "tags": [
         "开源",
@@ -18217,7 +18218,7 @@
       "id": "irodori-tts",
       "name": "Irodori-TTS",
       "summary": "基于 Flow Matching（RF-DiT + DACVAE）的开源日语语音合成模型 v5，支持自然语言捏声线（Voice Caption）、参考音频克隆与情绪/语速风格控制。",
-      "category": "llm-tools",
+      "category": "voice",
       "subcategory": null,
       "tags": [
         "开源",
@@ -18859,7 +18860,7 @@
       "id": "liquidlilly-stack",
       "name": "LiquidLilly (LiquidLilly-stack)",
       "summary": "基于 LFM3-Audio-2B + Caramel-2 的本地全双工语音对话栈，80ms 级音频处理并支持随时打断插嘴，INT8 量化实测仅需 5.2 GiB 显存即可离线运行。",
-      "category": "llm-tools",
+      "category": "voice",
       "subcategory": null,
       "tags": [
         "开源",
@@ -20218,7 +20219,7 @@
       "id": "phonic-1-语音演示",
       "name": "Phonic-1 语音演示",
       "summary": "SwiftUI iOS 语音对话小应用示例，适合参考语音模型接入。",
-      "category": "llm-tools",
+      "category": "voice",
       "subcategory": null,
       "tags": [
         "开源",
@@ -20921,7 +20922,7 @@
       "id": "shipvoice",
       "name": "ShipVoice",
       "summary": "围绕 LiveKit 语音 Agent 的开源工具包：把来电隔离、说话人区分、记忆、知识库、向量库和业务插件做成可选组件，并可把通话接到 Cloudflare 或 Daily 的 SFU。",
-      "category": "llm-tools",
+      "category": "voice",
       "subcategory": null,
       "tags": [
         "开源",
@@ -21327,7 +21328,7 @@
       "id": "voxt-dictation",
       "name": "Voxt Dictation（SGLang 博客）",
       "summary": "SGLang 团队披露 Voxt 语音听写加速方案：将 speculative decoding 引入 ASR。",
-      "category": "llm-tools",
+      "category": "voice",
       "subcategory": null,
       "tags": [
         "语音",
@@ -21543,7 +21544,7 @@
       "id": "yogurt",
       "name": "Yogurt（FrigadeHQ）",
       "summary": "开源免费的本地 AI 会议纪要应用（Granola 替代）：不往会议里加机器人，直接录麦克风和系统声音，转写、总结和问答全部在本机完成。",
-      "category": "llm-tools",
+      "category": "voice",
       "subcategory": null,
       "tags": [
         "开源",
@@ -21723,7 +21724,7 @@
       "id": "chibi-tts",
       "name": "chibi-tts（含 chibi-yomi）",
       "summary": "仅 3.1 MB、纯浏览器离线运行的超轻量日语 24 kHz TTS（用 tiny-voca 架构蒸馏 Irodori-TTS），体积仅为 irodori-cpu 的 1/170，配套轻量日语读音/重音模块 chibi-yomi。",
-      "category": "llm-tools",
+      "category": "voice",
       "subcategory": null,
       "tags": [
         "开源",
@@ -23067,7 +23068,7 @@
       "id": "tiny-voca",
       "name": "tiny-voca",
       "summary": "从零训练的 4.5M 参数（18 MB）双音色英语 TTS 模型，含波形生成器，4 核 CPU 推理达 70 倍实时，支持 PyTorch、ONNX Runtime 与浏览器 Web 运行。",
-      "category": "llm-tools",
+      "category": "voice",
       "subcategory": null,
       "tags": [
         "开源",
@@ -26870,6 +26871,984 @@
         ],
         "comparison": "相对于追求通用可编程性的 GPU（H200/B200）和大规模 SRAM 方案（Cerebras），Taalas HC1 押注「模型定型后的极致专用化」，在成本、功耗与单用户极速响应上形成错位竞争。",
         "researched_at": "2026-12-28"
+      }
+    },
+    {
+      "id": "funasr",
+      "name": "FunASR",
+      "summary": "阿里/ModelScope 开源的全栈语音识别工具包：覆盖流式 ASR、VAD、标点恢复、说话人分离与 OpenAI 兼容服务。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "asr",
+        "流式识别",
+        "vad",
+        "中文",
+        "python",
+        "mit"
+      ],
+      "source_url": "https://github.com/modelscope/FunASR",
+      "preview_url": "https://www.funasr.com/",
+      "post_url": null,
+      "author": "ModelScope / Alibaba",
+      "models": [
+        "Paraformer",
+        "SenseVoice",
+        "FSMN-VAD"
+      ],
+      "first_seen": "2026-12-29",
+      "origin": "user-request",
+      "stars": 21499,
+      "notes": "2026-12-29 查询 GitHub API：21499 星、2222 fork，语言 Python，许可 MIT，最新推送 2026-12-28，最新 release v1.5.0 (2026-12-27)。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "Python + PyTorch/ONNX，MIT 许可。集成离线/流式 ASR、VAD、标点恢复与说话人分离流水线。",
+        "method": "模块化端到端语音识别框架，支持本地单机部署及 ONNX 导出以降低 CPU/边缘端延迟。",
+        "features": [
+          "中文与多语种离线/流式识别",
+          "内置 VAD、标点恢复与说话人分离",
+          "支持 OpenAI 兼容服务接口"
+        ],
+        "highlights": [
+          "中文识别准确率与工程生态成熟",
+          "2026-12-27 刚发 v1.5.0，维护极其活跃"
+        ],
+        "limitations": [
+          "依赖项较重，纯极简嵌入式场景通常改用 sherpa-onnx 或 SenseVoice 单独导出"
+        ],
+        "comparison": "和 sherpa-onnx、whisper.cpp 同属端侧 ASR 基建；中文管线完整性首选 FunASR，跨平台零 Python 依赖首选 sherpa-onnx。",
+        "researched_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "sensevoice",
+      "name": "SenseVoice (QwenAudio)",
+      "summary": "开源低延迟多语种语音理解模型：支持中/粤/英/日/韩 ASR、语种识别、情绪识别与音频事件检测。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "asr",
+        "中文",
+        "粤语",
+        "情绪识别",
+        "低延迟",
+        "mit"
+      ],
+      "source_url": "https://github.com/QwenAudio/SenseVoice",
+      "preview_url": "https://huggingface.co/spaces/FunAudioLLM/SenseVoice",
+      "post_url": null,
+      "author": "QwenAudio / FunAudioLLM",
+      "models": [
+        "SenseVoiceSmall"
+      ],
+      "first_seen": "2026-12-29",
+      "origin": "user-request",
+      "stars": 10016,
+      "notes": "2026-12-29 查询 GitHub API：10016 星、879 fork，语言 C，许可 MIT，最新推送 2026-12-28，最新 release v2026.12.27 (2026-12-27)。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "C/Python，MIT 许可；SenseVoiceSmall 非自回归架构，支持 ONNX/sherpa-onnx 端侧部署。",
+        "method": "通过非自回归并行解码同时输出转录文本、语种、情绪标签与掌声/笑声等音频事件。",
+        "features": [
+          "支持中、粤、英、日、韩多语种识别",
+          "同步输出语种 ID、情绪与音频事件",
+          "可接入 sherpa-onnx 做单机低延迟 CPU/端侧推理"
+        ],
+        "highlights": [
+          "中文与粤语表现突出，且自带情绪/事件标签非常适合实时 AI 助手",
+          "仓库已迁至 QwenAudio/SenseVoice 并持续发版（v2026.12.27）"
+        ],
+        "limitations": [
+          "更偏短语音/实时交互场景，超长音频通常需配合 VAD 切段使用"
+        ],
+        "comparison": "与 whisper.cpp 相比，中文/粤语推理速度与副语言标签（情绪/事件）优势明显；适合作为实时助手首选 ASR 候选。",
+        "researched_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "sherpa-onnx",
+      "name": "sherpa-onnx",
+      "summary": "基于 Next-gen Kaldi 与 ONNX Runtime 的跨平台离线语音引擎：零 Python 依赖覆盖 STT、TTS、VAD、声纹与语音增强。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "asr",
+        "tts",
+        "vad",
+        "onnx",
+        "c++",
+        "跨平台",
+        "apache-2.0"
+      ],
+      "source_url": "https://github.com/k2-fsa/sherpa-onnx",
+      "preview_url": "https://k2-fsa.github.io/sherpa/onnx/index.html",
+      "post_url": null,
+      "author": "k2-fsa",
+      "models": [
+        "SenseVoice",
+        "Paraformer",
+        "Whisper",
+        "Kokoro",
+        "Piper",
+        "Silero VAD"
+      ],
+      "first_seen": "2026-12-29",
+      "origin": "user-request",
+      "stars": 16955,
+      "notes": "2026-12-29 查询 GitHub API：16955 星、2091 fork，语言 C++，许可 Apache-2.0，最新推送 2026-12-28，最新 release asr-models-rknn (2026-12-28)。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "C++ + ONNX Runtime，Apache-2.0 许可；支持 Linux/macOS/Windows/Android/iOS/WebAssembly 与 RKNN 等 NPU。",
+        "method": "把主流开源语音模型统一转换为 ONNX 计算图并提供多语言绑定（C/C++/Python/Rust/Go/Swift/Kotlin），实现真正单机离线运行。",
+        "features": [
+          "统一托管流式/非流式 ASR、TTS、VAD、说话人分离与语音增强",
+          "支持 RKNN/CoreML/CPU/CUDA 等多种端侧后端",
+          "零 Python 运行时依赖，易于嵌入桌面与移动 App"
+        ],
+        "highlights": [
+          "单机/端侧实时 AI 助手部署兼容性最强",
+          "几乎每日迭代，持续适配最新开源 ASR/TTS 模型"
+        ],
+        "limitations": [
+          "需自行挑选并下载对应模型权重与配置参数，调优门槛略高于开箱即用 SDK"
+        ],
+        "comparison": "如果要在 Mac/PC/手机/嵌入式上统一落地 SenseVoice + Kokoro/Piper + Silero VAD，sherpa-onnx 是最稳的底座。",
+        "researched_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "whisper-cpp",
+      "name": "whisper.cpp",
+      "summary": "OpenAI Whisper 的纯 C/C++ 高性能移植版：零依赖单机运行，支持 Apple Silicon Metal/CoreML 与量化。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "asr",
+        "whisper",
+        "c++",
+        "metal",
+        "量化",
+        "mit"
+      ],
+      "source_url": "https://github.com/ggml-org/whisper.cpp",
+      "preview_url": null,
+      "post_url": null,
+      "author": "ggml-org",
+      "models": [
+        "Whisper (tiny/base/small/medium/large-v3-turbo)"
+      ],
+      "first_seen": "2026-12-29",
+      "origin": "user-request",
+      "stars": 56546,
+      "notes": "2026-12-29 查询 GitHub API：56546 星、6478 fork，语言 C++，许可 MIT，最新推送 2026-12-11，最新 release v1.9.6 (2026-11-23)。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "C/C++（ggml），MIT 许可；支持 Apple Silicon Metal/Accelerate、CoreML、CUDA、Vulkan 与量化权重。",
+        "method": "使用 ggml 张量库与整型量化在纯 C/C++ 环境下完成 Whisper 编码器-解码器推理，免除 Python/PyTorch 依赖。",
+        "features": [
+          "支持 tiny 到 large-v3-turbo 全系列及 Q4/Q5/Q8 量化",
+          "Mac Apple Silicon 可直走 Metal/CoreML 加速",
+          "内置流式麦克风示例与 HTTP Server 模式"
+        ],
+        "highlights": [
+          "社区最成熟、部署门槛最低的跨平台离线 ASR 方案",
+          "5.6 万+ 星标，生态绑定极其丰富"
+        ],
+        "limitations": [
+          "自回归架构在短句实时首字延迟（TTFA）和中文准确率上通常逊于非自回归 SenseVoice/Paraformer"
+        ],
+        "comparison": "多语种通用性与生态成熟度第一；Mac-Studio 本地实时转写建议直接测 large-v3-turbo 量化版 vs SenseVoice。",
+        "researched_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "faster-whisper",
+      "name": "faster-whisper",
+      "summary": "基于 CTranslate2 的 Whisper 加速推理库：支持 FP16/INT8 量化，适合单卡 GPU 或 CPU 批处理与实时转写。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "asr",
+        "whisper",
+        "ctranslate2",
+        "int8",
+        "python",
+        "mit"
+      ],
+      "source_url": "https://github.com/SYSTRAN/faster-whisper",
+      "preview_url": null,
+      "post_url": null,
+      "author": "SYSTRAN",
+      "models": [
+        "Whisper (含 large-v3 / turbo)"
+      ],
+      "first_seen": "2026-12-29",
+      "origin": "user-request",
+      "stars": 27909,
+      "notes": "2026-12-29 查询 GitHub API：27909 星、2486 fork，语言 Python，许可 MIT，最新推送 2026-12-21，最新 release v1.2.1 (2025-10-31)。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "Python + CTranslate2，MIT 许可；支持 CUDA FP16/INT8 与 CPU INT8。",
+        "method": "将 Hugging Face Whisper 权重转换至 CTranslate2 引擎，通过算子融合与低比特量化显著减少显存占用与推理耗时。",
+        "features": [
+          "支持 INT8/FP16 量化，单卡 T4/消费级 GPU 即可流畅运行",
+          "可配合内置 Silero VAD 过滤静音减少幻觉",
+          "广泛被语音助手与会议纪要应用作为后端"
+        ],
+        "highlights": [
+          "Python 生态下 Colab/Linux GPU 测试 Whisper 最省心的基准实现"
+        ],
+        "limitations": [
+          "不支持 Apple Silicon Metal 原生加速（Mac 端推荐 whisper.cpp 或 mlx-whisper）"
+        ],
+        "comparison": "Colab T4 / Linux GPU 基准首选 faster-whisper；Mac-Studio 本机首选 whisper.cpp 或 mlx。",
+        "researched_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "moonshine",
+      "name": "Moonshine",
+      "summary": "面向实时语音 Agent 的超低延迟端侧语音引擎：变长编码减少冗余计算，覆盖 STT、意图识别与 TTS。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "asr",
+        "低延迟",
+        "端侧",
+        "c++",
+        "语音agent"
+      ],
+      "source_url": "https://github.com/moonshine-ai/moonshine",
+      "preview_url": "https://moonshine.ai",
+      "post_url": null,
+      "author": "Moonshine AI",
+      "models": [
+        "Moonshine"
+      ],
+      "first_seen": "2026-12-29",
+      "origin": "user-request",
+      "stars": 11791,
+      "notes": "2026-12-29 查询 GitHub API：11791 星、684 fork，语言 C++，许可 NOASSERTION，最新推送 2026-11-10，最新 release v0.1.6 (2026-11-06)。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "C++ / ONNX / Python，仓库 license 显示 NOASSERTION（接入前请核对最新协议文本）。",
+        "method": "针对短语音对话优化的可变长度编码架构，避免 Whisper 固定 30 秒补齐带来的无效算力开销。",
+        "features": [
+          "极低延迟端侧语音转文字",
+          "扩展覆盖意图识别与轻量 TTS",
+          "适合无 GPU 或低算力端侧设备"
+        ],
+        "highlights": [
+          "专为语音对话 Turn 设计的变长输入思路非常贴合实时 AI 助手"
+        ],
+        "limitations": [
+          "英文生态最强，中文表现与生态不如 SenseVoice/Paraformer 成熟"
+        ],
+        "comparison": "纯英文极低延迟端侧场景重点对比对象；中英混说场景需与 SenseVoice 实测对比。",
+        "researched_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "fireredasr",
+      "name": "FireRedASR",
+      "summary": "小红书开源的工业级普通话、中文方言与英语 ASR 模型。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "asr",
+        "中文",
+        "方言",
+        "apache-2.0"
+      ],
+      "source_url": "https://github.com/FireRedTeam/FireRedASR",
+      "preview_url": null,
+      "post_url": null,
+      "author": "FireRedTeam",
+      "models": [
+        "FireRedASR"
+      ],
+      "first_seen": "2026-12-29",
+      "origin": "user-request",
+      "stars": 2024,
+      "notes": "2026-12-29 查询 GitHub API：2024 星、169 fork，语言 Python，许可 Apache-2.0，最新推送 2026-02-25，最新 release -。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "Python，Apache-2.0 许可。",
+        "method": "工业级开源语音识别模型，针对中文普通话、多方言及中英混合场景优化。",
+        "features": [
+          "支持中文普通话、多方言与英语识别",
+          "聚焦公开中文 ASR 榜单高准确率"
+        ],
+        "highlights": [
+          "在需要极致中文/方言识别精度时可作为高精对照基线"
+        ],
+        "limitations": [
+          "仓库最新推送停留在 2026-02，且偏 GPU 推理，端侧超低算力部署不如 SenseVoiceSmall 轻巧"
+        ],
+        "comparison": "可与 SenseVoice / FunASR 在 Colab 上做中文准确率与延迟对照。",
+        "researched_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "kokoro",
+      "name": "Kokoro-82M",
+      "summary": "仅 82M 参数的开源 Apache-2.0 轻量 TTS：音质自然、极低算力单机实时运行，支持多语种与 ONNX。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "tts",
+        "轻量",
+        "82m",
+        "cpu",
+        "onnx",
+        "apache-2.0"
+      ],
+      "source_url": "https://github.com/hexgrad/kokoro",
+      "preview_url": "https://hf.co/hexgrad/Kokoro-82M",
+      "post_url": null,
+      "author": "hexgrad",
+      "models": [
+        "Kokoro-82M"
+      ],
+      "first_seen": "2026-12-29",
+      "origin": "user-request",
+      "stars": 11151,
+      "notes": "2026-12-29 查询 GitHub API：11151 星、1305 fork，语言 JavaScript，许可 Apache-2.0，最新推送 2025-08-06，最新 release -。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "JS/Python/ONNX，Apache-2.0 许可；模型仅 82M 参数，CPU 与消费级端侧均可实时合成。",
+        "method": "精简高效的声音合成架构，在极小参数量下保持高自然度，已广泛被 sherpa-onnx/Transformers.js/MLX 社区封装。",
+        "features": [
+          "82M 参数超低内存与算力占用",
+          "支持多语种与多音色（英文尤佳，亦支持中文生态）",
+          "可走 CPU/ONNX/WebGPU/MLX 端侧离线运行"
+        ],
+        "highlights": [
+          "当前轻量单机 TTS 综合性价比标杆，Apache-2.0 对商业友好"
+        ],
+        "limitations": [
+          "上游主仓推送停留于 2025-08，但不影响社区 ONNX/sherpa-onnx 长期复用；中文情感表现逊于大模型 TTS"
+        ],
+        "comparison": "实时 AI 助手低算力 TTS 首测候选：与 Piper 拼速度和体积，与 CosyVoice/VoxCPM 拼中文自然度。",
+        "researched_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "piper",
+      "name": "Piper (OHF-Voice/piper1-gpl)",
+      "summary": "极速本地神经 TTS 引擎：纯 C++ / ONNX Runtime，在树莓派和普通 CPU 上即可超实时离线合成。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "tts",
+        "轻量",
+        "c++",
+        "onnx",
+        "cpu",
+        "gpl-3.0"
+      ],
+      "source_url": "https://github.com/OHF-Voice/piper1-gpl",
+      "preview_url": null,
+      "post_url": null,
+      "author": "Open Home Foundation",
+      "models": [
+        "Piper VITS voices"
+      ],
+      "first_seen": "2026-12-29",
+      "origin": "user-request",
+      "stars": 6786,
+      "notes": "2026-12-29 查询 GitHub API：6786 星、733 fork，语言 C++，许可 GPL-3.0，最新推送 2026-12-28，最新 release v1.9.2 (2026-12-15)。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "C++ + ONNX Runtime，GPL-3.0 许可（注意传染性限制）。",
+        "method": "面向低功耗硬件优化的轻量 VITS 声学模型 + ONNX 推理管道。",
+        "features": [
+          "极低延迟纯 CPU 本地运行",
+          "丰富预训练多语种音色",
+          "Home Assistant 等本地智能家居生态事实标准"
+        ],
+        "highlights": [
+          "活跃维护中（2026-12-15 发 v1.9.2），在 CPU/边缘盒子上几乎无敌快"
+        ],
+        "limitations": [
+          "GPL-3.0 协议对闭源商用不友好；音色自然度与韵律表现弱于 Kokoro/VoxCPM/IndexTTS"
+        ],
+        "comparison": "纯本地超低算力极限延迟基线；需注意 GPL-3.0 合规要求。",
+        "researched_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "f5-tts",
+      "name": "F5-TTS",
+      "summary": "基于 Flow Matching 的高质量零样本语音合成与声音克隆模型。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "tts",
+        "声音克隆",
+        "flow-matching",
+        "中英",
+        "mit"
+      ],
+      "source_url": "https://github.com/SWivid/F5-TTS",
+      "preview_url": "https://arxiv.org/abs/2410.06885",
+      "post_url": null,
+      "author": "SWivid",
+      "models": [
+        "F5-TTS"
+      ],
+      "first_seen": "2026-12-29",
+      "origin": "user-request",
+      "stars": 15834,
+      "notes": "2026-12-29 查询 GitHub API：15834 星、2337 fork，语言 Python，许可 MIT，最新推送 2026-12-26，最新 release 1.2.1 (2026-12-24)。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "Python + PyTorch，MIT 许可；支持零样本中英参考音频克隆。",
+        "method": "非自回归扩散/流匹配框架（Diffusion Transformer + Sway Sampling），无需复杂文本对齐器即可合成流畅自然语音。",
+        "features": [
+          "零样本高质量声音克隆",
+          "中英双语自然流畅",
+          "2026-12-24 发布 1.2.1，持续活跃"
+        ],
+        "highlights": [
+          "MIT 许可友好、开源声音克隆效果稳健"
+        ],
+        "limitations": [
+          "实时首包延迟（TTFA）和算力需求高于 Kokoro/Piper，更适合 GPU（如 T4/Apple Silicon）而非纯低端 CPU"
+        ],
+        "comparison": "GPU 单机零样本克隆主力候选，与 CosyVoice、IndexTTS、VoxCPM 同台评测。",
+        "researched_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "cosyvoice",
+      "name": "CosyVoice (QwenAudio)",
+      "summary": "阿里/QwenAudio 开源的多语种语音生成大模型：支持零样本克隆、情感/方言控制与流式低延迟合成。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "tts",
+        "中文",
+        "流式合成",
+        "声音克隆",
+        "apache-2.0"
+      ],
+      "source_url": "https://github.com/QwenAudio/CosyVoice",
+      "preview_url": "https://funaudiollm.github.io/cosyvoice3",
+      "post_url": null,
+      "author": "QwenAudio / FunAudioLLM",
+      "models": [
+        "CosyVoice2",
+        "CosyVoice3"
+      ],
+      "first_seen": "2026-12-29",
+      "origin": "user-request",
+      "stars": 25036,
+      "notes": "2026-12-29 查询 GitHub API：25036 星、2895 fork，语言 Python，许可 Apache-2.0，最新推送 2026-12-11，最新 release -。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "Python + PyTorch/vLLM/TensorRT，Apache-2.0 许可。",
+        "method": "提供推理、训练与流式部署全栈能力，支持多语种、跨语种零样本克隆及指令式韵律控制。",
+        "features": [
+          "中文与方言自然度极高",
+          "原生支持流式低延迟输出",
+          "全栈开源（Apache-2.0）"
+        ],
+        "highlights": [
+          "中文实时 AI 助手高音质路线首选之一，2.5 万+ 星标"
+        ],
+        "limitations": [
+          "相对 Kokoro/Piper 显存和算力需求明显更高，通常需 GPU 运行"
+        ],
+        "comparison": "在 Colab T4 上重点测其流式 TTFA 和中文韵律，对照 VoxCPM2 与 IndexTTS v2.5。",
+        "researched_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "melotts",
+      "name": "MeloTTS",
+      "summary": "MyShell 开源的多语种轻量 TTS 库：纯 CPU 即可实时合成中/英/日/韩/法/西语。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "tts",
+        "轻量",
+        "cpu",
+        "中英",
+        "mit"
+      ],
+      "source_url": "https://github.com/myshell-ai/MeloTTS",
+      "preview_url": null,
+      "post_url": null,
+      "author": "MyShell.ai",
+      "models": [
+        "MeloTTS"
+      ],
+      "first_seen": "2026-12-29",
+      "origin": "user-request",
+      "stars": 7759,
+      "notes": "2026-12-29 查询 GitHub API：7759 星、1080 fork，语言 Python，许可 MIT，最新推送 2024-12-24，最新 release v0.1.2 (2024-03-01)。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "Python，MIT 许可；支持中英混合与 CPU 实时推理。",
+        "method": "精简多语种端到端 TTS 架构，面向单机 CPU 友好部署。",
+        "features": [
+          "支持英、中、日、韩、法、西多语种",
+          "普通 CPU 可实时合成",
+          "MIT 许可便于商用集成"
+        ],
+        "highlights": [
+          "老牌轻量中文友好 MIT TTS，上手简单"
+        ],
+        "limitations": [
+          "仓库已久未更新（最新推送 2024-12），整体音质与自然度已逐渐被 Kokoro/KittenTTS 等新秀追赶或超越"
+        ],
+        "comparison": "可作为轻量 CPU 中文 TTS 历史对照基线。",
+        "researched_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "index-tts",
+      "name": "IndexTTS",
+      "summary": "工业级可控高效零样本语音合成系统（v2.5.0），兼顾表现力、情感向量控制与音色克隆。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "tts",
+        "中文",
+        "声音克隆",
+        "情感控制"
+      ],
+      "source_url": "https://github.com/index-tts/index-tts",
+      "preview_url": null,
+      "post_url": null,
+      "author": "index-tts",
+      "models": [
+        "IndexTTS-2",
+        "IndexTTS-2.5"
+      ],
+      "first_seen": "2026-12-29",
+      "origin": "user-request",
+      "stars": 25705,
+      "notes": "2026-12-29 查询 GitHub API：25705 星、2986 fork，语言 Python，许可 NOASSERTION，最新推送 2026-09-29，最新 release v2.5.0 (2026-08-13)。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "Python + PyTorch，仓库 license 显示 NOASSERTION（商用前请核查协议）。",
+        "method": "可控零样本 TTS 系统，支持细粒度情感与韵律控制及高质量播客级表达。",
+        "features": [
+          "零样本声音克隆",
+          "多维度情感与表现力控制",
+          "中文播客与长文本表现出色"
+        ],
+        "highlights": [
+          "2.5 万+ 星标，最新 v2.5.0，中文表现力处于开源第一梯队"
+        ],
+        "limitations": [
+          "更偏 L4/消费级独显部署，低算力单机实时 TTFA 需与轻量模型拉开来看"
+        ],
+        "comparison": "与 VoxCPM2、CosyVoice 同属高表现力大模型 TTS 梯队。",
+        "researched_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "voxcpm",
+      "name": "VoxCPM (VoxCPM2)",
+      "summary": "OpenBMB 开源的无分词器（Tokenizer-Free）多语种 TTS（2.0.3）：高拟真克隆与创意声线设计。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "tts",
+        "中文",
+        "声音克隆",
+        "多语种",
+        "apache-2.0"
+      ],
+      "source_url": "https://github.com/OpenBMB/VoxCPM",
+      "preview_url": "https://voxcpm.com",
+      "post_url": null,
+      "author": "OpenBMB",
+      "models": [
+        "VoxCPM2"
+      ],
+      "first_seen": "2026-12-29",
+      "origin": "user-request",
+      "stars": 45168,
+      "notes": "2026-12-29 查询 GitHub API：45168 星、5149 fork，语言 Python，许可 Apache-2.0，最新推送 2026-11-09，最新 release 2.0.3 (2026-05-11)。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "Python + PyTorch，Apache-2.0 许可。",
+        "method": "无离散音频分词器（Tokenizer-Free）连续表示生成架构，减少量化损失并提升自然度与保真度。",
+        "features": [
+          "多语种自然语音生成",
+          "创意声线设计（Voice Design）",
+          "高拟真零样本克隆"
+        ],
+        "highlights": [
+          "4.5 万+ 星标、Apache-2.0 许可，是当前热度最高的开源高质量 TTS 之一"
+        ],
+        "limitations": [
+          "模型体量大于 82M 级轻量方案，需 GPU 支撑流畅实时对话"
+        ],
+        "comparison": "与 IndexTTS v2.5、CosyVoice 并列为 Colab 高音质中文 TTS 必测三强。",
+        "researched_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "spark-tts",
+      "name": "Spark-TTS",
+      "summary": "基于单一 LLM 架构的高效开源语音合成与克隆推理框架（Apache-2.0）。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "tts",
+        "声音克隆",
+        "apache-2.0"
+      ],
+      "source_url": "https://github.com/SparkAudio/Spark-TTS",
+      "preview_url": null,
+      "post_url": null,
+      "author": "SparkAudio",
+      "models": [
+        "Spark-TTS"
+      ],
+      "first_seen": "2026-12-29",
+      "origin": "user-request",
+      "stars": 10962,
+      "notes": "2026-12-29 查询 GitHub API：10962 星、1149 fork，语言 Python，许可 Apache-2.0，最新推送 2025-04-09，最新 release -。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "Python + PyTorch，Apache-2.0 许可。",
+        "method": "简化传统声学解码链路，基于双向量化编码与 LLM 统一生成。",
+        "features": [
+          "零样本克隆与声线属性控制",
+          "Apache-2.0 开源许可"
+        ],
+        "highlights": [
+          "架构简洁清晰，研究与微调门槛低"
+        ],
+        "limitations": [
+          "仓库最新推送停留于 2025-04，活跃度不及 VoxCPM/F5-TTS/CosyVoice"
+        ],
+        "comparison": "可作为 LLM 驱动 TTS 架构对比参考。",
+        "researched_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "chattts",
+      "name": "ChatTTS",
+      "summary": "面向日常对话场景优化的生成式语音模型：自然支持笑声、停顿等口语韵律（AGPL-3.0）。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "tts",
+        "中文",
+        "对话",
+        "agpl-3.0"
+      ],
+      "source_url": "https://github.com/2noise/ChatTTS",
+      "preview_url": "https://2noise.com",
+      "post_url": null,
+      "author": "2noise",
+      "models": [
+        "ChatTTS"
+      ],
+      "first_seen": "2026-12-29",
+      "origin": "user-request",
+      "stars": 40229,
+      "notes": "2026-12-29 查询 GitHub API：40229 星、4255 fork，语言 Python，许可 AGPL-3.0，最新推送 2026-04-10，最新 release v0.2.5 (2026-04-10)。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "Python + PyTorch，AGPL-3.0 许可。",
+        "method": "专为口语对话韵律训练，支持细粒度笑声、停顿与口语化语气控制。",
+        "features": [
+          "日常对话感与口语停顿非常自然",
+          "中英文兼顾，4 万+ 星标生态丰富"
+        ],
+        "highlights": [
+          "在模拟真人聊天副语言（笑、停顿）方面很有代表性"
+        ],
+        "limitations": [
+          "AGPL-3.0 对闭源商业产品不友好；推理稳定性与可控性有时弱于新版 IndexTTS/VoxCPM"
+        ],
+        "comparison": "对话风语音合成标杆，但新项目选型需重点评估协议与更新频率。",
+        "researched_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "kittentts",
+      "name": "KittenTTS",
+      "summary": "KittenML 开源的新兴前沿轻量 TTS & ASR 方案（Apache-2.0，1.7 万+ 星标）。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "tts",
+        "asr",
+        "轻量",
+        "apache-2.0"
+      ],
+      "source_url": "https://github.com/KittenML/KittenTTS",
+      "preview_url": null,
+      "post_url": null,
+      "author": "KittenML",
+      "models": [
+        "KittenTTS"
+      ],
+      "first_seen": "2026-12-29",
+      "origin": "user-request",
+      "stars": 17348,
+      "notes": "2026-12-29 查询 GitHub API：17348 星、1101 fork，语言 Python，许可 Apache-2.0，最新推送 2026-12-14，最新 release 0.8.1 (2026-02-24)。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "Python，Apache-2.0 许可；聚焦轻量化与低算力端侧前沿 TTS/ASR。",
+        "method": "主打极简接入与低资源占用的端侧语音合成/识别工具包。",
+        "features": [
+          "Apache-2.0 友好许可",
+          "2026-12 仍保持活跃更新",
+          "1.7 万+ 星标的高关注度新星"
+        ],
+        "highlights": [
+          "非常值得和 Kokoro-82M 在 Colab 上同台实测延迟、显存与音质"
+        ],
+        "limitations": [
+          "本次为 light 级元数据收录，具体模型体积与中文效果待实际跑分核验"
+        ],
+        "comparison": "低算力 TTS 必测黑马：建议与 Kokoro-82M、Piper 正面对比。",
+        "researched_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "edge-tts",
+      "name": "edge-tts（云端对照基准）",
+      "summary": "免 API Key 调用微软 Edge 在线神经语音的 Python/CLI 工具（注意：非本地离线，仅作云端音质/延迟对照）。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "tts",
+        "云端对照",
+        "中英",
+        "cli"
+      ],
+      "source_url": "https://github.com/rany2/edge-tts",
+      "preview_url": "https://pypi.org/project/edge-tts/",
+      "post_url": null,
+      "author": "rany2",
+      "models": [
+        "Microsoft Edge Neural TTS (cloud)"
+      ],
+      "first_seen": "2026-12-29",
+      "origin": "user-request",
+      "stars": 13013,
+      "notes": "2026-12-29 查询 GitHub API：13013 星、1296 fork，语言 Python，许可 NOASSERTION，最新推送 2026-12-27，最新 release 7.4.3 (2026-12-26)。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "Python CLI/库；依赖公网访问微软 Edge 在线服务（非端侧离线部署）。",
+        "method": "封装微软 Edge 朗读接口输出 MP3 与 SRT 字幕，零本地算力消耗。",
+        "features": [
+          "零算力零显卡成本",
+          "中英神经音色成熟稳定",
+          "支持导出 SRT 字幕"
+        ],
+        "highlights": [
+          "适合作为单机本地 TTS 评测时的免费云端音质/延迟参考线"
+        ],
+        "limitations": [
+          "并非真正本地离线方案，存在联网延迟、隐私、限流及服务条款变动风险，不宜作为核心离线底座"
+        ],
+        "comparison": "与所有单机 TTS 的本质区别在于它走云端；只建议做开发原型与音质基准对照。",
+        "researched_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "silero-vad",
+      "name": "Silero VAD",
+      "summary": "企业级轻量语音活动检测（VAD）模型：极低算力毫秒级切分人声，支持 ONNX 与单机 CPU。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "vad",
+        "轻量",
+        "onnx",
+        "cpu",
+        "mit"
+      ],
+      "source_url": "https://github.com/snakers4/silero-vad",
+      "preview_url": null,
+      "post_url": null,
+      "author": "Silero",
+      "models": [
+        "Silero VAD v6.3"
+      ],
+      "first_seen": "2026-12-29",
+      "origin": "user-request",
+      "stars": 11016,
+      "notes": "2026-12-29 查询 GitHub API：11016 星、950 fork，语言 Python，许可 MIT，最新推送 2026-11-26，最新 release v6.3 (2026-11-23)。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "Python / ONNX / PyTorch，MIT 许可；体积仅数 MB，单核 CPU 毫秒级运行。",
+        "method": "预训练轻量神经网络 VAD，实时输出每帧语音概率以驱动 ASR 触发、端点检测与打断（barge-in）。",
+        "features": [
+          "极低内存与 CPU 占用",
+          "支持 ONNX/C++/Rust/sherpa-onnx 跨平台嵌入",
+          "2026-11-23 发布 v6.3"
+        ],
+        "highlights": [
+          "实时 AI 助手流水线最稳妥、最通用的默认 VAD 组件"
+        ],
+        "limitations": [
+          "仅做语音能量/存在性检测，不做语义级话轮结束（Turn-taking）判断，复杂插嘴场景可搭配 Smart-Turn"
+        ],
+        "comparison": "与 TEN-VAD 正面对比误触率与延迟；常与 Smart-Turn 组合用于实时打断。",
+        "researched_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "ten-vad",
+      "name": "TEN-VAD",
+      "summary": "TEN 开源的高性能超低延迟轻量 C/ONNX 语音活动检测器（VAD）。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "vad",
+        "c",
+        "onnx",
+        "低延迟",
+        "轻量"
+      ],
+      "source_url": "https://github.com/TEN-framework/ten-vad",
+      "preview_url": "https://huggingface.co/TEN-framework/ten-vad",
+      "post_url": null,
+      "author": "TEN-framework",
+      "models": [
+        "TEN-VAD v1.0"
+      ],
+      "first_seen": "2026-12-29",
+      "origin": "user-request",
+      "stars": 2344,
+      "notes": "2026-12-29 查询 GitHub API：2344 星、187 fork，语言 C，许可 NOASSERTION，最新推送 2026-12-07，最新 release v1.0-ONNX (2025-07-11)。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "C + ONNX，仓库 license 显示 NOASSERTION（商用前请核查）。",
+        "method": "面向实时对话 Agent 优化的轻量低延迟语音端点检测模型。",
+        "features": [
+          "C/ONNX 原生部署，极低延迟",
+          "轻量级体积适合嵌入式与桌面端",
+          "2026-12-07 仍在活跃更新"
+        ],
+        "highlights": [
+          "实时性面向全双工对话优化，是 Silero VAD 之外最重要的轻量备选"
+        ],
+        "limitations": [
+          "社区生态广度暂不如 Silero VAD，需核对许可证细则"
+        ],
+        "comparison": "与 Silero VAD 一起纳入实时助手语音链路延迟/误触发对比。",
+        "researched_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "pipecat",
+      "name": "Pipecat",
+      "summary": "Daily 与社区维护的开源实时语音/多模态 Agent 编排框架：打通 VAD、ASR、LLM、TTS 与打断流水线。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "语音管线",
+        "全双工",
+        "打断",
+        "python",
+        "bsd-2-clause"
+      ],
+      "source_url": "https://github.com/pipecat-ai/pipecat",
+      "preview_url": "https://pipecat.ai",
+      "post_url": null,
+      "author": "Daily / pipecat-ai",
+      "models": [
+        "可插拔 ASR/TTS/VAD/LLM"
+      ],
+      "first_seen": "2026-12-29",
+      "origin": "user-request",
+      "stars": 18247,
+      "notes": "2026-12-29 查询 GitHub API：18247 星、3528 fork，语言 Python，许可 BSD-2-Clause，最新推送 2026-12-28，最新 release v1.19.0 (2026-12-18)。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "Python，BSD-2-Clause 许可；支持 WebRTC/LiveKit/Daily/本地音频传输。",
+        "method": "基于异步帧管道（Frame Pipeline）抽象，把音频输入、VAD、Turn-taking、ASR、LLM 流式输出与 TTS 合成无缝串成低延迟双向回路。",
+        "features": [
+          "开箱支持插话打断（barge-in）、上下文管理与多种传输协议",
+          "可灵活接入本地 Faster-Whisper / Kokoro / Silero VAD / Smart-Turn",
+          "1.8 万+ 星标，2026-12-18 发 v1.19.0"
+        ],
+        "highlights": [
+          "搭建实时单机语音 AI 助手的成熟胶水层框架，避免重复造音频管道轮子"
+        ],
+        "limitations": [
+          "完整功能依赖 Python 异步生态，极致轻量桌面端可参考其管线思想用 Rust/C++ 重写"
+        ],
+        "comparison": "与库内 shipvoice（偏 LiveKit 扩展）互补；Pipecat 是更通用的开源实时语音 Agent 编排标准。",
+        "researched_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "smart-turn",
+      "name": "Smart-Turn (Pipecat)",
+      "summary": "开源语义级话轮检测（Turn-taking）模型：判断用户是短暂思考停顿还是真的说完了。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "turn-taking",
+        "vad",
+        "全双工",
+        "打断",
+        "bsd-2-clause"
+      ],
+      "source_url": "https://github.com/pipecat-ai/smart-turn",
+      "preview_url": null,
+      "post_url": null,
+      "author": "Daily / pipecat-ai",
+      "models": [
+        "Smart-Turn"
+      ],
+      "first_seen": "2026-12-29",
+      "origin": "user-request",
+      "stars": 1745,
+      "notes": "2026-12-29 查询 GitHub API：1745 星、118 fork，语言 Python，许可 BSD-2-Clause，最新推送 2026-11-09，最新 release -。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "Python / ONNX，BSD-2-Clause 许可。",
+        "method": "结合声学/语义特征判断用户停顿是否为话轮结束（End-of-Turn），降低 AI 助手过早抢话或反应迟钝的问题。",
+        "features": [
+          "弥补传统能量/VAD 无法区分停顿思考和说完话的短板",
+          "可直接挂载进 Pipecat 与自定义语音管线"
+        ],
+        "highlights": [
+          "显著提升实时语音助手自然对话体感的轻量关键组件"
+        ],
+        "limitations": [
+          "跨语种（尤其纯中文口语）准确率建议在本地实测验证"
+        ],
+        "comparison": "与 Silero VAD / TEN-VAD 互补：VAD 管有没有人声，Smart-Turn 管对方说完没。",
+        "researched_at": "2026-12-29"
       }
     }
   ]
