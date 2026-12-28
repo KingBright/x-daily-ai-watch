@@ -2,13 +2,13 @@
   "meta": {
     "generated_at": "2026-12-28",
     "timezone": "Asia/Shanghai",
-    "projects_total": 573,
+    "projects_total": 576,
     "category_counts": {
       "game": 119,
       "agent-eng": 217,
-      "llm-tools": 160,
-      "insights": 3,
-      "other": 74
+      "llm-tools": 162,
+      "other": 74,
+      "insights": 4
     },
     "subcategory_counts": {
       "dev-efficiency": 108,
@@ -17,7 +17,7 @@
     },
     "origin_counts": {
       "reply-on-popular-post": 43,
-      "bookmark": 250,
+      "bookmark": 253,
       "daily-digest": 256,
       "user-request": 4,
       "bookmark+daily-digest": 14,
@@ -25,7 +25,7 @@
       "user-request+bookmark": 1
     },
     "analysis_counts": {
-      "full": 457,
+      "full": 460,
       "light": 116
     },
     "analysis_updated_at": "2026-12-28"
@@ -26727,6 +26727,148 @@
           "跨文案/设计/网站的视觉与口径一致性在多组并行时容易漂移，仍需要强品牌规范文件兜底"
         ],
         "comparison": "可与 insight-0xapexai-grokbot-6-agent-team（日常 6 角色架构）以及库内社媒自动化发布工具结合参考：自动化负责“备齐到发射台”，人工只负责“按点火键”。",
+        "researched_at": "2026-12-28"
+      }
+    },
+    {
+      "id": "housemind",
+      "name": "HouseMind（CVPR 2026）",
+      "summary": "清华与 UC Berkeley 联合提出的建筑户型多模态框架：用 VQ-VAE 将轮廓与房间实例离散化为空间符号，统一实现户型理解、生成与编辑。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "多模态",
+        "VQ-VAE",
+        "建筑设计",
+        "CVPR-2026",
+        "空间推理",
+        "可本地部署"
+      ],
+      "source_url": null,
+      "preview_url": "https://housemind.github.io/",
+      "post_url": "https://arxiv.org/abs/2603.11640",
+      "author": "Sizhong Qin, Ramon Elias Weber, Xinzheng Lu（清华大学 / UC Berkeley）",
+      "models": [
+        "Qwen3-30B-A3B"
+      ],
+      "first_seen": "2026-06-06",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "2026-12-28 微信收藏历史回溯收录（原收藏日期 2026-06-06），已核验官方项目页与 arXiv:2603.11640（CVPR 2026 Accepted）；项目页标注 Code (Soon)。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "通过条件化 VQ-VAE 将连续的建筑平面轮廓与单个房间实例离散化为可解释的空间序列，衔接几何布局与 LLM 符号推理。",
+        "method": "构建含 76,122 训练 / 2,308 验证 / 2,308 测试样本的统一基准，经嵌入初始化、多模态对齐与指令微调三阶段训练，支持自然语言指令驱动的理解、生成与结构编辑。",
+        "features": [
+          "统一理解、生成与编辑三大户型任务的共享词汇表",
+          "基于轮廓与房间实例的层次化空间离散化表示",
+          "轻量 VQ-VAE + LLM 架构，支持本地高效推理",
+          "提供几何与图拓扑双维评估基准（Node F1 0.998，GED 0.467）"
+        ],
+        "highlights": [
+          "CVPR 2026 录用，清华与 UC Berkeley 联合开源基准与项目页",
+          "相比纯扩散方法显著提升拓扑可控性与编辑一致性",
+          "兼顾像素级几何指标（IoU/SSIM/FID）与图结构指标（Node F1/GED）"
+        ],
+        "limitations": [
+          "截至核验时官方项目页仍标注 Code (Soon)，完整代码尚未公开",
+          "聚焦二维建筑平面图，未直接覆盖三维结构与施工规范校验"
+        ],
+        "comparison": "相较于直接生成图像的扩散方案，HouseMind 用离散空间符号桥接几何约束与语言推理，更适合需要精准增删改房间的建筑辅助设计场景。",
+        "researched_at": "2026-12-28"
+      }
+    },
+    {
+      "id": "karpathy-jobs",
+      "name": "US Job Market Visualizer（karpathy/jobs）",
+      "summary": "Andrej Karpathy 开源的美国 342 类职业 AI 暴露度可视化分析工具：抓取 BLS 职业手册并用大模型给出 0-10 评分、理由与交互式树图。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "可视化",
+        "AI影响分析",
+        "数据集",
+        "树图",
+        "BLS"
+      ],
+      "source_url": "https://github.com/karpathy/jobs",
+      "preview_url": "https://karpathy.ai/jobs",
+      "post_url": "https://github.com/karpathy/jobs",
+      "author": "Andrej Karpathy（@karpathy）",
+      "models": [
+        "Gemini Flash"
+      ],
+      "first_seen": "2026-03-16",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "2026-12-28 微信收藏历史回溯收录（原收藏公众号文章日期 2026-03-16，APPSO 转引分析），已核验 GitHub 仓库与 karpathy.ai/jobs 在线演示。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "从美国劳工统计局（BLS）Occupational Outlook Handbook 抓取 342 类职业描述并转为结构化 Markdown/CSV/JSON，再由 LLM 按统一评分量表输出 0–10 的 AI 暴露度评分及理由。",
+        "method": "包含 scrape/parse/process/score/build_site_data 完整数据管线，产出静态交互式 Treemap（面积代表就业规模，颜色代表 AI 暴露度），全美平均分 5.3/10。",
+        "features": [
+          "覆盖 342 类职业的薪资、学历、就业规模与增长预测数据集",
+          "每个职业附带 0–10 AI 暴露度评分与可审查文字理由",
+          "静态交互式树图可视化页面（karpathy.ai/jobs）",
+          "完整可复现 Python 管线与单文件汇总 prompt.md"
+        ],
+        "highlights": [
+          "开源透明、方法论简洁，方便自行 fork 修改评分提示词",
+          "明确区分「AI 暴露/重塑」与「岗位消失」，强调需求弹性与物理世界壁垒"
+        ],
+        "limitations": [
+          "仓库说明明确标注仅为研究探索工具，非严谨经济学出版物",
+          "评分基于 LLM 粗略估算，未纳入监管壁垒、潜在需求与社会偏好"
+        ],
+        "comparison": "相比闭源咨询机构的 AI 就业报告，karpathy/jobs 提供全量原始页面、可审计的逐职业打分理由与可复用管线，适合作为分析基准或教学案例。",
+        "researched_at": "2026-12-28"
+      }
+    },
+    {
+      "id": "insight-taalas-hc1-hardwired-silicon",
+      "name": "Taalas HC1：将大模型权重直接固化进晶体管的推理芯片洞察",
+      "summary": "前 AMD GPU 架构师团队将 Llama 3.1 8B 权重直接硬连线到台积电 6nm 芯片金属层/晶体管中，单用户推理速度达 17,000 tokens/秒。",
+      "category": "insights",
+      "subcategory": null,
+      "tags": [
+        "观点",
+        "架构拆解",
+        "ASIC",
+        "推理硬件",
+        "内存墙",
+        "端边推理"
+      ],
+      "source_url": null,
+      "preview_url": "https://taalas.com/products/",
+      "post_url": "https://taalas.com/the-path-to-ubiquitous-ai/",
+      "author": "Taalas（Ljubisa Bajic 等）",
+      "models": [
+        "Llama 3.1 8B"
+      ],
+      "first_seen": "2026-02-22",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "2026-12-28 微信收藏历史回溯收录（原收藏公众号文章日期 2026-02-22），已核验 Taalas 官方产品页与公告文章及 NYU Shanghai RITS 报道。无开源仓库，归入 insights（观点与洞察）分类。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "放弃通用 GPU 的「内存读取-计算」冯·诺依曼瓶颈，采用 hardwired silicon 方案将模型权重直接蚀刻固化在 TSMC 6nm（N6）芯片晶体管上，在单晶体管内完成 4-bit 存储与乘法。",
+        "method": "HC1 芯片面积 815 mm²、530 亿晶体管，单卡功耗约 200W；双路 x86 服务器可装载 10 张 HC1，总功耗约 2,500W 且无需液冷。通过可配置上下文窗口与 LoRA 适配器保留一定微调灵活性。",
+        "features": [
+          "官方宣称 Llama 3.1 8B 单用户输出达 17,000 tokens/秒（对比 H200 约 230 tokens/秒）",
+          "官方宣称较 Cerebras 单用户吞吐快 10 倍、制造成本低 20 倍、功耗低 10 倍",
+          "风冷 2,500W 10 卡整机方案，大幅降低部署门槛",
+          "支持可配置上下文长度与 LoRA 低秩微调"
+        ],
+        "highlights": [
+          "为 AI 推理「内存墙」提供了与通用 GPU / 晶圆级芯片截然不同的极简物理路径",
+          "展示了专用固化芯片在实时交互、长文档瞬时生成等超低延迟场景的量级优势"
+        ],
+        "limitations": [
+          "单芯片强绑定单一基座模型（如 Llama 3.1 8B），模型快速迭代时存在沉没成本风险",
+          "性能与能效对比数据主要来自厂商官方披露，需持续观察大规模独立第三方评测"
+        ],
+        "comparison": "相对于追求通用可编程性的 GPU（H200/B200）和大规模 SRAM 方案（Cerebras），Taalas HC1 押注「模型定型后的极致专用化」，在成本、功耗与单用户极速响应上形成错位竞争。",
         "researched_at": "2026-12-28"
       }
     }
