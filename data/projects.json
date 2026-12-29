@@ -2,14 +2,14 @@
   "meta": {
     "generated_at": "2026-12-29",
     "timezone": "Asia/Shanghai",
-    "projects_total": 598,
+    "projects_total": 599,
     "category_counts": {
       "game": 119,
       "agent-eng": 217,
       "llm-tools": 148,
-      "voice": 36,
-      "insights": 4,
-      "other": 74
+      "voice": 37,
+      "other": 74,
+      "insights": 4
     },
     "subcategory_counts": {
       "dev-efficiency": 108,
@@ -20,13 +20,13 @@
       "reply-on-popular-post": 43,
       "bookmark": 253,
       "daily-digest": 256,
-      "user-request": 26,
+      "user-request": 27,
       "bookmark+daily-digest": 14,
       "daily-digest+reply-on-popular-post": 5,
       "user-request+bookmark": 1
     },
     "analysis_counts": {
-      "full": 460,
+      "full": 461,
       "light": 138
     },
     "analysis_updated_at": "2026-12-29"
@@ -27848,6 +27848,72 @@
           "跨语种（尤其纯中文口语）准确率建议在本地实测验证"
         ],
         "comparison": "与 Silero VAD / TEN-VAD 互补：VAD 管有没有人声，Smart-Turn 管对方说完没。",
+        "researched_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "skydive-duo",
+      "name": "Skydive Duo",
+      "summary": "基于可微潜在表征桥接（CrossLink）与冻结语言基座（Qwen3.8-27B）的全双工语音交互模型：无需先转写即可边听边说、支持实时打断，并附 Audio MoT（ASR/TTS）与 EditX 三组权重（CC0 1.0）。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "全双工",
+        "speech-to-speech",
+        "打断",
+        "latent-bridge",
+        "crosslink",
+        "asr",
+        "tts",
+        "qwen3.8-27b",
+        "duocodec",
+        "cc0-1.0"
+      ],
+      "source_url": "https://github.com/Skywalker-yqz/SkydiveDuo",
+      "preview_url": "https://huggingface.co/Skywalker0410/SkydiveDuo",
+      "post_url": null,
+      "author": "Qize Yu / Skywalker0410",
+      "models": [
+        "Skydive Duo",
+        "Audio MoT",
+        "EditX",
+        "Qwen/Qwen3.8-27B",
+        "DuoCodec"
+      ],
+      "first_seen": "2026-12-29",
+      "origin": "user-request",
+      "stars": 19,
+      "notes": "2026-12-29 核查 Hugging Face（Skywalker0410/SkydiveDuo，2026-12-22 发布、2026-12-23 更新、3 likes、cc0-1.0）、GitHub（Skywalker-yqz/SkydiveDuo，19 星、1 fork、CC0-1.0）及论文 arXiv:2612.27098（https://arxiv.org/abs/2612.27098）和项目页（https://skywalker-yqz.github.io/SkydiveDuo/）。官方注明 15B 模型开源计划已取消并撤下文件；本次放出三组权重合计 26.29 GB（不含外部 Qwen3.8-27B 基座与 Step-Audio-EditX / CosyVoice-300M-25Hz 解码器）。同名易混提示：与 OpenAI Skydive / DeskDive / OpenDive / Weavelo 等 Computer Use GUI 操控项目无关联。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "CrossLink 低秩可微潜在桥接（冻结 Qwen3.8-27B 基座）+ 四路共享权重全双工架构（S1/L1/L2/S2）+ DuoCodec 音码（2 语义 + 3 声学），自有代码/权重/文档 CC0 1.0。",
+        "method": "在每个耦合层通过 CrossLink 对源端隐藏状态做低秩瓶颈投影并相加到接收端，梯度穿过冻结 LLM 仅训练桥接层与语音专家塔；全双工版让 S1（输入语音）、L1（聆听推理）、L2（规划回复与门控）、S2（输出音码）四路各自维护独立历史并共享一套冻结 LLM 和一套语音塔。输入 16 kHz 单声道 PCM16 音频（每次 1,920 采样点推进 5×24 ms 时隙），每 120 ms 输出发声概率与 5 个 DuoCodec 音码（或静音）；auto 模式概率 ≥0.55 开门控、<0.35 关门控，用户插话时传入 mode=\"barge_in\" 暂停 S2 发声但保留四路状态。",
+        "features": [
+          "三组独立权重按需下载（合计 26.29 GB）：Skydive Duo 全双工（14.26 GB）、Audio MoT 识别与合成（6.23 GB，12.5 Hz 声学特征/80 ms 声学码对）、EditX 文本规划发声与续写（5.80 GB）",
+          "无转写潜在直连：关闭聆听端文本输出时仍可通过潜在桥接理解语音问题（论文示例“17 加 26”仍能答出“43”，切断桥接则偏题）",
+          "对基座零漂移：关闭语音通路后，纯文本输入的 logits 与原 Qwen3.8-27B 完全一致",
+          "配套 DuoCodec（https://github.com/Skywalker-yqz/DuoCodec）可将全双工与 EditX 音码解码为 24 kHz 单声道音频",
+          "支撑中英双语（en/zh），同时在 ModelScope（Skywalker0410/SkydiveDuo）镜像发布",
+          "提供 CPU 与 NVIDIA CUDA 12.1 两种参考环境，以及 `bridging-duo doctor` 自检（需 `bf16_attention: true`）"
+        ],
+        "highlights": [
+          "论文报告在 27B 与 313B 语音实验中更新参数量不足 1%",
+          "全双工共享权重后可训练参数从 6.58B 降至 3.63B（-44.7%）",
+          "Audio MoT · 27B-Fast 在 2 位量化下稳态解码速度自报 4.30× 实时（不含波形合成）",
+          "EditX 语音对话自报给定参考文本规划联合困惑度 4.04、无文本续写困惑度 5.52",
+          "离线评测中从用户说完到首个可听音频帧平均 160 ms、中位数 135 ms（按生成音频时间轴统计，不含网络/设备/推理耗时）",
+          "自有代码、权重与文档采用 CC0 1.0，可无署名商用（第三方依赖与继承参数除外）"
+        ],
+        "limitations": [
+          "15B 轻量版开源计划已取消并撤下，当前必须另备 Qwen3.8-27B 基座（缓存 8-bit 量化基座约需 31 GB、完整 BF16 约需 55 GB，另加语音权重 5.80–14.26 GB 与会话状态），远超低算力单机轻量端侧部署阈值",
+          "波形播放与 EditX 仍依赖外部组件：DuoCodec 解码需准备 stepvocoder / flow.pt / hift.pt（CosyVoice-300M-25Hz），EditX 需另备 Step-Audio-EditX",
+          "官方自报的 160 ms / 135 ms 首帧间隔按离线生成音频时间轴计算，明确排除了推理、网络与设备延迟，实际端到端体验需实测",
+          "4.30× 实时数据基于 2 位量化稳态解码且不含波形合成，PyTorch 参考实现默认按需加载层且贪心解码，生产级低延迟需自行优化推理栈",
+          "CC0 1.0 仅覆盖作者自有部分，Qwen3.8-27B 等上游继承权重与第三方解码器仍受各自原许可约束",
+          "社区验证度尚早期（2026-12-22 开源，GitHub 19 星、HF 3 likes），论文中的视觉/视频/机器人控制实验未包含在本仓库权重内"
+        ],
+        "comparison": "名称虽含 Skydive，但与 OpenAI Skydive（ChatGPT macOS 实时语音电脑操控）、DeskDive、OpenDive 及 Weavelo Computer Use 完全无关：前者是全双工语音对话与可微潜在桥接模型（audio-to-audio），后者是 GUI 屏幕操控 Agent。在端侧语音（voice）分类内，它属于“27B 冻结基座 + 桥接塔”的重量级全双工研究方案，可作为实时语音交互与潜在直连架构参考；若目标是低算力单机实时助手，仍更适合轻量化 ASR/TTS + VAD/Turn-taking 管线（如 SenseVoice / Kokoro / Smart-Turn）。",
         "researched_at": "2026-12-29"
       }
     }
