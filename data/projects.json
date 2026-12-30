@@ -2,12 +2,12 @@
   "meta": {
     "generated_at": "2026-12-30",
     "timezone": "Asia/Shanghai",
-    "projects_total": 601,
+    "projects_total": 602,
     "category_counts": {
       "game": 120,
       "agent-eng": 217,
       "llm-tools": 148,
-      "voice": 37,
+      "voice": 38,
       "other": 74,
       "insights": 5
     },
@@ -20,13 +20,13 @@
       "reply-on-popular-post": 43,
       "bookmark": 255,
       "daily-digest": 256,
-      "user-request": 27,
+      "user-request": 28,
       "bookmark+daily-digest": 14,
       "daily-digest+reply-on-popular-post": 5,
       "user-request+bookmark": 1
     },
     "analysis_counts": {
-      "full": 463,
+      "full": 464,
       "light": 138
     },
     "analysis_updated_at": "2026-12-30"
@@ -28019,6 +28019,65 @@
           "仓库未附显式开源许可证（license: null），且部分结果数据使用 Git LFS 托管"
         ],
         "comparison": "与传统端到端具身大模型/强化学习（需海量人类遥操作示范或长周期 GPU 训权重）形成鲜明对照：启发式学习把算力前置到“代码搜索”，换取运行时极致轻量与可解释修改，但在强随机扰动、需要高频率闭环视觉/触觉反馈的真实物理环境中，开环代码仍需与闭环感知或学习策略结合。",
+        "researched_at": "2026-12-30"
+      }
+    },
+    {
+      "id": "inclusionai-duo",
+      "name": "inclusionAI / Duo（互惠世界模型）",
+      "summary": "蚂蚁 inclusionAI 开源的“互惠世界模型”全双工实时音视频交互模型（2026-12-28 发布 v1.2）：采用 Intent（Qwen3-VL）+ Realization（MiniMax H3）+ Video Codec + ASR/对齐 + Audio 架构，实时流式 768×576@24fps 模型侧延迟 330–650 ms。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "全双工",
+        "音视频",
+        "多模态",
+        "世界模型",
+        "实时交互",
+        "qwen3-vl",
+        "minimax-h3",
+        "vllm-omni",
+        "fp8",
+        "apache-2.0",
+        "重点跟进"
+      ],
+      "source_url": "https://github.com/inclusionAI/Duo",
+      "preview_url": "https://huggingface.co/collections/inclusionAI/duo-v1",
+      "post_url": null,
+      "author": "inclusionAI（蚂蚁集团）",
+      "models": [
+        "Duo-1.2-causal-base",
+        "Duo-1.2-distill",
+        "Duo-1.2-distill-quant",
+        "Qwen3-VL",
+        "MiniMax H3"
+      ],
+      "first_seen": "2026-12-30",
+      "origin": "user-request",
+      "stars": 314,
+      "notes": "2026-12-30 核查 GitHub API（inclusionAI/Duo，314 星、33 fork、Python、代码 Apache-2.0、创建于 2026-11-06、最新推送 2026-12-30）。Hugging Face Collection：https://huggingface.co/collections/inclusionAI/duo-v1 ；论文：arXiv:2611.15131（https://arxiv.org/abs/2611.15131）。【重点持续跟进对象】每日巡检顺带检查 GitHub release/PR 与 Hugging Face 社区衍生/量化权重，重点关注 Duo v2.0、单卡/低显存/INT4/NF4/AWQ/GGUF/MLX、小参数 Intent/Realization、蒸馏瘦身版及 CPU/Apple Silicon 适配。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "互惠世界模型（Reciprocal World Model）全双工音视频架构：Intent（Qwen3-VL，约 66.7 GB）+ Realization（MiniMax H3 初始化，约 66.3 GB）+ Video Codec（10.4 GB）+ ASR/对齐（6.5 GB）+ Audio（约 4 GB），实时推理基于 vLLM-Omni。",
+        "method": "将实时音视频对话拆分为意图理解/规划（Intent）与音视频渲染实现（Realization）双模块协同，配合 Video Codec、ASR/对齐与 Audio 模块实现边看边听、边说边生成的全双工实时交互。2026-12-28 发布的 v1.2 提供三组权重：Duo-1.2-causal-base（基础版，约 154.1 GB）、Duo-1.2-distill（+2.79 GB，4 步蒸馏 BF16）、Duo-1.2-distill-quant（+47.0 GB，ModelOpt FP8）。",
+        "features": [
+          "真正意义上的全双工实时音视频交互（768×576 @ 24fps），覆盖视频理解、语音监听与同步音视频生成",
+          "三档 v1.2 权重组合：causal-base（154.1 GB）、4 步蒸馏 BF16（+2.79 GB）、ModelOpt FP8 量化（+47.0 GB）",
+          "提供官方 vLLM-Omni 实时流式服务方案与论文（arXiv:2611.15131）完整参考",
+          "代码层采用宽松的 Apache 2.0 开源协议，便于二次研究与工程对接"
+        ],
+        "highlights": [
+          "官方 vLLM-Omni 实时流式模式下，768×576 @ 24fps 模型侧延迟为 330–650 ms",
+          "相较纯语音全双工模型，同时将视觉理解与实时视频生成纳入同一互惠世界模型框架",
+          "2026-12-28 刚发布 v1.2 且仓库持续高频推送（2026-12-30），处于活跃迭代期"
+        ],
+        "limitations": [
+          "算力门槛极高：离线参考需 2 张大显存 CUDA 卡（约 2×80GB+）；实时流式（768×576 @ 24fps）官方 vLLM-Omni 需 8 卡且默认 1 实例仅服务 1 会话，远非单卡/端侧可用",
+          "ModelOpt FP8 量化权重（Duo-1.2-distill-quant，+47.0 GB）在离线模式下反量化运行，并不节省显存",
+          "许可合规限制：虽代码为 Apache 2.0，但模型权重遵循 MiniMax H3 Community License（美/英/欧/韩等区域商用或使用需单独授权）"
+        ],
+        "comparison": "与纯语音全双工路线（如 Skydive Duo、Moshi、PersonaPlex）相比，inclusionAI/Duo 面向更完整的实时音视频双工“互惠世界模型”，但当前 154 GB+ 权重与 8 卡实时部署门槛使其暂属于数据中心级研究项目；后续重点追踪其 Duo v2.0、小参数 Intent/Realization 以及社区 INT4/NF4/GGUF/MLX 等低配量化版本。",
         "researched_at": "2026-12-30"
       }
     }
