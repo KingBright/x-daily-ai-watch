@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generated_at": "2026-12-29",
+    "generated_at": "2026-12-30",
     "timezone": "Asia/Shanghai",
-    "projects_total": 599,
+    "projects_total": 601,
     "category_counts": {
-      "game": 119,
+      "game": 120,
       "agent-eng": 217,
       "llm-tools": 148,
       "voice": 37,
       "other": 74,
-      "insights": 4
+      "insights": 5
     },
     "subcategory_counts": {
       "dev-efficiency": 108,
@@ -18,7 +18,7 @@
     },
     "origin_counts": {
       "reply-on-popular-post": 43,
-      "bookmark": 253,
+      "bookmark": 255,
       "daily-digest": 256,
       "user-request": 27,
       "bookmark+daily-digest": 14,
@@ -26,10 +26,10 @@
       "user-request+bookmark": 1
     },
     "analysis_counts": {
-      "full": 461,
+      "full": 463,
       "light": 138
     },
-    "analysis_updated_at": "2026-12-29"
+    "analysis_updated_at": "2026-12-30"
   },
   "projects": [
     {
@@ -2015,8 +2015,8 @@
       ],
       "first_seen": "2026-11-14",
       "origin": "daily-digest",
-      "stars": 964,
-      "notes": "星标 964（2026-11-14 查询），v1.17.x；当日登上 Product Hunt。基于 obra/superpowers 的技能加载基础设施。",
+      "stars": 1112,
+      "notes": "星标 964（2026-11-14 查询），v1.17.x；当日登上 Product Hunt。基于 obra/superpowers 的技能加载基础设施。 ｜ 增量刷新 2026-12-30：★1112，最近推送 2026-12-26，最新 Release v1.19.0（2026-12-26）",
       "analysis": {
         "depth": "full",
         "core_tech": "Agent Skills 插件包（JavaScript 打包，skills/ 下 59 个技能目录加 index.json），提供 .claude-plugin、.cursor-plugin、.codex、.opencode 等多宿主清单；构建在 Superpowers 插件之上。MIT。",
@@ -2038,7 +2038,7 @@
           "星标不到 1 千，社区规模仍小"
         ],
         "comparison": "与库内 3d-os-scenario-skills（美术流水线技能）、guizang-game-skill（网页动作游戏生成技能）同属游戏向技能，但 GodotPrompter 专注引擎编码规范；方法上与 modern-web-guidance 一样是领域知识包，只是缺少评测闭环。",
-        "researched_at": "2026-11-15"
+        "researched_at": "2026-12-30"
       }
     },
     {
@@ -5648,8 +5648,8 @@
       ],
       "first_seen": "2026-11-13",
       "origin": "daily-digest",
-      "stars": 7194,
-      "notes": "星标 7,194（2026-11-13 GitHub API 查询）；CC0-1.0；GA 于 2026-11-11，11-13 在 X 上被二次热传（@rustaceans_rs、@InkByte）。「所有代码由 Agent 编写」「数百个 Agent 分三队」为 AWS 自述。默认开启遥测。",
+      "stars": 11180,
+      "notes": "星标 7,194（2026-11-13 GitHub API 查询）；CC0-1.0；GA 于 2026-11-11，11-13 在 X 上被二次热传（@rustaceans_rs、@InkByte）。「所有代码由 Agent 编写」「数百个 Agent 分三队」为 AWS 自述。默认开启遥测。 ｜ 增量刷新 2026-12-30：★11180，最近推送 2026-12-30，最新 Release v1.0.1511（2026-12-30）",
       "analysis": {
         "depth": "full",
         "core_tech": "Rust Cargo workspace，每个 AWS 服务一个 crate（services/ 下 437 个目录），由各服务的 Smithy 模型 JSON 经 build.rs 生成线协议与路由；core/router 是把所有服务挂到同一 HTTPS 端点（127.0.0.1:9297，自签证书）的二进制，core/embedded 提供进程内嵌入模式；vendor/ 下是共享的 InMemoryEngine 与代码生成框架（EmulatorCore v0.1.0）。Linux 提供 RPM/Deb 包，macOS/Windows 走 Docker。CC0-1.0。",
@@ -5671,7 +5671,7 @@
           "默认开启遥测；「全部由 Agent 编写」与 fidelity 数据为 AWS 自述"
         ],
         "comparison": "库内没有同类云模拟器（外部可对照 LocalStack：后者人写、覆盖热门服务更久，AWS Emulator 官方出品且按 Smithy 全量生成）。作为「Agent 写大型软件」的方法样本，可与 octopus-si-os、anabasis 这类研究 Agent 自主开发的项目对照：AWS Emulator 是落到 GA 产品的工业实例，靠规格+测试+合并闸约束 Agent。",
-        "researched_at": "2026-11-14"
+        "researched_at": "2026-12-30"
       }
     },
     {
@@ -9807,8 +9807,8 @@
       "models": [],
       "first_seen": "2026-11-12",
       "origin": "daily-digest",
-      "stars": 35428,
-      "notes": "星标 35,428（2026-11-13 查询）；MIT；作者 yetone（亦为 avante.nvim 作者，此关联未在本次 README 中核实，仅按用户名）。README 写明由 Kimi 赞助。",
+      "stars": 53608,
+      "notes": "星标 35,428（2026-11-13 查询）；MIT；作者 yetone（亦为 avante.nvim 作者，此关联未在本次 README 中核实，仅按用户名）。README 写明由 Kimi 赞助。 ｜ 增量刷新 2026-12-30：★53608，最近推送 2026-12-30，最新 Release v0.1.8070（2026-12-30）",
       "analysis": {
         "depth": "full",
         "core_tech": "Go 编写（main.go、internal/），本地 HTTP 网关加菜单栏/窗口/TUI/Web UI/CLI 多种前端，支持 macOS、Windows、Linux、Docker、Termux；有插件仓库 magpie-community/plugins。MIT。",
@@ -9830,7 +9830,7 @@
           "网关是本机单点，出问题会影响所有 Agent"
         ],
         "comparison": "和 anymodelbot（任意模型接入 Bot）、tokeneconomizer（省 token）同在研发效率；anymodelbot 面向 Bot 平台，magpie 面向本机编程 CLI 的模型切换和额度兜底；和 tokeneconomizer 的压缩上下文思路互补而非替代。",
-        "researched_at": "2026-11-13"
+        "researched_at": "2026-12-30"
       }
     },
     {
@@ -10801,8 +10801,8 @@
       "models": [],
       "first_seen": "2026-11-13",
       "origin": "daily-digest",
-      "stars": 10384,
-      "notes": "星标 10,384（2026-11-13 GitHub API 查询）；MIT；仓库创建于 2026-06-22，README 称 2026 年 9 月曾登 GitHub Trending 全语言日榜第 4。本次因中文帖再度热传（38 赞、36 收藏）。",
+      "stars": 11286,
+      "notes": "星标 10,384（2026-11-13 GitHub API 查询）；MIT；仓库创建于 2026-06-22，README 称 2026 年 9 月曾登 GitHub Trending 全语言日榜第 4。本次因中文帖再度热传（38 赞、36 收藏）。 ｜ 增量刷新 2026-12-30：★11286，最近推送 2026-12-29，最新 Release cli-v0.7.1（2026-12-18）",
       "analysis": {
         "depth": "full",
         "core_tech": "Rust 写的 bsk CLI 与守护进程（crates/bsk-cli、bsk-protocol，同一二进制），TypeScript 写的 MV3 浏览器扩展（apps/extension）与 UI/i18n 包（pnpm workspace）；CLI↔守护进程走 Unix socket/命名管道上的 JSON Lines，守护进程↔扩展走本地回环 WebSocket（默认 52800 端口），扩展用 CDP + WebExtension API 操作标签页；支持远程模式（认证 WSS、设备配对）。附 SKILL.md、MCP 文档、DeepSeek Harness 插件与 evals/。MIT。",
@@ -10824,7 +10824,7 @@
           "远程模式需要自己部署 TLS 与守护进程"
         ],
         "comparison": "与库内 opencode-browse、pinky 等浏览器 Agent 相比，BrowserSkill 的差异是「复用真实已登录浏览器 + 独立可见 Agent 窗口 + 共享控制」，且与具体 Agent 解耦（任何能跑 Shell 的 Agent 都能用）；moli、smitline 偏桌面/系统级 Computer Use。需要在登录态网站上干活选 BrowserSkill，需要隔离无头环境选沙盒类方案。",
-        "researched_at": "2026-11-14"
+        "researched_at": "2026-12-30"
       }
     },
     {
@@ -11136,8 +11136,8 @@
       "models": [],
       "first_seen": "2026-11-12",
       "origin": "daily-digest",
-      "stars": 23548,
-      "notes": "星标 23,548（2026-11-13 查询）；Apache-2.0 / MIT 双许可。README 基准（自报）：任务成功率 Chrome 99.9%/697 MiB，Moli 80.7%/92 MiB，Lightpanda 43.8%/34 MiB，Obscura 39.5%/39 MiB；Moli 单任务中位 CPU 时间 100.6 ms（自报）。",
+      "stars": 25726,
+      "notes": "星标 23,548（2026-11-13 查询）；Apache-2.0 / MIT 双许可。README 基准（自报）：任务成功率 Chrome 99.9%/697 MiB，Moli 80.7%/92 MiB，Lightpanda 43.8%/34 MiB，Obscura 39.5%/39 MiB；Moli 单任务中位 CPU 时间 100.6 ms（自报）。 ｜ 增量刷新 2026-12-30：★25726，最近推送 2026-12-30，最新 Release v1.1.38（2026-12-30）",
       "analysis": {
         "depth": "full",
         "core_tech": "Rust 实现的完整浏览器运行时，上百个 moli-* crate（DOM、CSS 解析、布局、绘制、V8 脚本、fetch、存储、WebCrypto、WebMCP 等），JS 用 V8；同一端点支持 CDP、WebDriver Classic 和 WebDriver BiDi，Playwright 可直接 connectOverCDP。Apache-2.0/MIT。",
@@ -11159,7 +11159,7 @@
           "基准由项目方自建，未独立复现"
         ],
         "comparison": "和 opencode-browse、pointer 等 Browser Use 方案相比，Moli 处在更底层——它是浏览器引擎本身，可作为这些 Agent 工具的后端；和库内手机侧方案（mika、phongent）不在一个层面。追求兼容性用 Chrome，追求低资源批量抓取试 Moli。",
-        "researched_at": "2026-11-13"
+        "researched_at": "2026-12-30"
       }
     },
     {
@@ -11926,8 +11926,8 @@
       ],
       "first_seen": "2026-11-12",
       "origin": "daily-digest",
-      "stars": 109,
-      "notes": "星标 109（2026-11-13 查询）；Apache-2.0。帖子称 Claude Code 让它给真实餐厅打电话下单，用时 89 秒、花费 0.11 美元（自报）。托管版 Smitline Cloud 由 Kaelor Labs 运营。",
+      "stars": 347,
+      "notes": "星标 109（2026-11-13 查询）；Apache-2.0。帖子称 Claude Code 让它给真实餐厅打电话下单，用时 89 秒、花费 0.11 美元（自报）。托管版 Smitline Cloud 由 Kaelor Labs 运营。 ｜ 增量刷新 2026-12-30：★347，最近推送 2026-12-30，最新 Release v0.3.26（2026-12-30）",
       "analysis": {
         "depth": "full",
         "core_tech": "Python + Node 混合仓库，一个 Docker 容器运行（另有 meeting runtime、daemon、control panel 镜像和 compose 配置）；实时语音用 OpenAI GPT-Live，电话线路走用户自己的 SignalWire 或 Twilio；对外提供 MCP、CLI 和 REST API；会议部分包含 joinly 目录。Apache-2.0。",
@@ -11949,7 +11949,7 @@
           "项目较新、星标少，长期维护未知"
         ],
         "comparison": "和 hermes-voice（语音交互 Agent）同涉语音，但 hermes-voice 面向与用户本人对话，Smitline 让 Agent 代表用户对外打电话和开会；库内此前没有电话/会议型 Agent 工具。",
-        "researched_at": "2026-11-13"
+        "researched_at": "2026-12-30"
       }
     },
     {
@@ -14157,8 +14157,8 @@
       "models": [],
       "first_seen": "2026-11-12",
       "origin": "daily-digest",
-      "stars": 2033,
-      "notes": "星标 2,033（2026-11-13 查询）；MIT。来自 Avi Chawla 的 X 长文实测（Claude Code 与 Codex 并发写同一记录的演示），文中实验结果为作者自述。Omnigraph Cloud 为私有预览。",
+      "stars": 3615,
+      "notes": "星标 2,033（2026-11-13 查询）；MIT。来自 Avi Chawla 的 X 长文实测（Claude Code 与 Codex 并发写同一记录的演示），文中实验结果为作者自述。Omnigraph Cloud 为私有预览。 ｜ 增量刷新 2026-12-30：★3615，最近推送 2026-12-30，最新 Release v0.18.1（2026-12-10）",
       "analysis": {
         "depth": "full",
         "core_tech": "Rust 编写（crates/ workspace），存储用开放版本化格式 Lance，可放本地盘或 S3 兼容存储（MinIO、R2、Azure 预览）；.pg 文件声明类型化 schema；单运行时内做图遍历+向量 ANN+全文 BM25+RRF 融合检索；Cedar 策略在服务端对每次写入做鉴权；提供 CLI、omnigraph-server、Studio 和 agent skill。MIT。",
@@ -14180,7 +14180,7 @@
           "云版本仍在私有预览，大规模性能数据未独立验证"
         ],
         "comparison": "和 relay（Agent 间交接上下文）、bot-teams（团队即配置）同属多 Agent 基础设施，但 Omnigraph 解决的是共享状态一致性；库内此前没有同类「带版本控制的 Agent 记忆数据库」。和 recalc 用电子表格做共享工作面相比，Omnigraph 更偏后端数据层。",
-        "researched_at": "2026-11-13"
+        "researched_at": "2026-12-30"
       }
     },
     {
@@ -15521,8 +15521,8 @@
       "models": [],
       "first_seen": "2026-11-12",
       "origin": "daily-digest",
-      "stars": 50618,
-      "notes": "星标 50,618（2026-11-13 GitHub API 查询）；Apache-2.0；仓库创建于 2026-03-27。发现于 GitHub Trending 转述帖。",
+      "stars": 56903,
+      "notes": "星标 50,618（2026-11-13 GitHub API 查询）；Apache-2.0；仓库创建于 2026-03-27。发现于 GitHub Trending 转述帖。 ｜ 增量刷新 2026-12-30：★56903，最近推送 2026-12-05，最新 Release v0.9.5（2026-10-14）",
       "analysis": {
         "depth": "full",
         "core_tech": "单一 Rust 二进制（Cargo workspace，crates/ 目录），无 Electron，在用户现有终端里运行；后台 server + 客户端架构，提供 CLI 和 socket API，带 agent skill（skills/ 目录）和插件市场。支持 Claude Code、Codex、Cursor、OpenCode、Grok 等。Apache-2.0。",
@@ -15544,7 +15544,7 @@
           "状态识别依赖对各 Agent 输出的适配，非支持列表内的 Agent 效果未知"
         ],
         "comparison": "和 t3-code、coincide、tastecode 同为编程 Agent 控制台，但 herdr 是终端复用器形态（tmux 替代），不做 GUI 聊天；比 crommacode 的游戏化观察更朴素、开源；和 agent-teams-ai 的看板式「自治团队」相比，herdr 只托管终端不做任务编排。需要远程长跑 Agent 选 herdr，需要可视化团队管理看 agent-teams-ai。",
-        "researched_at": "2026-11-13"
+        "researched_at": "2026-12-30"
       }
     },
     {
@@ -15886,8 +15886,8 @@
       ],
       "first_seen": "2026-11-13",
       "origin": "daily-digest",
-      "stars": 1,
-      "notes": "GitHub 仓库 Apache-2.0，星标 1（2026-11-13 查询，刚公开）；数据集在 Hugging Face：deepnote/pagemantle-company-dataset。原帖 542 赞、628 收藏。仓库目前只含 8 个可运行示例任务（每类一个），完整 50 题未见全部公开。所有分数为 Deepnote 自报。",
+      "stars": 2,
+      "notes": "GitHub 仓库 Apache-2.0，星标 1（2026-11-13 查询，刚公开）；数据集在 Hugging Face：deepnote/pagemantle-company-dataset。原帖 542 赞、628 收藏。仓库目前只含 8 个可运行示例任务（每类一个），完整 50 题未见全部公开。所有分数为 Deepnote 自报。 ｜ 增量刷新 2026-12-30：★2，最近推送 2026-12-22",
       "analysis": {
         "depth": "full",
         "core_tech": "Python 包（pyproject.toml，src/、tasks/、tests/），11 个服务（Slack、Notion、Linear、HubSpot、Stripe、Google Calendar、PostHog、GA、Search Console、BigQuery、Snowflake）各有模拟 API：数仓与分析数据是 Parquet+DuckDB，其余为 SQLite；工具形状和限制模仿真实 API。合成公司数据约 10GB，放在 Hugging Face。两个盲评 LLM 打分。Apache-2.0。",
@@ -15909,7 +15909,7 @@
           "公开仓库目前只有 8 个示例任务；只比模型不比 harness，换提示或工具策略结果会变"
         ],
         "comparison": "与库内 frontier-harness-eval（固定模型比 harness）和 tracetrial-bench（区分任务成功与 harness 合规）互补：Agent Initiative Benchmark 固定 harness 比模型，并首次把「何时沉默、发给谁」纳入评分。选主动式值守 Agent 的模型看它，选编程 Agent 外壳看 frontier-harness-eval。",
-        "researched_at": "2026-11-14"
+        "researched_at": "2026-12-30"
       }
     },
     {
@@ -16920,8 +16920,8 @@
       ],
       "first_seen": "2026-11-13",
       "origin": "daily-digest",
-      "stars": 10953,
-      "notes": "星标 10,953（2026-11-13 GitHub API 查询）；Apache-2.0；README 新闻标注 145B/120B 发布于 2026-11-13，X 原帖发于 2026-11-12 10:00 PST，1,449 赞。团队在评论区称 Apple Silicon 版引擎约一周后上 GitHub（截至查询时 145B/120B 仅支持 Linux/Windows + NVIDIA CUDA 13）。所有性能和基准数据为自报。",
+      "stars": 10710,
+      "notes": "星标 10,953（2026-11-13 GitHub API 查询）；Apache-2.0；README 新闻标注 145B/120B 发布于 2026-11-13，X 原帖发于 2026-11-12 10:00 PST，1,449 赞。团队在评论区称 Apple Silicon 版引擎约一周后上 GitHub（截至查询时 145B/120B 仅支持 Linux/Windows + NVIDIA CUDA 13）。所有性能和基准数据为自报。 ｜ 增量刷新 2026-12-30：★10710，最近推送 2026-12-24，最新 Release v0.3.2（2026-11-28）",
       "analysis": {
         "depth": "full",
         "core_tech": "C++ 实现。edge0-infer 提供统一的 serve/chat 命令并按模型目录选择引擎：145B/120B 跑在 edge0-strata（Strata 的分支）上，35B 旧版跑在基于 GGML 的原生引擎（Metal/CPU/Vulkan，覆盖 iOS、Android）。模型派生自 Qwen3.8-Flash-Next，原生 4bit 训练，发布 Q3_K 与 NVFP4 两种权重；48 层、512 专家、每 token 激活 K=10。附论文 paper/main.pdf（arXiv 2609.18063）。Apache-2.0。",
@@ -16943,7 +16943,7 @@
           "权重为团队自定义量化格式，必须使用其推理引擎（团队在评论区确认）"
         ],
         "comparison": "与 llama-cpp（通用底座）相比，edge0 是为自家 latent-MoE 模型定制的流式推理栈，换来的是在单卡上跑更大的模型；与库内 latent-sparse-attention（长上下文注意力研究）、kimi-k3-in-c（单模型 C 实现）同属推理效率方向，但 edge0 同时提供了可用的模型权重。要本地跑最强编程模型选 edge0，要广泛兼容选 llama-cpp。",
-        "researched_at": "2026-11-14"
+        "researched_at": "2026-12-30"
       }
     },
     {
@@ -20570,8 +20570,8 @@
       ],
       "first_seen": "2026-11-13",
       "origin": "daily-digest",
-      "stars": 262,
-      "notes": "星标 262（2026-11-13 GitHub API 查询）；MIT；仓库创建于 2026-05-14。经 Jeremy Nguyen 推荐帖传播（175 赞、226 收藏）。",
+      "stars": 281,
+      "notes": "星标 262（2026-11-13 GitHub API 查询）；MIT；仓库创建于 2026-05-14。经 Jeremy Nguyen 推荐帖传播（175 赞、226 收藏）。 ｜ 增量刷新 2026-12-30：★281，最近推送 2026-11-26",
       "analysis": {
         "depth": "full",
         "core_tech": "Python 3.12 项目（src/economics_paper_reviewer、scripts/review_paper.py），后端二选一：已登录的 Codex CLI 或 Claude Code CLI；prompts/templates 下 24 个审稿模板（识别策略、稳健性、数值、理论逻辑、文献、复现、功效与多重检验、语法、交叉引用等审计），schemas/ 约束 JSON 输出，tests/ 与 benchmarks/ 配套。MIT。",
@@ -20593,7 +20593,7 @@
           "审稿质量未见与人类审稿的系统对比；星标较少，社区尚小"
         ],
         "comparison": "库内没有同类论文审稿工具；与 deeptutor、science-s-last-exam 同属科研方向，但 Reviewer 是生产流程而非学习或评测；评论区有人推荐 agent-teams-ai 的 research 团队模板，后者更通用但没有这套解析和结构化校验。",
-        "researched_at": "2026-11-14"
+        "researched_at": "2026-12-30"
       }
     },
     {
@@ -21891,8 +21891,8 @@
       ],
       "first_seen": "2026-11-13",
       "origin": "daily-digest",
-      "stars": 16446,
-      "notes": "星标 16,446（2026-11-13 GitHub API 查询）；MIT；v3.0.1；仓库创建于 2026-04-07。发现于 Paul Iusztin 推荐帖（89 赞）。",
+      "stars": 17407,
+      "notes": "星标 16,446（2026-11-13 GitHub API 查询）；MIT；v3.0.1；仓库创建于 2026-04-07。发现于 Paul Iusztin 推荐帖（89 赞）。 ｜ 增量刷新 2026-12-30：★17407，最近推送 2026-12-24，最新 Release v3.1.1（2026-12-17）",
       "analysis": {
         "depth": "full",
         "core_tech": "Claude Code 插件形态：15 个 Agent Skills（wiki-ingest、wiki-query、wiki-lint、wiki-fold、autoresearch、canvas、obsidian-bases 等）+ 3 个只读 Agent（wiki-ingest、wiki-lint、verifier）+ hooks；Python 包 claude_obsidian 实现事务层（transaction.py 约 5,100 行）、链接解析、lint 引擎、检索评测，可选 Ollama。产物是纯 Markdown 的 Obsidian 库。另有 GEMINI.md、ZCODE.md 适配其他工具。MIT。",
@@ -21914,7 +21914,7 @@
           "大型库的检索质量和成本未查到独立评测"
         ],
         "comparison": "与库内 understand-anything（为代码库建知识图谱）思路相近但对象是个人资料；与 x-article-hub 这类人工归档相比，claude-obsidian 让 Agent 持续维护并带事务保护。想做个人/团队 LLM Wiki 选它，想理解代码库选 understand-anything。",
-        "researched_at": "2026-11-14"
+        "researched_at": "2026-12-30"
       }
     },
     {
@@ -22484,8 +22484,8 @@
       ],
       "first_seen": "2026-11-13",
       "origin": "daily-digest",
-      "stars": 134882,
-      "notes": "星标 134,882（2026-11-13 GitHub API 查询）；MIT。v1.0.0 发布于 2026-11-13；原帖 3,261 赞。评论区提醒 1.0 移除了 llama_set_warmup 等废弃调用，现有 C 绑定需迁移检查；llama-server 新增 MCP 工具调用在客户端断开/超时时发取消（PR #32025）。",
+      "stars": 141278,
+      "notes": "星标 134,882（2026-11-13 GitHub API 查询）；MIT。v1.0.0 发布于 2026-11-13；原帖 3,261 赞。评论区提醒 1.0 移除了 llama_set_warmup 等废弃调用，现有 C 绑定需迁移检查；llama-server 新增 MCP 工具调用在客户端断开/超时时发取消（PR #32025）。 ｜ 增量刷新 2026-12-30：★141278，最近推送 2026-12-30，最新 Release v1.2.0（2026-12-16）",
       "analysis": {
         "depth": "full",
         "core_tech": "纯 C/C++ 实现，底层张量库 ggml 以可动态加载的后端插件支持 CPU、Metal、CUDA、Vulkan 等几乎所有硬件；GGUF 模型格式与多级量化；附 llama-server（OpenAI 兼容 API，已接入 MCP 工具调用）等示例。发布渠道含 Docker、Debian、Homebrew、conda-forge、MacPorts、Winget、XCFramework。MIT。",
@@ -22507,7 +22507,7 @@
           "「支持 150+ 架构」为官方自述；官方桌面应用目前只有 macOS 和 Windows（评论区有人问 Linux）"
         ],
         "comparison": "与库内 mlx-serve（只针对 Apple MLX）、ferrite（全 Rust 推理）、kimi-k3-in-c（单模型极限省内存）相比，llama.cpp 是覆盖面最广、最成熟的通用底座；edge0 的旧版原生引擎就是基于 GGML 构建的。要跨平台部署选 llama.cpp，只在 Mac 上追求 MLX 性能可看 mlx-serve。",
-        "researched_at": "2026-11-14"
+        "researched_at": "2026-12-30"
       }
     },
     {
@@ -23563,7 +23563,7 @@
       "first_seen": "2026-11-13",
       "origin": "reply-on-popular-post",
       "stars": 0,
-      "notes": "发现于 Google 官方 Antigravity Orchestrator 发布帖（2,969 赞）的评论区，作者自荐。仓库创建于 2026-11-13，星标 0（2026-11-13 查询）；未声明许可证。「5 分钟做完」为作者自述。",
+      "notes": "发现于 Google 官方 Antigravity Orchestrator 发布帖（2,969 赞）的评论区，作者自荐。仓库创建于 2026-11-13，星标 0（2026-11-13 查询）；未声明许可证。「5 分钟做完」为作者自述。 ｜ 增量刷新 2026-12-30：★0，最近推送 2026-11-13",
       "analysis": {
         "depth": "full",
         "core_tech": "C++17 + CMake（≥3.20），SDL3 负责窗口和输入，Cairo 负责 2D 绘制；寻路用作者自己的 header-only 库 stlastar.h/fsa.h（CMake 配置时自动下载）；src/ 拆成 graph、astar_runner、renderer、main，附 ctest 测试。未声明许可证。",
@@ -23585,7 +23585,7 @@
           "生成耗时为作者自述"
         ],
         "comparison": "库内没有同类算法可视化工具；对游戏开发可作为 A* 教学参照，和 ldtk 等游戏工具不属同一层面。",
-        "researched_at": "2026-11-14"
+        "researched_at": "2026-12-30"
       }
     },
     {
@@ -27915,6 +27915,111 @@
         ],
         "comparison": "名称虽含 Skydive，但与 OpenAI Skydive（ChatGPT macOS 实时语音电脑操控）、DeskDive、OpenDive 及 Weavelo Computer Use 完全无关：前者是全双工语音对话与可微潜在桥接模型（audio-to-audio），后者是 GUI 屏幕操控 Agent。在端侧语音（voice）分类内，它属于“27B 冻结基座 + 桥接塔”的重量级全双工研究方案，可作为实时语音交互与潜在直连架构参考；若目标是低算力单机实时助手，仍更适合轻量化 ASR/TTS + VAD/Turn-taking 管线（如 SenseVoice / Kokoro / Smart-Turn）。",
         "researched_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "mundus-dev",
+      "name": "Mundus Dev",
+      "summary": "Speridlabs 开源的消费级单卡 3D 大世界模型：从文本、1–4 张照片或 360° 全景图本地生成可探索 3D Gaussian Splatting 场景（.sog/.ply），支持直接导入 Unreal 5.9、Unity 与 Blender 5.3。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "3d-world-model",
+        "3dgs",
+        "gaussian-splatting",
+        "blender",
+        "unity",
+        "unreal",
+        "3d生成",
+        "消费级gpu"
+      ],
+      "source_url": "https://github.com/speridlabs/mundus-dev",
+      "preview_url": "https://huggingface.co/spaces/speridlabs/mundus-dev",
+      "post_url": "https://x.com/speridlabs/status/2137957621554364627",
+      "author": "Speridlabs (@speridlabs)",
+      "models": [
+        "Mundus Dev",
+        "iris-360"
+      ],
+      "first_seen": "2026-12-30",
+      "origin": "bookmark",
+      "stars": 116,
+      "notes": "2026-12-30 核查 GitHub API（speridlabs/mundus-dev，116 星、11 fork、Python、自定义 Mundus Dev Open Weights License Agreement、最新推送 2026-12-29）与 Hugging Face（speridlabs/mundus-dev，73 likes）及研究页 https://speridlabs.com/research/mundus。另有商业平台闭源架构版 Mundus Pro（https://app.speridlabs.com/）。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "两阶段 3D 世界生成管线：iris-360 全景模型 + mundus-dev 3D Gaussian Splatting 世界模型，输出 .sog（压缩 Web 格式）与 .ply（引擎导入格式）。",
+        "method": "支持纯文本（本地 GPU 自动扩写提示词，可设 enhance=False 关闭）、1–4 张不同机位照片、照片+文本、或 2:1 等距柱状投影全景图（宽≥2048px）作为输入；先由 iris-360 生成 360° 全景，再由 mundus-dev 重建或补全显式 3DGS 场景。提供 fast（仅生成起点可见区域，约 1 分钟/RTX 4090，首次下载 20 GB）与 dev（同时生成遮挡隐藏区域以支持漫游，11–15 分钟/RTX 4090，首次下载 64 GB）两个变体，且支持把 fast 的全景结果交给 dev 续扩。",
+        "features": [
+          "直连主流 3D 引擎：导出 world.ply（50–190 MB）可直接导入 Blender 5.3（免插件）、Unreal Engine 5.9（Gaussian Splat 实验插件）、Unity（UnityGaussianSplatting）；导出 world.sog（8–27 MB）可用 SuperSplat 或 three.js（Spark）网页嵌入",
+          "支持 Blender 灰模（blockout）结合不同提示词批量生成多风格 3D 世界，适配游戏关卡概念与环境原型",
+          "多输入形态统一管线（文生 3D、1–4 图多视角补全、图+文控景、自带全景图时跳过 iris-360 下载）",
+          "提供官方 Hugging Face Spaces 在线免费试玩 fast 变体与简洁 Python API（MundusPipeline）"
+        ],
+        "highlights": [
+          "单张 24 GB 消费级显卡（RTX 4090）即可本地完整跑通，RTX 5090 上 fast 变体不到 1 分钟、dev 变体 6–14 分钟（官方自测 2–5 场景，不含首次加载权重）",
+          "开源协议对中小团队友好：年营收低于 500 万美元且在自有硬件运行生成时，可免费商用其输出的 3D 资产且无需署名或分成",
+          "明确给出坐标系约定（+X 右、+Y 下、+Z 前，1 单位约 1 米，90° 垂直视场角），方便接入自定义渲染器"
+        ],
+        "limitations": [
+          "漫游半径受限：官方注明多数 dev 场景仅在距起点 0.5–1.5 米内保持完整，超出范围会出现空洞与拉伸伪影",
+          "仅生成静态视觉外观：不含碰撞体（需手动加地板/墙体碰撞）、无动态水体/烟雾/人物，且隐藏区域属生成脑补不可用于真实空间测绘",
+          "硬件与系统门槛偏高：需 Linux x86-64、24 GB NVIDIA GPU（驱动 ≥580）、gcc；dev 变体建议 64 GB 系统内存（32 GB 约慢 1.5 倍）且独占显存",
+          "非 OSI 标准开源协议：营收 ≥500 万美元、托管为第三方 API/服务、或将模型嵌入商业产品分发均须另购商业许可，且禁止用于训练竞品模型"
+        ],
+        "comparison": "相比视频扩散类世界模型（仅输出 2D 像素流、难以进管线），Mundus Dev 直接落地可导入 Blender 5.3 / UE 5.9 / Unity 的显式 3DGS 资产，更贴近游戏场景原型与灰模风格化工作流；但有效移动范围（0.5–1.5 m）与静态无碰撞特性意味着目前定位仍是局部场景/背景原型，而非大地图可玩关卡。",
+        "researched_at": "2026-12-30"
+      }
+    },
+    {
+      "id": "beating-neural-nets",
+      "name": "Beating Neural Nets with Code · Heuristic Learning（翁家翌）",
+      "summary": "OpenAI 研究工程师翁家翌（Jiayi Weng）提出的“启发式学习（Heuristic Learning）”研究与可复现代码库：让 Coding Agent 直接在仿真/评测反馈中搜索极简代码策略而非训练神经网络，含 365 字节机器人灵巧手转笔、ImageNet 66.0% 无神经网络分类器等实验。",
+      "category": "insights",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "观点与洞察",
+        "heuristic-learning",
+        "coding-agent",
+        "robotics",
+        "具身智能",
+        "代码搜索"
+      ],
+      "source_url": "https://github.com/Trinkle23897/beating-neural-nets",
+      "preview_url": "https://trinkle23897.github.io/beating-neural-nets",
+      "post_url": "https://x.com/MaxForAI/status/2138030020224487852",
+      "author": "Jiayi Weng (@Trinkle23897) / 转发解读 @MaxForAI",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "first_seen": "2026-12-30",
+      "origin": "bookmark",
+      "stars": 320,
+      "notes": "2026-12-30 核查 GitHub API（Trinkle23897/beating-neural-nets，320 星、22 fork、无显式 LICENSE、最新推送 2026-12-29）与对照项目 unitreerobotics/unitree_dex5s_pen_spin（95 星、BSD-3-Clause）。注：转发推文称“实体机器人跑通”，但核查原项目与独立复测（CellCog 2026-12-29）确认 365 字节转笔目前仅在宇树 Dex5S 物理仿真器中验证，尚未在真机实测。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Heuristic Learning（启发式学习）：用前沿 Coding Agent（GPT-6.3 Astra）在闭环仿真/评测环境中反复编写、观察、改写纯代码策略，运行时完全脱离大模型与神经网络权重。",
+        "method": "以宇树 Dex5S 灵巧手转笔为例（unitree/365b.py）：屏蔽人类动作示范与外部奖励函数，仅提供物理仿真器与任务规则，让 Coding Agent 自主观察轨迹并迭代出 365 字节 Python 程序（176 个字符编码 8 组 22 关节手势）；落笔瞬间按高度与朝向选定起始相位，随后每 120 ms 开环循环切换手势（0.96 s/轮）。同理在 Atari 57、MuJoCo 11、ImageNet、19×19 围棋与 CIFAR-100 上由 Agent 直接搜索 C++/Python 代码策略。",
+        "features": [
+          "核心范式洞察：把大模型当“离线算法与代码搜索器”，把生成出的极简程序当“条件反射 / 智能缓存（cache）”，推理期零神经网络开销",
+          "涵盖 7 组完整可复现实验与存档结果：Atari 57、MuJoCo 11、宇树灵巧手 365B 转笔、ImageNet 无神经网络分类、4 项视觉任务（分类/单样本/分割/深度）、19×19 围棋、CIFAR-100",
+          "公开了生成 ImageNet 与围棋策略所使用的 Prompt、Skill 与任务说明，以及 verify.py 一键核验脚本",
+          "展示“在线快速修代码”式泛化设想：笔杆加粗 10% 时，读取 8 秒旧轨迹重算关节角并改写代码仅需 1.3 秒，成功率从 84.9% 回升至 90.1%"
+        ],
+        "highlights": [
+          "365 字节 Python 代码在 1,024 次随机落笔仿真测试中达 89.2% 成功率（913/1024，60 秒不落且净转 ≥10 圈）；第三方独立复测（CellCog 128 次）复现 87%",
+          "同一套启发式学习范式下，无神经网络纯代码分类器在 ImageNet 达到 66.0% Top-1（作者自报超过 TorchVision AlexNet）；19×19 围棋让 Agent 写程序胜率 75%，远高于直接下棋的 18.75%",
+          "引发具身智能路线核心讨论：当 Coding Agent 足够强时，大量重复性控制与感知任务是否应从“训练端到端 NN”转向“按需搜索/缓存可执行代码”"
+        ],
+        "limitations": [
+          "Sim-to-Real 鸿沟尚未跨越：365 字节转笔目前仅在仿真器验证（宇树原版 SuperMimic 网络已展示真机）；开环定时节拍在第三方抗扰测试中，摩擦力下降 30%→40% 时成功率断崖下跌（114/128→64/128），无法感知打滑并闭环纠偏",
+          "与宇树原版 6.9% 的对比并非同等任务口径（宇树策略学的是手持起转模仿人类动作，翁家翌代码学的是空中接笔任意方式旋转），作者本人也在注释中说明了口径差异",
+          "365 字节仅计入运行时控制程序，不含背后搜索试错所消耗的 GPT-6.3 Astra 算力与高保真仿真器成本；无高质量可验证仿真/测试环境时该方法难以成立",
+          "仓库未附显式开源许可证（license: null），且部分结果数据使用 Git LFS 托管"
+        ],
+        "comparison": "与传统端到端具身大模型/强化学习（需海量人类遥操作示范或长周期 GPU 训权重）形成鲜明对照：启发式学习把算力前置到“代码搜索”，换取运行时极致轻量与可解释修改，但在强随机扰动、需要高频率闭环视觉/触觉反馈的真实物理环境中，开环代码仍需与闭环感知或学习策略结合。",
+        "researched_at": "2026-12-30"
       }
     }
   ]
