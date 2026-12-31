@@ -2,14 +2,14 @@
   "meta": {
     "generated_at": "2026-12-31",
     "timezone": "Asia/Shanghai",
-    "projects_total": 604,
+    "projects_total": 606,
     "category_counts": {
-      "game": 120,
+      "game": 121,
       "agent-eng": 217,
       "llm-tools": 148,
       "voice": 40,
       "other": 74,
-      "insights": 5
+      "insights": 6
     },
     "subcategory_counts": {
       "dev-efficiency": 108,
@@ -20,13 +20,13 @@
       "reply-on-popular-post": 43,
       "bookmark": 255,
       "daily-digest": 256,
-      "user-request": 30,
+      "user-request": 32,
       "bookmark+daily-digest": 14,
       "daily-digest+reply-on-popular-post": 5,
       "user-request+bookmark": 1
     },
     "analysis_counts": {
-      "full": 466,
+      "full": 468,
       "light": 138
     },
     "analysis_updated_at": "2026-12-31"
@@ -28186,6 +28186,112 @@
           "极小体量下音色表现力与长句韵律不及大型 TTS（如 IndexTTS-2 / Kokoro / VoxCPM2）"
         ],
         "comparison": "与 atlas-tts（纯英文、8 MB、Blood+C）正好形成互补：mili-tts 主攻纯中文端侧纯 Rust/GGUF 极速冷启动（~7.7 MiB 模型、ms 级加载），非常适合对体积、零依赖与启动延迟极敏感的实时 AI 助手中文播报场景。",
+        "researched_at": "2026-12-31"
+      }
+    },
+    {
+      "id": "sand3d",
+      "name": "Sand3D (Sandflow)",
+      "summary": "法国团队 Sandflow 开源的面向 LLM 的 3D 专用 Python DSL 与 10 万级 3D-as-code 数据集（★3,231，Apache-2.0）：支持 GLB/URDF/USDA/IFC 导出，官方称比原生 Blender Python 省 2–6× token。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "3d",
+        "3d建模",
+        "dsl",
+        "python",
+        "llm",
+        "3d-as-code",
+        "glb",
+        "urdf",
+        "usda",
+        "ifc",
+        "blender",
+        "数据集",
+        "apache-2.0"
+      ],
+      "source_url": "https://github.com/Sandflow-ai/sand3d",
+      "preview_url": "https://sandflow.ai/sand3d/",
+      "post_url": null,
+      "author": "Sandflow-ai（法国）",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "user-request",
+      "stars": 3231,
+      "notes": "2026-12-31 自原版 macOS 微信 KingBright 自聊历史挖掘并核查 GitHub API（Sandflow-ai/sand3d，3,231 星、335 fork、Apache-2.0、创建于 2026-11-03、最新推送 2026-12-18）。发布页：https://sandflow.ai/press/3d-as-code-dataset/ 。同组织已收录项目：dust-sandflow（llm-tools）。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "面向 LLM 的 3D 专用 Python DSL（Sand3D）+ 10 万级 3D-as-code 数据集，Apache-2.0 协议。",
+        "method": "用语义紧凑、确定性高的高层 Python 原语替代冗长易错的原生 Blender Python（bpy）API，使 LLM 能以更少 token 稳定编写可运行、可编辑的程序化 3D 建模脚本，并统一导出为多行业通用格式（GLB / URDF / USDA / IFC）。",
+        "features": [
+          "多格式统一导出：覆盖游戏/Web（GLB）、机器人仿真（URDF）、影视与工业管线（USDA/OpenUSD）、建筑 BIM（IFC）",
+          "官方配套 10 万级 3D-as-code 数据集（https://sandflow.ai/press/3d-as-code-dataset/），可用于微调或评测 LLM 3D 代码生成能力",
+          "官方称相比原生 Blender Python 可节省 2–6× token，降低长脚本生成幻觉与语法报错",
+          "Apache-2.0 宽松开源协议，社区认可度高（3,231 星、335 fork）"
+        ],
+        "highlights": [
+          "精准切中“LLM 程序化 3D 资产生成”痛点：把 bpy 庞大的上下文状态机封装为简洁可组合的 DSL",
+          "同时打通游戏资产（GLB/USDA）与具身仿真资产（URDF），契合程序化 3D 生产管线与机器人仿真需求",
+          "附带 10 万级开源代码化 3D 数据集，稀缺性较高"
+        ],
+        "limitations": [
+          "“省 2–6× token”为官方自报指标，实际复杂场景的几何保真度与材质/骨骼绑定覆盖率需在具体管线中验证",
+          "面向结构化/硬表面与参数化建模场景更优，复杂有机角色雕刻、精细 UV 与物理布料模拟仍需配合专业 DCC 或专项工具"
+        ],
+        "comparison": "归入 `game` 分类，与 Blender MCP / bpy Agent 路线形成互补：后者直接操纵完整 DCC 功能面但 token 开销大、状态易错；Sand3D 通过定制 DSL + 10 万级数据集把 3D 建模变成更适合 LLM 的“代码资产”，在 GLB/URDF/USDA 批量生成与可复现版本控制上更具工程优势。",
+        "researched_at": "2026-12-31"
+      }
+    },
+    {
+      "id": "insight-lecun-platonic-jepa",
+      "name": "LeCun & Balestriero：用 JEPA 证明并改进柏拉图表征假说（arXiv:2610.39302）",
+      "summary": "Randall Balestriero 与 Yann LeCun 提出并证明“柏拉图表征定理”：在 Good Views 条件下，不同模态独立训练的 JEPA 仅差一个旋转变换即可对齐；109M 文本 JEPA 在跨模态对齐（WIT-1024）上以 0.184 超过 Qwen2.5-72B（0.154），样本效率约为 next-token prediction 的 42 倍。",
+      "category": "insights",
+      "subcategory": null,
+      "tags": [
+        "观点与洞察",
+        "jepa",
+        "表征学习",
+        "多模态",
+        "scaling-law",
+        "lecun",
+        "论文"
+      ],
+      "source_url": "https://arxiv.org/abs/2610.39302",
+      "preview_url": "https://arxiv.org/pdf/2610.39302v1",
+      "post_url": null,
+      "author": "Randall Balestriero, Yann LeCun",
+      "models": [
+        "Text JEPA (109M)",
+        "DINOv2",
+        "CLIP",
+        "Qwen2.5-72B"
+      ],
+      "first_seen": "2026-12-31",
+      "origin": "user-request",
+      "stars": null,
+      "notes": "2026-12-31 自原版 macOS 微信 KingBright 自聊历史挖掘并核查 arXiv API（2610.39302v1，2026-10-29 发布，cs.AI / cs.CV / stat.ML）。WIT-1024 对齐数值（0.184 vs 0.154）来自微信摘录，论文摘要确认 42× 样本效率、109M 超过至多 72B LLM 与 CLIP 文本编码器、COCO CIDEr 0.838 与 ImageNet-100 top-5 64% vs ≤56%。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "柏拉图表征定理（Platonic Representation Theorem）与 Joint-Embedding Predictive Architectures（JEPA）正样本视角理论（Good Views vs Bad Views）。",
+        "method": "将柏拉图表征假说（PRH）从经验猜想推进为可证明定理：当各模态独立训练的 JEPA 使用同一场景的两次观测（good views）作为正样本对时，其学到的表征仅差一个正交/旋转变换即可对齐。论文同时证明 next-token prediction 本质上是一种采用 bad views（同一文档片段）的 JEPA，从理论上解释了纯语言模型为何必须依赖极大参数规模才能勉强对齐视觉表征。",
+        "features": [
+          "给出跨模态表征对齐的数学定理与对齐 scaling law（论文称可在种子噪声范围内预测未见训练）",
+          "从 14.5 万条 caption 到 9.4 亿张网络图像文本的系统性实证验证",
+          "展示仅用一个旋转变换即可将独立训练的编码器组合为图像描述模型（COCO CIDEr 0.838）",
+          "在无配对（pair-free）基准上无需成对数据即可实现跨模态零样本分类（ImageNet-100 top-5 64% vs 8B 以下 LLM 最高 56%）"
+        ],
+        "highlights": [
+          "样本效率：相同语料下，Good Views JEPA 达到同等跨模态对齐度所需的训练样本量比 next-token prediction 少 42 倍",
+          "参数效率：109M 文本 JEPA 与 DINOv2 / CLIP 图像编码器的对齐度超过所有被评测的 LLM（最高 72B）以及 CLIP 文本编码器（WIT-1024 上 0.184 vs Qwen2.5-72B 0.154）",
+          "核心观点：决定多模态统一表征的关键杠杆是“正样本视角设计（positive views）”，而非单纯堆砌规模"
+        ],
+        "limitations": [
+          "研究聚焦于表征对齐与判别/检索/轻量映射能力，不等同于已全面替代大模型在复杂推理、长文本生成与工具调用上的通用能力",
+          "WIT-1024 精确小数（0.184 vs 0.154）未在 arXiv 摘要文本中直接列出，已标注来自微信摘录，引用时可回查论文正文表格"
+        ],
+        "comparison": "对多模态与世界模型路线具有重要启发性：与“盲目扩大 next-token 自回归规模”相比，JEPA + Good Views 提供了以小搏大、可理论预测对齐效率的替代路径，也为小参数端侧多模态/感知模型设计提供了强有力支撑。",
         "researched_at": "2026-12-31"
       }
     }
