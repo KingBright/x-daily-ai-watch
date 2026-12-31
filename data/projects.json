@@ -2,10 +2,10 @@
   "meta": {
     "generated_at": "2026-12-31",
     "timezone": "Asia/Shanghai",
-    "projects_total": 606,
+    "projects_total": 610,
     "category_counts": {
-      "game": 121,
-      "agent-eng": 217,
+      "game": 124,
+      "agent-eng": 218,
       "llm-tools": 148,
       "voice": 40,
       "other": 74,
@@ -13,12 +13,12 @@
     },
     "subcategory_counts": {
       "dev-efficiency": 108,
-      "phone-computer-use": 44,
+      "phone-computer-use": 45,
       "agent-fleet": 65
     },
     "origin_counts": {
       "reply-on-popular-post": 43,
-      "bookmark": 255,
+      "bookmark": 259,
       "daily-digest": 256,
       "user-request": 32,
       "bookmark+daily-digest": 14,
@@ -27,7 +27,7 @@
     },
     "analysis_counts": {
       "full": 468,
-      "light": 138
+      "light": 142
     },
     "analysis_updated_at": "2026-12-31"
   },
@@ -2240,8 +2240,8 @@
       ],
       "first_seen": "2026-11-14",
       "origin": "reply-on-popular-post",
-      "stars": 1099,
-      "notes": "评论区发现：@levelsio「用图生 3D 让用户上传家具」帖（137 赞）下，回复者推荐 Idol。idol-sdk 星标 1,099（2026-11-14 查询），HF 模型 2,341 赞、下载 32,619；另有蒸馏版 idol-turbo。回复称「不到 1B 参数」：核心生成网络约 6.6 亿，但含编码器的整条请求约 18 亿参数（README）。基准为项目方自测。",
+      "stars": 1326,
+      "notes": "评论区发现：@levelsio「用图生 3D 让用户上传家具」帖（137 赞）下，回复者推荐 Idol。idol-sdk 星标 1,099（2026-11-14 查询），HF 模型 2,341 赞、下载 32,619；另有蒸馏版 idol-turbo。回复称「不到 1B 参数」：核心生成网络约 6.6 亿，但含编码器的整条请求约 18 亿参数（README）。基准为项目方自测。 ｜ 增量刷新 2026-12-31：★1326，最近推送 2026-12-04",
       "analysis": {
         "depth": "full",
         "core_tech": "Python 3.10+/PyTorch 2.5+/CUDA 推理 SDK（idol/ 包、demo/、pyproject），权重在 Hugging Face（约 3GB）；扩散 Transformer 去噪 + 八叉树解码器 + Gaussian 解码器，输入经 BiRefNet 去背景，用 DINOv3 和 FLUX.2 VAE 编码（两者需在 HF 接受许可）；Gradio Space 在线 Demo，fal 提供 API。Apache-2.0。",
@@ -2263,7 +2263,7 @@
           "基准为项目方自测，仅单物体场景"
         ],
         "comparison": "与库内 worldlabs-atlas（闭源、场景级世界模型）不同，Idol 是开源、物体级单图转 3D；与 3d-os-scenario-skills 的资产流水线可互补——前者负责生成单个资产，后者负责编排 DCC 与引擎落地。",
-        "researched_at": "2026-11-15"
+        "researched_at": "2026-12-31"
       }
     },
     {
@@ -5290,8 +5290,8 @@
       ],
       "first_seen": "2026-11-14",
       "origin": "daily-digest",
-      "stars": 0,
-      "notes": "仓库创建于 2026-11-14，星标 0（2026-11-14 查询）；仓库根目录未见代码许可证文件，README 只写明原画属公有领域、字体 OFL、three.js MIT。人物/牲口/船/建筑数量多为模型自报，部分为页面实测。",
+      "stars": 2,
+      "notes": "仓库创建于 2026-11-14，星标 0（2026-11-14 查询）；仓库根目录未见代码许可证文件，README 只写明原画属公有领域、字体 OFL、three.js MIT。人物/牲口/船/建筑数量多为模型自报，部分为页面实测。 ｜ 增量刷新 2026-12-31：★2，最近推送 2026-12-29",
       "analysis": {
         "depth": "full",
         "core_tech": "纯前端 three.js r128 单页应用，每个模型一个目录（index.html 离线单页 + src/ 模块 + preview/ 截图），Python build 脚本把模块与霞鹜文楷字体子集打包成单页；参照图为故宫本全卷切成 16 块的 ref/。",
@@ -5313,7 +5313,7 @@
           "无代码许可证文件；规模数字多为模型自报"
         ],
         "comparison": "与库内 portals、earth-on-spawn、voxel-engine 等「AI 直接写出的网页 3D 演示」同类，但它的价值在多模型同题对照和完整日志，更像评测样本；和 three-voxel-destruction 一样有完整源码，而非只有托管页。",
-        "researched_at": "2026-11-15"
+        "researched_at": "2026-12-31"
       }
     },
     {
@@ -5489,8 +5489,8 @@
       ],
       "first_seen": "2026-11-15",
       "origin": "bookmark",
-      "stars": 192,
-      "notes": "星标 2026-11-15（美西）查询。源码链接见作者自回复 https://x.com/chetaslua/status/2121176153667125296 。仓库未声明代码许可证（three.js 部分为 MIT）。",
+      "stars": 303,
+      "notes": "星标 2026-11-15（美西）查询。源码链接见作者自回复 https://x.com/chetaslua/status/2121176153667125296 。仓库未声明代码许可证（three.js 部分为 MIT）。 ｜ 增量刷新 2026-12-31：★303，最近推送 2026-11-13",
       "analysis": {
         "depth": "full",
         "core_tech": "three.js r180 内联，无其他库、无任何资产文件、无网络请求；src/ 下按序拼接的脚本：SDF 建模、程序化贴图、光线步进积云、喀斯特山石、建筑、植被、龙（鳞片着色器）、水面平面镜像、特效、HDR 后期、Web Worker 合成音频；tools/ 有无头 Chrome 逐帧捕获、性能探针和图像 diff。",
@@ -5512,7 +5512,7 @@
           "模型生成过程（提示词、轮次）未公开"
         ],
         "comparison": "与 port-of-halvard、room-at-dawn 同属「Fable/前沿模型纯代码程序化场景」：crimson-loong 偏东方奇幻与动画叙事，room-at-dawn 偏写实室内与烘焙光照，port-of-halvard 偏大规模实例化工业场景。三者都有源码，是研究程序化美术的好样本。",
-        "researched_at": "2026-11-16"
+        "researched_at": "2026-12-31"
       }
     },
     {
@@ -7030,8 +7030,8 @@
       ],
       "first_seen": "2026-11-14",
       "origin": "daily-digest",
-      "stars": 6071,
-      "notes": "源码仓 modern-web-guidance-src 星标 6,071（2026-11-14 查询），帖子称当日新增约 1,925 星；分发仓为 GoogleChrome/modern-web-guidance（星标未查）。评测提升数字为官方自报。",
+      "stars": 13163,
+      "notes": "源码仓 modern-web-guidance-src 星标 6,071（2026-11-14 查询），帖子称当日新增约 1,925 星；分发仓为 GoogleChrome/modern-web-guidance（星标未查）。评测提升数字为官方自报。 ｜ 增量刷新 2026-12-31：★13163，最近推送 2026-12-31",
       "analysis": {
         "depth": "full",
         "core_tech": "TypeScript（pnpm）源码仓：skills-src/、guides/、features/、src/、docs/；npm CLI modern-web-guidance 提供 install/search/retrieve/legacy-scan；以 Agent Skill/插件形式分发到 Claude Code、Codex、Copilot、Antigravity（agy）、Grok Build 等；接 Baseline 兼容性数据。Apache-2.0。",
@@ -7053,7 +7053,7 @@
           "Claude 官方插件市场旧版本停在 v0.0.194，需要改装 googlechrome 市场才能更新"
         ],
         "comparison": "与库内 superpowers、pstack（通用方法论技能）不同，它是领域知识型技能，并且带评测闭环；与 unslop、stageshow 同属「纠正 Agent 默认坏习惯」，但对象是过时 Web API 而非文风/UI 风格。和 godotprompter 一样是「领域专家知识包」路线，在 Web 领域权威性最高。",
-        "researched_at": "2026-11-15"
+        "researched_at": "2026-12-31"
       }
     },
     {
@@ -7266,8 +7266,8 @@
       ],
       "first_seen": "2026-11-14",
       "origin": "daily-digest",
-      "stars": 51451,
-      "notes": "星标 51,451、Fork 3,908（2026-11-14 美西时间查询）；帖子称当日 GitHub 热榜第一。仓库创建于 2026-05-18。内部 2 万+活跃用户、300 万+审查任务、npm 近 30 天 65 万下载、AACR-Bench 结果均为官方自报。",
+      "stars": 62426,
+      "notes": "星标 51,451、Fork 3,908（2026-11-14 美西时间查询）；帖子称当日 GitHub 热榜第一。仓库创建于 2026-05-18。内部 2 万+活跃用户、300 万+审查任务、npm 近 30 天 65 万下载、AACR-Bench 结果均为官方自报。 ｜ 增量刷新 2026-12-31：★62426，最近推送 2026-12-31，最新 Release v1.15.6（2026-12-30）",
       "analysis": {
         "depth": "full",
         "core_tech": "Go 编写的 CLI（npm 包 @alibaba-group/open-code-review 分发，命令 ocr），internal/ 下拆为 agent、llmloop、llm、diff、gitcmd、reviewtask、scan、session、suggestdiff、mcp、delegate、viewer 等模块；依赖 Git ≥2.41；支持 OpenAI/Anthropic 兼容接口，内置 MCP 扩展，附 Claude Code/Codex/Cursor/Kimi Code 插件与技能。Apache-2.0。",
@@ -7289,7 +7289,7 @@
           "基准与内部用量数据均为官方自报，基准数据集也由阿里构建"
         ],
         "comparison": "与库内 sem（实体级 diff 与影响分析底座）、security-audit-skill（新上下文证伪式安全审计）、stroq（事后审计）同属审查/审计层；open-code-review 是其中唯一面向 PR 行级审查、可直接进 CI 的完整 CLI，且规模和生产验证最充分。plannotator 侧重人工批注回传，二者可串联。",
-        "researched_at": "2026-11-15"
+        "researched_at": "2026-12-31"
       }
     },
     {
@@ -10367,8 +10367,8 @@
       ],
       "first_seen": "2026-11-14",
       "origin": "daily-digest",
-      "stars": 2500,
-      "notes": "星标 2,500（2026-11-14 查询），仓库创建于 2026-11-01；site/ 为公开画廊 stacks.caru.moe。",
+      "stars": 3426,
+      "notes": "星标 2,500（2026-11-14 查询），仓库创建于 2026-11-01；site/ 为公开画廊 stacks.caru.moe。 ｜ 增量刷新 2026-12-31：★3426，最近推送 2026-12-28，最新 Release v0.12.0（2026-12-20）",
       "analysis": {
         "depth": "full",
         "core_tech": "Agent Skill（SKILL.md + scripts/fetch_icons.py、build.py、render_png.py、share.py + assets/template.html + references/geometry.md），Python 3.9+ 标准库，PNG 输出用 Playwright + Chromium；图标取自 svgl.app、AWS/GCP/Azure 官方图标库等。MIT（字体 SIL OFL 1.1）。",
@@ -10390,7 +10390,7 @@
           "布局质量依赖模型规划坐标的能力，未见系统评测"
         ],
         "comparison": "与库内 archify（想法/代码库转交互式架构图解）同属架构可视化技能；archify 偏从代码理解系统并做讲解，stack-diagram 偏从一句描述快速出可发布的云厂商风格图，更轻量。lieflat-diagrams 偏通用示意图。",
-        "researched_at": "2026-11-15"
+        "researched_at": "2026-12-31"
       }
     },
     {
@@ -12787,8 +12787,8 @@
       "models": [],
       "first_seen": "2026-11-15",
       "origin": "bookmark",
-      "stars": 1145,
-      "notes": "星标 2026-11-15（美西）查询。书签原帖为中文转介帖，未附链接，仓库按帖中名称和描述检索确认。注意与阿里云 Serverless-Devs 的同名 AgentRun 不是同一项目。",
+      "stars": 1430,
+      "notes": "星标 2026-11-15（美西）查询。书签原帖为中文转介帖，未附链接，仓库按帖中名称和描述检索确认。注意与阿里云 Serverless-Devs 的同名 AgentRun 不是同一项目。 ｜ 增量刷新 2026-12-31：★1430，最近推送 2026-12-31，最新 Release cli-v0.1.10（2026-11-06）",
       "analysis": {
         "depth": "full",
         "core_tech": "JavaScript/TypeScript 单仓（apps/console 等），npm 包 @parcha/agentrun，Node 24+；本机一条命令启动 server + runner（端口 7340，数据在 ~/.agentrun），可选 Docker 沙箱、Linux 桌面、安卓手机、浏览器作为执行环境；也有托管的 AgentRun Cloud。Apache-2.0。",
@@ -12811,7 +12811,7 @@
           "与同名项目（阿里云 AgentRun）易混淆"
         ],
         "comparison": "与 hf-agent-manager、t3-code 这类控制台相比，agentrun 的重点不是并排显示多个 CLI，而是「跨运行学习 + 可恢复执行」；与 dev-efficiency 里的 tokeneconomizer（省 token）目标相近，但走的是沉淀技能而非压缩上下文；与 agentes-chat 的预算/审批相比，更偏后台运行平台。",
-        "researched_at": "2026-11-16"
+        "researched_at": "2026-12-31"
       }
     },
     {
@@ -13128,8 +13128,8 @@
       "models": [],
       "first_seen": "2026-11-15",
       "origin": "bookmark",
-      "stars": 52,
-      "notes": "星标 2026-11-15（美西）查询。作者帖称「还未发布 v1.0 可用版本」，README 标为 Pre-release，未发布首个可用 Release。",
+      "stars": 129,
+      "notes": "星标 2026-11-15（美西）查询。作者帖称「还未发布 v1.0 可用版本」，README 标为 Pre-release，未发布首个可用 Release。 ｜ 增量刷新 2026-12-31：★129，最近推送 2026-12-31",
       "analysis": {
         "depth": "full",
         "core_tech": "Go（1.26）；客户端基于 hanwen/go-fuse/v2 暴露标准挂载点，经 ConnectRPC HTTP/2（1 条元信息连接 + 8 条数据分片连接）访问存储服务；服务端全局元数据与血缘 DAG 存 PostgreSQL 18，单盘数据由 StoreActor 串行微批写入 Pebble KV 与 64 MiB 追加写 .pack 容器；Prometheus、OpenTelemetry。MIT。",
@@ -13150,7 +13150,7 @@
           "星标少，社区很早期"
         ],
         "comparison": "与 layerfs 目标相同（给多个 Agent 可分叉、可合并的工作区），layerfs 单机轻量、已有 DSH 集成和公开基准；bowl 走服务端集中存储、多节点只读分发，更像云原生沙箱底座但还没到可用版本。",
-        "researched_at": "2026-11-16"
+        "researched_at": "2026-12-31"
       }
     },
     {
@@ -13281,8 +13281,8 @@
       ],
       "first_seen": "2026-11-15",
       "origin": "daily-digest",
-      "stars": 6750,
-      "notes": "星标 6750（2026-11-16 查询），仓库创建于 2026-03-18，当天中文推荐帖重新带火。Clawd 角色归 Anthropic 所有，属非官方同人项目；美术素材不在 AGPL 范围内。",
+      "stars": 6999,
+      "notes": "星标 6750（2026-11-16 查询），仓库创建于 2026-03-18，当天中文推荐帖重新带火。Clawd 角色归 Anthropic 所有，属非官方同人项目；美术素材不在 AGPL 范围内。 ｜ 增量刷新 2026-12-31：★6999，最近推送 2026-12-29，最新 Release v1.8.1（2026-12-23）",
       "analysis": {
         "depth": "full",
         "core_tech": "Electron 桌面应用（JavaScript），hooks/ 目录给各 Agent 注册钩子，agents/ 存各家适配，另有 PWA 手机只读页、extensions、themes；支持 Windows（x64/ARM64）、macOS、Linux、Remote SSH 和 WSL。代码 AGPL-3.0，美术素材保留版权。",
@@ -13304,7 +13304,7 @@
           "只看状态和审批，不负责调度或分配任务"
         ],
         "comparison": "与库内 the-office-agents（像素办公室看多 Agent）同为可视化监控，但 Clawd 是独立桌面应用、覆盖 Agent 更多且能直接审批；与 herdr（终端里标出卡住的 Agent）、tokay（iPhone 灵动岛）解决同一个「谁在等我」问题，分别落在终端、手机和桌面。",
-        "researched_at": "2026-11-16"
+        "researched_at": "2026-12-31"
       }
     },
     {
@@ -14691,8 +14691,8 @@
       ],
       "first_seen": "2026-11-14",
       "origin": "daily-digest",
-      "stars": 11143,
-      "notes": "星标 11,143、Fork 925（2026-11-14 查询），v0.28.65；仓库创建于 2025-12-28。原帖是 GitHub 周榜合集帖中的一条。",
+      "stars": 17932,
+      "notes": "星标 11,143、Fork 925（2026-11-14 查询），v0.28.65；仓库创建于 2025-12-28。原帖是 GitHub 周榜合集帖中的一条。 ｜ 增量刷新 2026-12-31：★17932，最近推送 2026-12-31，最新 Release v0.29.64（2026-12-31）",
       "analysis": {
         "depth": "full",
         "core_tech": "Bun + TypeScript 单仓（apps/* 与 packages/*），apps/ 下有 hook、review、inbox、portal、relay、paste-service，以及 amp/cline/codex/copilot/droid/dsh/gemini/hermes/kiro/openclaw/opencode/pi/qwen-code/vscode 各宿主插件；通过插件、hook 和命令嵌入 Agent；许可 MIT OR Apache-2.0。",
@@ -14714,7 +14714,7 @@
           "各宿主插件维护负担大，版本迭代快，接口可能变化"
         ],
         "comparison": "与库内 herdr（终端复用器，管理哪个 Agent 卡住）、t3-code（统一操控多 Agent 的控制台）互补：plannotator 不负责启动或调度 Agent，而是专做审阅和反馈回传层；与 open-code-review 相比偏人工批注，后者偏自动化行级审查。",
-        "researched_at": "2026-11-15"
+        "researched_at": "2026-12-31"
       }
     },
     {
@@ -15319,8 +15319,8 @@
       ],
       "first_seen": "2026-11-14",
       "origin": "reply-on-popular-post",
-      "stars": 0,
-      "notes": "评论区发现：@RoundtableSpace「4 个 AI Agent GitHub 仓库」合集帖（88 赞）下作者自荐。仓库创建于 2026-11-14，星标 0（2026-11-14 查询）；尚未上架 App Store，需自行从源码构建。与 Superlogical 无隶属关系。",
+      "stars": 1,
+      "notes": "评论区发现：@RoundtableSpace「4 个 AI Agent GitHub 仓库」合集帖（88 赞）下作者自荐。仓库创建于 2026-11-14，星标 0（2026-11-14 查询）；尚未上架 App Store，需自行从源码构建。与 Superlogical 无隶属关系。 ｜ 增量刷新 2026-12-31：★1，最近推送 2026-11-15",
       "analysis": {
         "depth": "full",
         "core_tech": "SwiftUI 应用（iOS 26.1+，Liquid Glass），Packages/RexKit 实现 Rex 协议客户端（控制/数据双 WebSocket）、终端流解析和 libghostty-vt 的 Swift 封装，内置 DemoRex 假服务器；tools/ 下 Python 通知器经 APNs 推送；xcodegen + fastlane 构建。MIT。",
@@ -15342,7 +15342,7 @@
           "刚创建、0 星，长期维护未知"
         ],
         "comparison": "与库内 t3-code（多 Agent 控制台，含移动端遥控）相比，Tokay 只做手机端且绑定 Rex；与 herdr（终端里看哪个 Agent 卡住）思路一致，但把「需要你」的状态搬到 iPhone 通知和灵动岛。",
-        "researched_at": "2026-11-15"
+        "researched_at": "2026-12-31"
       }
     },
     {
@@ -15429,8 +15429,8 @@
       ],
       "first_seen": "2026-11-15",
       "origin": "daily-digest",
-      "stars": 1517,
-      "notes": "星标 1517（2026-11-16 查询），仓库创建于 2026-11-09；另有付费托管版 agentes.chat Cloud，修改后闭源使用需商业许可。",
+      "stars": 2530,
+      "notes": "星标 1517（2026-11-16 查询），仓库创建于 2026-11-09；另有付费托管版 agentes.chat Cloud，修改后闭源使用需商业许可。 ｜ 增量刷新 2026-12-31：★2530，最近推送 2026-12-31，最新 Release v0.1.44（2026-12-30）",
       "analysis": {
         "depth": "full",
         "core_tech": "TypeScript 单仓：服务端 Bun + Hono + Drizzle + PostgreSQL（pgvector），Web 端 React + Vite + TanStack，手机端 Expo，桌面端 Tauri；apps/ 分 server/web/desktop/mobile，packages/ 含 adapters、engine、providers、modules 等。Docker Compose 一键部署并接入 Tailscale HTTPS。AGPL-3.0-only（setup CLI 为 MIT），另有商业许可。",
@@ -15453,7 +15453,7 @@
           "功能面很大、仓库很新，长期稳定性未知"
         ],
         "comparison": "与库内 openmausbot、open-duet-anil-matcha、rerun（单人或小团队 Bot 平台）相比，agentes-chat 把多 Agent 放进团队聊天并强调预算/审批；与 agent-ceo（商业组织架构平台）目标相近但可完全自托管；与 t3-code、agent-teams-ai 这类本机编程控制台不同，它面向整个团队的日常工作。",
-        "researched_at": "2026-11-16"
+        "researched_at": "2026-12-31"
       }
     },
     {
@@ -19225,8 +19225,8 @@
       ],
       "first_seen": "2026-11-14",
       "origin": "daily-digest",
-      "stars": 1510,
-      "notes": "星标 1,510、Fork 258（2026-11-14 查询）；PyPI 包 mirobody。原帖作者用 6 份合成体检报告实测单位换算与溯源。涉及健康数据，非医疗器械。",
+      "stars": 2032,
+      "notes": "星标 1,510、Fork 258（2026-11-14 查询）；PyPI 包 mirobody。原帖作者用 6 份合成体检报告实测单位换算与溯源。涉及健康数据，非医疗器械。 ｜ 增量刷新 2026-12-31：★2032，最近推送 2026-12-30，最新 Release 1.6.7（2026-12-30）",
       "analysis": {
         "depth": "full",
         "core_tech": "Python 3.12 包（mirobody/ 下 collect、standardize 等模块）+ PostgreSQL 16 + worker + 前端（frontend/），Docker Compose 部署，也支持 Codespaces 与无 Docker 安装；内置离线 LOINC 2.83 词表（63,416 个代码、约 102 万名称）；MCP 服务器（stdio）可接 Claude Code 等。Apache-2.0。",
@@ -19248,7 +19248,7 @@
           "背后有商业产品 Theta，开源版与托管版功能边界需自行比对"
         ],
         "comparison": "库内没有同类健康数据项目；形态上接近 claude-obsidian（个人知识库+Agent 查询），但 mirobody 的核心是医学术语标准化与逐数溯源，领域门槛高得多。",
-        "researched_at": "2026-11-15"
+        "researched_at": "2026-12-31"
       }
     },
     {
@@ -26091,8 +26091,8 @@
       "models": [],
       "first_seen": "2026-11-15",
       "origin": "reply-on-popular-post",
-      "stars": 482,
-      "notes": "在 Dessn 热门帖（@eminimnim，约 3.2k 赞）评论区发现，该回复约 306 赞、425 收藏。星标 2026-11-15（美西）查询，2026-11-12 创建。演示需 Chrome 157+。",
+      "stars": 613,
+      "notes": "在 Dessn 热门帖（@eminimnim，约 3.2k 赞）评论区发现，该回复约 306 赞、425 收藏。星标 2026-11-15（美西）查询，2026-11-12 创建。演示需 Chrome 157+。 ｜ 增量刷新 2026-12-31：★613，最近推送 2026-12-23，最新 Release v0.8.0（2026-12-12）",
       "analysis": {
         "depth": "full",
         "core_tech": "TypeScript + React，WebGPU 一次实例化绘制所有节点，WGSL 着色器；依赖 Chrome 的 HTML-in-Canvas 能力；Bun 构建，demo 用 Vite；MIT。",
@@ -26114,7 +26114,7 @@
           "性能对比为作者录制演示"
         ],
         "comparison": "与 dessn（闭源、自研 Rust HTML 渲染器）同题；gpucanvas 借浏览器原生能力、开源可嵌入，dessn 完整自研并做成产品。与 plannotator 的批注面板相比，gpucanvas 是更底层的画布库。",
-        "researched_at": "2026-11-16"
+        "researched_at": "2026-12-31"
       }
     },
     {
@@ -28055,7 +28055,7 @@
       ],
       "first_seen": "2026-12-30",
       "origin": "user-request",
-      "stars": 314,
+      "stars": 318,
       "notes": "2026-12-30 核查 GitHub API（inclusionAI/Duo，314 星、33 fork、Python、代码 Apache-2.0、创建于 2026-11-06、最新推送 2026-12-30）。Hugging Face Collection：https://huggingface.co/collections/inclusionAI/duo-v1 ；论文：arXiv:2611.15131（https://arxiv.org/abs/2611.15131）。【重点持续跟进对象】每日巡检顺带检查 GitHub release/PR 与 Hugging Face 社区衍生/量化权重，重点关注 Duo v2.0、单卡/低显存/INT4/NF4/AWQ/GGUF/MLX、小参数 Intent/Realization、蒸馏瘦身版及 CPU/Apple Silicon 适配。",
       "analysis": {
         "depth": "full",
@@ -28292,6 +28292,192 @@
           "WIT-1024 精确小数（0.184 vs 0.154）未在 arXiv 摘要文本中直接列出，已标注来自微信摘录，引用时可回查论文正文表格"
         ],
         "comparison": "对多模态与世界模型路线具有重要启发性：与“盲目扩大 next-token 自回归规模”相比，JEPA + Good Views 提供了以小搏大、可理论预测对齐效率的替代路径，也为小参数端侧多模态/感知模型设计提供了强有力支撑。",
+        "researched_at": "2026-12-31"
+      }
+    },
+    {
+      "id": "phonedive-minicpm",
+      "name": "PhoneDive (MiniCPM-o 5.5)",
+      "summary": "Karthik 基于 OpenBMB 全模态模型 MiniCPM-o 5.5 在 DGX Spark 上实现的实时全双工手机操控 Agent，支持同时看、听、说并边思考边行动。",
+      "category": "agent-eng",
+      "subcategory": "phone-computer-use",
+      "tags": [
+        "开源模型",
+        "phone-use",
+        "skydive",
+        "全双工",
+        "omni",
+        "minicpm",
+        "dgx-spark",
+        "本地部署"
+      ],
+      "source_url": "https://github.com/OpenBMB/MiniCPM",
+      "preview_url": null,
+      "post_url": "https://x.com/karthikdanii/status/2138331246921171312",
+      "author": "Karthik (@karthikdanii)",
+      "models": [
+        "MiniCPM-o 5.5"
+      ],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 12317,
+      "notes": "2026-12-31 书签收录。推文展示基于 OpenBMB/MiniCPM（12,317 星、861 fork、Apache-2.0）最新 Omni 模型 MiniCPM-o 5.5 在 DGX Spark 上运行的 PhoneDive 演示；stars 字段记录上游模型仓库 OpenBMB/MiniCPM。另 GitHub 存在其他同名社区实现（tamtom/phonedive 69 星、hl-yang96/PhoneDive 7 星）。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "OpenBMB MiniCPM-o 5.5 全模态（视觉+语音+实时交互）模型 + DGX Spark 本地高速推理 + 手机端操作执行链路。",
+        "method": "将端侧全双工 Omni 模型（同时输入屏幕画面与用户语音，边思考边输出语音与操作指令）部署在本地 DGX Spark 上，实现类似 OpenAI Skydive 的低延迟语音+视觉手机操控体验。",
+        "features": [
+          "全双工交互：同时看屏幕、听语音、说话反馈并执行手机操作",
+          "基于开源端侧 Omni 模型 MiniCPM-o 5.5，无需依赖云端闭源实时 API",
+          "利用 DGX Spark 本地高带宽算力实现高速响应"
+        ],
+        "highlights": [
+          "验证了开源端侧 Omni 模型直接驱动 Skydive 风格全双工 Phone Use 的可行路径",
+          "与纯云端 Gemini Live / OpenAI Realtime 方案相比，具备本地隐私与零调用费优势"
+        ],
+        "limitations": [
+          "推文仅附上游模型仓库 OpenBMB/MiniCPM 链接，暂未公开 PhoneDive 本体的独立开源代码仓库",
+          "演示硬件为 DGX Spark，在普通消费级桌面或手机端侧的实测延迟与操控成功率尚待验证"
+        ],
+        "comparison": "属于 Skydive / DeskDive / OpenDive 家族向移动端与开源 Omni 模型延伸的新样本：相比 OpenDive（macOS + 专用小模型）和 DeskDive（跨平台 Rust HUD + 任意模型），PhoneDive 聚焦手机操控并直接采用 MiniCPM-o 5.5 全模态单模型闭环。",
+        "researched_at": "2026-12-31"
+      }
+    },
+    {
+      "id": "woodxbt-browser-3d-games",
+      "name": "woodxbt 零引擎浏览器 3D 游戏与 Skill 合集",
+      "summary": "wood 用 Claude Opus 5.6 历时 9 小时、零游戏引擎全靠纯代码打造的浏览器《地铁跑酷》风格 3D 游戏，并在 woodxbt.xyz 分享配套游戏 Skill、提示词与代码。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "ai游戏",
+        "浏览器游戏",
+        "零引擎",
+        "claude-opus",
+        "skill",
+        "提示词",
+        "webgl"
+      ],
+      "source_url": "https://www.woodxbt.xyz/",
+      "preview_url": "https://www.woodxbt.xyz/",
+      "post_url": "https://x.com/woodxbt/status/2138323810407628885",
+      "author": "wood (@woodxbt)",
+      "models": [
+        "Claude Opus 5.6"
+      ],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "2026-12-31 书签收录。作者在 woodxbt.xyz 持续发布零引擎纯代码浏览器 3D 游戏原型（含《地铁跑酷》风格跑酷、No Chute 翼装跳伞、火山滑雪等）及配套游戏开发 Skill 与提示词。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "Claude Opus 5.6 代码生成 + 纯 Web/WebGL 零传统游戏引擎架构 + 可复用游戏开发 Skill 与提示词模板。",
+        "method": "不依赖 Unity / Unreal / Godot 等重型引擎，通过结构化游戏 Skill 与提示词驱动 Claude Opus 5.6 在约 9 小时内纯代码迭代出可在浏览器直接运行的 3D 跑酷原型，并将可复用 Skill/代码公开在个人站点供复刻。",
+        "features": [
+          "浏览器即点即玩，免安装、免账号，包体极轻（同站翼装跳伞原型约 3 MB）",
+          "同步公开配套游戏开发 Skill、提示词与代码思路，便于开发者借鉴 AI 辅助单人 3D 原型工作流",
+          "涵盖多种快节奏 3D 动作玩法（跑酷、翼装跳伞、火山逃生等）"
+        ],
+        "highlights": [
+          "展示了单人 + 前沿 Coding 模型在 9 小时内零引擎交付可玩 3D 浏览器原型的效率上限",
+          "附带可复用的游戏 Skill 模板，具备直接工程参考价值"
+        ],
+        "limitations": [
+          "“AAA 级别”属社媒宣传口径，实际定位于轻量浏览器可玩原型，美术资产管线、关卡深度与长线可维护性仍不及商业引擎项目",
+          "未托管标准 GitHub 开源仓库与显式开源协议，代码复用边界需以站点说明为准"
+        ],
+        "comparison": "与传统 WebGL 引擎或 Three.js 模板库相比，其核心价值不在于底层引擎能力，而在于把 AI 生成可玩 3D 游戏的经验沉淀为可复用的 Skill 与提示词工作流。",
+        "researched_at": "2026-12-31"
+      }
+    },
+    {
+      "id": "jankrom-flashlight-time-game",
+      "name": "手电筒时间流逝 C++ 自研引擎游戏（Justin Ankrom）",
+      "summary": "OpenAI 产品人员 Justin Ankrom 用 GPT-6.3 Astra 构建的“仅手电筒光照区域时间流动”3D 物理游戏：AI 用 C++ 从零编写游戏引擎与物理引擎，支持最高 1,000 万粒子 GPU 流体模拟。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "ai游戏",
+        "c++",
+        "自研引擎",
+        "物理引擎",
+        "gpu流体模拟",
+        "gpt-6.3-astra",
+        "创意机制"
+      ],
+      "source_url": null,
+      "preview_url": null,
+      "post_url": "https://x.com/jankrom123/status/2138474705061310571",
+      "author": "Justin Ankrom (@jankrom123)",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "2026-12-31 书签收录（原帖 926 条回复，引发广泛讨论）。作者为 OpenAI 新产品方向成员 Justin Ankrom，系自述性能指标，尚未公开源码或可下载构建。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "GPT-6.3 Astra 辅助从零编写的 C++ 自定义游戏引擎与物理引擎 + GPU 粒子流体模拟。",
+        "method": "围绕“时间仅在手电筒光锥照射范围内流动”的单一高概念玩法，直接让 GPT-6.3 Astra 用 C++ 从零构建定制渲染与物理引擎，结合程序化水粒子与 GPU 流体模拟支撑大规模局部时间冻结/解冻交互。",
+        "features": [
+          "高辨识度核心机制：手电筒光照区域内时间流动、光锥外时间静止",
+          "AI 协助从零构建 C++ 游戏引擎与物理引擎，摆脱通用引擎框架束缚",
+          "作者自报支持程序化水粒子及最高 1,000 万水粒子的 GPU 流体模拟"
+        ],
+        "highlights": [
+          "验证了前沿 Coding 模型切入 C++ 原生底层游戏引擎与大规模 GPU 物理仿真的潜力",
+          "以极简高概念机制结合高密度 GPU 流体视觉表现，成为当日 X 平台热议标杆案例（926 回复）"
+        ],
+        "limitations": [
+          "目前仅为演示帖，未开源 C++ 引擎源码、未提供可执行包或独立帧率/显存基准测试",
+          "1,000 万粒子 GPU 流体模拟为作者自报上限，未披露测试 GPU 型号与实时帧率"
+        ],
+        "comparison": "相比浏览器 JS/WebGL 类 AI 游戏原型（如 woodxbt），该案例把 AI 代码生成推进到了原生 C++ 引擎与千万级 GPU 粒子流体仿真层级，对自研高性能 3D 物理游戏管线具有直接启发。",
+        "researched_at": "2026-12-31"
+      }
+    },
+    {
+      "id": "haloengine-3d-physics",
+      "name": "HaloEngine（Lida 自研 3D 物理仿真引擎）",
+      "summary": "VTuber 与 AI 创作者 Lida 展示的自研 3D 引擎 HaloEngine 物理仿真架构，融合 NatuPy、NumPy/SciPy、NVIDIA PhysicsNeMo、Rapier、Direct3D 11 与有限元法（FEM），并兼顾 Mac 跨平台开发。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "3d引擎",
+        "物理仿真",
+        "fem",
+        "rapier",
+        "physicsnemo",
+        "direct3d11",
+        "跨平台"
+      ],
+      "source_url": null,
+      "preview_url": null,
+      "post_url": "https://x.com/LidaMidorin/status/2138314486478217644",
+      "author": "Lida (@LidaMidorin)",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "2026-12-31 书签收录。个人自研 3D 物理仿真引擎技术栈展示，目前未公开开源代码仓库。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "Direct3D 11 渲染 + Rapier 刚体物理 + 有限元法（FEM）+ NVIDIA PhysicsNeMo + NatuPy / NumPy / SciPy 混合物理仿真栈。",
+        "method": "在自研 3D 引擎中并非单一依赖传统游戏物理库，而是将实时刚体引擎（Rapier）与科学计算/有限元法（NumPy/SciPy/FEM）及神经物理仿真框架（NVIDIA PhysicsNeMo）组合并做自主定制，同时推进 Mac 跨平台开发适配。",
+        "features": [
+          "传统刚体（Rapier）+ 有限元形变（FEM）+ AI 物理代理（NVIDIA PhysicsNeMo）三类仿真范式融合",
+          "结合 Python 科学计算生态（NatuPy / NumPy / SciPy）加速物理算法原型验证",
+          "兼顾 Windows（Direct3D 11）与 macOS 开发环境"
+        ],
+        "highlights": [
+          "展示了独立开发者将游戏实时物理（Rapier）与工程级 FEM / NVIDIA PhysicsNeMo 结合的技术选型思路"
+        ],
+        "limitations": [
+          "尚未开源代码或发布公开测试版，无法核验实际帧率与精度指标",
+          "部分工具链强依赖 NVIDIA 生态（如 PhysicsNeMo）与 Direct3D 11，在 Mac 端仍存在兼容受限部分"
+        ],
+        "comparison": "与纯 Rust/C++ 游戏物理管线相比，HaloEngine 偏向“实时引擎 + 科学计算 FEM + 神经物理（PhysicsNeMo）”混合路线，可作为角色软体、布料或连续介质形变仿真的技术栈参考。",
         "researched_at": "2026-12-31"
       }
     }
