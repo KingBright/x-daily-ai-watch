@@ -2,9 +2,9 @@
   "meta": {
     "generated_at": "2026-12-31",
     "timezone": "Asia/Shanghai",
-    "projects_total": 610,
+    "projects_total": 611,
     "category_counts": {
-      "game": 124,
+      "game": 125,
       "agent-eng": 218,
       "llm-tools": 148,
       "voice": 40,
@@ -20,13 +20,13 @@
       "reply-on-popular-post": 43,
       "bookmark": 259,
       "daily-digest": 256,
-      "user-request": 32,
+      "user-request": 33,
       "bookmark+daily-digest": 14,
       "daily-digest+reply-on-popular-post": 5,
       "user-request+bookmark": 1
     },
     "analysis_counts": {
-      "full": 468,
+      "full": 469,
       "light": 142
     },
     "analysis_updated_at": "2026-12-31"
@@ -28478,6 +28478,61 @@
           "部分工具链强依赖 NVIDIA 生态（如 PhysicsNeMo）与 Direct3D 11，在 Mac 端仍存在兼容受限部分"
         ],
         "comparison": "与纯 Rust/C++ 游戏物理管线相比，HaloEngine 偏向“实时引擎 + 科学计算 FEM + 神经物理（PhysicsNeMo）”混合路线，可作为角色软体、布料或连续介质形变仿真的技术栈参考。",
+        "researched_at": "2026-12-31"
+      }
+    },
+    {
+      "id": "procthreetree",
+      "name": "TreeGen Studio (ProcThreeTree)",
+      "summary": "MIT 开源的浏览器端程序化 3D 树木/植物/森林编辑器（WebGL2/WebGPU，★2,309）：支持手绘枝干与地形刷绘制、1,837 个植物模型（v2.19.0 新增波希米亚植物），可导出 GLB/Unity/Unreal/Godot/Blender/Three.js 及 2D 像素风循环风动精灵。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "3d",
+        "程序化生成",
+        "树木",
+        "植被",
+        "blender",
+        "unity",
+        "unreal",
+        "godot",
+        "threejs",
+        "webgl2",
+        "webgpu",
+        "2d像素",
+        "mit",
+        "重点跟进"
+      ],
+      "source_url": "https://github.com/SamG-Coder/ProcThreeTree",
+      "preview_url": "https://samg-coder.github.io/ProcThreeTree/",
+      "post_url": null,
+      "author": "SamG-Coder",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "user-request",
+      "stars": 2309,
+      "notes": "2026-12-31 核查 GitHub API（SamG-Coder/ProcThreeTree，2,309 星、322 fork、JavaScript、MIT 许可可商用、创建于 2026-12-11、最新推送 2026-12-30）。最新发布 v2.19.0（2026-12-18）：TreeGen.zip（离线编辑器，25.1 MB / 25,105,672 字节，231 下载），配套发布 TreeGen-Engines.zip（37.9 MB）、TreeGen-Oak.zip（13.5 MB）、TreeGen-Guide.zip（9.4 MB）、TreeGen-2D-projects.zip（6.1 MB）、TreeGen-Blender.zip（3.4 MB）、threejs-tree-gen-2.19.0.tgz（954 KB）、TreeGen-Unity/Unreal/Godot.zip 及 SHA256SUMS。同作者已收录项目：solstice（game）。【重点持续跟进对象】后续每日巡检跟踪新 release 与引擎插件更新。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "浏览器端 WebGL2 / WebGPU 程序化 3D 植被与森林生成引擎（JavaScript / Three.js）+ Blender 生成器（dist/blender）+ 多引擎导出包。",
+        "method": "以植物学叶簇/冠形配置与参数化分枝规则驱动实时 3D 树木、灌木、草本与野花生成，支持手绘枝干引导和地形绘制；除 3D 网格导出外，内置 2D 像素风风动循环精灵导出流程，并打包为可离线运行的 TreeGen.zip 编辑器。",
+        "features": [
+          "庞大植物资产库：v2.19.0 已达 1,837 个程序化植物模型（基础含 105+ 树种与 15+ 林地元素，新增 Bohemia 100 种及 Czechia 合集 309 种，支持 Kew 学名去重与 17 种离线语言）",
+          "交互式编辑：支持浏览器端手绘枝干、地形刷绘制、季节开花/结果日历调节以及 Leaves only（仅保留叶片）开关",
+          "全主流引擎直导：提供 GLB 与专用 Blender（dist/blender）、Unity、Unreal、Godot、Three.js 导出包",
+          "2D 游戏兼顾：支持导出带风动循环动画的 2D 像素风树木精灵表（Sprite）"
+        ],
+        "highlights": [
+          "MIT 开源协议，明确允许商用且离线包齐全（v2.19.0 全套 11 个资产文件含 SHA256SUMS 校验）",
+          "上线不到三周即达 2,309 星 / 322 fork，迭代极快（已发至 v2.19.0，持续扩充全球区域植物志）",
+          "同时打通 3D 写实/风格化植被与 2D 像素风循环动画精灵导出，游戏资产管线覆盖面极广"
+        ],
+        "limitations": [
+          "作为纯前端程序化生成器，大规模复杂森林在低端设备上的实时 WebGL/WebGPU 渲染负载与导出面数仍需按目标游戏平台做 LOD 裁剪",
+          "季节性开花/结果窗口为近似 botanical 估算，具体区域生态写实度需按项目美术标准微调"
+        ],
+        "comparison": "相比闭源植被软件（如 SpeedTree）或仅提供静态资产的 3D 模型库，TreeGen Studio 以 MIT 许可 + 零安装浏览器离线编辑器 + 1,837 种植物学预设 + 全引擎导出包（含 Unity/Unreal/Godot/Blender/Three.js 及 2D 像素风）形成极强性价比，尤其契合独立游戏与程序化 3D 场景生产管线。",
         "researched_at": "2026-12-31"
       }
     }
