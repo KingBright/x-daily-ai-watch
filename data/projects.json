@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generated_at": "2026-12-30",
+    "generated_at": "2026-12-31",
     "timezone": "Asia/Shanghai",
-    "projects_total": 602,
+    "projects_total": 604,
     "category_counts": {
       "game": 120,
       "agent-eng": 217,
       "llm-tools": 148,
-      "voice": 38,
+      "voice": 40,
       "other": 74,
       "insights": 5
     },
@@ -20,16 +20,16 @@
       "reply-on-popular-post": 43,
       "bookmark": 255,
       "daily-digest": 256,
-      "user-request": 28,
+      "user-request": 30,
       "bookmark+daily-digest": 14,
       "daily-digest+reply-on-popular-post": 5,
       "user-request+bookmark": 1
     },
     "analysis_counts": {
-      "full": 464,
+      "full": 466,
       "light": 138
     },
-    "analysis_updated_at": "2026-12-30"
+    "analysis_updated_at": "2026-12-31"
   },
   "projects": [
     {
@@ -28079,6 +28079,114 @@
         ],
         "comparison": "与纯语音全双工路线（如 Skydive Duo、Moshi、PersonaPlex）相比，inclusionAI/Duo 面向更完整的实时音视频双工“互惠世界模型”，但当前 154 GB+ 权重与 8 卡实时部署门槛使其暂属于数据中心级研究项目；后续重点追踪其 Duo v2.0、小参数 Intent/Realization 以及社区 INT4/NF4/GGUF/MLX 等低配量化版本。",
         "researched_at": "2026-12-30"
+      }
+    },
+    {
+      "id": "atlas-tts",
+      "name": "atlas-tts",
+      "summary": "超极速纯英文单音色 CPU 神经 TTS（945,296 参数、总包 8 MB、零运行时依赖）：用 Blood 语言 + 少量 C 矩阵乘法从零构建，每时间片预测 135 个音高/音色参数并由数学声码器合成 24 kHz 流式语音。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "tts",
+        "端侧",
+        "cpu",
+        "轻量",
+        "流式",
+        "英文",
+        "血语言",
+        "blood",
+        "apache-2.0"
+      ],
+      "source_url": "https://huggingface.co/devpatel19/atlas-tts",
+      "preview_url": null,
+      "post_url": null,
+      "author": "devpatel19",
+      "models": [
+        "atlas-tts",
+        "tiny-voca-english"
+      ],
+      "first_seen": "2026-12-31",
+      "origin": "user-request",
+      "stars": 7,
+      "notes": "2026-12-31 核查 Hugging Face API（devpatel19/atlas-tts，创建于 2026-12-30、更新于 2026-12-30/31、7 likes、pipeline_tag: text-to-speech、Apache-2.0）。stars 字段记录 HF likes。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Blood 语言 + 少量 C 矩阵乘法从零实现，945,296 参数，总包 8 MB，零运行时依赖，24 kHz 单声道支持流式合成。",
+        "method": "采用“轻量神经网络预测声学参数 + 数学声码器合成”而非直接生成波形：每个时间片预测 135 个音高/音色参数后交由解析/数学声码器合成 24 kHz 音频。权重由 tiny-voca-english（4.54M）在 411,468 句 Gutenberg / Wikipedia 文本上蒸馏得到，全程无真人录音。",
+        "features": [
+          "极致轻量化：945,296 参数、总包仅 8 MB、零运行时外部依赖，支持流式 24 kHz 单声道输出",
+          "极速 CPU 吞吐：无需 GPU 或 ONNX/Python 运行时即可在消费级及服务器 CPU 上跑出千倍级实时率",
+          "蒸馏自 tiny-voca-english（4.54M），训练语料为 411,468 句 Gutenberg / Wikipedia，规避真人录音版权风险",
+          "Apache-2.0 宽松开源协议"
+        ],
+        "highlights": [
+          "M5 Pro 单核 2,923× RT（关闭矩阵单元 1,842× RT），18 核并发 6.7 秒读完 53 小时《战争与和平》",
+          "AMD EPYC 7B12 单核 752× RT，首包延迟 1.70 ms（对比 Pingo 0.44 ms）",
+          "DNSMOS 3.93，5 条短句测试 WER 4.1%（误差多为数字读法）"
+        ],
+        "limitations": [
+          "仅支持英文单音色，无音色克隆、无多说话人、无情绪控制",
+          "自然度略逊于中量级方案：DNSMOS 3.93 低于 mesm-tts（4.06–4.09）与 Kokoro（4.23）",
+          "平台支持有限：当前仅支持 Apple Silicon（macOS 15+）和 x86-64 Linux（AVX2），暂不支持 Windows、Intel Mac 或 ARM Linux"
+        ],
+        "comparison": "定位与 Kokoro / mesm-tts 等自然度优先方案不同：atlas-tts 以极致体量（8 MB）与千倍实时率 CPU 吞吐为核心卖点，适合纯英文播报、批量离线合成或超低算力嵌入式/实时助手预览；若对英文自然度或中文支持有要求，仍需结合 Kokoro 或中文端侧方案（如 mili-tts）。",
+        "researched_at": "2026-12-31"
+      }
+    },
+    {
+      "id": "mili-tts",
+      "name": "mili-tts",
+      "summary": "纯中文极小端侧 Rust + GGUF 神经 TTS（零 C/ONNX 依赖，Apache-2.0）：Mac-Studio M1 Ultra 实测 Q8_0 模型共 7.7 MiB、二进制 3.7 MiB、加载 2.53–7.30 ms、负载下 >9.7× RT（官方空载 27.9–29.5× RT）。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "tts",
+        "端侧",
+        "rust",
+        "gguf",
+        "中文",
+        "轻量",
+        "零依赖",
+        "apache-2.0"
+      ],
+      "source_url": "https://github.com/kevinzhow/mili-tts",
+      "preview_url": null,
+      "post_url": null,
+      "author": "kevinzhow",
+      "models": [
+        "linxi",
+        "mili-yomi-zh",
+        "zh-l1-1"
+      ],
+      "first_seen": "2026-12-31",
+      "origin": "user-request",
+      "stars": 585,
+      "notes": "2026-12-31 核查 GitHub API（kevinzhow/mili-tts，585 星、31 fork、Apache-2.0、创建于 2026-12-28、最新推送 2026-12-30）。含此前在 Mac-Studio M1 Ultra 上的源码审计与 Q8_0 实测数据。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "纯 Rust + GGUF 推理实现，零 C / ONNX 运行时依赖，24 kHz 音频合成，Apache-2.0 许可。",
+        "method": "采用轻量化前端（mili-yomi-zh）+ 中文声学模型（linxi）的 Q8_0 GGUF 量化组合。源码审计确认：zh-l1-1 仅含 72 个符号且无英文音素，属纯普通话方案而非真正中英双语；英文词汇通过 123 条硬编码谐音/翻译映射（如 Python→pai1 sen1、API→ei1 pi4 ai4、apple→ping2 guo3）加逐字母拼读兜底。",
+        "features": [
+          "极致小巧的纯 Rust 单二进制部署：linxi 4.8 MiB + mili-yomi-zh 2.9 MiB，Rust 可执行文件仅 3.7 MiB",
+          "零 C/C++ 与 ONNX 依赖，跨平台编译与端侧集成成本极低",
+          "内置基础文本规整与多音字处理（实测 5G/USB/4K/199.5元 与“银行行长/重新设计”均通过）",
+          "Apache-2.0 开源协议，社区热度上升快（上线 2 天即达 585 星）"
+        ],
+        "highlights": [
+          "Mac-Studio M1 Ultra Q8_0 实测：加载耗时仅 2.53–7.30 ms，峰值 RSS 89.1 MiB",
+          "Mac-Studio M1 Ultra 负载下推理速度 >9.7× RT（官方空载基准 27.9–29.5× RT）",
+          "实测稳定性良好：0 NaN、0 削波、0 <unk> 符号报错"
+        ],
+        "limitations": [
+          "纯普通话方案，非真正中英双语（zh-l1-1 仅 72 符号、无英文音素），英文靠 123 条硬编码谐音/翻译映射与逐字母拼读兜底，长英文句自然度受限",
+          "多音字仍有少数漏网：实测“散步”误读为 san3 bu4（正确应为 san4 bu4）",
+          "极小体量下音色表现力与长句韵律不及大型 TTS（如 IndexTTS-2 / Kokoro / VoxCPM2）"
+        ],
+        "comparison": "与 atlas-tts（纯英文、8 MB、Blood+C）正好形成互补：mili-tts 主攻纯中文端侧纯 Rust/GGUF 极速冷启动（~7.7 MiB 模型、ms 级加载），非常适合对体积、零依赖与启动延迟极敏感的实时 AI 助手中文播报场景。",
+        "researched_at": "2026-12-31"
       }
     }
   ]
