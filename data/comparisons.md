@@ -901,3 +901,22 @@
 | shipvoice | LiveKit 语音 Agent 工具包 | 通话前后的工程组件 | ★17 | MIT | 语音 Agent 工程 |
 
 这批里，Bloodshot 和 Blood Browser 是 Blood 语言生态里讨论度最高的两个作品：前者把制片做成代码，后者把无头浏览器做成小体积引擎。HorizonKV 和 llama.blood 都碰本地推理的内存，但一个把冷 KV 放到 NVMe，一个减少多 Agent 重复读取共享前缀。PixRenderer 和 Bloodshot 都能服务影片，前者是生成模型，后者是确定性渲染引擎。Pixelart Studio Engine 把像素游戏交给使用者自己的编码 Agent 来写。
+
+## 2026-12-31 每日精选
+
+范围：2026-12-31（太平洋时间）每日精选。看过 Bloodlathe、VoiceDive、OpenSceneAnything、MemOrch 和 ego lite / Cua 介绍帖的评论；没有发现适合单独收录的自荐项目。
+
+| 项目 id | 技术路线 | 核心能力 | 成熟度 | 开源 | 适用场景 |
+| --- | --- | --- | --- | --- | --- |
+| river-1-base | 2.66T 稀疏 MoE 基座，激活 52.8B，原生 1M 上下文 | 开放权重预训练模型，附参考实现 | 官方发布；权重约 5.32 TB；指标为自报 | River Open Model License | 有大规模集群、要自己后训练 |
+| bloodlathe | Blood 流水线 + 多视角绘图 + 几何重建 | 一张图生成带骨骼和动作的 3D 游戏角色 | ★269（2027-01-01），早期试用 | MIT | 用编码 Agent 做游戏角色和道具 |
+| voicedive | Swift Mac 应用，本地分流 + OpenRouter 快慢脑 | 语音操控 Mac，并转告其他 Agent | ★284（2027-01-01），早期 | PolyForm Noncommercial 1.0 | Mac 上低成本语音电脑操控 |
+| wet-pixels | Python 工具包 + Agent 技能 + Godot 4.8 光照 | 像素绘制、动画导出和实时光照天气 | ★3908（2027-01-01），0.2.0 alpha | MIT | 像素游戏素材和可打光的像素场景 |
+| skycua | 冻结视觉语言骨干 + 快慢双路径 | 实时屏幕操作，常规点击一次前向 | ★175（2027-01-01）；基准为自报 | Apache-2.0 | 自托管实时 computer use 研究 |
+| opensceneanything | COLMAP + SAM 3 + Blender 程序化组件 | 视频重建为可编辑、带标签的 3D 场景 | ★57（2027-01-01），非官方实现 | Apache-2.0 | 从视频做可编辑场景，研究论文流程 |
+| lastkv | PyTorch + Triton，旧块只留最深层 KV | 降低长上下文和世界模型的 KV 占用 | ★752（2027-01-01）；指标为自报 | MIT | 能训练或改造模型的长上下文推理 |
+| piccolortc | Rust + QUIC + Opus，仅音频 SFU | 给移动端语音 Agent 更小的传输 SDK | ★30（2027-01-01）；体积为自报 | Apache-2.0 | iOS/Android 语音 Agent 传输 |
+| unslop-dashboard | Claude Skill + CSS/图表规则 | 按固定顺序整理后台界面并核对数据 | ★326（2027-01-01） | MIT | 去掉仪表盘的 AI 模板感 |
+| memorch | Python hook + Markdown 记忆 + 判断模型 | 回复前分类记忆，回复后审计用法 | ★11（2027-01-01），第三方实现 | Unlicense | 多编码工具共用记忆使用规则 |
+
+这批里，River-1-Base 是正式的开放权重发布，但只是基座，而且权重和许可证都不适合普通本地试用。Bloodlathe 和 Wet Pixels 都服务游戏资产：前者从图片做出带动作的 3D 角色，后者让像素画能被 Agent 修改并接受实时光照。VoiceDive 和 SkyCUA 都做电脑操控，前者是给 Mac 用户的语音应用，后者是要自己部署的快慢双路径模型。LastKV 和库内 HorizonKV 都减少长上下文的 KV 压力，但 LastKV 要改缓存结构并训练，HorizonKV 把冷 KV 放到 NVMe。

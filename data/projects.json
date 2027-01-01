@@ -1,35 +1,33 @@
 {
   "meta": {
-    "generated_at": "2026-12-31",
+    "generated_at": "2027-01-01",
     "timezone": "Asia/Shanghai",
-    "projects_total": 611,
+    "projects_total": 621,
     "category_counts": {
-      "game": 125,
-      "agent-eng": 218,
-      "llm-tools": 148,
-      "voice": 40,
-      "other": 74,
-      "insights": 6
+      "game": 128,
+      "agent-eng": 222,
+      "llm-tools": 151,
+      "other": 74
     },
     "subcategory_counts": {
-      "dev-efficiency": 108,
-      "phone-computer-use": 45,
+      "dev-efficiency": 110,
+      "phone-computer-use": 47,
       "agent-fleet": 65
     },
     "origin_counts": {
       "reply-on-popular-post": 43,
       "bookmark": 259,
-      "daily-digest": 256,
+      "daily-digest": 266,
       "user-request": 33,
       "bookmark+daily-digest": 14,
       "daily-digest+reply-on-popular-post": 5,
       "user-request+bookmark": 1
     },
     "analysis_counts": {
-      "full": 469,
+      "full": 479,
       "light": 142
     },
-    "analysis_updated_at": "2026-12-31"
+    "analysis_updated_at": "2027-01-01"
   },
   "projects": [
     {
@@ -914,6 +912,60 @@
         ],
         "comparison": "和 3d-os-scenario-skills、scenario-blender-plugin 同属「Agent 驱动 DCC」：Scenario 两件套是更完整的多部门流水线加官方插件，工程质量（测试、签名）也更成熟；blender-skills 则专注 Blender 5.x 专业工作流，以技能包形式接入已有编码 Agent，不必换一套平台。和 guizang-game-skill（可玩网页游戏技能）不同，它产出的是 DCC 资产而不是游戏本身。已经在用 Blender 做游戏资产的人可以直接装；要从建模到引擎做整条托管流水线仍看 Scenario。",
         "researched_at": "2026-11-18"
+      }
+    },
+    {
+      "id": "bloodlathe",
+      "name": "Bloodlathe",
+      "summary": "Sean Stobo 开源的 Blood 流水线：给编码 Agent 一张角色图，生成带贴图、骨骼和程序化动作的 3D 游戏角色，构建阶段不需要 3D 生成模型或显卡。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "mit",
+        "blood",
+        "3d",
+        "角色",
+        "agent",
+        "游戏资产"
+      ],
+      "source_url": "https://github.com/Sstobo/bloodlathe",
+      "preview_url": "https://github.com/Sstobo/bloodlathe/blob/main/film.mp4",
+      "post_url": "https://x.com/sean_stobo27890/status/2138445221067431964",
+      "author": "Sean Stobo",
+      "models": [
+        "Codex"
+      ],
+      "first_seen": "2026-12-31",
+      "origin": "daily-digest",
+      "stars": 269,
+      "notes": "2027-01-01（上海）查询 GitHub：269 星，MIT。作者发布帖约 1120 赞、38 条回复。README 标明早期试用。展示舞台页没有完整源码。未实际跑通生成。评论里 nparadise0001 提到自己的浏览器 FPS DENOVO（denovo-jogo.vercel.app），页面可打开，但未找到对应源码，且只是询问面数，未作为自荐项目收录。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "MIT，早期试用。工具用 Blood 编写，源码分布在 studio/bloodlathe、engine/model、engine/play/moves、engine/physics/cloth 和 testing/limbs。需要 Node 22+ 和 Clang 16+。Mac 要求 Apple silicon 与 macOS 15+；Linux 支持 Ubuntu/Debian；Windows 仅实验性 WSL。构建不需要显卡。输出 .glb。",
+        "method": "图像模型只负责按参考图从多个侧面画出角色，Blood 代码再按轮廓雕刻、上色并加骨骼，类似车床按轮廓切削。同一组 drawings 得到同一模型。快速模式可用一句话和一张图，在一两分钟内做出能动的测试模型。Agent 负责描述图片、判断结果，并可改这些 Blood 工具。",
+        "features": [
+          "从一张角色图生成带贴图、骨骼和动作的 3D 角色",
+          "支持人物、动物、蛇、多头怪，以及车、船、建筑等道具",
+          "导出通用 .glb，并提供浏览器舞台查看和试动作",
+          "提供 fast、closer、far、explode 等构建选项",
+          "附 AGENTS.md，方便 Codex 或 Claude Code 按步骤执行"
+        ],
+        "highlights": [
+          "作者发布帖约 1120 赞，是当天游戏向开源展示里讨论度最高的之一",
+          "把多视角绘图和确定性几何重建分开，不依赖 3D 生成模型",
+          "角色带骨骼、已记录动作，以及按体重推出来的行走",
+          "作者在回复中称模型可控制在 3 万面以下，并提到远处改用精灵，属作者自述"
+        ],
+        "limitations": [
+          "README 写明早期试用，变动快",
+          "舞台展示页没有完整源码",
+          "Windows 只能走实验性 WSL，Linux 上自动出图尚未充分验证",
+          "评论中有人认为皮肤缺少次表面散射、观感偏差，属用户反馈",
+          "图像模型目前主要验证了 ChatGPT/Codex 路线"
+        ],
+        "comparison": "和库内 anyone3d 都从图片做 3D 角色。Anyone3D 面向 Blender 可编辑头部和表情形态键；Bloodlathe 面向游戏用的全身角色、生物和道具，输出带骨骼和动作的 .glb，并用 Blood 写成可供 Agent 修改的流水线。和 sprite-stacking 相比，它产出真 3D 网格，而不是像素切片假 3D。",
+        "researched_at": "2027-01-01"
       }
     },
     {
@@ -2084,6 +2136,50 @@
       }
     },
     {
+      "id": "haloengine-3d-physics",
+      "name": "HaloEngine（Lida 自研 3D 物理仿真引擎）",
+      "summary": "VTuber 与 AI 创作者 Lida 展示的自研 3D 引擎 HaloEngine 物理仿真架构，融合 NatuPy、NumPy/SciPy、NVIDIA PhysicsNeMo、Rapier、Direct3D 11 与有限元法（FEM），并兼顾 Mac 跨平台开发。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "3d引擎",
+        "物理仿真",
+        "fem",
+        "rapier",
+        "physicsnemo",
+        "direct3d11",
+        "跨平台"
+      ],
+      "source_url": null,
+      "preview_url": null,
+      "post_url": "https://x.com/LidaMidorin/status/2138314486478217644",
+      "author": "Lida (@LidaMidorin)",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "2026-12-31 书签收录。个人自研 3D 物理仿真引擎技术栈展示，目前未公开开源代码仓库。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "Direct3D 11 渲染 + Rapier 刚体物理 + 有限元法（FEM）+ NVIDIA PhysicsNeMo + NatuPy / NumPy / SciPy 混合物理仿真栈。",
+        "method": "在自研 3D 引擎中并非单一依赖传统游戏物理库，而是将实时刚体引擎（Rapier）与科学计算/有限元法（NumPy/SciPy/FEM）及神经物理仿真框架（NVIDIA PhysicsNeMo）组合并做自主定制，同时推进 Mac 跨平台开发适配。",
+        "features": [
+          "传统刚体（Rapier）+ 有限元形变（FEM）+ AI 物理代理（NVIDIA PhysicsNeMo）三类仿真范式融合",
+          "结合 Python 科学计算生态（NatuPy / NumPy / SciPy）加速物理算法原型验证",
+          "兼顾 Windows（Direct3D 11）与 macOS 开发环境"
+        ],
+        "highlights": [
+          "展示了独立开发者将游戏实时物理（Rapier）与工程级 FEM / NVIDIA PhysicsNeMo 结合的技术选型思路"
+        ],
+        "limitations": [
+          "尚未开源代码或发布公开测试版，无法核验实际帧率与精度指标",
+          "部分工具链强依赖 NVIDIA 生态（如 PhysicsNeMo）与 Direct3D 11，在 Mac 端仍存在兼容受限部分"
+        ],
+        "comparison": "与纯 Rust/C++ 游戏物理管线相比，HaloEngine 偏向“实时引擎 + 科学计算 FEM + 神经物理（PhysicsNeMo）”混合路线，可作为角色软体、布料或连续介质形变仿真的技术栈参考。",
+        "researched_at": "2026-12-31"
+      }
+    },
+    {
       "id": "hard-rock-hero",
       "name": "Hard Rock Hero",
       "summary": "Wavedash 上的节奏/摇滚小游戏（Three.js 网页版）。",
@@ -2724,6 +2820,60 @@
       }
     },
     {
+      "id": "mundus-dev",
+      "name": "Mundus Dev",
+      "summary": "Speridlabs 开源的消费级单卡 3D 大世界模型：从文本、1–4 张照片或 360° 全景图本地生成可探索 3D Gaussian Splatting 场景（.sog/.ply），支持直接导入 Unreal 5.9、Unity 与 Blender 5.3。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "3d-world-model",
+        "3dgs",
+        "gaussian-splatting",
+        "blender",
+        "unity",
+        "unreal",
+        "3d生成",
+        "消费级gpu"
+      ],
+      "source_url": "https://github.com/speridlabs/mundus-dev",
+      "preview_url": "https://huggingface.co/spaces/speridlabs/mundus-dev",
+      "post_url": "https://x.com/speridlabs/status/2137957621554364627",
+      "author": "Speridlabs (@speridlabs)",
+      "models": [
+        "Mundus Dev",
+        "iris-360"
+      ],
+      "first_seen": "2026-12-30",
+      "origin": "bookmark",
+      "stars": 116,
+      "notes": "2026-12-30 核查 GitHub API（speridlabs/mundus-dev，116 星、11 fork、Python、自定义 Mundus Dev Open Weights License Agreement、最新推送 2026-12-29）与 Hugging Face（speridlabs/mundus-dev，73 likes）及研究页 https://speridlabs.com/research/mundus。另有商业平台闭源架构版 Mundus Pro（https://app.speridlabs.com/）。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "两阶段 3D 世界生成管线：iris-360 全景模型 + mundus-dev 3D Gaussian Splatting 世界模型，输出 .sog（压缩 Web 格式）与 .ply（引擎导入格式）。",
+        "method": "支持纯文本（本地 GPU 自动扩写提示词，可设 enhance=False 关闭）、1–4 张不同机位照片、照片+文本、或 2:1 等距柱状投影全景图（宽≥2048px）作为输入；先由 iris-360 生成 360° 全景，再由 mundus-dev 重建或补全显式 3DGS 场景。提供 fast（仅生成起点可见区域，约 1 分钟/RTX 4090，首次下载 20 GB）与 dev（同时生成遮挡隐藏区域以支持漫游，11–15 分钟/RTX 4090，首次下载 64 GB）两个变体，且支持把 fast 的全景结果交给 dev 续扩。",
+        "features": [
+          "直连主流 3D 引擎：导出 world.ply（50–190 MB）可直接导入 Blender 5.3（免插件）、Unreal Engine 5.9（Gaussian Splat 实验插件）、Unity（UnityGaussianSplatting）；导出 world.sog（8–27 MB）可用 SuperSplat 或 three.js（Spark）网页嵌入",
+          "支持 Blender 灰模（blockout）结合不同提示词批量生成多风格 3D 世界，适配游戏关卡概念与环境原型",
+          "多输入形态统一管线（文生 3D、1–4 图多视角补全、图+文控景、自带全景图时跳过 iris-360 下载）",
+          "提供官方 Hugging Face Spaces 在线免费试玩 fast 变体与简洁 Python API（MundusPipeline）"
+        ],
+        "highlights": [
+          "单张 24 GB 消费级显卡（RTX 4090）即可本地完整跑通，RTX 5090 上 fast 变体不到 1 分钟、dev 变体 6–14 分钟（官方自测 2–5 场景，不含首次加载权重）",
+          "开源协议对中小团队友好：年营收低于 500 万美元且在自有硬件运行生成时，可免费商用其输出的 3D 资产且无需署名或分成",
+          "明确给出坐标系约定（+X 右、+Y 下、+Z 前，1 单位约 1 米，90° 垂直视场角），方便接入自定义渲染器"
+        ],
+        "limitations": [
+          "漫游半径受限：官方注明多数 dev 场景仅在距起点 0.5–1.5 米内保持完整，超出范围会出现空洞与拉伸伪影",
+          "仅生成静态视觉外观：不含碰撞体（需手动加地板/墙体碰撞）、无动态水体/烟雾/人物，且隐藏区域属生成脑补不可用于真实空间测绘",
+          "硬件与系统门槛偏高：需 Linux x86-64、24 GB NVIDIA GPU（驱动 ≥580）、gcc；dev 变体建议 64 GB 系统内存（32 GB 约慢 1.5 倍）且独占显存",
+          "非 OSI 标准开源协议：营收 ≥500 万美元、托管为第三方 API/服务、或将模型嵌入商业产品分发均须另购商业许可，且禁止用于训练竞品模型"
+        ],
+        "comparison": "相比视频扩散类世界模型（仅输出 2D 像素流、难以进管线），Mundus Dev 直接落地可导入 Blender 5.3 / UE 5.9 / Unity 的显式 3DGS 资产，更贴近游戏场景原型与灰模风格化工作流；但有效移动范围（0.5–1.5 m）与静态无碰撞特性意味着目前定位仍是局部场景/背景原型，而非大地图可玩关卡。",
+        "researched_at": "2026-12-30"
+      }
+    },
+    {
       "id": "nedo",
       "name": "NeDO (Neural Deformable Optimizer)",
       "summary": "NVIDIA 与大连理工大学联合推出的通用神经物理求解器，仅 11 万参数即可无监督学习并实时仿真多层布料、软体、塑性、缝合与断裂，保证接触零穿透。",
@@ -2971,6 +3121,58 @@
         ],
         "comparison": "类似游戏界的 Mobbin / Game UI Database，但原生面向 Coding Agent 开放免费 MCP 与 CLI。",
         "researched_at": "2026-12-22"
+      }
+    },
+    {
+      "id": "opensceneanything",
+      "name": "OpenSceneAnything",
+      "summary": "Rohan Arun 做的非官方开源实现：把一段连续视频重建成可编辑的 Blender 场景，物体分开并带标签，使用程序化材质而不是把视频贴到表面上。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "apache-2.0",
+        "3d",
+        "blender",
+        "视频重建",
+        "agent"
+      ],
+      "source_url": "https://github.com/rohanarun/OpenSceneAnything",
+      "preview_url": "https://github.com/rohanarun/OpenSceneAnything/blob/main/docs/highlight_reel.mp4",
+      "post_url": "https://x.com/RohanArun/status/2138626333739512174",
+      "author": "Rohan Arun",
+      "models": [
+        "Claude"
+      ],
+      "first_seen": "2026-12-31",
+      "origin": "daily-digest",
+      "stars": 57,
+      "notes": "2027-01-01（上海）查询 GitHub：57 星，Apache-2.0。作者发布帖约 265 赞。README 明确这是按论文描述写的非官方实现，不含 NVIDIA 代码，并说明真实片段的场景脚本由 Claude 在交互会话中写成，无人值守流水线尚未在这些片段上跑过。未本地重建。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Apache-2.0，Python。包在 osa/，含 video、terrain、segment、pipeline、photometric、pivot 和 blender。依赖 bpy，README 写 bpy 5.3 需要 Python 3.13。分割可用 SAM 3，权重需 Hugging Face 授权。也可用 OpenAI 兼容的视觉模型。输出 scene.blend、scene.glb 和各组件生成脚本。",
+        "method": "按 SceneAnything 论文的 owner/author/judge 流程：抽帧并用 COLMAP 解相机，SAM 3 分割跟踪；owner 划分组件；author 为每个组件写参数化 Python 生成器，对照渲染和视频修改；再拟合太阳和曝光。修订若引入漂浮、穿插等问题会被拒绝，盲评通过才接受。",
+        "features": [
+          "从单段移动相机视频重建可编辑 3D 场景",
+          "物体分成独立网格，可换视角、改光照、删除或移动物体",
+          "支持自带相机、自带 mask，或由文件交互扮演 Agent",
+          "可用记录好的回复回放示例村庄",
+          "提供程序化材质和场景工具包"
+        ],
+        "highlights": [
+          "作者发布帖约 265 赞，并引用 NVIDIA 的 SceneAnything 介绍",
+          "README 诚实写明真实场景不如论文，且展示结果来自人工交互而不是无人值守流水线",
+          "金字塔场景按真实底边缩放后，高度约 63 米，README 称实际约 62–65 米",
+          "可以不配 API key，用打包回复回放示例"
+        ],
+        "limitations": [
+          "非官方实现，作者建议官方 harness 发布后优先用官方结果复现论文",
+          "真实片段没有跑通无人值守流水线，也没有盲评",
+          "远景、灌木和细小物体仍有偏差，斗兽场场景因周围不够可信被放弃",
+          "SAM 3 权重受限，完整自动流程还需要视觉模型和 Blender Python"
+        ],
+        "comparison": "和库内 blender-anything 都从真实场所视频在 Blender 里重建可编辑场景。BLENDER-ANYTHING 是 Claude Code 插件技能，强调相机轨迹和真实尺寸；OpenSceneAnything 是独立 Python 流水线，按论文把场景拆成带标签的程序化组件，并加入修订和盲评。",
+        "researched_at": "2027-01-01"
       }
     },
     {
@@ -3498,6 +3700,60 @@
         ],
         "comparison": "和 fable-contra 同是评论区出现的 Fable 经典游戏复刻：contra 走动作关，本项目走规则清晰的益智玩法，且预览不依赖 Artifact。和 dread-and-district、the-quiet-elevation 相比，它不是原创玩法，而是把扫雷重新皮肤化。若只想看模型能否在短时间交出可玩规则，这个比开放世界演示更容易验收。",
         "researched_at": "2026-11-12"
+      }
+    },
+    {
+      "id": "sand3d",
+      "name": "Sand3D (Sandflow)",
+      "summary": "法国团队 Sandflow 开源的面向 LLM 的 3D 专用 Python DSL 与 10 万级 3D-as-code 数据集（★3,231，Apache-2.0）：支持 GLB/URDF/USDA/IFC 导出，官方称比原生 Blender Python 省 2–6× token。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "3d",
+        "3d建模",
+        "dsl",
+        "python",
+        "llm",
+        "3d-as-code",
+        "glb",
+        "urdf",
+        "usda",
+        "ifc",
+        "blender",
+        "数据集",
+        "apache-2.0"
+      ],
+      "source_url": "https://github.com/Sandflow-ai/sand3d",
+      "preview_url": "https://sandflow.ai/sand3d/",
+      "post_url": null,
+      "author": "Sandflow-ai（法国）",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "user-request",
+      "stars": 3231,
+      "notes": "2026-12-31 自原版 macOS 微信 KingBright 自聊历史挖掘并核查 GitHub API（Sandflow-ai/sand3d，3,231 星、335 fork、Apache-2.0、创建于 2026-11-03、最新推送 2026-12-18）。发布页：https://sandflow.ai/press/3d-as-code-dataset/ 。同组织已收录项目：dust-sandflow（llm-tools）。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "面向 LLM 的 3D 专用 Python DSL（Sand3D）+ 10 万级 3D-as-code 数据集，Apache-2.0 协议。",
+        "method": "用语义紧凑、确定性高的高层 Python 原语替代冗长易错的原生 Blender Python（bpy）API，使 LLM 能以更少 token 稳定编写可运行、可编辑的程序化 3D 建模脚本，并统一导出为多行业通用格式（GLB / URDF / USDA / IFC）。",
+        "features": [
+          "多格式统一导出：覆盖游戏/Web（GLB）、机器人仿真（URDF）、影视与工业管线（USDA/OpenUSD）、建筑 BIM（IFC）",
+          "官方配套 10 万级 3D-as-code 数据集（https://sandflow.ai/press/3d-as-code-dataset/），可用于微调或评测 LLM 3D 代码生成能力",
+          "官方称相比原生 Blender Python 可节省 2–6× token，降低长脚本生成幻觉与语法报错",
+          "Apache-2.0 宽松开源协议，社区认可度高（3,231 星、335 fork）"
+        ],
+        "highlights": [
+          "精准切中“LLM 程序化 3D 资产生成”痛点：把 bpy 庞大的上下文状态机封装为简洁可组合的 DSL",
+          "同时打通游戏资产（GLB/USDA）与具身仿真资产（URDF），契合程序化 3D 生产管线与机器人仿真需求",
+          "附带 10 万级开源代码化 3D 数据集，稀缺性较高"
+        ],
+        "limitations": [
+          "“省 2–6× token”为官方自报指标，实际复杂场景的几何保真度与材质/骨骼绑定覆盖率需在具体管线中验证",
+          "面向结构化/硬表面与参数化建模场景更优，复杂有机角色雕刻、精细 UV 与物理布料模拟仍需配合专业 DCC 或专项工具"
+        ],
+        "comparison": "归入 `game` 分类，与 Blender MCP / bpy Agent 路线形成互补：后者直接操纵完整 DCC 功能面但 token 开销大、状态易错；Sand3D 通过定制 DSL + 10 万级数据集把 3D 建模变成更适合 LLM 的“代码资产”，在 GLB/URDF/USDA 批量生成与可复现版本控制上更具工程优势。",
+        "researched_at": "2026-12-31"
       }
     },
     {
@@ -4126,6 +4382,61 @@
       }
     },
     {
+      "id": "procthreetree",
+      "name": "TreeGen Studio (ProcThreeTree)",
+      "summary": "MIT 开源的浏览器端程序化 3D 树木/植物/森林编辑器（WebGL2/WebGPU，★2,309）：支持手绘枝干与地形刷绘制、1,837 个植物模型（v2.19.0 新增波希米亚植物），可导出 GLB/Unity/Unreal/Godot/Blender/Three.js 及 2D 像素风循环风动精灵。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "3d",
+        "程序化生成",
+        "树木",
+        "植被",
+        "blender",
+        "unity",
+        "unreal",
+        "godot",
+        "threejs",
+        "webgl2",
+        "webgpu",
+        "2d像素",
+        "mit",
+        "重点跟进"
+      ],
+      "source_url": "https://github.com/SamG-Coder/ProcThreeTree",
+      "preview_url": "https://samg-coder.github.io/ProcThreeTree/",
+      "post_url": null,
+      "author": "SamG-Coder",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "user-request",
+      "stars": 2309,
+      "notes": "2026-12-31 核查 GitHub API（SamG-Coder/ProcThreeTree，2,309 星、322 fork、JavaScript、MIT 许可可商用、创建于 2026-12-11、最新推送 2026-12-30）。最新发布 v2.19.0（2026-12-18）：TreeGen.zip（离线编辑器，25.1 MB / 25,105,672 字节，231 下载），配套发布 TreeGen-Engines.zip（37.9 MB）、TreeGen-Oak.zip（13.5 MB）、TreeGen-Guide.zip（9.4 MB）、TreeGen-2D-projects.zip（6.1 MB）、TreeGen-Blender.zip（3.4 MB）、threejs-tree-gen-2.19.0.tgz（954 KB）、TreeGen-Unity/Unreal/Godot.zip 及 SHA256SUMS。同作者已收录项目：solstice（game）。【重点持续跟进对象】后续每日巡检跟踪新 release 与引擎插件更新。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "浏览器端 WebGL2 / WebGPU 程序化 3D 植被与森林生成引擎（JavaScript / Three.js）+ Blender 生成器（dist/blender）+ 多引擎导出包。",
+        "method": "以植物学叶簇/冠形配置与参数化分枝规则驱动实时 3D 树木、灌木、草本与野花生成，支持手绘枝干引导和地形绘制；除 3D 网格导出外，内置 2D 像素风风动循环精灵导出流程，并打包为可离线运行的 TreeGen.zip 编辑器。",
+        "features": [
+          "庞大植物资产库：v2.19.0 已达 1,837 个程序化植物模型（基础含 105+ 树种与 15+ 林地元素，新增 Bohemia 100 种及 Czechia 合集 309 种，支持 Kew 学名去重与 17 种离线语言）",
+          "交互式编辑：支持浏览器端手绘枝干、地形刷绘制、季节开花/结果日历调节以及 Leaves only（仅保留叶片）开关",
+          "全主流引擎直导：提供 GLB 与专用 Blender（dist/blender）、Unity、Unreal、Godot、Three.js 导出包",
+          "2D 游戏兼顾：支持导出带风动循环动画的 2D 像素风树木精灵表（Sprite）"
+        ],
+        "highlights": [
+          "MIT 开源协议，明确允许商用且离线包齐全（v2.19.0 全套 11 个资产文件含 SHA256SUMS 校验）",
+          "上线不到三周即达 2,309 星 / 322 fork，迭代极快（已发至 v2.19.0，持续扩充全球区域植物志）",
+          "同时打通 3D 写实/风格化植被与 2D 像素风循环动画精灵导出，游戏资产管线覆盖面极广"
+        ],
+        "limitations": [
+          "作为纯前端程序化生成器，大规模复杂森林在低端设备上的实时 WebGL/WebGPU 渲染负载与导出面数仍需按目标游戏平台做 LOD 裁剪",
+          "季节性开花/结果窗口为近似 botanical 估算，具体区域生态写实度需按项目美术标准微调"
+        ],
+        "comparison": "相比闭源植被软件（如 SpeedTree）或仅提供静态资产的 3D 模型库，TreeGen Studio 以 MIT 许可 + 零安装浏览器离线编辑器 + 1,837 种植物学预设 + 全引擎导出包（含 Unity/Unreal/Godot/Blender/Three.js 及 2D 像素风）形成极强性价比，尤其契合独立游戏与程序化 3D 场景生产管线。",
+        "researched_at": "2026-12-31"
+      }
+    },
+    {
       "id": "tsubunova",
       "name": "TsubuNova",
       "summary": "浏览器离线运行的开源 3D 游戏特效（VFX）编辑器，无需 Unity/Blender 或 API Key。",
@@ -4481,6 +4792,63 @@
         ],
         "comparison": "与 `FastNoiseLite`（连续宏观地形）互补：噪声擅长造山川气候，WFC 擅长按局部语法拼装道路、城镇与地牢。",
         "researched_at": "2026-12-19"
+      }
+    },
+    {
+      "id": "wet-pixels",
+      "name": "Wet Pixels",
+      "summary": "Dead Internet Studios 的像素画 Agent 技能和 Python 工具包：让 Claude Code 或 Codex 绘制、动画并导出精灵，同一套像素在 Godot 里接受实时光照和天气。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "mit",
+        "像素",
+        "godot",
+        "skill",
+        "agent",
+        "光照"
+      ],
+      "source_url": "https://github.com/DeadInternetStudios/wet-pixels",
+      "preview_url": "https://github.com/DeadInternetStudios/wet-pixels/blob/main/launch/moon-gate.mp4",
+      "post_url": "https://x.com/joganicpe/status/2138430356110090337",
+      "author": "numbers / DeadInternetStudios",
+      "models": [
+        "Claude Code",
+        "Codex",
+        "Astra 6.3",
+        "Opus 5.6",
+        "Sonnet 5.6"
+      ],
+      "first_seen": "2026-12-31",
+      "origin": "daily-digest",
+      "stars": 3908,
+      "notes": "2027-01-01（上海）查询 GitHub：3908 星，MIT。仓库创建于 2026-12-30T17:21:59Z，12 月 31 日仍在 X 上被大量转述。未找到作者本人的原始发布帖，原帖链接用的是当天中文介绍帖。版本 0.2.0-alpha.1。未本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "MIT，alpha。Python 3.10+ 与 Pillow。技能在 skills/pixel，命令行入口 pixel.py，另有 docs、examples、tests 和大量 verify 脚本。实时光照和天气渲染依赖 Godot 4.8 stable。Claude Code 用 /pixel，Codex 用 $pixel。README 推荐 Astra 6.3、Opus 5.6 或 Sonnet 5.6。",
+        "method": "不走图像生成模型，而是让编码 Agent 调用本地工具绘制、检查和导出像素画。像素保留与原始图层的关联，改一个像素可以追到它影响的姿势。导出精灵表和帧数据后，同一套像素可作为游戏里的对象，在 Godot 中接受灯光、阴影、雨雪和昼夜。",
+        "features": [
+          "用 Agent 技能绘制、动画并导出精灵表和帧数据",
+          "导入 ZIP 或 Aseprite 导出，检查跑步循环里的滑步",
+          "在 Godot 中实时控制灯光、天气和昼夜",
+          "把场景导出为可离线打开的 HTML，或交给游戏用 GDScript 控制",
+          "记录并回放脚印、水面等舞台状态"
+        ],
+        "highlights": [
+          "创建后一天内星标迅速上升，2027-01-01 查询为 3908",
+          "把像素画做成 Agent 可追踪、可修正的对象，而不只是一张图",
+          "绘制和导出不依赖 Godot，光照天气才需要 Godot",
+          "文档覆盖安装、修正、光照、天气和保存回放"
+        ],
+        "limitations": [
+          "仍是 0.2.0 alpha，光照、天气和深度有实验性限制",
+          "实时渲染绑定 Godot 4.8",
+          "未找到作者原始发布帖，传播主要来自转述",
+          "未独立验证滑步检测和光照效果"
+        ],
+        "comparison": "和库内 pixelart-studio-engine 都服务像素游戏和编码 Agent。Pixelart Studio Engine 是让 Agent 用 Lua 写并运行像素游戏的引擎；Wet Pixels 专注像素绘制、动画修正，以及让平面像素接受实时光照和天气。和 dotomata 相比，它不只做角色动画流水线，还把像素接到 Godot 场景光照。",
+        "researched_at": "2027-01-01"
       }
     },
     {
@@ -5259,6 +5627,53 @@
       }
     },
     {
+      "id": "woodxbt-browser-3d-games",
+      "name": "woodxbt 零引擎浏览器 3D 游戏与 Skill 合集",
+      "summary": "wood 用 Claude Opus 5.6 历时 9 小时、零游戏引擎全靠纯代码打造的浏览器《地铁跑酷》风格 3D 游戏，并在 woodxbt.xyz 分享配套游戏 Skill、提示词与代码。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "ai游戏",
+        "浏览器游戏",
+        "零引擎",
+        "claude-opus",
+        "skill",
+        "提示词",
+        "webgl"
+      ],
+      "source_url": "https://www.woodxbt.xyz/",
+      "preview_url": "https://www.woodxbt.xyz/",
+      "post_url": "https://x.com/woodxbt/status/2138323810407628885",
+      "author": "wood (@woodxbt)",
+      "models": [
+        "Claude Opus 5.6"
+      ],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "2026-12-31 书签收录。作者在 woodxbt.xyz 持续发布零引擎纯代码浏览器 3D 游戏原型（含《地铁跑酷》风格跑酷、No Chute 翼装跳伞、火山滑雪等）及配套游戏开发 Skill 与提示词。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "Claude Opus 5.6 代码生成 + 纯 Web/WebGL 零传统游戏引擎架构 + 可复用游戏开发 Skill 与提示词模板。",
+        "method": "不依赖 Unity / Unreal / Godot 等重型引擎，通过结构化游戏 Skill 与提示词驱动 Claude Opus 5.6 在约 9 小时内纯代码迭代出可在浏览器直接运行的 3D 跑酷原型，并将可复用 Skill/代码公开在个人站点供复刻。",
+        "features": [
+          "浏览器即点即玩，免安装、免账号，包体极轻（同站翼装跳伞原型约 3 MB）",
+          "同步公开配套游戏开发 Skill、提示词与代码思路，便于开发者借鉴 AI 辅助单人 3D 原型工作流",
+          "涵盖多种快节奏 3D 动作玩法（跑酷、翼装跳伞、火山逃生等）"
+        ],
+        "highlights": [
+          "展示了单人 + 前沿 Coding 模型在 9 小时内零引擎交付可玩 3D 浏览器原型的效率上限",
+          "附带可复用的游戏 Skill 模板，具备直接工程参考价值"
+        ],
+        "limitations": [
+          "“AAA 级别”属社媒宣传口径，实际定位于轻量浏览器可玩原型，美术资产管线、关卡深度与长线可维护性仍不及商业引擎项目",
+          "未托管标准 GitHub 开源仓库与显式开源协议，代码复用边界需以站点说明为准"
+        ],
+        "comparison": "与传统 WebGL 引擎或 Three.js 模板库相比，其核心价值不在于底层引擎能力，而在于把 AI 生成可玩 3D 游戏的经验沉淀为可复用的 Skill 与提示词工作流。",
+        "researched_at": "2026-12-31"
+      }
+    },
+    {
       "id": "qingming-3d",
       "name": "三维《清明上河图》多模型对照",
       "summary": "同一份提示词让 Claude Fable 5.2/Opus 5.5/Sonnet/Haiku、GPT-6 Astra、Gemini 4 Hydrogen/Carbon、DeepSeek 各自用 three.js 做可拖动浏览的 3D《清明上河图》，附在线对照页与 token/用时数据。",
@@ -5358,6 +5773,53 @@
         ],
         "comparison": "和 3d-os-scenario-skills 都是 AI 资产生成路线，但本作是成品游戏。和 bee-x9 相比，本作有完整玩法和叙事。",
         "researched_at": "2026-11-10"
+      }
+    },
+    {
+      "id": "jankrom-flashlight-time-game",
+      "name": "手电筒时间流逝 C++ 自研引擎游戏（Justin Ankrom）",
+      "summary": "OpenAI 产品人员 Justin Ankrom 用 GPT-6.3 Astra 构建的“仅手电筒光照区域时间流动”3D 物理游戏：AI 用 C++ 从零编写游戏引擎与物理引擎，支持最高 1,000 万粒子 GPU 流体模拟。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "ai游戏",
+        "c++",
+        "自研引擎",
+        "物理引擎",
+        "gpu流体模拟",
+        "gpt-6.3-astra",
+        "创意机制"
+      ],
+      "source_url": null,
+      "preview_url": null,
+      "post_url": "https://x.com/jankrom123/status/2138474705061310571",
+      "author": "Justin Ankrom (@jankrom123)",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "2026-12-31 书签收录（原帖 926 条回复，引发广泛讨论）。作者为 OpenAI 新产品方向成员 Justin Ankrom，系自述性能指标，尚未公开源码或可下载构建。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "GPT-6.3 Astra 辅助从零编写的 C++ 自定义游戏引擎与物理引擎 + GPU 粒子流体模拟。",
+        "method": "围绕“时间仅在手电筒光锥照射范围内流动”的单一高概念玩法，直接让 GPT-6.3 Astra 用 C++ 从零构建定制渲染与物理引擎，结合程序化水粒子与 GPU 流体模拟支撑大规模局部时间冻结/解冻交互。",
+        "features": [
+          "高辨识度核心机制：手电筒光照区域内时间流动、光锥外时间静止",
+          "AI 协助从零构建 C++ 游戏引擎与物理引擎，摆脱通用引擎框架束缚",
+          "作者自报支持程序化水粒子及最高 1,000 万水粒子的 GPU 流体模拟"
+        ],
+        "highlights": [
+          "验证了前沿 Coding 模型切入 C++ 原生底层游戏引擎与大规模 GPU 物理仿真的潜力",
+          "以极简高概念机制结合高密度 GPU 流体视觉表现，成为当日 X 平台热议标杆案例（926 回复）"
+        ],
+        "limitations": [
+          "目前仅为演示帖，未开源 C++ 引擎源码、未提供可执行包或独立帧率/显存基准测试",
+          "1,000 万粒子 GPU 流体模拟为作者自报上限，未披露测试 GPU 型号与实时帧率"
+        ],
+        "comparison": "相比浏览器 JS/WebGL 类 AI 游戏原型（如 woodxbt），该案例把 AI 代码生成推进到了原生 C++ 引擎与千万级 GPU 粒子流体仿真层级，对自研高性能 3D 物理游戏管线具有直接启发。",
+        "researched_at": "2026-12-31"
       }
     },
     {
@@ -9876,6 +10338,62 @@
       }
     },
     {
+      "id": "memorch",
+      "name": "memorch",
+      "summary": "sermakarevich 实现的跨编码 Agent 记忆调度器：按 DeepMind 相关论文，在回复前把候选记忆分成可用、静默遵守和不用，并在回复后检查是否用错。",
+      "category": "agent-eng",
+      "subcategory": "dev-efficiency",
+      "tags": [
+        "开源",
+        "记忆",
+        "claude-code",
+        "codex",
+        "agent",
+        "上下文"
+      ],
+      "source_url": "https://github.com/sermakarevich/memorch",
+      "preview_url": "",
+      "post_url": "https://x.com/sermakarevich/status/2138576323664859315",
+      "author": "sermakarevich",
+      "models": [
+        "Claude Code",
+        "Codex",
+        "OpenCode",
+        "Antigravity"
+      ],
+      "first_seen": "2026-12-31",
+      "origin": "daily-digest",
+      "stars": 11,
+      "notes": "2027-01-01（上海）查询 GitHub：11 星，Unlicense。作者发布帖约 138 赞、45 条回复。这是对论文的第三方实现，不是 DeepMind 官方仓库。没有单独演示站。未本地跑通 hook。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Unlicense。Python 3.13+ 与 uv。源码在 src/memorch，插件目录含 OpenCode，测试覆盖 CLI、harness、存储和引擎。通过各工具的 hook 接入 Claude Code、Antigravity、Codex 和 OpenCode。记忆默认是 ~/.memorch/memories 下的 Markdown。判断模型可走 OpenCode、Claude CLI、OpenAI 兼容接口或 Anthropic API。",
+        "method": "依据论文把“检索到记忆”和“这条记忆该不该用、怎么用”分开。每轮回复前检索候选记忆，由判断模型分成 Active、Shadow、Unused：Active 可以明确使用，Shadow 只作为不点名的背景约束，Unused 不注入。回复草稿出来后再审计是否漏用、误引或被记忆带偏，必要时要求修改。",
+        "features": [
+          "为一次提示筛选并分类长期记忆",
+          "用同一套引擎接入四种编码工具",
+          "在回复后检查记忆使用是否越界",
+          "提供 doctor 和手动 pre 命令查看分类结果",
+          "可关闭 Claude Code 自带自动记忆，避免两套记忆互相打架"
+        ],
+        "highlights": [
+          "作者发布帖约 138 赞、45 条回复",
+          "关注的是记忆如何被使用，而不只是检索",
+          "Shadow 桶适合过敏、安全限制这类应遵守但不必说出来的信息",
+          "判断调用不带工具，只做分类和审计"
+        ],
+        "limitations": [
+          "第三方实现，星标很少，仍早期",
+          "每轮额外调用判断模型，会增加延迟和费用",
+          "作者说明失败时选择放行，该轮不注入记忆",
+          "没有公开的独立效果评测",
+          "评论里有人担心跨工具写入冲突如何处理，仓库层面的合并策略未在本次阅读中确认"
+        ],
+        "comparison": "和库内 agent-memory、shared-agent-memory 都处理 Agent 记忆。后两者侧重存储、检索和跨工具汇总；memorch 不主打数据库，而是在每次回复前后决定哪些已有记忆可以进入上下文、哪些只能静默生效。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
       "id": "muse-xkit",
       "name": "muse-xkit",
       "summary": "24KB 零依赖纯 Python 工具，0 登录/0 Cookie/0 API Key 读取与搜索 X 帖子。",
@@ -10538,6 +11056,57 @@
         ],
         "comparison": "和 stageshow 都在去 AI 味（一个改现有界面，一个做展示素材）。和 opendesigner（大模型工具类）相比，后者生成设计稿，unslop 修改现有代码。",
         "researched_at": "2026-12-27"
+      }
+    },
+    {
+      "id": "unslop-dashboard",
+      "name": "unslop-dashboard",
+      "summary": "设计师 Yasir Noori 开源的 Claude 技能：按固定的间距、配色、图标、字号和微图表规则，把有 AI 味的后台和仪表盘改成更克制的产品界面，并核对原有数据不被改掉。",
+      "category": "agent-eng",
+      "subcategory": "dev-efficiency",
+      "tags": [
+        "开源",
+        "mit",
+        "skill",
+        "claude",
+        "设计",
+        "dashboard"
+      ],
+      "source_url": "https://github.com/yasirnoori/unslop-dashboard",
+      "preview_url": "https://github.com/yasirnoori/unslop-dashboard/blob/main/examples/after.html",
+      "post_url": "https://x.com/BIANHAI123/status/2138640209986338861",
+      "author": "Yasir Noori",
+      "models": [
+        "Claude"
+      ],
+      "first_seen": "2026-12-31",
+      "origin": "daily-digest",
+      "stars": 326,
+      "notes": "2027-01-01（上海）查询 GitHub：326 星，MIT。仓库创建于 2026-12-31。原帖链接是当天的中文介绍帖，未定位到作者本人发布帖。未实际用技能改页面。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "MIT。Claude Skill，文件很少：unslop-dashboard/SKILL.md、references/components.md、assets/unslop.css 和 assets/charts.js。字体用 Geist 和 Inter，图标用 Hugeicons。附 before/after 示例页。",
+        "method": "先列出页面里的字段、数字、日期和交互，改完再逐项核对，没有数据的空槽删掉而不是编造。然后按间距、配色、图标、字号、微图表的顺序修改。间距使用固定标尺；配色以白底和细线分区，主按钮只留一个；图表只根据真实数据绘制。",
+        "features": [
+          "根据代码、截图或 Figma 稿重做仪表盘和后台",
+          "保留品牌色，替换默认蓝色",
+          "提供可直接复用的 CSS 和三种无依赖小图表",
+          "给出改造前后的 HTML 示例"
+        ],
+        "highlights": [
+          "GitHub 约 326 星，中文介绍帖把它当作去掉后台 AI 味的规则集",
+          "把设计规范写成可执行步骤，而不是一句“美化界面”",
+          "先锁定数据契约，降低改版时改错数字的风险",
+          "纯文本规则也可放到其他编码工具里当项目规则"
+        ],
+        "limitations": [
+          "面向数据密集的后台和仪表盘，不适合营销页或作品集",
+          "主要按 Claude Skill 安装方式说明",
+          "效果来自示例和介绍，未独立改一个真实后台验证",
+          "README 末尾带设计服务预约，不影响技能本身使用"
+        ],
+        "comparison": "和库内 unslop、refactoring-ui-skill 都约束 AI 生成界面。unslop 覆盖更一般的 AI 味视觉；refactoring-ui-skill 把《Refactoring UI》拆成大量规则。unslop-dashboard 更窄，专门处理仪表盘，并强制先核对数据再按五层顺序修改。",
+        "researched_at": "2027-01-01"
       }
     },
     {
@@ -11544,6 +12113,54 @@
       }
     },
     {
+      "id": "phonedive-minicpm",
+      "name": "PhoneDive (MiniCPM-o 5.5)",
+      "summary": "Karthik 基于 OpenBMB 全模态模型 MiniCPM-o 5.5 在 DGX Spark 上实现的实时全双工手机操控 Agent，支持同时看、听、说并边思考边行动。",
+      "category": "agent-eng",
+      "subcategory": "phone-computer-use",
+      "tags": [
+        "开源模型",
+        "phone-use",
+        "skydive",
+        "全双工",
+        "omni",
+        "minicpm",
+        "dgx-spark",
+        "本地部署"
+      ],
+      "source_url": "https://github.com/OpenBMB/MiniCPM",
+      "preview_url": null,
+      "post_url": "https://x.com/karthikdanii/status/2138331246921171312",
+      "author": "Karthik (@karthikdanii)",
+      "models": [
+        "MiniCPM-o 5.5"
+      ],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 12317,
+      "notes": "2026-12-31 书签收录。推文展示基于 OpenBMB/MiniCPM（12,317 星、861 fork、Apache-2.0）最新 Omni 模型 MiniCPM-o 5.5 在 DGX Spark 上运行的 PhoneDive 演示；stars 字段记录上游模型仓库 OpenBMB/MiniCPM。另 GitHub 存在其他同名社区实现（tamtom/phonedive 69 星、hl-yang96/PhoneDive 7 星）。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "OpenBMB MiniCPM-o 5.5 全模态（视觉+语音+实时交互）模型 + DGX Spark 本地高速推理 + 手机端操作执行链路。",
+        "method": "将端侧全双工 Omni 模型（同时输入屏幕画面与用户语音，边思考边输出语音与操作指令）部署在本地 DGX Spark 上，实现类似 OpenAI Skydive 的低延迟语音+视觉手机操控体验。",
+        "features": [
+          "全双工交互：同时看屏幕、听语音、说话反馈并执行手机操作",
+          "基于开源端侧 Omni 模型 MiniCPM-o 5.5，无需依赖云端闭源实时 API",
+          "利用 DGX Spark 本地高带宽算力实现高速响应"
+        ],
+        "highlights": [
+          "验证了开源端侧 Omni 模型直接驱动 Skydive 风格全双工 Phone Use 的可行路径",
+          "与纯云端 Gemini Live / OpenAI Realtime 方案相比，具备本地隐私与零调用费优势"
+        ],
+        "limitations": [
+          "推文仅附上游模型仓库 OpenBMB/MiniCPM 链接，暂未公开 PhoneDive 本体的独立开源代码仓库",
+          "演示硬件为 DGX Spark，在普通消费级桌面或手机端侧的实测延迟与操控成功率尚待验证"
+        ],
+        "comparison": "属于 Skydive / DeskDive / OpenDive 家族向移动端与开源 Omni 模型延伸的新样本：相比 OpenDive（macOS + 专用小模型）和 DeskDive（跨平台 Rust HUD + 任意模型），PhoneDive 聚焦手机操控并直接采用 MiniCPM-o 5.5 全模态单模型闭环。",
+        "researched_at": "2026-12-31"
+      }
+    },
+    {
       "id": "pinky",
       "name": "Pinky",
       "summary": "让任意 AI Agent 操控你的 iPhone/Android，付款与危险操作前会停下来等人确认，带录屏。",
@@ -11768,6 +12385,57 @@
       }
     },
     {
+      "id": "pomerado",
+      "name": "Pomerado",
+      "summary": "YC F26 开源的网站转确定性 API / MCP 工具：用自然语言描述任务后由 Agent 在真实 Chromium 中探索并「铸造（mint）」可复用的本地 MCP Server，运行时零大模型调用。",
+      "category": "agent-eng",
+      "subcategory": "phone-computer-use",
+      "tags": [
+        "开源",
+        "typescript",
+        "mcp",
+        "浏览器",
+        "playwright",
+        "mit",
+        "网站转api",
+        "yc"
+      ],
+      "source_url": "https://github.com/Pomerado/pomerado",
+      "preview_url": "https://pomerado.ai",
+      "post_url": "https://x.com/akshay_manglik/status/2136882696479805643",
+      "author": "Pomerado / Akshay Manglik（@akshay_manglik）& Alan Ma（YC F26）",
+      "models": [
+        "OpenAI（仅 mint 铸造与审核阶段需 OPENAI_API_KEY，运行时不调模型）"
+      ],
+      "first_seen": "2026-12-27",
+      "origin": "bookmark",
+      "stars": 1956,
+      "notes": "2026-12-27 查询 GitHub API：1,956 星、180 fork，2026-10-05 建仓，TypeScript，MIT（0.1.2 之前曾为 AGPL-3.0-only），最新推送 2026-12-27，最新 release v0.4.0-canary.1557（2026-12-27）。作者在 X 帖子中自报相比 OpenAI Skydive 快 10 倍、成本低 100 倍（YC/PH 页自报相比通用 browser use 快 2–4x、便宜 10–1000x、可靠性 +30%，均为官方自报数据）。官方另配套发布 gemini-cli-extension、cursor-plugin、antigravity-plugin 等客户端扩展；社区已有基于 Pomerado 的衍生项目 bahira/browser-bot-mcp。HN 讨论区用户将其与 cli-printing-press（生成 CLI vs MCP Server）及 WebMCP（无需目标站方配合）对比，普遍关注网站改版后的自动修复与反爬/验证码处理。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "TypeScript + Node 24.21+（<25）+ Playwright/Chromium + MCP stdio 服务，MIT 许可。核心由四部分组成：在真实 Chromium 中探索网站的 Minter、提示词与任务编排 Harness、在铸造阶段逐条审查浏览器操作与生成源码的 Guardian，以及将生成代码作为本地 MCP Server 运行的独立宿主（standalone host）。mint 阶段暴露 mint、get_job、provide_input、cancel_job 四个 MCP 工具。",
+        "method": "将昂贵且脆弱的在线 Computer Use 拆成「离线铸造（mint）+ 在线确定性执行」两阶段：首次由 Agent 根据自然语言任务（无需 HAR 抓包或录制）操作真实浏览器走通示例流程并泛化为直接 HTTP 请求或 Playwright 脚本，经 Guardian 审查后落盘为本地源码与独立 MCP Server；后续所有 Agent 调用直接执行确定性脚本，零 LLM 推理开销，同时支持登录态与 2FA 交互。",
+        "features": [
+          "仅凭自然语言描述即可把无官方 API 的网站（含登录和 2FA 站点）铸造为确定性本地 MCP Server 或 CLI/代码调用",
+          "铸造过程内置 Guardian 审查每一步浏览器动作与最终生成源码，并支持只读/写权限边界声明",
+          "运行时完全不调用大模型，生成的集成源码保存在用户指定本地目录（--root），开箱适配 Claude Code、Codex、Cursor、VS Code、Claude Desktop、Gemini CLI",
+          "Pomerado Cloud 托管版在此基础上补充 REST API、OAuth/登录凭据与 2FA 保管库、反爬/验证码浏览器代理栈以及执行期失败触发的自动修复（self-healing）"
+        ],
+        "highlights": [
+          "把重复性网页自动化从「每次看图点按钮」降维为「一次生成确定性 MCP、后续零 Token 复用」，显著改善延迟与稳定性",
+          "开源核心（MIT）不强制绑定云端账号，本地即可完整铸造与托管源码，并兼顾官方托管云与多款主流编码 Agent 扩展",
+          "活跃度高：近两个月内增长至 1,956 星、180 fork，canary 版本持续高频发布"
+        ],
+        "limitations": [
+          "本地开源版目前仅支持 macOS 与 Linux，且要求较新的 Node 24.21+（<25）环境",
+          "mint 铸造与 Guardian 审查阶段强依赖 OPENAI_API_KEY（尽管运行时可接任意模型）",
+          "自动修复（self-healing）、OAuth/2FA 托管、反爬隐身浏览器与访问控制仅包含在 Pomerado Cloud 中，开源本地版遇到网站改版或强验证码时仍需手动重新 mint 或自行维护"
+        ],
+        "comparison": "相比 Browser Use、Stagehand、OpenAI Skydive 等每次执行都依赖视觉/DOM 模型决策的通用浏览器 Agent，Pomerado 更接近「用 Agent 写一次性适配器、之后走确定性 MCP」的编译型思路，适合高频重复的遗留系统与消费网站集成；相比 WebMCP 不需要目标网站主动接入协议；相比 cli-printing-press 侧重针对单一具体任务生成 MCP Server 而非整站 CLI。",
+        "researched_at": "2026-12-27"
+      }
+    },
+    {
       "id": "redraft",
       "name": "Redraft",
       "summary": "Chrome 扩展：用本机 Claude Code 现场改任意网页版式。",
@@ -11851,6 +12519,60 @@
         ],
         "comparison": "和 wasmdroid（浏览器跑 Android）、iDroid（Android 内跑 iOS）构成跨平台移动模拟三剑客。",
         "researched_at": "2026-12-19"
+      }
+    },
+    {
+      "id": "skycua",
+      "name": "SkyCUA",
+      "summary": "阿里巴巴 Accio 团队开源的实时电脑操控框架：多数点击走一次前向的快路径，复杂步骤才调用慢路径推理，并公开 27B 权重、训练代码和演示。",
+      "category": "agent-eng",
+      "subcategory": "phone-computer-use",
+      "tags": [
+        "开源",
+        "apache-2.0",
+        "computer-use",
+        "实时",
+        "qwen",
+        "多模态"
+      ],
+      "source_url": "https://github.com/Accio-org/SkyCUA",
+      "preview_url": "https://accio-org.github.io/SkyCUA/",
+      "post_url": "https://x.com/anemll/status/2138729003238433123",
+      "author": "Accio / Alibaba",
+      "models": [
+        "SkyCUA-27B",
+        "SkyCUA-9B",
+        "Qwen3.8-27B"
+      ],
+      "first_seen": "2026-12-31",
+      "origin": "daily-digest",
+      "stars": 175,
+      "notes": "2027-01-01（上海）查询 GitHub：175 星，Apache-2.0。仓库新闻写 2026-12-31 放出 SkyCUA-27B 和数据。未找到官方账号原帖，原帖链接用的是当天讨论帖。README 基准均为项目方自报。部署要求 Linux x86-64 和 CUDA。未本地推理。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Apache-2.0。Python 推理与训练代码，服务端可用 vLLM 或 Transformers。SkyCUA-27B 基于 Qwen3.8-27B，SkyCUA-9B 基于 UI-Venus-2-9B。源码含 serving/vllm_unified、快路径 qwen35_fast.py、动作头和路由特征。权重和数据在 Hugging Face Accio-Lab。论文 arXiv:2612.48821。",
+        "method": "论文摘要：在共享的冻结骨干上学习直接动作预测，同时保留显式推理。快策略用 thinking slots 和结构化动作头，一次前向预测点击；把慢教师在动作前的隐状态蒸馏到快动作槽。困难步骤再交给冻结模型处理，并留下短计划给后续快步骤。路由特征包括操作概率、熵、是否循环、屏幕是否变化和计划年龄等。",
+        "features": [
+          "根据截图和指令预测点击等电脑操作",
+          "快路径一次前向出动作，慢路径负责需要推理的步骤",
+          "提供 vLLM 统一引擎，可拆分快慢 worker",
+          "覆盖桌面、网页、移动网页和实时小游戏演示",
+          "公开训练、推理和评测代码"
+        ],
+        "highlights": [
+          "项目方自报 SkyCUA-27B 在 OSWorld-50 从 57.62% 到 65.62%，模型时间约 4.04 倍加速",
+          "项目方自报 9B 在 Marsh Shot 上比 Skydive 快 8.7 倍",
+          "项目页提供按 1 倍速播放的演示",
+          "代码、27B 权重和数据均标注 Apache-2.0"
+        ],
+        "limitations": [
+          "需要自行在 Linux CUDA 环境部署，不是现成桌面应用",
+          "项目方自报在 WebGames-22 上成功率低于对照",
+          "基准和加速均为自报，未独立复现",
+          "有讨论提到 27B 权重约 57GB，未在模型卡逐项复核该体积"
+        ],
+        "comparison": "和库内 karpo-browser 都把快决策和慢规划分开。karpo-browser 面向浏览器，规划交给通用模型、点击交给决策模型；SkyCUA 是屏幕级电脑操控模型，在同一冻结骨干上做快慢协作。和 voicedive 相比，SkyCUA 是可部署的研究模型，不是给普通用户直接语音操控 Mac 的应用。",
+        "researched_at": "2027-01-01"
       }
     },
     {
@@ -12004,6 +12726,61 @@
         ],
         "comparison": "和 poki、xphoneuse、pinky 同属让 Agent 操作 iPhone：那几个多由电脑或外部 Agent 驱动手机；Stardive 是手机本机运行的语音 Agent。和 phil、mika（安卓）相比平台不同。和 skydive、freefall 的桌面语音操控相比，Stardive 把同样的「边说边做」搬到了 iPhone。",
         "researched_at": "2026-12-17"
+      }
+    },
+    {
+      "id": "voicedive",
+      "name": "VoiceDive",
+      "summary": "Kin 开源的 macOS 语音电脑操控应用，定位为 OpenAI SkyDive 的平替：按 Q+空格后用语音操作 Mac，并把高频动作放在本地执行以降低调用费用。",
+      "category": "agent-eng",
+      "subcategory": "phone-computer-use",
+      "tags": [
+        "开源",
+        "语音",
+        "computer-use",
+        "macos",
+        "swift",
+        "skydive"
+      ],
+      "source_url": "https://github.com/KinGao294/voicedive",
+      "preview_url": "https://github.com/KinGao294/voicedive/releases/latest",
+      "post_url": "https://x.com/KinGao476942/status/2138541102932328810",
+      "author": "Kin / KinGao294",
+      "models": [
+        "perplexity/guardian-1-decider",
+        "qwen/qwen3.8-flash"
+      ],
+      "first_seen": "2026-12-31",
+      "origin": "daily-digest",
+      "stars": 284,
+      "notes": "2027-01-01（上海）查询 GitHub：284 星。许可证为 PolyForm Noncommercial 1.0，不是 OSI 常见开源许可。作者发布帖约 746 赞、164 条回复。费用、微信可用性和聪明度约为官方六成，均为作者自报。仅支持 Apple 芯片和 macOS 26+。未在本机安装。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "PolyForm Noncommercial 1.0。纯 Swift 6.2，README 称零第三方依赖，安装包约 2 MB。源码分 DiveCore（决策、闸门、记忆、抢红包、转发）和 VoiceDive（听写 Ear、视觉 Eyes、执行 Hands、语音 Mouth、光圈 Glow）。默认快脑 perplexity/guardian-1-decider，默认慢脑 qwen/qwen3.8-flash，经 OpenRouter 调用。",
+        "method": "三层分流：固定口令、抢红包和向其他 Agent 转告走本地，不调云端模型；复杂指令先给快脑决策，有把握就执行；看图问答、写作和多步规划再交给慢脑多模态模型。执行前经过本地安全闸门，再用键鼠操作，并用蓝色光圈标出正在控制的窗口。",
+        "features": [
+          "用语音打开应用、滚动网页、切换深色模式和操作系统设置",
+          "把口头任务转给 Codex、Claude、Cursor 等约 26 个 Agent",
+          "本地语音回复，并可改应声词",
+          "把听错的软件名写入本地 Markdown 记忆",
+          "显示会话时长、token 和花费"
+        ],
+        "highlights": [
+          "作者发布帖约 746 赞，中文社区转发较多",
+          "作者自报连续使用 17 分钟花费 0.057 美元，折合约每小时 1.5 元",
+          "作者自报可稳定操作微信，而官方 SkyDive 打开微信会闪退",
+          "README 自己承认综合能力大约是官方 SkyDive 的六成"
+        ],
+        "limitations": [
+          "仅 Apple 芯片、macOS 26 及以上",
+          "PolyForm Noncommercial 限制商业使用",
+          "会真实移动鼠标和点击，README 提醒先在无关窗口试用",
+          "微信自动化可能触发风控，README 明确提醒不要用重要主号",
+          "非本地指令会把识别文字、窗口内容和必要时的截图发给 OpenRouter",
+          "苹果公证尚未完成，首次打开需要手动允许"
+        ],
+        "comparison": "和库内 deskdive、opendive、freefall、localdive 一样是 SkyDive 方向的开源替代。DeskDive 是跨平台 Rust 程序，可接任意模型；OpenDive 和 localdive 更强调全本地模型。VoiceDive 是 Swift 的 Mac 应用，靠本地分流加 OpenRouter 快慢脑降低费用，并补了语音回话、记忆和窗口光圈，但许可证是非商业，平台也更窄。",
+        "researched_at": "2027-01-01"
       }
     },
     {
@@ -15913,57 +16690,6 @@
       }
     },
     {
-      "id": "amphionlive",
-      "name": "AmphionLive",
-      "summary": "Amphion 团队开源的全双工语音交互 Agent：边听边说，可随时打断；能把较长的任务交给 Claude Code、Codex CLI、Pi 和 DeepSeek Harness，模型、训练数据和 harness 都已开源。",
-      "category": "voice",
-      "subcategory": null,
-      "tags": [
-        "开源",
-        "typescript",
-        "apache-2.0",
-        "语音",
-        "全双工",
-        "编码agent",
-        "模型"
-      ],
-      "source_url": "https://github.com/AmphionTeam/AmphionLive",
-      "preview_url": "https://amphionlive.github.io",
-      "post_url": "https://x.com/KeisukeIshikawa/status/2132562527758205065",
-      "author": "Amphion Team（原帖由 @KeisukeIshikawa 介绍）",
-      "models": [
-        "AmphionLive-1.0",
-        "Qwen3",
-        "MiMo"
-      ],
-      "first_seen": "2026-12-14",
-      "origin": "daily-digest",
-      "stars": 300,
-      "notes": "2026-12-15 查询 GitHub API：300 星、24 fork，2026-11-12 建仓，TypeScript，Apache-2.0。演示站可打开。模型 AmphionLive-1.0 有 0.6B、1.7B、4B、9B 四种规模，发布在 Hugging Face；技术报告于 2026-12-09 发布。仓库不是当天新建，本次因当天 X 上的介绍帖收录。",
-      "analysis": {
-        "depth": "full",
-        "core_tech": "Apache-2.0。harness 为 TypeScript/Node.js（22.19+），音频引擎用 Rust 构建；目录包括 harness/（controller、hosts、provider、audio-io）、model_serving/（NVIDIA GPU 服务）和 mac/（Apple Silicon 离线运行）。模型从公开文本 LLM（Qwen3 或 MiMo）出发，经投影对齐、ASR 训练和 LoRA 微调三阶段变成全双工模型；训练数据 EmiliaDuplex 为 55.8k 小时、十种语言的双声道对话。",
-        "method": "模型以 80 毫秒为一帧，边说边听，被打断时停下并听取用户；它能原生调用工具，把较长的工作交给后端编码 Agent。用户可以在 Agent 工作时继续说话、中途修改或取消任务，完成后听到一句话总结。",
-        "features": [
-          "为 Claude Code、Codex CLI、Pi、DeepSeek Harness 加上语音交互，也提供纯浏览器语音客户端",
-          "模型可部署在 NVIDIA GPU 服务器或 Apple Silicon Mac 上，也可改用 OpenAI 或 DashScope 的云端实时模型",
-          "一个设置页同时配置各 Agent 和语音模型"
-        ],
-        "highlights": [
-          "模型、数据集和 harness 一起开源，约 300 星",
-          "面向编码场景的全双工语音，而不仅是语音问答",
-          "给出按显存选择模型规模的部署建议"
-        ],
-        "limitations": [
-          "本地运行需要一定显存，例如 README 写明单路通话 1.7B 约需 16 GiB 可用显存",
-          "安装依赖 Node、pnpm 和 Rust，步骤较多",
-          "语音识别和打断效果未独立测试"
-        ],
-        "comparison": "库内语音相关项目有 smitline（让 Agent 打电话或参会的 MCP 服务）、cicada-知了（会议纪要与同传）和 poinky（Mac 刘海区看屏语音回答）。AmphionLive 的区别在于自带开源全双工语音模型和训练数据，并专门对接编码 Agent。",
-        "researched_at": "2026-12-15"
-      }
-    },
-    {
       "id": "anti-rattle",
       "name": "Anti-Rattle & FerroTorch",
       "summary": "针对 Anthropic Rattle/AnTT 推出的开源替代实验栈（含配套 Rust 深度学习框架 nanogenomic/ferrotorch），采用自定义限制性协议 NAO-Copyleft-1.3。",
@@ -16379,107 +17105,6 @@
         ],
         "comparison": "库内三维相关项目多为生成或演示，例如 lato-2（按顶点预算生成低模）、idol（单图转 3D 高斯泼溅）和 scenario-blender-plugin（Blender 里的 AI 插件）。CADground 不生成新场景，而是让 Agent 在已有的真实扫描里测量和重建 CAD，面向工程和巡检场景。",
         "researched_at": "2026-12-16"
-      }
-    },
-    {
-      "id": "caramel-2",
-      "name": "Caramel-2",
-      "summary": "naklecha 发布的 11 亿参数开源文本转语音模型，在 Apple Silicon Mac 上用 MLX 离线运行：两个英语声音、六种语气，能表现犹豫、停顿、笑和呼吸。",
-      "category": "voice",
-      "subcategory": null,
-      "tags": [
-        "开源",
-        "apache-2.0",
-        "tts",
-        "语音合成",
-        "mlx",
-        "apple-silicon",
-        "本地运行",
-        "python"
-      ],
-      "source_url": "https://github.com/naklecha/caramel-2",
-      "preview_url": "https://cloudy.so/caramel",
-      "post_url": "https://x.com/naklecha/status/2133038098212684116",
-      "author": "naklecha（@naklecha，Cloudy）",
-      "models": [
-        "Caramel-2"
-      ],
-      "first_seen": "2026-12-17",
-      "origin": "daily-digest",
-      "stars": 682,
-      "notes": "2026-12-17（美西）查询 GitHub API：682 星，2026-12-16 01:37 UTC 建仓，Apache-2.0；Hugging Face naklecha/caramel-2 为 Apache-2.0。发布帖 2026-12-16 03:14 UTC（美西 2026-12-15 19:14），早于本次窗口，但热度很高（约 1.1 万赞、532 回复），12 月 17 日仍有社区移植讨论，库内此前未收录。WER、UTMOS 和速度来自 README 自报。试听页 https://cloudy.so/caramel 已确认可访问。",
-      "analysis": {
-        "depth": "full",
-        "core_tech": "Python + MLX 实现。caramel.py 中包含 Transformer 声学模型、瓶颈量化器（BottleneckQuantizer）、补丁编码器和流匹配式的 FlowEstimator，再由单独的声码器输出 48 kHz 音频。默认每句生成四个候选，按单声部清晰度、停顿干净程度、说话人匹配和语速一致性打分，保留最好的一个，最后做响度归一。",
-        "method": "文本经分词后由声学模型生成声学表示，声码器解码成波形。支持 Python 流式输出，按块解码。权重约 2.4 GB。官方只在 Mac 上测试；README 提到可尝试 MLX 的 CUDA 版本或由编码 Agent 协助移植。",
-        "features": [
-          "两个英语声音：caramel-2-female 和 caramel-2-male",
-          "六种语气：normal、thinking、happy、excited、serious、shout",
-          "文本内插入 <p:200>、<p:500>、<p:900> 停顿提示，可直接写出 um、I... 等犹豫",
-          "--seed 换一种演绎，--best-of 1 只生成一遍",
-          "命令行、Python CaramelEngine 和本地网页界面 web.py",
-          "输出 48 kHz WAV，完全离线"
-        ],
-        "highlights": [
-          "发布帖约 1.1 万赞，约 1 万收藏",
-          "自报：两个声音各读 90 段、近 2 万词，平均 WER 3.60%，UTMOS 自然度 3.74",
-          "自报：M3 Pro 上流式输出约 0.2 秒听到第一段声音，内存峰值 5.3 GB",
-          "社区在评论区发布了 Windows PyTorch 移植和带图形界面的 Windows 版本"
-        ],
-        "limitations": [
-          "只支持英语",
-          "只在 Apple Silicon 上官方测试",
-          "README 自述长回复错误较多（WER 8.5%），数字和字母约十分之一出错",
-          "停顿标记只是提示：145 次中只有 23 次落在目标长度 0.1 秒以内",
-          "作者说明尚未与其他语音模型并排比较，「state-of-the-art」只是作者的判断"
-        ],
-        "comparison": "和 amphionlive 都是开源语音模型，但 AmphionLive 是全双工对话 Agent 并能调用编码 Agent，Caramel-2 专注本地高质量文本转语音。和 phonic-1 语音演示（iOS 接入示例）、earshot（给编程 Agent 的本地听音和合成工具）相比，Caramel-2 提供独立的 1.1B 语音合成模型和权重，主打接近真人的表达。",
-        "researched_at": "2026-12-18"
-      }
-    },
-    {
-      "id": "cicada-知了",
-      "name": "Cicada / 知了",
-      "summary": "开源会议纪要与同声传译客户端，读系统声音、实时字幕与本地纪要，支持多会议平台。",
-      "category": "voice",
-      "subcategory": null,
-      "tags": [
-        "开源",
-        "语音",
-        "同传",
-        "会议"
-      ],
-      "source_url": "https://github.com/wquguru/cicada",
-      "preview_url": "https://cicada.indaloop.app",
-      "post_url": "https://x.com/wquguru/status/2119264966125711494",
-      "author": "wquguru",
-      "models": [
-        "Ling"
-      ],
-      "first_seen": "2026-11-08",
-      "origin": "bookmark",
-      "stars": 4782,
-      "notes": "增量刷新 2026-12-20：★4782，最近推送 2026-12-12，最新 Release v1.11.0（2026-11-29）",
-      "analysis": {
-        "depth": "full",
-        "core_tech": "Swift（Mac）、C#（Windows）、Linux 版、Kotlin（Android）四端原生客户端；Apple Silicon 上在本机做语音识别；其他平台接 Ling、OpenRouter、ZenMux 等 AI 服务（Ming 负责语音识别）；Apache-2.0。",
-        "method": "直接采集系统音频，不派机器人进会议，所以对方察觉不到；实时生成双语字幕和结构化纪要；按住说话键说话，翻译后的语音会送进通话；接入 AI 后会当场纠正听错的人名和术语。",
-        "features": [
-          "实时纪要：摘要、要点、结论、待办、鱼骨图、术语表",
-          "点击结论可跳回原文",
-          "同声传译后的语音回传",
-          "支持腾讯会议、飞书、Zoom、Meet、X Spaces、B 站直播等任何有声音的应用"
-        ],
-        "highlights": [
-          "四端同版本、同纪要格式",
-          "Mac 上可完全离线识别"
-        ],
-        "limitations": [
-          "手机上无法录通话类应用的音频",
-          "Windows、Linux、Android 必须有 AI key"
-        ],
-        "comparison": "和 hy-simulmt 对比：Hy-SimulMT 是同传模型，知了是终端产品（可以接各家模型）。和 argument-cat 的端侧语音演示相比，知了是成熟的生产工具。",
-        "researched_at": "2026-12-20"
       }
     },
     {
@@ -17004,52 +17629,6 @@
       }
     },
     {
-      "id": "everos-voiceprint",
-      "name": "EverOS-VoicePrint",
-      "summary": "端侧 3D-Speaker 声纹识别 + FunASR 转写 + EverOS 多人独立长期记忆方案。",
-      "category": "voice",
-      "subcategory": null,
-      "tags": [
-        "开源",
-        "语音",
-        "声纹",
-        "记忆",
-        "javascript",
-        "mit"
-      ],
-      "source_url": "https://github.com/cyfyifanchen/EverOS-VoicePrint",
-      "preview_url": "https://cyfyifanchen.github.io/EverOS-VoicePrint/",
-      "post_url": "https://x.com/ElliotChen/status/2133099116750594456",
-      "author": "ElliotChen",
-      "models": [
-        "3D-Speaker",
-        "FunASR"
-      ],
-      "first_seen": "2026-12-16",
-      "origin": "bookmark",
-      "stars": 36,
-      "notes": "星标查询于 2026-12-19。面向家庭、车载、会议室等多人共处空间，端侧免费声纹匹配 User ID。",
-      "analysis": {
-        "depth": "full",
-        "core_tech": "JavaScript（MIT 开源）+ 3D-Speaker 端侧声纹识别 + FunASR + EverOS 长期记忆。",
-        "method": "先按声纹将混合语音归属到具体说话人 User ID，再分别写入独立记忆库，避免多人家庭/会议场景记忆串台。",
-        "features": [
-          "端侧免费声纹匹配",
-          "FunASR 语音转写",
-          "按人隔离的 EverOS 长期记忆"
-        ],
-        "highlights": [
-          "切中家庭/车载多用户语音助手的真实痛点",
-          "MIT 开源可复用"
-        ],
-        "limitations": [
-          "项目较新（36★），噪声与重叠说话鲁棒性需实测"
-        ],
-        "comparison": "和单纯 ASR/TTS 工具不同，重点解决「谁在说话 + 记忆归属」。",
-        "researched_at": "2026-12-19"
-      }
-    },
-    {
       "id": "flyx",
       "name": "FLYX",
       "summary": "Enwove 开源的零依赖本地推理引擎：单个约 50–58MB 二进制内置 CUDA 运行时，能直接跑 GGUF，并提供 OpenAI / Anthropic 兼容接口和网页控制台。",
@@ -17183,48 +17762,6 @@
         ],
         "comparison": "相比云端翻译 API 或本地 7B+ LLM，Firefox Translations 在纯 CPU 吞吐、内存占用和隐私性上优势显著。",
         "researched_at": "2026-12-22"
-      }
-    },
-    {
-      "id": "realtime1-mini-thinker",
-      "name": "FishAudio Realtime1-Mini-Thinker",
-      "summary": "开源权重全双工端到端语音模型，支持随时打断、边听边想与情绪感知。",
-      "category": "voice",
-      "subcategory": null,
-      "tags": [
-        "开源",
-        "模型",
-        "语音",
-        "全双工"
-      ],
-      "source_url": "https://huggingface.co/fishaudio/realtime1-mini-thinker",
-      "preview_url": null,
-      "post_url": "https://x.com/Israfilv2/status/2133056328067309921",
-      "author": "Israfilv2",
-      "models": [
-        "realtime1-mini-thinker"
-      ],
-      "first_seen": "2026-12-16",
-      "origin": "bookmark",
-      "stars": null,
-      "notes": "权重托管于 Hugging Face；原帖强调无需先转文字即可直接语音交互。",
-      "analysis": {
-        "depth": "light",
-        "core_tech": "FishAudio 发布的开放权重端到端全双工语音模型。",
-        "method": "原生音频流同时听和说，绕过传统 ASR→LLM→TTS 串行延迟，能在用户说话过程中同步思考与响应打断。",
-        "features": [
-          "全双工实时打断",
-          "原生语音输入免 ASR 中转",
-          "情绪感知与边听边想"
-        ],
-        "highlights": [
-          "开放权重，对本地实时语音助手很有吸引力"
-        ],
-        "limitations": [
-          "具体显存占用、许可协议与多语种效果待实测验证"
-        ],
-        "comparison": "和 Voxt（ASR 投机解码）相比，这是更彻底的端到端全双工路线。",
-        "researched_at": "2026-12-19"
       }
     },
     {
@@ -17822,6 +18359,54 @@
       }
     },
     {
+      "id": "housemind",
+      "name": "HouseMind（CVPR 2026）",
+      "summary": "清华与 UC Berkeley 联合提出的建筑户型多模态框架：用 VQ-VAE 将轮廓与房间实例离散化为空间符号，统一实现户型理解、生成与编辑。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "多模态",
+        "VQ-VAE",
+        "建筑设计",
+        "CVPR-2026",
+        "空间推理",
+        "可本地部署"
+      ],
+      "source_url": null,
+      "preview_url": "https://housemind.github.io/",
+      "post_url": "https://arxiv.org/abs/2603.11640",
+      "author": "Sizhong Qin, Ramon Elias Weber, Xinzheng Lu（清华大学 / UC Berkeley）",
+      "models": [
+        "Qwen3-30B-A3B"
+      ],
+      "first_seen": "2026-06-06",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "2026-12-28 微信收藏历史回溯收录（原收藏日期 2026-06-06），已核验官方项目页与 arXiv:2603.11640（CVPR 2026 Accepted）；项目页标注 Code (Soon)。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "通过条件化 VQ-VAE 将连续的建筑平面轮廓与单个房间实例离散化为可解释的空间序列，衔接几何布局与 LLM 符号推理。",
+        "method": "构建含 76,122 训练 / 2,308 验证 / 2,308 测试样本的统一基准，经嵌入初始化、多模态对齐与指令微调三阶段训练，支持自然语言指令驱动的理解、生成与结构编辑。",
+        "features": [
+          "统一理解、生成与编辑三大户型任务的共享词汇表",
+          "基于轮廓与房间实例的层次化空间离散化表示",
+          "轻量 VQ-VAE + LLM 架构，支持本地高效推理",
+          "提供几何与图拓扑双维评估基准（Node F1 0.998，GED 0.467）"
+        ],
+        "highlights": [
+          "CVPR 2026 录用，清华与 UC Berkeley 联合开源基准与项目页",
+          "相比纯扩散方法显著提升拓扑可控性与编辑一致性",
+          "兼顾像素级几何指标（IoU/SSIM/FID）与图结构指标（Node F1/GED）"
+        ],
+        "limitations": [
+          "截至核验时官方项目页仍标注 Code (Soon)，完整代码尚未公开",
+          "聚焦二维建筑平面图，未直接覆盖三维结构与施工规范校验"
+        ],
+        "comparison": "相较于直接生成图像的扩散方案，HouseMind 用离散空间符号桥接几何约束与语言推理，更适合需要精准增删改房间的建筑辅助设计场景。",
+        "researched_at": "2026-12-28"
+      }
+    },
+    {
       "id": "hy-nomas",
       "name": "Hy-Nomas（腾讯混元）",
       "summary": "腾讯混元开源的交互式世界生成模型：按视频片段续写同一世界，可用文本指令和相机轨迹多轮引导。",
@@ -17868,50 +18453,6 @@
         ],
         "comparison": "和同日发布的 genie-4 是目前库内仅有的一对交互世界生成对照。Genie 4 是闭源产品，强调走进世界并实时改环境和音频，但要 Ultra 订阅；Hy-Nomas 可自托管、有源码和权重，交互方式是文本加相机按片段续写。库内此前没有同类开源世界模型。",
         "researched_at": "2026-11-19"
-      }
-    },
-    {
-      "id": "hy-simulmt",
-      "name": "Hy-SimulMT",
-      "summary": "腾讯开源的实时中英同传模型（流式约 3 秒延迟）。",
-      "category": "voice",
-      "subcategory": null,
-      "tags": [
-        "开源",
-        "同传",
-        "语音",
-        "模型"
-      ],
-      "source_url": "https://github.com/Tencent-Hunyuan/Hy-SimulMT",
-      "preview_url": "https://huggingface.co/collections/tencent/hy-simulmt",
-      "post_url": "https://x.com/aigclink/status/2114715014422724854",
-      "author": "aigclink",
-      "models": [
-        "Hy-SimulMT"
-      ],
-      "first_seen": "2026-10-26",
-      "origin": "bookmark",
-      "stars": 311,
-      "notes": "增量刷新 2026-12-21：★311，最近推送 2026-10-27",
-      "analysis": {
-        "depth": "full",
-        "core_tech": "腾讯混元的同传模型：仓库提供 SimulInfer 推理服务和 SimulTrain 训练工具；中英双向语音到语音，实时克隆声音（需要配 TTS 服务）；权重在 HF。",
-        "method": "边接收音频流边增量理解和翻译，在等待更多信息和尽早开口之间权衡；用 RealSI 长音频基准、真实录音和专业同传对比来评测。",
-        "features": [
-          "中英双向同传",
-          "输出文本和语音",
-          "实时声音克隆",
-          "有 Hy Translate App"
-        ],
-        "highlights": [
-          "自报 RealSI 上 StreamLAAL 约 3 秒，为对比系统中最低；GEMBA 分超过对比的开源模型和 5 个商用 API 中的 4 个"
-        ],
-        "limitations": [
-          "只支持中英",
-          "许可证是自定义的 LICENSE-Hy-SimulMT，需要确认商用条款"
-        ],
-        "comparison": "和 cicada-知了 互补：一个是模型，一个是客户端。和 argument-cat 相比，后者是端侧小模型演示。",
-        "researched_at": "2026-12-21"
       }
     },
     {
@@ -18215,48 +18756,6 @@
       }
     },
     {
-      "id": "irodori-tts",
-      "name": "Irodori-TTS",
-      "summary": "基于 Flow Matching（RF-DiT + DACVAE）的开源日语语音合成模型 v5，支持自然语言捏声线（Voice Caption）、参考音频克隆与情绪/语速风格控制。",
-      "category": "voice",
-      "subcategory": null,
-      "tags": [
-        "开源",
-        "tts",
-        "语音合成",
-        "flow-matching",
-        "python",
-        "mit"
-      ],
-      "source_url": "https://github.com/Aratako/Irodori-TTS",
-      "preview_url": "https://huggingface.co/collections/Aratako/irodori-tts",
-      "post_url": "https://x.com/izutorishima/status/2134508086052401354",
-      "author": "Aratako",
-      "models": [],
-      "first_seen": "2026-12-20",
-      "origin": "bookmark",
-      "stars": 1979,
-      "notes": "星标查询于 2026-12-20（214 forks，最近推送 2026-12-19，MIT 代码许可，论文 arXiv:2612.20156）。衍生生态完善：OpenAI 兼容服务 Aratako/Irodori-TTS-Server（100★）、Apple Silicon/iPhone CoreML 版 Corvelis/irodori-tts-coreml（75★），也是 chibi-tts 的蒸馏教师模型。",
-      "analysis": {
-        "depth": "full",
-        "core_tech": "遵循 Echo-TTS 设计的 Rectified Flow Diffusion Transformer（RF-DiT）生成连续 DACVAE 潜变量，再由音频编解码器解码为波形（Python，MIT）。",
-        "method": "支持通过文本描述（Voice Caption）零音频捏造声线，或拼接多段参考音频做声音克隆，并可叠加 Style Caption 独立调节情绪、语速与演绎方式。",
-        "features": [
-          "Voice Caption 文本捏声线 + 多段参考音频声音克隆",
-          "Style Caption 独立控制语气、情绪与语速",
-          "开源训练与推理代码、HF 权重（v5-Small）及 OpenAI 兼容服务端"
-        ],
-        "highlights": [
-          "近 2,000 星且生态活跃，覆盖服务端部署、CoreML 端侧以及被蒸馏为 3.1 MB 的 chibi-tts"
-        ],
-        "limitations": [
-          "以日语为核心优化，跨语种泛化能力非首要目标；当前主仓库仅维护 v5"
-        ],
-        "comparison": "日语开源 TTS 中兼顾可控性与音质的标杆方案，适合作为高质量教师模型或云/本地服务端引擎。",
-        "researched_at": "2026-12-20"
-      }
-    },
-    {
       "id": "janestreet-agent-skills",
       "name": "Jane Street agent_skills",
       "summary": "Jane Street 开源的 Agent 技能仓库，据帖子介绍含一个逐题追问的苏格拉底式辅导技能。",
@@ -18349,6 +18848,60 @@
         ],
         "comparison": "和 claude-obsidian（把论文整理进 Obsidian 知识库）、norman-skill（科研技能集）一样服务科研阅读。LLM for Zotero 的特点是直接嵌在 Zotero 阅读器里，引用能跳回原文，并能在用户批准后整理整个文献库。和 pubbug 不同，它帮助阅读和整理文献，不做数字审查。",
         "researched_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "lastkv",
+      "name": "LastKV",
+      "summary": "Zefan Cai 开源的一层共享 KV 缓存库：较旧的文本块只保留最深层的 KV，供各层读取，用来降低长上下文的显存占用。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "mit",
+        "kv-cache",
+        "推理",
+        "长上下文",
+        "视频",
+        "3d"
+      ],
+      "source_url": "https://github.com/Zefan-Cai/LastKV",
+      "preview_url": "https://zefancai.com/en/blog/lastkv/",
+      "post_url": "https://x.com/rudrakshkarpe/status/2138347759036199398",
+      "author": "Zefan Cai",
+      "models": [
+        "LastKV-Qwen4-Preview",
+        "LastKV-H3",
+        "LastKV-NVS"
+      ],
+      "first_seen": "2026-12-31",
+      "origin": "daily-digest",
+      "stars": 752,
+      "notes": "2027-01-01（上海）查询 GitHub：752 星，MIT。仓库创建于 2026-12-30。介绍帖是 @rudrakshkarpe 在 2026-12-30T18:53Z 的解读，不是作者原帖。博客和解读中的压缩比、并发和吞吐均为项目方或转述自报。需要训练或改造，不是任意模型的开关。未本地跑基准。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "MIT。PyTorch + Triton。源码在 lastkv/models、lastkv/ops、lastkv/cache、lastkv/integrations。覆盖语言模型、视频 DiT 和 3D 新视角合成。发布检查点包括 LastKV-Qwen4-Preview、LastKV-H3、LastKV-NVS-DL3DV 和 LastKV-NVS-Objaverse。可选 vLLM V1 插件 lastkv-patch-vllm。",
+        "method": "上下文按块处理。当前块和前一块仍按层各自保留 KV；更旧的块只保留最深层 KV，其他层从这份共享缓存读取旧内容。博客称这是需要训练或适配的架构，而不是对任意现成模型直接打开的推理开关。实现包含在线 softmax 的 LSE 合并和多区域注意力算子。",
+        "features": [
+          "对改造后的语言模型做一层共享 KV 推理和训练",
+          "提供从零预训练和 Hugging Face CausalLM 改造入口",
+          "覆盖自回归视频生成和 3D 新视角合成",
+          "提供示例脚本、基准结果和可选 vLLM 插件"
+        ],
+        "highlights": [
+          "GitHub 约 752 星",
+          "博客自报 LastKV-Qwen4-Preview 全局 KV 约缩小 10 倍，并保留九成以上质量",
+          "解读帖转述：在一张 H100、256K 上下文时，同时运行的编码 Agent 从 6 个到 32 个，吞吐约 2.5 倍，均为自报",
+          "同一思路用到视频和 3D 检查点"
+        ],
+        "limitations": [
+          "需要训练或适配，不能直接套到任意模型",
+          "解读称单路请求主要省显存，不省时间",
+          "性能数字来自博客和转述，未独立复现",
+          "依赖 CUDA/Triton 生态，部署门槛高于普通推理插件"
+        ],
+        "comparison": "和库内 horizonkv 都在处理长上下文 KV。HorizonKV 不改模型权重，把冻结模型的冷 KV 分页放到 NVMe；LastKV 改变缓存结构，让旧块只保留最深层 KV，需要训练或改造，并覆盖语言、视频和 3D。",
+        "researched_at": "2027-01-01"
       }
     },
     {
@@ -18854,49 +19407,6 @@
         ],
         "comparison": "库内此前没有开源权重的专业医疗大模型。mirobody 是健康数据的标准化与溯源底座，经 MCP 供 Agent 使用，不是生成模型；gtagentclinic 是人与 Agent 共用动作接口的 3D 医院评测环境。要在自己的基础设施上跑医疗推理和工作流，看 LingSante-3.1-flash；要先把化验和可穿戴数据校准并交给任意模型，看 mirobody；要做具身临床评测，看 gtagentclinic。同日发布的 lingsante-3-1-air-vl 是更轻的多模态版本，适合影像和报告，无法替代 flash 的 560B 文本推理规模。",
         "researched_at": "2026-11-23"
-      }
-    },
-    {
-      "id": "liquidlilly-stack",
-      "name": "LiquidLilly (LiquidLilly-stack)",
-      "summary": "基于 LFM3-Audio-2B + Caramel-2 的本地全双工语音对话栈，80ms 级音频处理并支持随时打断插嘴，INT8 量化实测仅需 5.2 GiB 显存即可离线运行。",
-      "category": "voice",
-      "subcategory": null,
-      "tags": [
-        "开源",
-        "全双工语音",
-        "端侧模型",
-        "语音助手",
-        "int8量化"
-      ],
-      "source_url": "https://github.com/mahiatlinux/LiquidLilly-stack",
-      "preview_url": "https://huggingface.co/mahiatlinux/LiquidLilly1",
-      "post_url": "https://x.com/Lovislexus/status/2134907219011330356",
-      "author": "mahiatlinux / Lovislexus",
-      "models": [
-        "LFM3-Audio-2B",
-        "Caramel-2"
-      ],
-      "first_seen": "2026-12-22",
-      "origin": "bookmark",
-      "stars": 186,
-      "notes": "星标查询于 2026-12-22（14 forks，Python，MIT，最近推送 2026-12-21）。作者在 RTX 5060 Ti 实测 INT8 量化占用 5.2 GiB 显存、M4 MacBook Air 也可跑通；作者在原帖与 README 坦承 v1 属低预算实验版，可能漏接短问候、复述问题或截断词尾。",
-      "analysis": {
-        "depth": "full",
-        "core_tech": "LFM3-Audio-2B + Caramel-2 全双工端到端语音架构 + INT8 量化 + 浏览器实时语音客户端。",
-        "method": "以每 80 毫秒为单位流式处理双工音频帧，使模型在发声的同时持续监听用户打断与纠偏，并开源完整浏览器客户端、推理脚本、INT8 量化代码及 Hugging Face 权重。",
-        "features": [
-          "完全离线本地运行，无需 API 费用，支持边说边听与句中随时打断",
-          "INT8 量化显存低至约 5.2 GiB，附带浏览器对话界面与完整推理/量化代码"
-        ],
-        "highlights": [
-          "用消费级显卡和轻薄本就能复现端侧全双工语音通话体验，MIT 协议便于二次实验"
-        ],
-        "limitations": [
-          "作者明确标注 v1 为小算力实验版本，存在漏识别简短问候、重复提问或吞尾音等质量短板"
-        ],
-        "comparison": "相比传统 ASR + LLM + TTS 串行语音管线，LiquidLilly 直接探索端侧原生全双工打断，显存门槛远低于重型全双工大模型。",
-        "researched_at": "2026-12-22"
       }
     },
     {
@@ -20216,44 +20726,55 @@
       }
     },
     {
-      "id": "phonic-1-语音演示",
-      "name": "Phonic-1 语音演示",
-      "summary": "SwiftUI iOS 语音对话小应用示例，适合参考语音模型接入。",
-      "category": "voice",
+      "id": "piccolortc",
+      "name": "PiccoloRTC",
+      "summary": "Stream 开源的纯音频实时传输 SDK：用 Rust 和 QUIC 替代面向语音 Agent 的 WebRTC，面向 iOS 和 Android，体积更小，并按语音识别调整抖动缓冲。",
+      "category": "llm-tools",
       "subcategory": null,
       "tags": [
         "开源",
+        "apache-2.0",
         "语音",
-        "ios",
-        "demo"
+        "quic",
+        "rust",
+        "webrtc",
+        "voice-agent"
       ],
-      "source_url": "https://github.com/amosgyamfi/agent_built_swiftui_apps",
-      "preview_url": "https://phonic.ai/blog/phonic-1",
-      "post_url": "https://x.com/amos_gyamfi/status/2118825762765648022",
-      "author": "amosgyamfi",
-      "models": [
-        "Phonic-1"
-      ],
-      "first_seen": "2026-11-05",
+      "source_url": "https://github.com/GetStream/PiccoloRTC",
+      "preview_url": "https://github.com/GetStream/PiccoloRTC/tree/main/examples/showcase",
+      "post_url": "https://x.com/TbarbugliX/status/2138694548553367625",
+      "author": "Stream / Tbarbugli",
+      "models": [],
+      "first_seen": "2026-12-31",
       "origin": "daily-digest",
-      "stars": 65,
-      "notes": "增量刷新 2026-12-23：★65，最近推送 2026-10-22",
+      "stars": 30,
+      "notes": "2027-01-01（上海）查询 GitHub：30 星，Apache-2.0。仓库创建于 2026-12-22，12 月 31 日由 Stream 的文章帖公开介绍，帖子约 157 赞。体积和接入时延为项目方自报。仅音频、仅 SFU。未本地编译演示。",
       "analysis": {
-        "depth": "light",
-        "core_tech": "源码仓库是作者的 SwiftUI 演示合集（GeminiSTTLLMTTS、ClassifyDetectSegment 两个工程）；Phonic-1 是 Phonic 公司的语音模型（官方博客）。",
-        "method": "仓库中的语音示例是 Gemini 的 STT、LLM、TTS 级联；与 Phonic-1 的具体对应关系未查到。",
+        "depth": "full",
+        "core_tech": "Apache-2.0。核心是 Rust，Opus 音频，QUIC 数据报。目录含 crates/media-base、media-aec、media-signal，以及 iOS、Android、Go、TypeScript 和示例 SFU。iOS 15+，Android minSdk 24。QUIC 用于 iOS 16+ 和 Android；UDP 不通时回退 TLS/TCP 和 WebSocket。TLS 1.3 使用 X25519MLKEM768。",
+        "method": "SFU 语音不走 ICE、STUN、TURN 和 SDP，而是一条 QUIC 连接上的 Opus。用 RED/RTX 做丢包恢复，码率与冗余深度联动。抖动缓冲分两档：面向人的默认 40–200 ms，面向语音 Agent 的 160–300 ms，宁可多等一会儿，也让迟到和修复的帧进入识别。",
         "features": [
-          "iOS 语音对话 SwiftUI 示例"
+          "iOS 和 Android 语音通话 SDK",
+          "QUIC 连接，并在受限网络回退 TCP 或 WebSocket",
+          "回声消除、按对端静音，以及外接降噪钩子",
+          "本地演示：3 节点 SFU、网页、Go 对端和 iOS 应用",
+          "提供与 WebRTC 对照的丢包测试目录"
         ],
         "highlights": [
-          "可以参考移动端语音接入写法"
+          "文章帖约 157 赞",
+          "README 自报 iOS SDK 约 300 KiB、无运行时依赖，相对 WebRTC 小一个数量级以上",
+          "文章称单次往返即可加入",
+          "专门为语音 Agent 的识别稳定性提供更长的播放缓冲"
         ],
         "limitations": [
-          "源码与 Phonic-1 的关联度未核实，仓库未声明许可证",
-          "Phonic-1 的模型细节未深入研究"
+          "只做音频和 SFU，没有视频、点对点和 ICE/TURN",
+          "尚无 SFrame 端到端加密",
+          "Rust crate 标记为不发布到公共仓库源；iOS XCFramework 仅 arm64",
+          "移动端 SDK 尚未暴露抖动缓冲设置",
+          "体积和时延对比为项目方自报"
         ],
-        "comparison": "和 cicada-知了、hy-simulmt 相比，这只是演示级别。和 argument-cat 都是移动端语音小样例。",
-        "researched_at": "2026-12-23"
+        "comparison": "和库内 shipvoice 都服务语音 Agent。ShipVoice 是围绕 LiveKit 的通话工程组件，可接到 Cloudflare 或 Daily 的 SFU；PiccoloRTC 替换的是传输层本身，用 QUIC 做更小的移动端纯音频 SDK。",
+        "researched_at": "2027-01-01"
       }
     },
     {
@@ -20597,6 +21118,57 @@
       }
     },
     {
+      "id": "river-1-base",
+      "name": "River-1-Base",
+      "summary": "River AI 发布的 2.66T 开放权重基座模型，每 token 激活 52.8B，原生 100 万 token 上下文，附 PyTorch 参考实现；不是对话模型。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开放权重",
+        "moe",
+        "长上下文",
+        "基座模型",
+        "river"
+      ],
+      "source_url": "https://huggingface.co/riverai-org/River-1-Base",
+      "preview_url": "https://river.ai/river-1-base",
+      "post_url": "https://x.com/river_ai_inc/status/2138699333369495631",
+      "author": "River AI",
+      "models": [
+        "River-1-Base"
+      ],
+      "first_seen": "2026-12-31",
+      "origin": "daily-digest",
+      "stars": null,
+      "notes": "2027-01-01（上海）核对 Hugging Face 模型卡可访问。官方发布帖约 10184 赞。权重为 BF16，模型卡写 254 个分片、约 4,957.64 GiB（5.32 TB）。许可证是 River Open Model License Agreement，不是常见开源许可证。博客中的损失、MFU 和训练成本均为项目方自报。未下载权重，也未本地推理。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "River Open Model License。2.66T 总参数、每 token 激活 52.8B 的稀疏 MoE，稀疏度 50.4×。62 层：46 层局部滑动窗口 GQA，16 层全局 projected MLA。每层 1,536 个路由专家，每 token 激活 16 个，另有 2 个共享专家。第 1 层和第 30 层带 Engram 条件记忆。原生上下文 1,048,576。词表 128,256。仓库含 configuration_river1.py、modeling_river1.py、numerics_river1.py 作为 PyTorch 参考实现。",
+        "method": "从零预训练，训练 15.42T token。博客称用 4 人、约 60 天、2,304 张 GB300，训练栈用 Rust 重写，并用自研 RuCCL 替代 NCCL。评估在 BF16 权重上按数值约定做选择性低精度前向。它是基座模型，应按文档/代码续写方式使用，不是指令或聊天模型。",
+        "features": [
+          "下载开放权重和参考实现，用于继续预训练或后训练",
+          "原生 100 万 token 上下文",
+          "高稀疏 MoE，激活参数远小于总参数",
+          "官方提供博客、模型卡和 River API 后训练入口"
+        ],
+        "highlights": [
+          "官方发布帖约 10184 赞，是当天讨论度最高的正式模型发布",
+          "项目方自报在其私有评测上，未见代码数据的损失低于其测试过的其他开放模型",
+          "项目方自报训练达到 57.3% MFU、97.7% goodput",
+          "模型卡给出层结构、专家数和权重布局，便于核对实现"
+        ],
+        "limitations": [
+          "基座模型，不能直接当聊天助手用",
+          "完整权重约 5.32 TB，普通单机无法加载",
+          "许可证要求衍生模型名称以 River-1 开头等条件，需自行阅读 LICENSE",
+          "损失和效率数字均为项目方自报，未独立复现",
+          "部分外部对照的训练算力是按假设估算的"
+        ],
+        "comparison": "和库内 ling-3-3-flash 都是开放权重大模型。Ling-3.3-flash 是多模态、面向可部署推理的发布；River-1-Base 是超大稀疏基座，权重体积和许可证限制都更重，适合有大规模集群、要自己后训练的团队。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
       "id": "ruddle",
       "name": "Ruddle",
       "summary": "macOS 上的设计优先工作区，配合 Codex、Claude Code、Antigravity 等编码 Agent 做界面设计、原型和动效视频：在画布上点选元素留言，Agent 看到同一画面，设计稿和代码一起进 Git，也能把设计好的界面做成带声音的发布片。",
@@ -20919,57 +21491,6 @@
       }
     },
     {
-      "id": "shipvoice",
-      "name": "ShipVoice",
-      "summary": "围绕 LiveKit 语音 Agent 的开源工具包：把来电隔离、说话人区分、记忆、知识库、向量库和业务插件做成可选组件，并可把通话接到 Cloudflare 或 Daily 的 SFU。",
-      "category": "voice",
-      "subcategory": null,
-      "tags": [
-        "开源",
-        "mit",
-        "语音",
-        "livekit",
-        "voice-agent",
-        "python"
-      ],
-      "source_url": "https://github.com/shipvoicekit/shipvoice",
-      "preview_url": "https://docs.shipvoice.dev",
-      "post_url": "https://x.com/mahimaica/status/2136670868042326197",
-      "author": "mahimaica / shipvoicekit",
-      "models": [
-        "LiveKit"
-      ],
-      "first_seen": "2026-12-26",
-      "origin": "daily-digest",
-      "stars": 17,
-      "notes": "2026-12-27（上海）查询 GitHub：17 星，MIT，Python。原帖是作者的长文“Voice AI Infrastructure”，约 119 赞，文中给出该仓库。文档站返回 200。仓库建于 2026-12-18。",
-      "analysis": {
-        "depth": "full",
-        "core_tech": "MIT，Python 包，按 extra 安装。集成 LiveKit Agents，以及 Silero、Deepgram、Mem0、Zep、多家向量库和业务插件。源码含 src、integrations、examples、skills 和文档。",
-        "method": "不替换用户自己的语音 Agent，而是把各团队反复重写的外围能力拆成可选模块。音频进入模型前可做隔离和端点检测；通话媒体可以不走 LiveKit 自己的 SFU。记忆、检索和订票、短信等动作按需接入。",
-        "features": [
-          "来电语音隔离、语音活动检测和说话人区分",
-          "按来电者调整说话方式，并在多次通话间保留记忆",
-          "从文档和多种向量库检索知识",
-          "把 Agent 接到 Cloudflare 或 Daily 的 SFU",
-          "用插件处理预约、短信、邮件和 CRM"
-        ],
-        "highlights": [
-          "按 extra 安装，不必引入全部集成",
-          "作者长文从一次 SFU 适配写到线上通话中断，偏工程经验而不是模型发布",
-          "文档站可访问"
-        ],
-        "limitations": [
-          "语音隔离依赖 LiveKit Cloud，不能和 Any SFU 一起用",
-          "17 星，仍是较新的集成工具包，不是新的语音模型",
-          "大量能力来自 LiveKit 和第三方服务，本身不是独立推理栈",
-          "未实际部署通话验证"
-        ],
-        "comparison": "和库内 hermes-voice 都涉及语音 Agent。ShipVoice 是 LiveKit 周边的工程组件包；它不提供新的语音模型。和 freefall 等实时电脑操作项目不同，它处理的是电话语音链路，而不是屏幕操作。",
-        "researched_at": "2026-12-27"
-      }
-    },
-    {
       "id": "songe",
       "name": "Songe",
       "summary": "跑在本机的持续学习引擎：作为 OpenAI 兼容代理挡在本地模型和编码 Agent 之间，空闲时从「行动之后发生了什么」里学，只有通过对照检查的新版本才会被换上。",
@@ -21280,6 +21801,53 @@
       }
     },
     {
+      "id": "karpathy-jobs",
+      "name": "US Job Market Visualizer（karpathy/jobs）",
+      "summary": "Andrej Karpathy 开源的美国 342 类职业 AI 暴露度可视化分析工具：抓取 BLS 职业手册并用大模型给出 0-10 评分、理由与交互式树图。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "可视化",
+        "AI影响分析",
+        "数据集",
+        "树图",
+        "BLS"
+      ],
+      "source_url": "https://github.com/karpathy/jobs",
+      "preview_url": "https://karpathy.ai/jobs",
+      "post_url": "https://github.com/karpathy/jobs",
+      "author": "Andrej Karpathy（@karpathy）",
+      "models": [
+        "Gemini Flash"
+      ],
+      "first_seen": "2026-03-16",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "2026-12-28 微信收藏历史回溯收录（原收藏公众号文章日期 2026-03-16，APPSO 转引分析），已核验 GitHub 仓库与 karpathy.ai/jobs 在线演示。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "从美国劳工统计局（BLS）Occupational Outlook Handbook 抓取 342 类职业描述并转为结构化 Markdown/CSV/JSON，再由 LLM 按统一评分量表输出 0–10 的 AI 暴露度评分及理由。",
+        "method": "包含 scrape/parse/process/score/build_site_data 完整数据管线，产出静态交互式 Treemap（面积代表就业规模，颜色代表 AI 暴露度），全美平均分 5.3/10。",
+        "features": [
+          "覆盖 342 类职业的薪资、学历、就业规模与增长预测数据集",
+          "每个职业附带 0–10 AI 暴露度评分与可审查文字理由",
+          "静态交互式树图可视化页面（karpathy.ai/jobs）",
+          "完整可复现 Python 管线与单文件汇总 prompt.md"
+        ],
+        "highlights": [
+          "开源透明、方法论简洁，方便自行 fork 修改评分提示词",
+          "明确区分「AI 暴露/重塑」与「岗位消失」，强调需求弹性与物理世界壁垒"
+        ],
+        "limitations": [
+          "仓库说明明确标注仅为研究探索工具，非严谨经济学出版物",
+          "评分基于 LLM 粗略估算，未纳入监管壁垒、潜在需求与社会偏好"
+        ],
+        "comparison": "相比闭源咨询机构的 AI 就业报告，karpathy/jobs 提供全量原始页面、可审计的逐职业打分理由与可复用管线，适合作为分析基准或教学案例。",
+        "researched_at": "2026-12-28"
+      }
+    },
+    {
       "id": "vidu-s3",
       "name": "Vidu S3",
       "summary": "生数科技发布的实时 1080p 视频/数字人/游戏生成模型系列（含 S3-Avatar/Editing/Game）。",
@@ -21321,45 +21889,6 @@
           "硬件门槛高（需 4090/5090 级显卡）"
         ],
         "comparison": "商用门槛高于 MIT/Apache 协议项目，更偏技术验证与研究试用。",
-        "researched_at": "2026-12-19"
-      }
-    },
-    {
-      "id": "voxt-dictation",
-      "name": "Voxt Dictation（SGLang 博客）",
-      "summary": "SGLang 团队披露 Voxt 语音听写加速方案：将 speculative decoding 引入 ASR。",
-      "category": "voice",
-      "subcategory": null,
-      "tags": [
-        "语音",
-        "asr",
-        "推理",
-        "博客"
-      ],
-      "source_url": "https://sglang.io/blog/voxt-dictation",
-      "preview_url": null,
-      "post_url": "https://x.com/GenAI_is_real/status/2133542173712842764",
-      "author": "GenAI_is_real",
-      "models": [],
-      "first_seen": "2026-12-18",
-      "origin": "bookmark",
-      "stars": null,
-      "notes": "作者明确说明商用输入法本体不开源，但部分核心加速技术已在 SGLang 开源。",
-      "analysis": {
-        "depth": "light",
-        "core_tech": "ASR 上的 speculative decoding 投机解码加速技术。",
-        "method": "通过小模型草稿+主模型验证降低语音转文字的首字与整句延迟。",
-        "features": [
-          "低延迟语音听写原理拆解",
-          "ASR 投机解码开源技术参考"
-        ],
-        "highlights": [
-          "对自研语音输入法（低延迟本地/云端 ASR）极具参考价值"
-        ],
-        "limitations": [
-          "Voxt 产品本身闭源，仅为技术博客分享"
-        ],
-        "comparison": "和 fishaudio/realtime1-mini-thinker（端到端全双工语音模型）属于不同层级的语音优化。",
         "researched_at": "2026-12-19"
       }
     },
@@ -21541,58 +22070,6 @@
       }
     },
     {
-      "id": "yogurt",
-      "name": "Yogurt（FrigadeHQ）",
-      "summary": "开源免费的本地 AI 会议纪要应用（Granola 替代）：不往会议里加机器人，直接录麦克风和系统声音，转写、总结和问答全部在本机完成。",
-      "category": "voice",
-      "subcategory": null,
-      "tags": [
-        "开源",
-        "本地模型",
-        "会议纪要",
-        "whisper",
-        "llama.cpp",
-        "mcp",
-        "隐私"
-      ],
-      "source_url": "https://github.com/FrigadeHQ/yogurt",
-      "preview_url": "https://yogurt.so",
-      "post_url": "https://x.com/benou_irl/status/2121966471379087670",
-      "author": "Frigade",
-      "models": [
-        "Whisper large-v3-turbo（whisper.cpp）",
-        "Apple SpeechAnalyzer",
-        "Gemma 4、gpt-oss 等本地开放权重模型"
-      ],
-      "first_seen": "2026-11-15",
-      "origin": "daily-digest",
-      "stars": 1655,
-      "notes": "星标 1655（2026-11-16 查询），仓库创建于 2026-11-10。首次需下载约 5GB 起、最高 14GB 以上模型（官方 FAQ）。",
-      "analysis": {
-        "depth": "full",
-        "core_tech": "TypeScript pnpm 单仓（app/、packages/、catalog/、site/），桌面应用支持 macOS 14.4+（Apple Silicon）、Windows 10 x64、Ubuntu 22.04 AppImage，至少 8GB 内存；转写用 whisper.cpp（Mac 上叠加 Apple SpeechAnalyzer 实时字），总结与问答用 llama.cpp 跑本地开放权重模型；内置只读本地 MCP 服务器。MIT。",
-        "method": "通过检测哪个应用在用麦克风（浏览器会议看标签页标题或日历事件）提示录音，录下麦克风与系统音频而不加入会议机器人；本地转写后用本地模型生成纪要，问答链接回原始片段；MCP 访问默认关闭，开启后走 0600 权限的 socket 或随机命名管道，只读。",
-        "features": [
-          "实时转写与会后总结，支持 99 种语言的多语模式",
-          "Mac 上读取 Zoom/Teams/Meet 的发言人名",
-          "跨会议带出处问答、文件夹与全文搜索、Markdown 导出",
-          "本地只读 MCP，让你的助手应用读取纪要"
-        ],
-        "highlights": [
-          "完全离线可用，无需账号，MIT",
-          "按机器性能自动挑选能跑好的模型",
-          "MCP 访问的安全设计写得很细（socket 权限、命名管道）"
-        ],
-        "limitations": [
-          "模型下载大（约 5–14GB+），低配机器体验受限",
-          "发言人识别和日历只在 Mac 上可用",
-          "不进会议意味着需要你自己告知对方正在录音"
-        ],
-        "comparison": "与库内 cicada-知了（会议纪要 + 同声传译客户端）定位最接近：Yogurt 强调全本地模型和 MCP 接入，知了侧重实时同传和多平台；与 smitline（让 Agent 自己进会议打电话）方向相反，Yogurt 只做人类会议的本地记录。",
-        "researched_at": "2026-11-16"
-      }
-    },
-    {
       "id": "zerochrome",
       "name": "ZeroChrome",
       "summary": "用 Anthropic Rattle 编写的无浏览器程序化视频引擎实验：337 KB 可执行文件替代 1.02 GB Remotion，自报 720p 纯引擎 150.65 fps（30.6×）且含 502 项形式化证明。",
@@ -21718,54 +22195,6 @@
         ],
         "comparison": "和 cicada-知了、hy-simulmt 同涉及语音：本项目是端侧小模型的游戏化演示，后两者是生产级的翻译和字幕。",
         "researched_at": "2026-12-19"
-      }
-    },
-    {
-      "id": "chibi-tts",
-      "name": "chibi-tts（含 chibi-yomi）",
-      "summary": "仅 3.1 MB、纯浏览器离线运行的超轻量日语 24 kHz TTS（用 tiny-voca 架构蒸馏 Irodori-TTS），体积仅为 irodori-cpu 的 1/170，配套轻量日语读音/重音模块 chibi-yomi。",
-      "category": "voice",
-      "subcategory": null,
-      "tags": [
-        "开源",
-        "tts",
-        "语音合成",
-        "浏览器",
-        "蒸馏",
-        "python",
-        "apache-2.0"
-      ],
-      "source_url": "https://github.com/simulacra-inc/chibi-tts",
-      "preview_url": "https://nyosegawa.com/posts/chibi-tts-and-chibi-yomi/",
-      "post_url": "https://x.com/izutorishima/status/2134508086052401354",
-      "author": "gyakuse / izutorishima",
-      "models": [
-        "Irodori-TTS",
-        "tiny-voca"
-      ],
-      "first_seen": "2026-12-20",
-      "origin": "bookmark",
-      "stars": 112,
-      "notes": "星标查询于 2026-12-20（4 forks，Apache-2.0）；配套日语读音与音高重音（g2p）仓库 simulacra-inc/chibi-yomi（24★，Apache-2.0）。@izutorishima 评价其虽然原则上偏爱词典式 g2p，但将词典式 g2p 蒸馏压缩到极致（3.1 MB 纯浏览器运行）且保持音质令人服气。",
-      "analysis": {
-        "depth": "full",
-        "core_tech": "基于 tiny-voca 轻量架构对 Irodori-TTS 进行知识蒸馏（Python / ONNX Web，Apache-2.0），输出 24 kHz 日语语音；前端由蒸馏版 chibi-yomi 预测读音与高低音重音。",
-        "method": "用大型高质量日语 TTS（Irodori-TTS）做教师模型蒸馏到约 3.1 MB 超小网络，并同步压缩日语 g2p 模块，实现浏览器端免后端极速合成。",
-        "features": [
-          "约 3.1 MB 极致体积，可直接嵌入网页浏览器离线合成 24 kHz 音频",
-          "配套 chibi-yomi 处理日语汉字读音与音高重音（pitch accent）",
-          "博客文章内嵌即点即用交互试听 Demo"
-        ],
-        "highlights": [
-          "体积仅为作者此前 irodori-cpu 的 1/170，却在社区实听中获得高音质评价",
-          "Apache-2.0 开源，为端侧/浏览器多语种极小 TTS 提供了完整蒸馏范式"
-        ],
-        "limitations": [
-          "仅专注日语单语种，音色多样性与表现力上限弱于教师模型 Irodori-TTS",
-          "神经蒸馏版 g2p 面对生僻词、新造词时不如持续更新的完整词典灵活"
-        ],
-        "comparison": "处于 `tiny-voca`（4.5M/18MB 英语端侧）与 `Irodori-TTS`（高质量 Flow Matching 日语大模型）的交汇点，专攻浏览器极小体积日语语音。",
-        "researched_at": "2026-12-20"
       }
     },
     {
@@ -23062,49 +23491,6 @@
         ],
         "comparison": "和 claude-make-an-anime、nomi、easyclip、product-demo-agent-toolkit、hand-drawn-storybook-animation-skill 同属「技能或工具链做视频」。claude-make-an-anime 走 Claude Code 的通用动画编排；nomi、easyclip 更偏剪辑工作台或 Shorts；本技能专做火柴人叙事短片，并绑定 Muse。要在 Muse 里复现类似流程选它；要在 Claude Code 里做更通用的动画选 claude-make-an-anime。",
         "researched_at": "2026-11-21"
-      }
-    },
-    {
-      "id": "tiny-voca",
-      "name": "tiny-voca",
-      "summary": "从零训练的 4.5M 参数（18 MB）双音色英语 TTS 模型，含波形生成器，4 核 CPU 推理达 70 倍实时，支持 PyTorch、ONNX Runtime 与浏览器 Web 运行。",
-      "category": "voice",
-      "subcategory": null,
-      "tags": [
-        "开源",
-        "tts",
-        "语音合成",
-        "端侧",
-        "onnx",
-        "python",
-        "apache-2.0"
-      ],
-      "source_url": "https://github.com/n4ze3m/tiny-voca",
-      "preview_url": "https://tiny-voca.n4ze3m.com",
-      "post_url": "https://x.com/izutorishima/status/2134508086052401354",
-      "author": "n4ze3m",
-      "models": [],
-      "first_seen": "2026-12-20",
-      "origin": "bookmark",
-      "stars": 1051,
-      "notes": "星标查询于 2026-12-20（124 forks，最近推送 2026-12-20，Apache-2.0）。代码、权重、训练配方与数据集全开源；社区已衍生德语版 marselnenaj/tiny-voca-de（157★，270x CPU 实时）、ESP32-S3 单片机移植 ngxson/tiny-voca-esp32s3（16★）与日语蒸馏版 chibi-tts。",
-      "analysis": {
-        "depth": "full",
-        "core_tech": "4,537,291 参数（约 18 MB，含波形生成器）端到端轻量声学模型（Python / ONNX Runtime / ONNX Runtime Web，Apache-2.0）。",
-        "method": "从零全开源训练配方，内置美式英语男女双音色（F2/M2，24 kHz），无需 GPU 即可在 CPU、浏览器甚至嵌入式设备上高速合成。",
-        "features": [
-          "18 MB 完整模型含 vocoder，4 核 CPU 约 70× 实时",
-          "跨 PyTorch / ONNX Runtime / ONNX Runtime Web 一致运行",
-          "代码、权重、训练脚本与数据集全部开源"
-        ],
-        "highlights": [
-          "短时间拿下 1,051★ 并催生德语、日语（chibi-tts）与 ESP32-S3 移植，验证了极小参数 TTS 架构的通用性"
-        ],
-        "limitations": [
-          "原版仅含 2 个美式英语固定音色，不支持零样本克隆或复杂情感控制"
-        ],
-        "comparison": "相比重型 Flow Matching / LLM TTS，tiny-voca 主打极致体积、零 GPU 成本与端侧/嵌入式可移植性。",
-        "researched_at": "2026-12-20"
       }
     },
     {
@@ -26545,147 +26931,6 @@
       }
     },
     {
-      "id": "pomerado",
-      "name": "Pomerado",
-      "summary": "YC F26 开源的网站转确定性 API / MCP 工具：用自然语言描述任务后由 Agent 在真实 Chromium 中探索并「铸造（mint）」可复用的本地 MCP Server，运行时零大模型调用。",
-      "category": "agent-eng",
-      "subcategory": "phone-computer-use",
-      "tags": [
-        "开源",
-        "typescript",
-        "mcp",
-        "浏览器",
-        "playwright",
-        "mit",
-        "网站转api",
-        "yc"
-      ],
-      "source_url": "https://github.com/Pomerado/pomerado",
-      "preview_url": "https://pomerado.ai",
-      "post_url": "https://x.com/akshay_manglik/status/2136882696479805643",
-      "author": "Pomerado / Akshay Manglik（@akshay_manglik）& Alan Ma（YC F26）",
-      "models": [
-        "OpenAI（仅 mint 铸造与审核阶段需 OPENAI_API_KEY，运行时不调模型）"
-      ],
-      "first_seen": "2026-12-27",
-      "origin": "bookmark",
-      "stars": 1956,
-      "notes": "2026-12-27 查询 GitHub API：1,956 星、180 fork，2026-10-05 建仓，TypeScript，MIT（0.1.2 之前曾为 AGPL-3.0-only），最新推送 2026-12-27，最新 release v0.4.0-canary.1557（2026-12-27）。作者在 X 帖子中自报相比 OpenAI Skydive 快 10 倍、成本低 100 倍（YC/PH 页自报相比通用 browser use 快 2–4x、便宜 10–1000x、可靠性 +30%，均为官方自报数据）。官方另配套发布 gemini-cli-extension、cursor-plugin、antigravity-plugin 等客户端扩展；社区已有基于 Pomerado 的衍生项目 bahira/browser-bot-mcp。HN 讨论区用户将其与 cli-printing-press（生成 CLI vs MCP Server）及 WebMCP（无需目标站方配合）对比，普遍关注网站改版后的自动修复与反爬/验证码处理。",
-      "analysis": {
-        "depth": "full",
-        "core_tech": "TypeScript + Node 24.21+（<25）+ Playwright/Chromium + MCP stdio 服务，MIT 许可。核心由四部分组成：在真实 Chromium 中探索网站的 Minter、提示词与任务编排 Harness、在铸造阶段逐条审查浏览器操作与生成源码的 Guardian，以及将生成代码作为本地 MCP Server 运行的独立宿主（standalone host）。mint 阶段暴露 mint、get_job、provide_input、cancel_job 四个 MCP 工具。",
-        "method": "将昂贵且脆弱的在线 Computer Use 拆成「离线铸造（mint）+ 在线确定性执行」两阶段：首次由 Agent 根据自然语言任务（无需 HAR 抓包或录制）操作真实浏览器走通示例流程并泛化为直接 HTTP 请求或 Playwright 脚本，经 Guardian 审查后落盘为本地源码与独立 MCP Server；后续所有 Agent 调用直接执行确定性脚本，零 LLM 推理开销，同时支持登录态与 2FA 交互。",
-        "features": [
-          "仅凭自然语言描述即可把无官方 API 的网站（含登录和 2FA 站点）铸造为确定性本地 MCP Server 或 CLI/代码调用",
-          "铸造过程内置 Guardian 审查每一步浏览器动作与最终生成源码，并支持只读/写权限边界声明",
-          "运行时完全不调用大模型，生成的集成源码保存在用户指定本地目录（--root），开箱适配 Claude Code、Codex、Cursor、VS Code、Claude Desktop、Gemini CLI",
-          "Pomerado Cloud 托管版在此基础上补充 REST API、OAuth/登录凭据与 2FA 保管库、反爬/验证码浏览器代理栈以及执行期失败触发的自动修复（self-healing）"
-        ],
-        "highlights": [
-          "把重复性网页自动化从「每次看图点按钮」降维为「一次生成确定性 MCP、后续零 Token 复用」，显著改善延迟与稳定性",
-          "开源核心（MIT）不强制绑定云端账号，本地即可完整铸造与托管源码，并兼顾官方托管云与多款主流编码 Agent 扩展",
-          "活跃度高：近两个月内增长至 1,956 星、180 fork，canary 版本持续高频发布"
-        ],
-        "limitations": [
-          "本地开源版目前仅支持 macOS 与 Linux，且要求较新的 Node 24.21+（<25）环境",
-          "mint 铸造与 Guardian 审查阶段强依赖 OPENAI_API_KEY（尽管运行时可接任意模型）",
-          "自动修复（self-healing）、OAuth/2FA 托管、反爬隐身浏览器与访问控制仅包含在 Pomerado Cloud 中，开源本地版遇到网站改版或强验证码时仍需手动重新 mint 或自行维护"
-        ],
-        "comparison": "相比 Browser Use、Stagehand、OpenAI Skydive 等每次执行都依赖视觉/DOM 模型决策的通用浏览器 Agent，Pomerado 更接近「用 Agent 写一次性适配器、之后走确定性 MCP」的编译型思路，适合高频重复的遗留系统与消费网站集成；相比 WebMCP 不需要目标网站主动接入协议；相比 cli-printing-press 侧重针对单一具体任务生成 MCP Server 而非整站 CLI。",
-        "researched_at": "2026-12-27"
-      }
-    },
-    {
-      "id": "insight-chrisdemeke-verifiable-evals",
-      "name": "没有可衡量标准时，让前沿模型互评是徒劳的（ChrisDemeke）",
-      "summary": "用“证明给我看（Show me）”的可验证结果替代主观模型互评：声称有漏洞就给可复现的失败回归测试，声称有性能问题就给双实现基准测试数据。",
-      "category": "insights",
-      "subcategory": null,
-      "tags": [
-        "观点",
-        "方法论",
-        "评测",
-        "llm-as-a-judge",
-        "基准测试",
-        "工程实践"
-      ],
-      "source_url": null,
-      "preview_url": null,
-      "post_url": "https://x.com/ChrisDemeke/status/2136885763455529148",
-      "author": "ChrisDemeke（@ChrisDemeke）",
-      "models": [],
-      "first_seen": "2026-12-26",
-      "origin": "bookmark",
-      "stars": null,
-      "notes": "2026-12-27 书签抓取并补开原帖核对全文（原文时间线显示 2026-12-26T18:04:02Z，内嵌/页面时间 2026-12-25T22:08:00Z）。属于纯观点/工程方法论帖，无配套仓库；2026-12-28 按新规则归入 insights（观点与洞察）分类。",
-      "analysis": {
-        "depth": "full",
-        "core_tech": "核心命题：让一个前沿模型去评判另一个模型的工作（LLM-as-a-Judge），如果没有提前定义“什么才算成功”的可衡量标准，就会退化为无休止的偏好争论——就像苹果地图说谷歌地图走榆树街不如走主街，却不告诉你是否封路、是否省 10 分钟。",
-        "method": "提高抽象层次，把评审基准从“实现细节偏好”抬升为“与具体实现无关、可衡量且可验证的结果（outcomes）”。要求模型在给出批评时提交客观证据（“证明给我看”）。",
-        "features": [
-          "漏洞评审：不接受空泛指控，必须给出能稳定复现该漏洞的失败测试（可留作回归测试）",
-          "性能评审：不对写法争论，必须对两种实现运行基准测试，量化节省的时间、金钱或算力",
-          "循环熔断：用客观指标阻断多 Agent 互评在无实际收益的偏好差异上空转烧 Token"
-        ],
-        "highlights": [
-          "直击当下多 Agent 代码审查与自动化验收中最常见的“评审空转 / 风格党”痛点",
-          "可直接落地为仓库 PR / 自主迭代流水线的硬性门禁（无复现测试或基准对比不予立案）"
-        ],
-        "limitations": [
-          "适用于漏洞复现、性能、吞吐等可量化任务；对审美、文案风格、产品体验等主观维度仍需人工判断或明确 Rubric 评分细则",
-          "构造高质量复现测试和公平基准本身也有成本，需防止测试与真实生产分布脱节"
-        ],
-        "comparison": "可与库内自动化评审、Agent 闭环测试工具（dev-efficiency 分类）配合阅读；其思路强调先定客观验收器再跑多模型互评。",
-        "researched_at": "2026-12-28"
-      }
-    },
-    {
-      "id": "insight-0xapexai-grokbot-6-agent-team",
-      "name": "Lauren Tan 6 角色 Grok Bot 多智能体团队架构拆解（0xApexAi）",
-      "summary": "逆向拆解单入口零人工协调的 6 智能体协作拓扑：幕僚长路由、研究员核实、工程师隔离分支提 PR、设计师给 3 方案、审核员独立把关、夜班跑长任务并告警用量。",
-      "category": "insights",
-      "subcategory": null,
-      "tags": [
-        "观点",
-        "多智能体",
-        "agent架构",
-        "组织架构",
-        "grok-bot",
-        "工作流"
-      ],
-      "source_url": null,
-      "preview_url": null,
-      "post_url": "https://x.com/0xApexAi/status/2136571536676958286",
-      "author": "0xApexAi（@0xApexAi）",
-      "models": [
-        "Grok Bot"
-      ],
-      "first_seen": "2026-12-25",
-      "origin": "bookmark",
-      "stars": null,
-      "notes": "2026-12-27 书签抓取并补开原帖核对全文（原文时间线 2026-12-25T21:15:24Z）。系第三方博主 @0xApexAi 对 Lauren Tan 工作流的逆向拆解（原帖引用/关联时间 2026-12-09），架构细节为作者转述整理，未附公开仓库或官方源码。2026-12-28 按新规则归入 insights（观点与洞察）分类。",
-      "analysis": {
-        "depth": "full",
-        "core_tech": "核心命题：“她管理的不是六个对话，而是一个连接整个 AI 团队的界面。”通过单入口路由器 + 明确职能切分，把多聊天窗口升级为低人工协调成本的轻量 Agent 组织。",
-        "method": "采用“1 个统一入口（幕僚长）+ 5 个专业执行/保障角色”的星型分工：幕僚长接单分发，研究员查资料核实出简报，工程师做计划并在隔离分支构建提 PR，设计师出 3 个方向按获批方案执行，审核员在交付人类前独立审阅，夜班通宵跑长任务并在额度达 50%/80% 时告警。",
-        "features": [
-          "幕僚长（Chief of Staff）：统一接入需求并按职能派发，消除人类在多窗口间搬运上下文",
-          "隔离执行与独立审核：工程师在隔离分支提交 PR，审核员在人类介入前先过一道独立检查",
-          "夜班机制（Night Shift）：把耗时任务放到后台夜间执行，并内置 50% / 80% 用量阈值提醒"
-        ],
-        "highlights": [
-          "角色切分清晰且克制（6 个角色刚好覆盖需求→调研→实现→设计→审核→异步执行全链路）",
-          "50%/80% 额度告警与“独立审核门禁”都是可直接搬进个人 Agent 军团的实用设计"
-        ],
-        "limitations": [
-          "为第三方逆向拆解观点帖，缺乏实际失败率、Token 成本、人工返工率与并发冲突数据",
-          "“智能体之间零人工协调”在复杂跨领域任务中仍高度依赖幕僚长路由准确率与交接文档质量"
-        ],
-        "comparison": "与同日收录的 Lauren Tan 170 智能体发布集群（insight-0xapexai-grokbot-launch-swarm）互为日常研发态与集中发布态对照，也可与库内 agent-fleet 多智能体编排工具相互印证。",
-        "researched_at": "2026-12-28"
-      }
-    },
-    {
       "id": "insight-0xapexai-grokbot-launch-swarm",
       "name": "170 个 Grok Bot 智能体协作发布复盘：人类只做 2 个决定（0xApexAi）",
       "summary": "拆解“文案/设计/网站/审核/发布”五组并行集群如何在 24 项素材、48 项检查、12 条帖子全自动备齐后停在人类审批点，让操盘手一天只决定“选标题”和“是否上线”。",
@@ -26732,145 +26977,467 @@
       }
     },
     {
-      "id": "housemind",
-      "name": "HouseMind（CVPR 2026）",
-      "summary": "清华与 UC Berkeley 联合提出的建筑户型多模态框架：用 VQ-VAE 将轮廓与房间实例离散化为空间符号，统一实现户型理解、生成与编辑。",
-      "category": "llm-tools",
-      "subcategory": null,
-      "tags": [
-        "多模态",
-        "VQ-VAE",
-        "建筑设计",
-        "CVPR-2026",
-        "空间推理",
-        "可本地部署"
-      ],
-      "source_url": null,
-      "preview_url": "https://housemind.github.io/",
-      "post_url": "https://arxiv.org/abs/2603.11640",
-      "author": "Sizhong Qin, Ramon Elias Weber, Xinzheng Lu（清华大学 / UC Berkeley）",
-      "models": [
-        "Qwen3-30B-A3B"
-      ],
-      "first_seen": "2026-06-06",
-      "origin": "bookmark",
-      "stars": null,
-      "notes": "2026-12-28 微信收藏历史回溯收录（原收藏日期 2026-06-06），已核验官方项目页与 arXiv:2603.11640（CVPR 2026 Accepted）；项目页标注 Code (Soon)。",
-      "analysis": {
-        "depth": "full",
-        "core_tech": "通过条件化 VQ-VAE 将连续的建筑平面轮廓与单个房间实例离散化为可解释的空间序列，衔接几何布局与 LLM 符号推理。",
-        "method": "构建含 76,122 训练 / 2,308 验证 / 2,308 测试样本的统一基准，经嵌入初始化、多模态对齐与指令微调三阶段训练，支持自然语言指令驱动的理解、生成与结构编辑。",
-        "features": [
-          "统一理解、生成与编辑三大户型任务的共享词汇表",
-          "基于轮廓与房间实例的层次化空间离散化表示",
-          "轻量 VQ-VAE + LLM 架构，支持本地高效推理",
-          "提供几何与图拓扑双维评估基准（Node F1 0.998，GED 0.467）"
-        ],
-        "highlights": [
-          "CVPR 2026 录用，清华与 UC Berkeley 联合开源基准与项目页",
-          "相比纯扩散方法显著提升拓扑可控性与编辑一致性",
-          "兼顾像素级几何指标（IoU/SSIM/FID）与图结构指标（Node F1/GED）"
-        ],
-        "limitations": [
-          "截至核验时官方项目页仍标注 Code (Soon)，完整代码尚未公开",
-          "聚焦二维建筑平面图，未直接覆盖三维结构与施工规范校验"
-        ],
-        "comparison": "相较于直接生成图像的扩散方案，HouseMind 用离散空间符号桥接几何约束与语言推理，更适合需要精准增删改房间的建筑辅助设计场景。",
-        "researched_at": "2026-12-28"
-      }
-    },
-    {
-      "id": "karpathy-jobs",
-      "name": "US Job Market Visualizer（karpathy/jobs）",
-      "summary": "Andrej Karpathy 开源的美国 342 类职业 AI 暴露度可视化分析工具：抓取 BLS 职业手册并用大模型给出 0-10 评分、理由与交互式树图。",
-      "category": "llm-tools",
+      "id": "amphionlive",
+      "name": "AmphionLive",
+      "summary": "Amphion 团队开源的全双工语音交互 Agent：边听边说，可随时打断；能把较长的任务交给 Claude Code、Codex CLI、Pi 和 DeepSeek Harness，模型、训练数据和 harness 都已开源。",
+      "category": "voice",
       "subcategory": null,
       "tags": [
         "开源",
-        "可视化",
-        "AI影响分析",
-        "数据集",
-        "树图",
-        "BLS"
+        "typescript",
+        "apache-2.0",
+        "语音",
+        "全双工",
+        "编码agent",
+        "模型"
       ],
-      "source_url": "https://github.com/karpathy/jobs",
-      "preview_url": "https://karpathy.ai/jobs",
-      "post_url": "https://github.com/karpathy/jobs",
-      "author": "Andrej Karpathy（@karpathy）",
+      "source_url": "https://github.com/AmphionTeam/AmphionLive",
+      "preview_url": "https://amphionlive.github.io",
+      "post_url": "https://x.com/KeisukeIshikawa/status/2132562527758205065",
+      "author": "Amphion Team（原帖由 @KeisukeIshikawa 介绍）",
       "models": [
-        "Gemini Flash"
+        "AmphionLive-1.0",
+        "Qwen3",
+        "MiMo"
       ],
-      "first_seen": "2026-03-16",
-      "origin": "bookmark",
-      "stars": null,
-      "notes": "2026-12-28 微信收藏历史回溯收录（原收藏公众号文章日期 2026-03-16，APPSO 转引分析），已核验 GitHub 仓库与 karpathy.ai/jobs 在线演示。",
+      "first_seen": "2026-12-14",
+      "origin": "daily-digest",
+      "stars": 300,
+      "notes": "2026-12-15 查询 GitHub API：300 星、24 fork，2026-11-12 建仓，TypeScript，Apache-2.0。演示站可打开。模型 AmphionLive-1.0 有 0.6B、1.7B、4B、9B 四种规模，发布在 Hugging Face；技术报告于 2026-12-09 发布。仓库不是当天新建，本次因当天 X 上的介绍帖收录。",
       "analysis": {
         "depth": "full",
-        "core_tech": "从美国劳工统计局（BLS）Occupational Outlook Handbook 抓取 342 类职业描述并转为结构化 Markdown/CSV/JSON，再由 LLM 按统一评分量表输出 0–10 的 AI 暴露度评分及理由。",
-        "method": "包含 scrape/parse/process/score/build_site_data 完整数据管线，产出静态交互式 Treemap（面积代表就业规模，颜色代表 AI 暴露度），全美平均分 5.3/10。",
+        "core_tech": "Apache-2.0。harness 为 TypeScript/Node.js（22.19+），音频引擎用 Rust 构建；目录包括 harness/（controller、hosts、provider、audio-io）、model_serving/（NVIDIA GPU 服务）和 mac/（Apple Silicon 离线运行）。模型从公开文本 LLM（Qwen3 或 MiMo）出发，经投影对齐、ASR 训练和 LoRA 微调三阶段变成全双工模型；训练数据 EmiliaDuplex 为 55.8k 小时、十种语言的双声道对话。",
+        "method": "模型以 80 毫秒为一帧，边说边听，被打断时停下并听取用户；它能原生调用工具，把较长的工作交给后端编码 Agent。用户可以在 Agent 工作时继续说话、中途修改或取消任务，完成后听到一句话总结。",
         "features": [
-          "覆盖 342 类职业的薪资、学历、就业规模与增长预测数据集",
-          "每个职业附带 0–10 AI 暴露度评分与可审查文字理由",
-          "静态交互式树图可视化页面（karpathy.ai/jobs）",
-          "完整可复现 Python 管线与单文件汇总 prompt.md"
+          "为 Claude Code、Codex CLI、Pi、DeepSeek Harness 加上语音交互，也提供纯浏览器语音客户端",
+          "模型可部署在 NVIDIA GPU 服务器或 Apple Silicon Mac 上，也可改用 OpenAI 或 DashScope 的云端实时模型",
+          "一个设置页同时配置各 Agent 和语音模型"
         ],
         "highlights": [
-          "开源透明、方法论简洁，方便自行 fork 修改评分提示词",
-          "明确区分「AI 暴露/重塑」与「岗位消失」，强调需求弹性与物理世界壁垒"
+          "模型、数据集和 harness 一起开源，约 300 星",
+          "面向编码场景的全双工语音，而不仅是语音问答",
+          "给出按显存选择模型规模的部署建议"
         ],
         "limitations": [
-          "仓库说明明确标注仅为研究探索工具，非严谨经济学出版物",
-          "评分基于 LLM 粗略估算，未纳入监管壁垒、潜在需求与社会偏好"
+          "本地运行需要一定显存，例如 README 写明单路通话 1.7B 约需 16 GiB 可用显存",
+          "安装依赖 Node、pnpm 和 Rust，步骤较多",
+          "语音识别和打断效果未独立测试"
         ],
-        "comparison": "相比闭源咨询机构的 AI 就业报告，karpathy/jobs 提供全量原始页面、可审计的逐职业打分理由与可复用管线，适合作为分析基准或教学案例。",
-        "researched_at": "2026-12-28"
+        "comparison": "库内语音相关项目有 smitline（让 Agent 打电话或参会的 MCP 服务）、cicada-知了（会议纪要与同传）和 poinky（Mac 刘海区看屏语音回答）。AmphionLive 的区别在于自带开源全双工语音模型和训练数据，并专门对接编码 Agent。",
+        "researched_at": "2026-12-15"
       }
     },
     {
-      "id": "insight-taalas-hc1-hardwired-silicon",
-      "name": "Taalas HC1：将大模型权重直接固化进晶体管的推理芯片洞察",
-      "summary": "前 AMD GPU 架构师团队将 Llama 3.1 8B 权重直接硬连线到台积电 6nm 芯片金属层/晶体管中，单用户推理速度达 17,000 tokens/秒。",
+      "id": "beating-neural-nets",
+      "name": "Beating Neural Nets with Code · Heuristic Learning（翁家翌）",
+      "summary": "OpenAI 研究工程师翁家翌（Jiayi Weng）提出的“启发式学习（Heuristic Learning）”研究与可复现代码库：让 Coding Agent 直接在仿真/评测反馈中搜索极简代码策略而非训练神经网络，含 365 字节机器人灵巧手转笔、ImageNet 66.0% 无神经网络分类器等实验。",
       "category": "insights",
       "subcategory": null,
       "tags": [
-        "观点",
-        "架构拆解",
-        "ASIC",
-        "推理硬件",
-        "内存墙",
-        "端边推理"
+        "开源",
+        "观点与洞察",
+        "heuristic-learning",
+        "coding-agent",
+        "robotics",
+        "具身智能",
+        "代码搜索"
       ],
-      "source_url": null,
-      "preview_url": "https://taalas.com/products/",
-      "post_url": "https://taalas.com/the-path-to-ubiquitous-ai/",
-      "author": "Taalas（Ljubisa Bajic 等）",
+      "source_url": "https://github.com/Trinkle23897/beating-neural-nets",
+      "preview_url": "https://trinkle23897.github.io/beating-neural-nets",
+      "post_url": "https://x.com/MaxForAI/status/2138030020224487852",
+      "author": "Jiayi Weng (@Trinkle23897) / 转发解读 @MaxForAI",
       "models": [
-        "Llama 3.1 8B"
+        "GPT-6.3 Astra"
       ],
-      "first_seen": "2026-02-22",
+      "first_seen": "2026-12-30",
       "origin": "bookmark",
-      "stars": null,
-      "notes": "2026-12-28 微信收藏历史回溯收录（原收藏公众号文章日期 2026-02-22），已核验 Taalas 官方产品页与公告文章及 NYU Shanghai RITS 报道。无开源仓库，归入 insights（观点与洞察）分类。",
+      "stars": 320,
+      "notes": "2026-12-30 核查 GitHub API（Trinkle23897/beating-neural-nets，320 星、22 fork、无显式 LICENSE、最新推送 2026-12-29）与对照项目 unitreerobotics/unitree_dex5s_pen_spin（95 星、BSD-3-Clause）。注：转发推文称“实体机器人跑通”，但核查原项目与独立复测（CellCog 2026-12-29）确认 365 字节转笔目前仅在宇树 Dex5S 物理仿真器中验证，尚未在真机实测。",
       "analysis": {
         "depth": "full",
-        "core_tech": "放弃通用 GPU 的「内存读取-计算」冯·诺依曼瓶颈，采用 hardwired silicon 方案将模型权重直接蚀刻固化在 TSMC 6nm（N6）芯片晶体管上，在单晶体管内完成 4-bit 存储与乘法。",
-        "method": "HC1 芯片面积 815 mm²、530 亿晶体管，单卡功耗约 200W；双路 x86 服务器可装载 10 张 HC1，总功耗约 2,500W 且无需液冷。通过可配置上下文窗口与 LoRA 适配器保留一定微调灵活性。",
+        "core_tech": "Heuristic Learning（启发式学习）：用前沿 Coding Agent（GPT-6.3 Astra）在闭环仿真/评测环境中反复编写、观察、改写纯代码策略，运行时完全脱离大模型与神经网络权重。",
+        "method": "以宇树 Dex5S 灵巧手转笔为例（unitree/365b.py）：屏蔽人类动作示范与外部奖励函数，仅提供物理仿真器与任务规则，让 Coding Agent 自主观察轨迹并迭代出 365 字节 Python 程序（176 个字符编码 8 组 22 关节手势）；落笔瞬间按高度与朝向选定起始相位，随后每 120 ms 开环循环切换手势（0.96 s/轮）。同理在 Atari 57、MuJoCo 11、ImageNet、19×19 围棋与 CIFAR-100 上由 Agent 直接搜索 C++/Python 代码策略。",
         "features": [
-          "官方宣称 Llama 3.1 8B 单用户输出达 17,000 tokens/秒（对比 H200 约 230 tokens/秒）",
-          "官方宣称较 Cerebras 单用户吞吐快 10 倍、制造成本低 20 倍、功耗低 10 倍",
-          "风冷 2,500W 10 卡整机方案，大幅降低部署门槛",
-          "支持可配置上下文长度与 LoRA 低秩微调"
+          "核心范式洞察：把大模型当“离线算法与代码搜索器”，把生成出的极简程序当“条件反射 / 智能缓存（cache）”，推理期零神经网络开销",
+          "涵盖 7 组完整可复现实验与存档结果：Atari 57、MuJoCo 11、宇树灵巧手 365B 转笔、ImageNet 无神经网络分类、4 项视觉任务（分类/单样本/分割/深度）、19×19 围棋、CIFAR-100",
+          "公开了生成 ImageNet 与围棋策略所使用的 Prompt、Skill 与任务说明，以及 verify.py 一键核验脚本",
+          "展示“在线快速修代码”式泛化设想：笔杆加粗 10% 时，读取 8 秒旧轨迹重算关节角并改写代码仅需 1.3 秒，成功率从 84.9% 回升至 90.1%"
         ],
         "highlights": [
-          "为 AI 推理「内存墙」提供了与通用 GPU / 晶圆级芯片截然不同的极简物理路径",
-          "展示了专用固化芯片在实时交互、长文档瞬时生成等超低延迟场景的量级优势"
+          "365 字节 Python 代码在 1,024 次随机落笔仿真测试中达 89.2% 成功率（913/1024，60 秒不落且净转 ≥10 圈）；第三方独立复测（CellCog 128 次）复现 87%",
+          "同一套启发式学习范式下，无神经网络纯代码分类器在 ImageNet 达到 66.0% Top-1（作者自报超过 TorchVision AlexNet）；19×19 围棋让 Agent 写程序胜率 75%，远高于直接下棋的 18.75%",
+          "引发具身智能路线核心讨论：当 Coding Agent 足够强时，大量重复性控制与感知任务是否应从“训练端到端 NN”转向“按需搜索/缓存可执行代码”"
         ],
         "limitations": [
-          "单芯片强绑定单一基座模型（如 Llama 3.1 8B），模型快速迭代时存在沉没成本风险",
-          "性能与能效对比数据主要来自厂商官方披露，需持续观察大规模独立第三方评测"
+          "Sim-to-Real 鸿沟尚未跨越：365 字节转笔目前仅在仿真器验证（宇树原版 SuperMimic 网络已展示真机）；开环定时节拍在第三方抗扰测试中，摩擦力下降 30%→40% 时成功率断崖下跌（114/128→64/128），无法感知打滑并闭环纠偏",
+          "与宇树原版 6.9% 的对比并非同等任务口径（宇树策略学的是手持起转模仿人类动作，翁家翌代码学的是空中接笔任意方式旋转），作者本人也在注释中说明了口径差异",
+          "365 字节仅计入运行时控制程序，不含背后搜索试错所消耗的 GPT-6.3 Astra 算力与高保真仿真器成本；无高质量可验证仿真/测试环境时该方法难以成立",
+          "仓库未附显式开源许可证（license: null），且部分结果数据使用 Git LFS 托管"
         ],
-        "comparison": "相对于追求通用可编程性的 GPU（H200/B200）和大规模 SRAM 方案（Cerebras），Taalas HC1 押注「模型定型后的极致专用化」，在成本、功耗与单用户极速响应上形成错位竞争。",
-        "researched_at": "2026-12-28"
+        "comparison": "与传统端到端具身大模型/强化学习（需海量人类遥操作示范或长周期 GPU 训权重）形成鲜明对照：启发式学习把算力前置到“代码搜索”，换取运行时极致轻量与可解释修改，但在强随机扰动、需要高频率闭环视觉/触觉反馈的真实物理环境中，开环代码仍需与闭环感知或学习策略结合。",
+        "researched_at": "2026-12-30"
+      }
+    },
+    {
+      "id": "caramel-2",
+      "name": "Caramel-2",
+      "summary": "naklecha 发布的 11 亿参数开源文本转语音模型，在 Apple Silicon Mac 上用 MLX 离线运行：两个英语声音、六种语气，能表现犹豫、停顿、笑和呼吸。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "apache-2.0",
+        "tts",
+        "语音合成",
+        "mlx",
+        "apple-silicon",
+        "本地运行",
+        "python"
+      ],
+      "source_url": "https://github.com/naklecha/caramel-2",
+      "preview_url": "https://cloudy.so/caramel",
+      "post_url": "https://x.com/naklecha/status/2133038098212684116",
+      "author": "naklecha（@naklecha，Cloudy）",
+      "models": [
+        "Caramel-2"
+      ],
+      "first_seen": "2026-12-17",
+      "origin": "daily-digest",
+      "stars": 682,
+      "notes": "2026-12-17（美西）查询 GitHub API：682 星，2026-12-16 01:37 UTC 建仓，Apache-2.0；Hugging Face naklecha/caramel-2 为 Apache-2.0。发布帖 2026-12-16 03:14 UTC（美西 2026-12-15 19:14），早于本次窗口，但热度很高（约 1.1 万赞、532 回复），12 月 17 日仍有社区移植讨论，库内此前未收录。WER、UTMOS 和速度来自 README 自报。试听页 https://cloudy.so/caramel 已确认可访问。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Python + MLX 实现。caramel.py 中包含 Transformer 声学模型、瓶颈量化器（BottleneckQuantizer）、补丁编码器和流匹配式的 FlowEstimator，再由单独的声码器输出 48 kHz 音频。默认每句生成四个候选，按单声部清晰度、停顿干净程度、说话人匹配和语速一致性打分，保留最好的一个，最后做响度归一。",
+        "method": "文本经分词后由声学模型生成声学表示，声码器解码成波形。支持 Python 流式输出，按块解码。权重约 2.4 GB。官方只在 Mac 上测试；README 提到可尝试 MLX 的 CUDA 版本或由编码 Agent 协助移植。",
+        "features": [
+          "两个英语声音：caramel-2-female 和 caramel-2-male",
+          "六种语气：normal、thinking、happy、excited、serious、shout",
+          "文本内插入 <p:200>、<p:500>、<p:900> 停顿提示，可直接写出 um、I... 等犹豫",
+          "--seed 换一种演绎，--best-of 1 只生成一遍",
+          "命令行、Python CaramelEngine 和本地网页界面 web.py",
+          "输出 48 kHz WAV，完全离线"
+        ],
+        "highlights": [
+          "发布帖约 1.1 万赞，约 1 万收藏",
+          "自报：两个声音各读 90 段、近 2 万词，平均 WER 3.60%，UTMOS 自然度 3.74",
+          "自报：M3 Pro 上流式输出约 0.2 秒听到第一段声音，内存峰值 5.3 GB",
+          "社区在评论区发布了 Windows PyTorch 移植和带图形界面的 Windows 版本"
+        ],
+        "limitations": [
+          "只支持英语",
+          "只在 Apple Silicon 上官方测试",
+          "README 自述长回复错误较多（WER 8.5%），数字和字母约十分之一出错",
+          "停顿标记只是提示：145 次中只有 23 次落在目标长度 0.1 秒以内",
+          "作者说明尚未与其他语音模型并排比较，「state-of-the-art」只是作者的判断"
+        ],
+        "comparison": "和 amphionlive 都是开源语音模型，但 AmphionLive 是全双工对话 Agent 并能调用编码 Agent，Caramel-2 专注本地高质量文本转语音。和 phonic-1 语音演示（iOS 接入示例）、earshot（给编程 Agent 的本地听音和合成工具）相比，Caramel-2 提供独立的 1.1B 语音合成模型和权重，主打接近真人的表达。",
+        "researched_at": "2026-12-18"
+      }
+    },
+    {
+      "id": "chattts",
+      "name": "ChatTTS",
+      "summary": "面向日常对话场景优化的生成式语音模型：自然支持笑声、停顿等口语韵律（AGPL-3.0）。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "tts",
+        "中文",
+        "对话",
+        "agpl-3.0"
+      ],
+      "source_url": "https://github.com/2noise/ChatTTS",
+      "preview_url": "https://2noise.com",
+      "post_url": null,
+      "author": "2noise",
+      "models": [
+        "ChatTTS"
+      ],
+      "first_seen": "2026-12-29",
+      "origin": "user-request",
+      "stars": 40229,
+      "notes": "2026-12-29 查询 GitHub API：40229 星、4255 fork，语言 Python，许可 AGPL-3.0，最新推送 2026-04-10，最新 release v0.2.5 (2026-04-10)。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "Python + PyTorch，AGPL-3.0 许可。",
+        "method": "专为口语对话韵律训练，支持细粒度笑声、停顿与口语化语气控制。",
+        "features": [
+          "日常对话感与口语停顿非常自然",
+          "中英文兼顾，4 万+ 星标生态丰富"
+        ],
+        "highlights": [
+          "在模拟真人聊天副语言（笑、停顿）方面很有代表性"
+        ],
+        "limitations": [
+          "AGPL-3.0 对闭源商业产品不友好；推理稳定性与可控性有时弱于新版 IndexTTS/VoxCPM"
+        ],
+        "comparison": "对话风语音合成标杆，但新项目选型需重点评估协议与更新频率。",
+        "researched_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "cicada-知了",
+      "name": "Cicada / 知了",
+      "summary": "开源会议纪要与同声传译客户端，读系统声音、实时字幕与本地纪要，支持多会议平台。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "语音",
+        "同传",
+        "会议"
+      ],
+      "source_url": "https://github.com/wquguru/cicada",
+      "preview_url": "https://cicada.indaloop.app",
+      "post_url": "https://x.com/wquguru/status/2119264966125711494",
+      "author": "wquguru",
+      "models": [
+        "Ling"
+      ],
+      "first_seen": "2026-11-08",
+      "origin": "bookmark",
+      "stars": 4782,
+      "notes": "增量刷新 2026-12-20：★4782，最近推送 2026-12-12，最新 Release v1.11.0（2026-11-29）",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Swift（Mac）、C#（Windows）、Linux 版、Kotlin（Android）四端原生客户端；Apple Silicon 上在本机做语音识别；其他平台接 Ling、OpenRouter、ZenMux 等 AI 服务（Ming 负责语音识别）；Apache-2.0。",
+        "method": "直接采集系统音频，不派机器人进会议，所以对方察觉不到；实时生成双语字幕和结构化纪要；按住说话键说话，翻译后的语音会送进通话；接入 AI 后会当场纠正听错的人名和术语。",
+        "features": [
+          "实时纪要：摘要、要点、结论、待办、鱼骨图、术语表",
+          "点击结论可跳回原文",
+          "同声传译后的语音回传",
+          "支持腾讯会议、飞书、Zoom、Meet、X Spaces、B 站直播等任何有声音的应用"
+        ],
+        "highlights": [
+          "四端同版本、同纪要格式",
+          "Mac 上可完全离线识别"
+        ],
+        "limitations": [
+          "手机上无法录通话类应用的音频",
+          "Windows、Linux、Android 必须有 AI key"
+        ],
+        "comparison": "和 hy-simulmt 对比：Hy-SimulMT 是同传模型，知了是终端产品（可以接各家模型）。和 argument-cat 的端侧语音演示相比，知了是成熟的生产工具。",
+        "researched_at": "2026-12-20"
+      }
+    },
+    {
+      "id": "cosyvoice",
+      "name": "CosyVoice (QwenAudio)",
+      "summary": "阿里/QwenAudio 开源的多语种语音生成大模型：支持零样本克隆、情感/方言控制与流式低延迟合成。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "tts",
+        "中文",
+        "流式合成",
+        "声音克隆",
+        "apache-2.0"
+      ],
+      "source_url": "https://github.com/QwenAudio/CosyVoice",
+      "preview_url": "https://funaudiollm.github.io/cosyvoice3",
+      "post_url": null,
+      "author": "QwenAudio / FunAudioLLM",
+      "models": [
+        "CosyVoice2",
+        "CosyVoice3"
+      ],
+      "first_seen": "2026-12-29",
+      "origin": "user-request",
+      "stars": 25036,
+      "notes": "2026-12-29 查询 GitHub API：25036 星、2895 fork，语言 Python，许可 Apache-2.0，最新推送 2026-12-11，最新 release -。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "Python + PyTorch/vLLM/TensorRT，Apache-2.0 许可。",
+        "method": "提供推理、训练与流式部署全栈能力，支持多语种、跨语种零样本克隆及指令式韵律控制。",
+        "features": [
+          "中文与方言自然度极高",
+          "原生支持流式低延迟输出",
+          "全栈开源（Apache-2.0）"
+        ],
+        "highlights": [
+          "中文实时 AI 助手高音质路线首选之一，2.5 万+ 星标"
+        ],
+        "limitations": [
+          "相对 Kokoro/Piper 显存和算力需求明显更高，通常需 GPU 运行"
+        ],
+        "comparison": "在 Colab T4 上重点测其流式 TTFA 和中文韵律，对照 VoxCPM2 与 IndexTTS v2.5。",
+        "researched_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "everos-voiceprint",
+      "name": "EverOS-VoicePrint",
+      "summary": "端侧 3D-Speaker 声纹识别 + FunASR 转写 + EverOS 多人独立长期记忆方案。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "语音",
+        "声纹",
+        "记忆",
+        "javascript",
+        "mit"
+      ],
+      "source_url": "https://github.com/cyfyifanchen/EverOS-VoicePrint",
+      "preview_url": "https://cyfyifanchen.github.io/EverOS-VoicePrint/",
+      "post_url": "https://x.com/ElliotChen/status/2133099116750594456",
+      "author": "ElliotChen",
+      "models": [
+        "3D-Speaker",
+        "FunASR"
+      ],
+      "first_seen": "2026-12-16",
+      "origin": "bookmark",
+      "stars": 36,
+      "notes": "星标查询于 2026-12-19。面向家庭、车载、会议室等多人共处空间，端侧免费声纹匹配 User ID。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "JavaScript（MIT 开源）+ 3D-Speaker 端侧声纹识别 + FunASR + EverOS 长期记忆。",
+        "method": "先按声纹将混合语音归属到具体说话人 User ID，再分别写入独立记忆库，避免多人家庭/会议场景记忆串台。",
+        "features": [
+          "端侧免费声纹匹配",
+          "FunASR 语音转写",
+          "按人隔离的 EverOS 长期记忆"
+        ],
+        "highlights": [
+          "切中家庭/车载多用户语音助手的真实痛点",
+          "MIT 开源可复用"
+        ],
+        "limitations": [
+          "项目较新（36★），噪声与重叠说话鲁棒性需实测"
+        ],
+        "comparison": "和单纯 ASR/TTS 工具不同，重点解决「谁在说话 + 记忆归属」。",
+        "researched_at": "2026-12-19"
+      }
+    },
+    {
+      "id": "f5-tts",
+      "name": "F5-TTS",
+      "summary": "基于 Flow Matching 的高质量零样本语音合成与声音克隆模型。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "tts",
+        "声音克隆",
+        "flow-matching",
+        "中英",
+        "mit"
+      ],
+      "source_url": "https://github.com/SWivid/F5-TTS",
+      "preview_url": "https://arxiv.org/abs/2410.06885",
+      "post_url": null,
+      "author": "SWivid",
+      "models": [
+        "F5-TTS"
+      ],
+      "first_seen": "2026-12-29",
+      "origin": "user-request",
+      "stars": 15834,
+      "notes": "2026-12-29 查询 GitHub API：15834 星、2337 fork，语言 Python，许可 MIT，最新推送 2026-12-26，最新 release 1.2.1 (2026-12-24)。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "Python + PyTorch，MIT 许可；支持零样本中英参考音频克隆。",
+        "method": "非自回归扩散/流匹配框架（Diffusion Transformer + Sway Sampling），无需复杂文本对齐器即可合成流畅自然语音。",
+        "features": [
+          "零样本高质量声音克隆",
+          "中英双语自然流畅",
+          "2026-12-24 发布 1.2.1，持续活跃"
+        ],
+        "highlights": [
+          "MIT 许可友好、开源声音克隆效果稳健"
+        ],
+        "limitations": [
+          "实时首包延迟（TTFA）和算力需求高于 Kokoro/Piper，更适合 GPU（如 T4/Apple Silicon）而非纯低端 CPU"
+        ],
+        "comparison": "GPU 单机零样本克隆主力候选，与 CosyVoice、IndexTTS、VoxCPM 同台评测。",
+        "researched_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "fireredasr",
+      "name": "FireRedASR",
+      "summary": "小红书开源的工业级普通话、中文方言与英语 ASR 模型。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "asr",
+        "中文",
+        "方言",
+        "apache-2.0"
+      ],
+      "source_url": "https://github.com/FireRedTeam/FireRedASR",
+      "preview_url": null,
+      "post_url": null,
+      "author": "FireRedTeam",
+      "models": [
+        "FireRedASR"
+      ],
+      "first_seen": "2026-12-29",
+      "origin": "user-request",
+      "stars": 2024,
+      "notes": "2026-12-29 查询 GitHub API：2024 星、169 fork，语言 Python，许可 Apache-2.0，最新推送 2026-02-25，最新 release -。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "Python，Apache-2.0 许可。",
+        "method": "工业级开源语音识别模型，针对中文普通话、多方言及中英混合场景优化。",
+        "features": [
+          "支持中文普通话、多方言与英语识别",
+          "聚焦公开中文 ASR 榜单高准确率"
+        ],
+        "highlights": [
+          "在需要极致中文/方言识别精度时可作为高精对照基线"
+        ],
+        "limitations": [
+          "仓库最新推送停留在 2026-02，且偏 GPU 推理，端侧超低算力部署不如 SenseVoiceSmall 轻巧"
+        ],
+        "comparison": "可与 SenseVoice / FunASR 在 Colab 上做中文准确率与延迟对照。",
+        "researched_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "realtime1-mini-thinker",
+      "name": "FishAudio Realtime1-Mini-Thinker",
+      "summary": "开源权重全双工端到端语音模型，支持随时打断、边听边想与情绪感知。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "模型",
+        "语音",
+        "全双工"
+      ],
+      "source_url": "https://huggingface.co/fishaudio/realtime1-mini-thinker",
+      "preview_url": null,
+      "post_url": "https://x.com/Israfilv2/status/2133056328067309921",
+      "author": "Israfilv2",
+      "models": [
+        "realtime1-mini-thinker"
+      ],
+      "first_seen": "2026-12-16",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "权重托管于 Hugging Face；原帖强调无需先转文字即可直接语音交互。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "FishAudio 发布的开放权重端到端全双工语音模型。",
+        "method": "原生音频流同时听和说，绕过传统 ASR→LLM→TTS 串行延迟，能在用户说话过程中同步思考与响应打断。",
+        "features": [
+          "全双工实时打断",
+          "原生语音输入免 ASR 中转",
+          "情绪感知与边听边想"
+        ],
+        "highlights": [
+          "开放权重，对本地实时语音助手很有吸引力"
+        ],
+        "limitations": [
+          "具体显存占用、许可协议与多语种效果待实测验证"
+        ],
+        "comparison": "和 Voxt（ASR 投机解码）相比，这是更彻底的端到端全双工路线。",
+        "researched_at": "2026-12-19"
       }
     },
     {
@@ -26922,277 +27489,175 @@
       }
     },
     {
-      "id": "sensevoice",
-      "name": "SenseVoice (QwenAudio)",
-      "summary": "开源低延迟多语种语音理解模型：支持中/粤/英/日/韩 ASR、语种识别、情绪识别与音频事件检测。",
+      "id": "hy-simulmt",
+      "name": "Hy-SimulMT",
+      "summary": "腾讯开源的实时中英同传模型（流式约 3 秒延迟）。",
       "category": "voice",
       "subcategory": null,
       "tags": [
         "开源",
-        "asr",
-        "中文",
-        "粤语",
-        "情绪识别",
-        "低延迟",
-        "mit"
+        "同传",
+        "语音",
+        "模型"
       ],
-      "source_url": "https://github.com/QwenAudio/SenseVoice",
-      "preview_url": "https://huggingface.co/spaces/FunAudioLLM/SenseVoice",
-      "post_url": null,
-      "author": "QwenAudio / FunAudioLLM",
+      "source_url": "https://github.com/Tencent-Hunyuan/Hy-SimulMT",
+      "preview_url": "https://huggingface.co/collections/tencent/hy-simulmt",
+      "post_url": "https://x.com/aigclink/status/2114715014422724854",
+      "author": "aigclink",
       "models": [
-        "SenseVoiceSmall"
+        "Hy-SimulMT"
       ],
-      "first_seen": "2026-12-29",
-      "origin": "user-request",
-      "stars": 10016,
-      "notes": "2026-12-29 查询 GitHub API：10016 星、879 fork，语言 C，许可 MIT，最新推送 2026-12-28，最新 release v2026.12.27 (2026-12-27)。",
+      "first_seen": "2026-10-26",
+      "origin": "bookmark",
+      "stars": 311,
+      "notes": "增量刷新 2026-12-21：★311，最近推送 2026-10-27",
       "analysis": {
-        "depth": "light",
-        "core_tech": "C/Python，MIT 许可；SenseVoiceSmall 非自回归架构，支持 ONNX/sherpa-onnx 端侧部署。",
-        "method": "通过非自回归并行解码同时输出转录文本、语种、情绪标签与掌声/笑声等音频事件。",
+        "depth": "full",
+        "core_tech": "腾讯混元的同传模型：仓库提供 SimulInfer 推理服务和 SimulTrain 训练工具；中英双向语音到语音，实时克隆声音（需要配 TTS 服务）；权重在 HF。",
+        "method": "边接收音频流边增量理解和翻译，在等待更多信息和尽早开口之间权衡；用 RealSI 长音频基准、真实录音和专业同传对比来评测。",
         "features": [
-          "支持中、粤、英、日、韩多语种识别",
-          "同步输出语种 ID、情绪与音频事件",
-          "可接入 sherpa-onnx 做单机低延迟 CPU/端侧推理"
+          "中英双向同传",
+          "输出文本和语音",
+          "实时声音克隆",
+          "有 Hy Translate App"
         ],
         "highlights": [
-          "中文与粤语表现突出，且自带情绪/事件标签非常适合实时 AI 助手",
-          "仓库已迁至 QwenAudio/SenseVoice 并持续发版（v2026.12.27）"
+          "自报 RealSI 上 StreamLAAL 约 3 秒，为对比系统中最低；GEMBA 分超过对比的开源模型和 5 个商用 API 中的 4 个"
         ],
         "limitations": [
-          "更偏短语音/实时交互场景，超长音频通常需配合 VAD 切段使用"
+          "只支持中英",
+          "许可证是自定义的 LICENSE-Hy-SimulMT，需要确认商用条款"
         ],
-        "comparison": "与 whisper.cpp 相比，中文/粤语推理速度与副语言标签（情绪/事件）优势明显；适合作为实时助手首选 ASR 候选。",
-        "researched_at": "2026-12-29"
+        "comparison": "和 cicada-知了 互补：一个是模型，一个是客户端。和 argument-cat 相比，后者是端侧小模型演示。",
+        "researched_at": "2026-12-21"
       }
     },
     {
-      "id": "sherpa-onnx",
-      "name": "sherpa-onnx",
-      "summary": "基于 Next-gen Kaldi 与 ONNX Runtime 的跨平台离线语音引擎：零 Python 依赖覆盖 STT、TTS、VAD、声纹与语音增强。",
+      "id": "index-tts",
+      "name": "IndexTTS",
+      "summary": "工业级可控高效零样本语音合成系统（v2.5.0），兼顾表现力、情感向量控制与音色克隆。",
       "category": "voice",
       "subcategory": null,
       "tags": [
         "开源",
-        "asr",
         "tts",
-        "vad",
-        "onnx",
-        "c++",
-        "跨平台",
-        "apache-2.0"
+        "中文",
+        "声音克隆",
+        "情感控制"
       ],
-      "source_url": "https://github.com/k2-fsa/sherpa-onnx",
-      "preview_url": "https://k2-fsa.github.io/sherpa/onnx/index.html",
-      "post_url": null,
-      "author": "k2-fsa",
-      "models": [
-        "SenseVoice",
-        "Paraformer",
-        "Whisper",
-        "Kokoro",
-        "Piper",
-        "Silero VAD"
-      ],
-      "first_seen": "2026-12-29",
-      "origin": "user-request",
-      "stars": 16955,
-      "notes": "2026-12-29 查询 GitHub API：16955 星、2091 fork，语言 C++，许可 Apache-2.0，最新推送 2026-12-28，最新 release asr-models-rknn (2026-12-28)。",
-      "analysis": {
-        "depth": "light",
-        "core_tech": "C++ + ONNX Runtime，Apache-2.0 许可；支持 Linux/macOS/Windows/Android/iOS/WebAssembly 与 RKNN 等 NPU。",
-        "method": "把主流开源语音模型统一转换为 ONNX 计算图并提供多语言绑定（C/C++/Python/Rust/Go/Swift/Kotlin），实现真正单机离线运行。",
-        "features": [
-          "统一托管流式/非流式 ASR、TTS、VAD、说话人分离与语音增强",
-          "支持 RKNN/CoreML/CPU/CUDA 等多种端侧后端",
-          "零 Python 运行时依赖，易于嵌入桌面与移动 App"
-        ],
-        "highlights": [
-          "单机/端侧实时 AI 助手部署兼容性最强",
-          "几乎每日迭代，持续适配最新开源 ASR/TTS 模型"
-        ],
-        "limitations": [
-          "需自行挑选并下载对应模型权重与配置参数，调优门槛略高于开箱即用 SDK"
-        ],
-        "comparison": "如果要在 Mac/PC/手机/嵌入式上统一落地 SenseVoice + Kokoro/Piper + Silero VAD，sherpa-onnx 是最稳的底座。",
-        "researched_at": "2026-12-29"
-      }
-    },
-    {
-      "id": "whisper-cpp",
-      "name": "whisper.cpp",
-      "summary": "OpenAI Whisper 的纯 C/C++ 高性能移植版：零依赖单机运行，支持 Apple Silicon Metal/CoreML 与量化。",
-      "category": "voice",
-      "subcategory": null,
-      "tags": [
-        "开源",
-        "asr",
-        "whisper",
-        "c++",
-        "metal",
-        "量化",
-        "mit"
-      ],
-      "source_url": "https://github.com/ggml-org/whisper.cpp",
+      "source_url": "https://github.com/index-tts/index-tts",
       "preview_url": null,
       "post_url": null,
-      "author": "ggml-org",
+      "author": "index-tts",
       "models": [
-        "Whisper (tiny/base/small/medium/large-v3-turbo)"
+        "IndexTTS-2",
+        "IndexTTS-2.5"
       ],
       "first_seen": "2026-12-29",
       "origin": "user-request",
-      "stars": 56546,
-      "notes": "2026-12-29 查询 GitHub API：56546 星、6478 fork，语言 C++，许可 MIT，最新推送 2026-12-11，最新 release v1.9.6 (2026-11-23)。",
+      "stars": 25705,
+      "notes": "2026-12-29 查询 GitHub API：25705 星、2986 fork，语言 Python，许可 NOASSERTION，最新推送 2026-09-29，最新 release v2.5.0 (2026-08-13)。",
       "analysis": {
         "depth": "light",
-        "core_tech": "C/C++（ggml），MIT 许可；支持 Apple Silicon Metal/Accelerate、CoreML、CUDA、Vulkan 与量化权重。",
-        "method": "使用 ggml 张量库与整型量化在纯 C/C++ 环境下完成 Whisper 编码器-解码器推理，免除 Python/PyTorch 依赖。",
+        "core_tech": "Python + PyTorch，仓库 license 显示 NOASSERTION（商用前请核查协议）。",
+        "method": "可控零样本 TTS 系统，支持细粒度情感与韵律控制及高质量播客级表达。",
         "features": [
-          "支持 tiny 到 large-v3-turbo 全系列及 Q4/Q5/Q8 量化",
-          "Mac Apple Silicon 可直走 Metal/CoreML 加速",
-          "内置流式麦克风示例与 HTTP Server 模式"
+          "零样本声音克隆",
+          "多维度情感与表现力控制",
+          "中文播客与长文本表现出色"
         ],
         "highlights": [
-          "社区最成熟、部署门槛最低的跨平台离线 ASR 方案",
-          "5.6 万+ 星标，生态绑定极其丰富"
+          "2.5 万+ 星标，最新 v2.5.0，中文表现力处于开源第一梯队"
         ],
         "limitations": [
-          "自回归架构在短句实时首字延迟（TTFA）和中文准确率上通常逊于非自回归 SenseVoice/Paraformer"
+          "更偏 L4/消费级独显部署，低算力单机实时 TTFA 需与轻量模型拉开来看"
         ],
-        "comparison": "多语种通用性与生态成熟度第一；Mac-Studio 本地实时转写建议直接测 large-v3-turbo 量化版 vs SenseVoice。",
+        "comparison": "与 VoxCPM2、CosyVoice 同属高表现力大模型 TTS 梯队。",
         "researched_at": "2026-12-29"
       }
     },
     {
-      "id": "faster-whisper",
-      "name": "faster-whisper",
-      "summary": "基于 CTranslate2 的 Whisper 加速推理库：支持 FP16/INT8 量化，适合单卡 GPU 或 CPU 批处理与实时转写。",
+      "id": "irodori-tts",
+      "name": "Irodori-TTS",
+      "summary": "基于 Flow Matching（RF-DiT + DACVAE）的开源日语语音合成模型 v5，支持自然语言捏声线（Voice Caption）、参考音频克隆与情绪/语速风格控制。",
       "category": "voice",
       "subcategory": null,
       "tags": [
         "开源",
-        "asr",
-        "whisper",
-        "ctranslate2",
-        "int8",
+        "tts",
+        "语音合成",
+        "flow-matching",
         "python",
         "mit"
       ],
-      "source_url": "https://github.com/SYSTRAN/faster-whisper",
-      "preview_url": null,
-      "post_url": null,
-      "author": "SYSTRAN",
-      "models": [
-        "Whisper (含 large-v3 / turbo)"
-      ],
-      "first_seen": "2026-12-29",
-      "origin": "user-request",
-      "stars": 27909,
-      "notes": "2026-12-29 查询 GitHub API：27909 星、2486 fork，语言 Python，许可 MIT，最新推送 2026-12-21，最新 release v1.2.1 (2025-10-31)。",
+      "source_url": "https://github.com/Aratako/Irodori-TTS",
+      "preview_url": "https://huggingface.co/collections/Aratako/irodori-tts",
+      "post_url": "https://x.com/izutorishima/status/2134508086052401354",
+      "author": "Aratako",
+      "models": [],
+      "first_seen": "2026-12-20",
+      "origin": "bookmark",
+      "stars": 1979,
+      "notes": "星标查询于 2026-12-20（214 forks，最近推送 2026-12-19，MIT 代码许可，论文 arXiv:2612.20156）。衍生生态完善：OpenAI 兼容服务 Aratako/Irodori-TTS-Server（100★）、Apple Silicon/iPhone CoreML 版 Corvelis/irodori-tts-coreml（75★），也是 chibi-tts 的蒸馏教师模型。",
       "analysis": {
-        "depth": "light",
-        "core_tech": "Python + CTranslate2，MIT 许可；支持 CUDA FP16/INT8 与 CPU INT8。",
-        "method": "将 Hugging Face Whisper 权重转换至 CTranslate2 引擎，通过算子融合与低比特量化显著减少显存占用与推理耗时。",
+        "depth": "full",
+        "core_tech": "遵循 Echo-TTS 设计的 Rectified Flow Diffusion Transformer（RF-DiT）生成连续 DACVAE 潜变量，再由音频编解码器解码为波形（Python，MIT）。",
+        "method": "支持通过文本描述（Voice Caption）零音频捏造声线，或拼接多段参考音频做声音克隆，并可叠加 Style Caption 独立调节情绪、语速与演绎方式。",
         "features": [
-          "支持 INT8/FP16 量化，单卡 T4/消费级 GPU 即可流畅运行",
-          "可配合内置 Silero VAD 过滤静音减少幻觉",
-          "广泛被语音助手与会议纪要应用作为后端"
+          "Voice Caption 文本捏声线 + 多段参考音频声音克隆",
+          "Style Caption 独立控制语气、情绪与语速",
+          "开源训练与推理代码、HF 权重（v5-Small）及 OpenAI 兼容服务端"
         ],
         "highlights": [
-          "Python 生态下 Colab/Linux GPU 测试 Whisper 最省心的基准实现"
+          "近 2,000 星且生态活跃，覆盖服务端部署、CoreML 端侧以及被蒸馏为 3.1 MB 的 chibi-tts"
         ],
         "limitations": [
-          "不支持 Apple Silicon Metal 原生加速（Mac 端推荐 whisper.cpp 或 mlx-whisper）"
+          "以日语为核心优化，跨语种泛化能力非首要目标；当前主仓库仅维护 v5"
         ],
-        "comparison": "Colab T4 / Linux GPU 基准首选 faster-whisper；Mac-Studio 本机首选 whisper.cpp 或 mlx。",
-        "researched_at": "2026-12-29"
+        "comparison": "日语开源 TTS 中兼顾可控性与音质的标杆方案，适合作为高质量教师模型或云/本地服务端引擎。",
+        "researched_at": "2026-12-20"
       }
     },
     {
-      "id": "moonshine",
-      "name": "Moonshine",
-      "summary": "面向实时语音 Agent 的超低延迟端侧语音引擎：变长编码减少冗余计算，覆盖 STT、意图识别与 TTS。",
+      "id": "kittentts",
+      "name": "KittenTTS",
+      "summary": "KittenML 开源的新兴前沿轻量 TTS & ASR 方案（Apache-2.0，1.7 万+ 星标）。",
       "category": "voice",
       "subcategory": null,
       "tags": [
         "开源",
+        "tts",
         "asr",
-        "低延迟",
-        "端侧",
-        "c++",
-        "语音agent"
-      ],
-      "source_url": "https://github.com/moonshine-ai/moonshine",
-      "preview_url": "https://moonshine.ai",
-      "post_url": null,
-      "author": "Moonshine AI",
-      "models": [
-        "Moonshine"
-      ],
-      "first_seen": "2026-12-29",
-      "origin": "user-request",
-      "stars": 11791,
-      "notes": "2026-12-29 查询 GitHub API：11791 星、684 fork，语言 C++，许可 NOASSERTION，最新推送 2026-11-10，最新 release v0.1.6 (2026-11-06)。",
-      "analysis": {
-        "depth": "light",
-        "core_tech": "C++ / ONNX / Python，仓库 license 显示 NOASSERTION（接入前请核对最新协议文本）。",
-        "method": "针对短语音对话优化的可变长度编码架构，避免 Whisper 固定 30 秒补齐带来的无效算力开销。",
-        "features": [
-          "极低延迟端侧语音转文字",
-          "扩展覆盖意图识别与轻量 TTS",
-          "适合无 GPU 或低算力端侧设备"
-        ],
-        "highlights": [
-          "专为语音对话 Turn 设计的变长输入思路非常贴合实时 AI 助手"
-        ],
-        "limitations": [
-          "英文生态最强，中文表现与生态不如 SenseVoice/Paraformer 成熟"
-        ],
-        "comparison": "纯英文极低延迟端侧场景重点对比对象；中英混说场景需与 SenseVoice 实测对比。",
-        "researched_at": "2026-12-29"
-      }
-    },
-    {
-      "id": "fireredasr",
-      "name": "FireRedASR",
-      "summary": "小红书开源的工业级普通话、中文方言与英语 ASR 模型。",
-      "category": "voice",
-      "subcategory": null,
-      "tags": [
-        "开源",
-        "asr",
-        "中文",
-        "方言",
+        "轻量",
         "apache-2.0"
       ],
-      "source_url": "https://github.com/FireRedTeam/FireRedASR",
+      "source_url": "https://github.com/KittenML/KittenTTS",
       "preview_url": null,
       "post_url": null,
-      "author": "FireRedTeam",
+      "author": "KittenML",
       "models": [
-        "FireRedASR"
+        "KittenTTS"
       ],
       "first_seen": "2026-12-29",
       "origin": "user-request",
-      "stars": 2024,
-      "notes": "2026-12-29 查询 GitHub API：2024 星、169 fork，语言 Python，许可 Apache-2.0，最新推送 2026-02-25，最新 release -。",
+      "stars": 17348,
+      "notes": "2026-12-29 查询 GitHub API：17348 星、1101 fork，语言 Python，许可 Apache-2.0，最新推送 2026-12-14，最新 release 0.8.1 (2026-02-24)。",
       "analysis": {
         "depth": "light",
-        "core_tech": "Python，Apache-2.0 许可。",
-        "method": "工业级开源语音识别模型，针对中文普通话、多方言及中英混合场景优化。",
+        "core_tech": "Python，Apache-2.0 许可；聚焦轻量化与低算力端侧前沿 TTS/ASR。",
+        "method": "主打极简接入与低资源占用的端侧语音合成/识别工具包。",
         "features": [
-          "支持中文普通话、多方言与英语识别",
-          "聚焦公开中文 ASR 榜单高准确率"
+          "Apache-2.0 友好许可",
+          "2026-12 仍保持活跃更新",
+          "1.7 万+ 星标的高关注度新星"
         ],
         "highlights": [
-          "在需要极致中文/方言识别精度时可作为高精对照基线"
+          "非常值得和 Kokoro-82M 在 Colab 上同台实测延迟、显存与音质"
         ],
         "limitations": [
-          "仓库最新推送停留在 2026-02，且偏 GPU 推理，端侧超低算力部署不如 SenseVoiceSmall 轻巧"
+          "本次为 light 级元数据收录，具体模型体积与中文效果待实际跑分核验"
         ],
-        "comparison": "可与 SenseVoice / FunASR 在 Colab 上做中文准确率与延迟对照。",
+        "comparison": "低算力 TTS 必测黑马：建议与 Kokoro-82M、Piper 正面对比。",
         "researched_at": "2026-12-29"
       }
     },
@@ -27242,137 +27707,144 @@
       }
     },
     {
-      "id": "piper",
-      "name": "Piper (OHF-Voice/piper1-gpl)",
-      "summary": "极速本地神经 TTS 引擎：纯 C++ / ONNX Runtime，在树莓派和普通 CPU 上即可超实时离线合成。",
-      "category": "voice",
+      "id": "insight-0xapexai-grokbot-6-agent-team",
+      "name": "Lauren Tan 6 角色 Grok Bot 多智能体团队架构拆解（0xApexAi）",
+      "summary": "逆向拆解单入口零人工协调的 6 智能体协作拓扑：幕僚长路由、研究员核实、工程师隔离分支提 PR、设计师给 3 方案、审核员独立把关、夜班跑长任务并告警用量。",
+      "category": "insights",
       "subcategory": null,
       "tags": [
-        "开源",
-        "tts",
-        "轻量",
-        "c++",
-        "onnx",
-        "cpu",
-        "gpl-3.0"
+        "观点",
+        "多智能体",
+        "agent架构",
+        "组织架构",
+        "grok-bot",
+        "工作流"
       ],
-      "source_url": "https://github.com/OHF-Voice/piper1-gpl",
+      "source_url": null,
       "preview_url": null,
-      "post_url": null,
-      "author": "Open Home Foundation",
+      "post_url": "https://x.com/0xApexAi/status/2136571536676958286",
+      "author": "0xApexAi（@0xApexAi）",
       "models": [
-        "Piper VITS voices"
+        "Grok Bot"
       ],
-      "first_seen": "2026-12-29",
-      "origin": "user-request",
-      "stars": 6786,
-      "notes": "2026-12-29 查询 GitHub API：6786 星、733 fork，语言 C++，许可 GPL-3.0，最新推送 2026-12-28，最新 release v1.9.2 (2026-12-15)。",
+      "first_seen": "2026-12-25",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "2026-12-27 书签抓取并补开原帖核对全文（原文时间线 2026-12-25T21:15:24Z）。系第三方博主 @0xApexAi 对 Lauren Tan 工作流的逆向拆解（原帖引用/关联时间 2026-12-09），架构细节为作者转述整理，未附公开仓库或官方源码。2026-12-28 按新规则归入 insights（观点与洞察）分类。",
       "analysis": {
-        "depth": "light",
-        "core_tech": "C++ + ONNX Runtime，GPL-3.0 许可（注意传染性限制）。",
-        "method": "面向低功耗硬件优化的轻量 VITS 声学模型 + ONNX 推理管道。",
+        "depth": "full",
+        "core_tech": "核心命题：“她管理的不是六个对话，而是一个连接整个 AI 团队的界面。”通过单入口路由器 + 明确职能切分，把多聊天窗口升级为低人工协调成本的轻量 Agent 组织。",
+        "method": "采用“1 个统一入口（幕僚长）+ 5 个专业执行/保障角色”的星型分工：幕僚长接单分发，研究员查资料核实出简报，工程师做计划并在隔离分支构建提 PR，设计师出 3 个方向按获批方案执行，审核员在交付人类前独立审阅，夜班通宵跑长任务并在额度达 50%/80% 时告警。",
         "features": [
-          "极低延迟纯 CPU 本地运行",
-          "丰富预训练多语种音色",
-          "Home Assistant 等本地智能家居生态事实标准"
+          "幕僚长（Chief of Staff）：统一接入需求并按职能派发，消除人类在多窗口间搬运上下文",
+          "隔离执行与独立审核：工程师在隔离分支提交 PR，审核员在人类介入前先过一道独立检查",
+          "夜班机制（Night Shift）：把耗时任务放到后台夜间执行，并内置 50% / 80% 用量阈值提醒"
         ],
         "highlights": [
-          "活跃维护中（2026-12-15 发 v1.9.2），在 CPU/边缘盒子上几乎无敌快"
+          "角色切分清晰且克制（6 个角色刚好覆盖需求→调研→实现→设计→审核→异步执行全链路）",
+          "50%/80% 额度告警与“独立审核门禁”都是可直接搬进个人 Agent 军团的实用设计"
         ],
         "limitations": [
-          "GPL-3.0 协议对闭源商用不友好；音色自然度与韵律表现弱于 Kokoro/VoxCPM/IndexTTS"
+          "为第三方逆向拆解观点帖，缺乏实际失败率、Token 成本、人工返工率与并发冲突数据",
+          "“智能体之间零人工协调”在复杂跨领域任务中仍高度依赖幕僚长路由准确率与交接文档质量"
         ],
-        "comparison": "纯本地超低算力极限延迟基线；需注意 GPL-3.0 合规要求。",
-        "researched_at": "2026-12-29"
+        "comparison": "与同日收录的 Lauren Tan 170 智能体发布集群（insight-0xapexai-grokbot-launch-swarm）互为日常研发态与集中发布态对照，也可与库内 agent-fleet 多智能体编排工具相互印证。",
+        "researched_at": "2026-12-28"
       }
     },
     {
-      "id": "f5-tts",
-      "name": "F5-TTS",
-      "summary": "基于 Flow Matching 的高质量零样本语音合成与声音克隆模型。",
+      "id": "insight-lecun-platonic-jepa",
+      "name": "LeCun & Balestriero：用 JEPA 证明并改进柏拉图表征假说（arXiv:2610.39302）",
+      "summary": "Randall Balestriero 与 Yann LeCun 提出并证明“柏拉图表征定理”：在 Good Views 条件下，不同模态独立训练的 JEPA 仅差一个旋转变换即可对齐；109M 文本 JEPA 在跨模态对齐（WIT-1024）上以 0.184 超过 Qwen2.5-72B（0.154），样本效率约为 next-token prediction 的 42 倍。",
+      "category": "insights",
+      "subcategory": null,
+      "tags": [
+        "观点与洞察",
+        "jepa",
+        "表征学习",
+        "多模态",
+        "scaling-law",
+        "lecun",
+        "论文"
+      ],
+      "source_url": "https://arxiv.org/abs/2610.39302",
+      "preview_url": "https://arxiv.org/pdf/2610.39302v1",
+      "post_url": null,
+      "author": "Randall Balestriero, Yann LeCun",
+      "models": [
+        "Text JEPA (109M)",
+        "DINOv2",
+        "CLIP",
+        "Qwen2.5-72B"
+      ],
+      "first_seen": "2026-12-31",
+      "origin": "user-request",
+      "stars": null,
+      "notes": "2026-12-31 自原版 macOS 微信 KingBright 自聊历史挖掘并核查 arXiv API（2610.39302v1，2026-10-29 发布，cs.AI / cs.CV / stat.ML）。WIT-1024 对齐数值（0.184 vs 0.154）来自微信摘录，论文摘要确认 42× 样本效率、109M 超过至多 72B LLM 与 CLIP 文本编码器、COCO CIDEr 0.838 与 ImageNet-100 top-5 64% vs ≤56%。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "柏拉图表征定理（Platonic Representation Theorem）与 Joint-Embedding Predictive Architectures（JEPA）正样本视角理论（Good Views vs Bad Views）。",
+        "method": "将柏拉图表征假说（PRH）从经验猜想推进为可证明定理：当各模态独立训练的 JEPA 使用同一场景的两次观测（good views）作为正样本对时，其学到的表征仅差一个正交/旋转变换即可对齐。论文同时证明 next-token prediction 本质上是一种采用 bad views（同一文档片段）的 JEPA，从理论上解释了纯语言模型为何必须依赖极大参数规模才能勉强对齐视觉表征。",
+        "features": [
+          "给出跨模态表征对齐的数学定理与对齐 scaling law（论文称可在种子噪声范围内预测未见训练）",
+          "从 14.5 万条 caption 到 9.4 亿张网络图像文本的系统性实证验证",
+          "展示仅用一个旋转变换即可将独立训练的编码器组合为图像描述模型（COCO CIDEr 0.838）",
+          "在无配对（pair-free）基准上无需成对数据即可实现跨模态零样本分类（ImageNet-100 top-5 64% vs 8B 以下 LLM 最高 56%）"
+        ],
+        "highlights": [
+          "样本效率：相同语料下，Good Views JEPA 达到同等跨模态对齐度所需的训练样本量比 next-token prediction 少 42 倍",
+          "参数效率：109M 文本 JEPA 与 DINOv2 / CLIP 图像编码器的对齐度超过所有被评测的 LLM（最高 72B）以及 CLIP 文本编码器（WIT-1024 上 0.184 vs Qwen2.5-72B 0.154）",
+          "核心观点：决定多模态统一表征的关键杠杆是“正样本视角设计（positive views）”，而非单纯堆砌规模"
+        ],
+        "limitations": [
+          "研究聚焦于表征对齐与判别/检索/轻量映射能力，不等同于已全面替代大模型在复杂推理、长文本生成与工具调用上的通用能力",
+          "WIT-1024 精确小数（0.184 vs 0.154）未在 arXiv 摘要文本中直接列出，已标注来自微信摘录，引用时可回查论文正文表格"
+        ],
+        "comparison": "对多模态与世界模型路线具有重要启发性：与“盲目扩大 next-token 自回归规模”相比，JEPA + Good Views 提供了以小搏大、可理论预测对齐效率的替代路径，也为小参数端侧多模态/感知模型设计提供了强有力支撑。",
+        "researched_at": "2026-12-31"
+      }
+    },
+    {
+      "id": "liquidlilly-stack",
+      "name": "LiquidLilly (LiquidLilly-stack)",
+      "summary": "基于 LFM3-Audio-2B + Caramel-2 的本地全双工语音对话栈，80ms 级音频处理并支持随时打断插嘴，INT8 量化实测仅需 5.2 GiB 显存即可离线运行。",
       "category": "voice",
       "subcategory": null,
       "tags": [
         "开源",
-        "tts",
-        "声音克隆",
-        "flow-matching",
-        "中英",
-        "mit"
+        "全双工语音",
+        "端侧模型",
+        "语音助手",
+        "int8量化"
       ],
-      "source_url": "https://github.com/SWivid/F5-TTS",
-      "preview_url": "https://arxiv.org/abs/2410.06885",
-      "post_url": null,
-      "author": "SWivid",
+      "source_url": "https://github.com/mahiatlinux/LiquidLilly-stack",
+      "preview_url": "https://huggingface.co/mahiatlinux/LiquidLilly1",
+      "post_url": "https://x.com/Lovislexus/status/2134907219011330356",
+      "author": "mahiatlinux / Lovislexus",
       "models": [
-        "F5-TTS"
+        "LFM3-Audio-2B",
+        "Caramel-2"
       ],
-      "first_seen": "2026-12-29",
-      "origin": "user-request",
-      "stars": 15834,
-      "notes": "2026-12-29 查询 GitHub API：15834 星、2337 fork，语言 Python，许可 MIT，最新推送 2026-12-26，最新 release 1.2.1 (2026-12-24)。",
+      "first_seen": "2026-12-22",
+      "origin": "bookmark",
+      "stars": 186,
+      "notes": "星标查询于 2026-12-22（14 forks，Python，MIT，最近推送 2026-12-21）。作者在 RTX 5060 Ti 实测 INT8 量化占用 5.2 GiB 显存、M4 MacBook Air 也可跑通；作者在原帖与 README 坦承 v1 属低预算实验版，可能漏接短问候、复述问题或截断词尾。",
       "analysis": {
-        "depth": "light",
-        "core_tech": "Python + PyTorch，MIT 许可；支持零样本中英参考音频克隆。",
-        "method": "非自回归扩散/流匹配框架（Diffusion Transformer + Sway Sampling），无需复杂文本对齐器即可合成流畅自然语音。",
+        "depth": "full",
+        "core_tech": "LFM3-Audio-2B + Caramel-2 全双工端到端语音架构 + INT8 量化 + 浏览器实时语音客户端。",
+        "method": "以每 80 毫秒为单位流式处理双工音频帧，使模型在发声的同时持续监听用户打断与纠偏，并开源完整浏览器客户端、推理脚本、INT8 量化代码及 Hugging Face 权重。",
         "features": [
-          "零样本高质量声音克隆",
-          "中英双语自然流畅",
-          "2026-12-24 发布 1.2.1，持续活跃"
+          "完全离线本地运行，无需 API 费用，支持边说边听与句中随时打断",
+          "INT8 量化显存低至约 5.2 GiB，附带浏览器对话界面与完整推理/量化代码"
         ],
         "highlights": [
-          "MIT 许可友好、开源声音克隆效果稳健"
+          "用消费级显卡和轻薄本就能复现端侧全双工语音通话体验，MIT 协议便于二次实验"
         ],
         "limitations": [
-          "实时首包延迟（TTFA）和算力需求高于 Kokoro/Piper，更适合 GPU（如 T4/Apple Silicon）而非纯低端 CPU"
+          "作者明确标注 v1 为小算力实验版本，存在漏识别简短问候、重复提问或吞尾音等质量短板"
         ],
-        "comparison": "GPU 单机零样本克隆主力候选，与 CosyVoice、IndexTTS、VoxCPM 同台评测。",
-        "researched_at": "2026-12-29"
-      }
-    },
-    {
-      "id": "cosyvoice",
-      "name": "CosyVoice (QwenAudio)",
-      "summary": "阿里/QwenAudio 开源的多语种语音生成大模型：支持零样本克隆、情感/方言控制与流式低延迟合成。",
-      "category": "voice",
-      "subcategory": null,
-      "tags": [
-        "开源",
-        "tts",
-        "中文",
-        "流式合成",
-        "声音克隆",
-        "apache-2.0"
-      ],
-      "source_url": "https://github.com/QwenAudio/CosyVoice",
-      "preview_url": "https://funaudiollm.github.io/cosyvoice3",
-      "post_url": null,
-      "author": "QwenAudio / FunAudioLLM",
-      "models": [
-        "CosyVoice2",
-        "CosyVoice3"
-      ],
-      "first_seen": "2026-12-29",
-      "origin": "user-request",
-      "stars": 25036,
-      "notes": "2026-12-29 查询 GitHub API：25036 星、2895 fork，语言 Python，许可 Apache-2.0，最新推送 2026-12-11，最新 release -。",
-      "analysis": {
-        "depth": "light",
-        "core_tech": "Python + PyTorch/vLLM/TensorRT，Apache-2.0 许可。",
-        "method": "提供推理、训练与流式部署全栈能力，支持多语种、跨语种零样本克隆及指令式韵律控制。",
-        "features": [
-          "中文与方言自然度极高",
-          "原生支持流式低延迟输出",
-          "全栈开源（Apache-2.0）"
-        ],
-        "highlights": [
-          "中文实时 AI 助手高音质路线首选之一，2.5 万+ 星标"
-        ],
-        "limitations": [
-          "相对 Kokoro/Piper 显存和算力需求明显更高，通常需 GPU 运行"
-        ],
-        "comparison": "在 Colab T4 上重点测其流式 TTFA 和中文韵律，对照 VoxCPM2 与 IndexTTS v2.5。",
-        "researched_at": "2026-12-29"
+        "comparison": "相比传统 ASR + LLM + TTS 串行语音管线，LiquidLilly 直接探索端侧原生全双工打断，显存门槛远低于重型全双工大模型。",
+        "researched_at": "2026-12-22"
       }
     },
     {
@@ -27420,348 +27892,88 @@
       }
     },
     {
-      "id": "index-tts",
-      "name": "IndexTTS",
-      "summary": "工业级可控高效零样本语音合成系统（v2.5.0），兼顾表现力、情感向量控制与音色克隆。",
+      "id": "moonshine",
+      "name": "Moonshine",
+      "summary": "面向实时语音 Agent 的超低延迟端侧语音引擎：变长编码减少冗余计算，覆盖 STT、意图识别与 TTS。",
       "category": "voice",
       "subcategory": null,
       "tags": [
         "开源",
-        "tts",
-        "中文",
-        "声音克隆",
-        "情感控制"
-      ],
-      "source_url": "https://github.com/index-tts/index-tts",
-      "preview_url": null,
-      "post_url": null,
-      "author": "index-tts",
-      "models": [
-        "IndexTTS-2",
-        "IndexTTS-2.5"
-      ],
-      "first_seen": "2026-12-29",
-      "origin": "user-request",
-      "stars": 25705,
-      "notes": "2026-12-29 查询 GitHub API：25705 星、2986 fork，语言 Python，许可 NOASSERTION，最新推送 2026-09-29，最新 release v2.5.0 (2026-08-13)。",
-      "analysis": {
-        "depth": "light",
-        "core_tech": "Python + PyTorch，仓库 license 显示 NOASSERTION（商用前请核查协议）。",
-        "method": "可控零样本 TTS 系统，支持细粒度情感与韵律控制及高质量播客级表达。",
-        "features": [
-          "零样本声音克隆",
-          "多维度情感与表现力控制",
-          "中文播客与长文本表现出色"
-        ],
-        "highlights": [
-          "2.5 万+ 星标，最新 v2.5.0，中文表现力处于开源第一梯队"
-        ],
-        "limitations": [
-          "更偏 L4/消费级独显部署，低算力单机实时 TTFA 需与轻量模型拉开来看"
-        ],
-        "comparison": "与 VoxCPM2、CosyVoice 同属高表现力大模型 TTS 梯队。",
-        "researched_at": "2026-12-29"
-      }
-    },
-    {
-      "id": "voxcpm",
-      "name": "VoxCPM (VoxCPM2)",
-      "summary": "OpenBMB 开源的无分词器（Tokenizer-Free）多语种 TTS（2.0.3）：高拟真克隆与创意声线设计。",
-      "category": "voice",
-      "subcategory": null,
-      "tags": [
-        "开源",
-        "tts",
-        "中文",
-        "声音克隆",
-        "多语种",
-        "apache-2.0"
-      ],
-      "source_url": "https://github.com/OpenBMB/VoxCPM",
-      "preview_url": "https://voxcpm.com",
-      "post_url": null,
-      "author": "OpenBMB",
-      "models": [
-        "VoxCPM2"
-      ],
-      "first_seen": "2026-12-29",
-      "origin": "user-request",
-      "stars": 45168,
-      "notes": "2026-12-29 查询 GitHub API：45168 星、5149 fork，语言 Python，许可 Apache-2.0，最新推送 2026-11-09，最新 release 2.0.3 (2026-05-11)。",
-      "analysis": {
-        "depth": "light",
-        "core_tech": "Python + PyTorch，Apache-2.0 许可。",
-        "method": "无离散音频分词器（Tokenizer-Free）连续表示生成架构，减少量化损失并提升自然度与保真度。",
-        "features": [
-          "多语种自然语音生成",
-          "创意声线设计（Voice Design）",
-          "高拟真零样本克隆"
-        ],
-        "highlights": [
-          "4.5 万+ 星标、Apache-2.0 许可，是当前热度最高的开源高质量 TTS 之一"
-        ],
-        "limitations": [
-          "模型体量大于 82M 级轻量方案，需 GPU 支撑流畅实时对话"
-        ],
-        "comparison": "与 IndexTTS v2.5、CosyVoice 并列为 Colab 高音质中文 TTS 必测三强。",
-        "researched_at": "2026-12-29"
-      }
-    },
-    {
-      "id": "spark-tts",
-      "name": "Spark-TTS",
-      "summary": "基于单一 LLM 架构的高效开源语音合成与克隆推理框架（Apache-2.0）。",
-      "category": "voice",
-      "subcategory": null,
-      "tags": [
-        "开源",
-        "tts",
-        "声音克隆",
-        "apache-2.0"
-      ],
-      "source_url": "https://github.com/SparkAudio/Spark-TTS",
-      "preview_url": null,
-      "post_url": null,
-      "author": "SparkAudio",
-      "models": [
-        "Spark-TTS"
-      ],
-      "first_seen": "2026-12-29",
-      "origin": "user-request",
-      "stars": 10962,
-      "notes": "2026-12-29 查询 GitHub API：10962 星、1149 fork，语言 Python，许可 Apache-2.0，最新推送 2025-04-09，最新 release -。",
-      "analysis": {
-        "depth": "light",
-        "core_tech": "Python + PyTorch，Apache-2.0 许可。",
-        "method": "简化传统声学解码链路，基于双向量化编码与 LLM 统一生成。",
-        "features": [
-          "零样本克隆与声线属性控制",
-          "Apache-2.0 开源许可"
-        ],
-        "highlights": [
-          "架构简洁清晰，研究与微调门槛低"
-        ],
-        "limitations": [
-          "仓库最新推送停留于 2025-04，活跃度不及 VoxCPM/F5-TTS/CosyVoice"
-        ],
-        "comparison": "可作为 LLM 驱动 TTS 架构对比参考。",
-        "researched_at": "2026-12-29"
-      }
-    },
-    {
-      "id": "chattts",
-      "name": "ChatTTS",
-      "summary": "面向日常对话场景优化的生成式语音模型：自然支持笑声、停顿等口语韵律（AGPL-3.0）。",
-      "category": "voice",
-      "subcategory": null,
-      "tags": [
-        "开源",
-        "tts",
-        "中文",
-        "对话",
-        "agpl-3.0"
-      ],
-      "source_url": "https://github.com/2noise/ChatTTS",
-      "preview_url": "https://2noise.com",
-      "post_url": null,
-      "author": "2noise",
-      "models": [
-        "ChatTTS"
-      ],
-      "first_seen": "2026-12-29",
-      "origin": "user-request",
-      "stars": 40229,
-      "notes": "2026-12-29 查询 GitHub API：40229 星、4255 fork，语言 Python，许可 AGPL-3.0，最新推送 2026-04-10，最新 release v0.2.5 (2026-04-10)。",
-      "analysis": {
-        "depth": "light",
-        "core_tech": "Python + PyTorch，AGPL-3.0 许可。",
-        "method": "专为口语对话韵律训练，支持细粒度笑声、停顿与口语化语气控制。",
-        "features": [
-          "日常对话感与口语停顿非常自然",
-          "中英文兼顾，4 万+ 星标生态丰富"
-        ],
-        "highlights": [
-          "在模拟真人聊天副语言（笑、停顿）方面很有代表性"
-        ],
-        "limitations": [
-          "AGPL-3.0 对闭源商业产品不友好；推理稳定性与可控性有时弱于新版 IndexTTS/VoxCPM"
-        ],
-        "comparison": "对话风语音合成标杆，但新项目选型需重点评估协议与更新频率。",
-        "researched_at": "2026-12-29"
-      }
-    },
-    {
-      "id": "kittentts",
-      "name": "KittenTTS",
-      "summary": "KittenML 开源的新兴前沿轻量 TTS & ASR 方案（Apache-2.0，1.7 万+ 星标）。",
-      "category": "voice",
-      "subcategory": null,
-      "tags": [
-        "开源",
-        "tts",
         "asr",
-        "轻量",
-        "apache-2.0"
-      ],
-      "source_url": "https://github.com/KittenML/KittenTTS",
-      "preview_url": null,
-      "post_url": null,
-      "author": "KittenML",
-      "models": [
-        "KittenTTS"
-      ],
-      "first_seen": "2026-12-29",
-      "origin": "user-request",
-      "stars": 17348,
-      "notes": "2026-12-29 查询 GitHub API：17348 星、1101 fork，语言 Python，许可 Apache-2.0，最新推送 2026-12-14，最新 release 0.8.1 (2026-02-24)。",
-      "analysis": {
-        "depth": "light",
-        "core_tech": "Python，Apache-2.0 许可；聚焦轻量化与低算力端侧前沿 TTS/ASR。",
-        "method": "主打极简接入与低资源占用的端侧语音合成/识别工具包。",
-        "features": [
-          "Apache-2.0 友好许可",
-          "2026-12 仍保持活跃更新",
-          "1.7 万+ 星标的高关注度新星"
-        ],
-        "highlights": [
-          "非常值得和 Kokoro-82M 在 Colab 上同台实测延迟、显存与音质"
-        ],
-        "limitations": [
-          "本次为 light 级元数据收录，具体模型体积与中文效果待实际跑分核验"
-        ],
-        "comparison": "低算力 TTS 必测黑马：建议与 Kokoro-82M、Piper 正面对比。",
-        "researched_at": "2026-12-29"
-      }
-    },
-    {
-      "id": "edge-tts",
-      "name": "edge-tts（云端对照基准）",
-      "summary": "免 API Key 调用微软 Edge 在线神经语音的 Python/CLI 工具（注意：非本地离线，仅作云端音质/延迟对照）。",
-      "category": "voice",
-      "subcategory": null,
-      "tags": [
-        "开源",
-        "tts",
-        "云端对照",
-        "中英",
-        "cli"
-      ],
-      "source_url": "https://github.com/rany2/edge-tts",
-      "preview_url": "https://pypi.org/project/edge-tts/",
-      "post_url": null,
-      "author": "rany2",
-      "models": [
-        "Microsoft Edge Neural TTS (cloud)"
-      ],
-      "first_seen": "2026-12-29",
-      "origin": "user-request",
-      "stars": 13013,
-      "notes": "2026-12-29 查询 GitHub API：13013 星、1296 fork，语言 Python，许可 NOASSERTION，最新推送 2026-12-27，最新 release 7.4.3 (2026-12-26)。",
-      "analysis": {
-        "depth": "light",
-        "core_tech": "Python CLI/库；依赖公网访问微软 Edge 在线服务（非端侧离线部署）。",
-        "method": "封装微软 Edge 朗读接口输出 MP3 与 SRT 字幕，零本地算力消耗。",
-        "features": [
-          "零算力零显卡成本",
-          "中英神经音色成熟稳定",
-          "支持导出 SRT 字幕"
-        ],
-        "highlights": [
-          "适合作为单机本地 TTS 评测时的免费云端音质/延迟参考线"
-        ],
-        "limitations": [
-          "并非真正本地离线方案，存在联网延迟、隐私、限流及服务条款变动风险，不宜作为核心离线底座"
-        ],
-        "comparison": "与所有单机 TTS 的本质区别在于它走云端；只建议做开发原型与音质基准对照。",
-        "researched_at": "2026-12-29"
-      }
-    },
-    {
-      "id": "silero-vad",
-      "name": "Silero VAD",
-      "summary": "企业级轻量语音活动检测（VAD）模型：极低算力毫秒级切分人声，支持 ONNX 与单机 CPU。",
-      "category": "voice",
-      "subcategory": null,
-      "tags": [
-        "开源",
-        "vad",
-        "轻量",
-        "onnx",
-        "cpu",
-        "mit"
-      ],
-      "source_url": "https://github.com/snakers4/silero-vad",
-      "preview_url": null,
-      "post_url": null,
-      "author": "Silero",
-      "models": [
-        "Silero VAD v6.3"
-      ],
-      "first_seen": "2026-12-29",
-      "origin": "user-request",
-      "stars": 11016,
-      "notes": "2026-12-29 查询 GitHub API：11016 星、950 fork，语言 Python，许可 MIT，最新推送 2026-11-26，最新 release v6.3 (2026-11-23)。",
-      "analysis": {
-        "depth": "light",
-        "core_tech": "Python / ONNX / PyTorch，MIT 许可；体积仅数 MB，单核 CPU 毫秒级运行。",
-        "method": "预训练轻量神经网络 VAD，实时输出每帧语音概率以驱动 ASR 触发、端点检测与打断（barge-in）。",
-        "features": [
-          "极低内存与 CPU 占用",
-          "支持 ONNX/C++/Rust/sherpa-onnx 跨平台嵌入",
-          "2026-11-23 发布 v6.3"
-        ],
-        "highlights": [
-          "实时 AI 助手流水线最稳妥、最通用的默认 VAD 组件"
-        ],
-        "limitations": [
-          "仅做语音能量/存在性检测，不做语义级话轮结束（Turn-taking）判断，复杂插嘴场景可搭配 Smart-Turn"
-        ],
-        "comparison": "与 TEN-VAD 正面对比误触率与延迟；常与 Smart-Turn 组合用于实时打断。",
-        "researched_at": "2026-12-29"
-      }
-    },
-    {
-      "id": "ten-vad",
-      "name": "TEN-VAD",
-      "summary": "TEN 开源的高性能超低延迟轻量 C/ONNX 语音活动检测器（VAD）。",
-      "category": "voice",
-      "subcategory": null,
-      "tags": [
-        "开源",
-        "vad",
-        "c",
-        "onnx",
         "低延迟",
-        "轻量"
+        "端侧",
+        "c++",
+        "语音agent"
       ],
-      "source_url": "https://github.com/TEN-framework/ten-vad",
-      "preview_url": "https://huggingface.co/TEN-framework/ten-vad",
+      "source_url": "https://github.com/moonshine-ai/moonshine",
+      "preview_url": "https://moonshine.ai",
       "post_url": null,
-      "author": "TEN-framework",
+      "author": "Moonshine AI",
       "models": [
-        "TEN-VAD v1.0"
+        "Moonshine"
       ],
       "first_seen": "2026-12-29",
       "origin": "user-request",
-      "stars": 2344,
-      "notes": "2026-12-29 查询 GitHub API：2344 星、187 fork，语言 C，许可 NOASSERTION，最新推送 2026-12-07，最新 release v1.0-ONNX (2025-07-11)。",
+      "stars": 11791,
+      "notes": "2026-12-29 查询 GitHub API：11791 星、684 fork，语言 C++，许可 NOASSERTION，最新推送 2026-11-10，最新 release v0.1.6 (2026-11-06)。",
       "analysis": {
         "depth": "light",
-        "core_tech": "C + ONNX，仓库 license 显示 NOASSERTION（商用前请核查）。",
-        "method": "面向实时对话 Agent 优化的轻量低延迟语音端点检测模型。",
+        "core_tech": "C++ / ONNX / Python，仓库 license 显示 NOASSERTION（接入前请核对最新协议文本）。",
+        "method": "针对短语音对话优化的可变长度编码架构，避免 Whisper 固定 30 秒补齐带来的无效算力开销。",
         "features": [
-          "C/ONNX 原生部署，极低延迟",
-          "轻量级体积适合嵌入式与桌面端",
-          "2026-12-07 仍在活跃更新"
+          "极低延迟端侧语音转文字",
+          "扩展覆盖意图识别与轻量 TTS",
+          "适合无 GPU 或低算力端侧设备"
         ],
         "highlights": [
-          "实时性面向全双工对话优化，是 Silero VAD 之外最重要的轻量备选"
+          "专为语音对话 Turn 设计的变长输入思路非常贴合实时 AI 助手"
         ],
         "limitations": [
-          "社区生态广度暂不如 Silero VAD，需核对许可证细则"
+          "英文生态最强，中文表现与生态不如 SenseVoice/Paraformer 成熟"
         ],
-        "comparison": "与 Silero VAD 一起纳入实时助手语音链路延迟/误触发对比。",
+        "comparison": "纯英文极低延迟端侧场景重点对比对象；中英混说场景需与 SenseVoice 实测对比。",
         "researched_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "phonic-1-语音演示",
+      "name": "Phonic-1 语音演示",
+      "summary": "SwiftUI iOS 语音对话小应用示例，适合参考语音模型接入。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "语音",
+        "ios",
+        "demo"
+      ],
+      "source_url": "https://github.com/amosgyamfi/agent_built_swiftui_apps",
+      "preview_url": "https://phonic.ai/blog/phonic-1",
+      "post_url": "https://x.com/amos_gyamfi/status/2118825762765648022",
+      "author": "amosgyamfi",
+      "models": [
+        "Phonic-1"
+      ],
+      "first_seen": "2026-11-05",
+      "origin": "daily-digest",
+      "stars": 65,
+      "notes": "增量刷新 2026-12-23：★65，最近推送 2026-10-22",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "源码仓库是作者的 SwiftUI 演示合集（GeminiSTTLLMTTS、ClassifyDetectSegment 两个工程）；Phonic-1 是 Phonic 公司的语音模型（官方博客）。",
+        "method": "仓库中的语音示例是 Gemini 的 STT、LLM、TTS 级联；与 Phonic-1 的具体对应关系未查到。",
+        "features": [
+          "iOS 语音对话 SwiftUI 示例"
+        ],
+        "highlights": [
+          "可以参考移动端语音接入写法"
+        ],
+        "limitations": [
+          "源码与 Phonic-1 的关联度未核实，仓库未声明许可证",
+          "Phonic-1 的模型细节未深入研究"
+        ],
+        "comparison": "和 cicada-知了、hy-simulmt 相比，这只是演示级别。和 argument-cat 都是移动端语音小样例。",
+        "researched_at": "2026-12-23"
       }
     },
     {
@@ -27809,45 +28021,188 @@
       }
     },
     {
-      "id": "smart-turn",
-      "name": "Smart-Turn (Pipecat)",
-      "summary": "开源语义级话轮检测（Turn-taking）模型：判断用户是短暂思考停顿还是真的说完了。",
+      "id": "piper",
+      "name": "Piper (OHF-Voice/piper1-gpl)",
+      "summary": "极速本地神经 TTS 引擎：纯 C++ / ONNX Runtime，在树莓派和普通 CPU 上即可超实时离线合成。",
       "category": "voice",
       "subcategory": null,
       "tags": [
         "开源",
-        "turn-taking",
-        "vad",
-        "全双工",
-        "打断",
-        "bsd-2-clause"
+        "tts",
+        "轻量",
+        "c++",
+        "onnx",
+        "cpu",
+        "gpl-3.0"
       ],
-      "source_url": "https://github.com/pipecat-ai/smart-turn",
+      "source_url": "https://github.com/OHF-Voice/piper1-gpl",
       "preview_url": null,
       "post_url": null,
-      "author": "Daily / pipecat-ai",
+      "author": "Open Home Foundation",
       "models": [
-        "Smart-Turn"
+        "Piper VITS voices"
       ],
       "first_seen": "2026-12-29",
       "origin": "user-request",
-      "stars": 1745,
-      "notes": "2026-12-29 查询 GitHub API：1745 星、118 fork，语言 Python，许可 BSD-2-Clause，最新推送 2026-11-09，最新 release -。",
+      "stars": 6786,
+      "notes": "2026-12-29 查询 GitHub API：6786 星、733 fork，语言 C++，许可 GPL-3.0，最新推送 2026-12-28，最新 release v1.9.2 (2026-12-15)。",
       "analysis": {
         "depth": "light",
-        "core_tech": "Python / ONNX，BSD-2-Clause 许可。",
-        "method": "结合声学/语义特征判断用户停顿是否为话轮结束（End-of-Turn），降低 AI 助手过早抢话或反应迟钝的问题。",
+        "core_tech": "C++ + ONNX Runtime，GPL-3.0 许可（注意传染性限制）。",
+        "method": "面向低功耗硬件优化的轻量 VITS 声学模型 + ONNX 推理管道。",
         "features": [
-          "弥补传统能量/VAD 无法区分停顿思考和说完话的短板",
-          "可直接挂载进 Pipecat 与自定义语音管线"
+          "极低延迟纯 CPU 本地运行",
+          "丰富预训练多语种音色",
+          "Home Assistant 等本地智能家居生态事实标准"
         ],
         "highlights": [
-          "显著提升实时语音助手自然对话体感的轻量关键组件"
+          "活跃维护中（2026-12-15 发 v1.9.2），在 CPU/边缘盒子上几乎无敌快"
         ],
         "limitations": [
-          "跨语种（尤其纯中文口语）准确率建议在本地实测验证"
+          "GPL-3.0 协议对闭源商用不友好；音色自然度与韵律表现弱于 Kokoro/VoxCPM/IndexTTS"
         ],
-        "comparison": "与 Silero VAD / TEN-VAD 互补：VAD 管有没有人声，Smart-Turn 管对方说完没。",
+        "comparison": "纯本地超低算力极限延迟基线；需注意 GPL-3.0 合规要求。",
+        "researched_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "sensevoice",
+      "name": "SenseVoice (QwenAudio)",
+      "summary": "开源低延迟多语种语音理解模型：支持中/粤/英/日/韩 ASR、语种识别、情绪识别与音频事件检测。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "asr",
+        "中文",
+        "粤语",
+        "情绪识别",
+        "低延迟",
+        "mit"
+      ],
+      "source_url": "https://github.com/QwenAudio/SenseVoice",
+      "preview_url": "https://huggingface.co/spaces/FunAudioLLM/SenseVoice",
+      "post_url": null,
+      "author": "QwenAudio / FunAudioLLM",
+      "models": [
+        "SenseVoiceSmall"
+      ],
+      "first_seen": "2026-12-29",
+      "origin": "user-request",
+      "stars": 10016,
+      "notes": "2026-12-29 查询 GitHub API：10016 星、879 fork，语言 C，许可 MIT，最新推送 2026-12-28，最新 release v2026.12.27 (2026-12-27)。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "C/Python，MIT 许可；SenseVoiceSmall 非自回归架构，支持 ONNX/sherpa-onnx 端侧部署。",
+        "method": "通过非自回归并行解码同时输出转录文本、语种、情绪标签与掌声/笑声等音频事件。",
+        "features": [
+          "支持中、粤、英、日、韩多语种识别",
+          "同步输出语种 ID、情绪与音频事件",
+          "可接入 sherpa-onnx 做单机低延迟 CPU/端侧推理"
+        ],
+        "highlights": [
+          "中文与粤语表现突出，且自带情绪/事件标签非常适合实时 AI 助手",
+          "仓库已迁至 QwenAudio/SenseVoice 并持续发版（v2026.12.27）"
+        ],
+        "limitations": [
+          "更偏短语音/实时交互场景，超长音频通常需配合 VAD 切段使用"
+        ],
+        "comparison": "与 whisper.cpp 相比，中文/粤语推理速度与副语言标签（情绪/事件）优势明显；适合作为实时助手首选 ASR 候选。",
+        "researched_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "shipvoice",
+      "name": "ShipVoice",
+      "summary": "围绕 LiveKit 语音 Agent 的开源工具包：把来电隔离、说话人区分、记忆、知识库、向量库和业务插件做成可选组件，并可把通话接到 Cloudflare 或 Daily 的 SFU。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "mit",
+        "语音",
+        "livekit",
+        "voice-agent",
+        "python"
+      ],
+      "source_url": "https://github.com/shipvoicekit/shipvoice",
+      "preview_url": "https://docs.shipvoice.dev",
+      "post_url": "https://x.com/mahimaica/status/2136670868042326197",
+      "author": "mahimaica / shipvoicekit",
+      "models": [
+        "LiveKit"
+      ],
+      "first_seen": "2026-12-26",
+      "origin": "daily-digest",
+      "stars": 17,
+      "notes": "2026-12-27（上海）查询 GitHub：17 星，MIT，Python。原帖是作者的长文“Voice AI Infrastructure”，约 119 赞，文中给出该仓库。文档站返回 200。仓库建于 2026-12-18。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "MIT，Python 包，按 extra 安装。集成 LiveKit Agents，以及 Silero、Deepgram、Mem0、Zep、多家向量库和业务插件。源码含 src、integrations、examples、skills 和文档。",
+        "method": "不替换用户自己的语音 Agent，而是把各团队反复重写的外围能力拆成可选模块。音频进入模型前可做隔离和端点检测；通话媒体可以不走 LiveKit 自己的 SFU。记忆、检索和订票、短信等动作按需接入。",
+        "features": [
+          "来电语音隔离、语音活动检测和说话人区分",
+          "按来电者调整说话方式，并在多次通话间保留记忆",
+          "从文档和多种向量库检索知识",
+          "把 Agent 接到 Cloudflare 或 Daily 的 SFU",
+          "用插件处理预约、短信、邮件和 CRM"
+        ],
+        "highlights": [
+          "按 extra 安装，不必引入全部集成",
+          "作者长文从一次 SFU 适配写到线上通话中断，偏工程经验而不是模型发布",
+          "文档站可访问"
+        ],
+        "limitations": [
+          "语音隔离依赖 LiveKit Cloud，不能和 Any SFU 一起用",
+          "17 星，仍是较新的集成工具包，不是新的语音模型",
+          "大量能力来自 LiveKit 和第三方服务，本身不是独立推理栈",
+          "未实际部署通话验证"
+        ],
+        "comparison": "和库内 hermes-voice 都涉及语音 Agent。ShipVoice 是 LiveKit 周边的工程组件包；它不提供新的语音模型。和 freefall 等实时电脑操作项目不同，它处理的是电话语音链路，而不是屏幕操作。",
+        "researched_at": "2026-12-27"
+      }
+    },
+    {
+      "id": "silero-vad",
+      "name": "Silero VAD",
+      "summary": "企业级轻量语音活动检测（VAD）模型：极低算力毫秒级切分人声，支持 ONNX 与单机 CPU。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "vad",
+        "轻量",
+        "onnx",
+        "cpu",
+        "mit"
+      ],
+      "source_url": "https://github.com/snakers4/silero-vad",
+      "preview_url": null,
+      "post_url": null,
+      "author": "Silero",
+      "models": [
+        "Silero VAD v6.3"
+      ],
+      "first_seen": "2026-12-29",
+      "origin": "user-request",
+      "stars": 11016,
+      "notes": "2026-12-29 查询 GitHub API：11016 星、950 fork，语言 Python，许可 MIT，最新推送 2026-11-26，最新 release v6.3 (2026-11-23)。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "Python / ONNX / PyTorch，MIT 许可；体积仅数 MB，单核 CPU 毫秒级运行。",
+        "method": "预训练轻量神经网络 VAD，实时输出每帧语音概率以驱动 ASR 触发、端点检测与打断（barge-in）。",
+        "features": [
+          "极低内存与 CPU 占用",
+          "支持 ONNX/C++/Rust/sherpa-onnx 跨平台嵌入",
+          "2026-11-23 发布 v6.3"
+        ],
+        "highlights": [
+          "实时 AI 助手流水线最稳妥、最通用的默认 VAD 组件"
+        ],
+        "limitations": [
+          "仅做语音能量/存在性检测，不做语义级话轮结束（Turn-taking）判断，复杂插嘴场景可搭配 Smart-Turn"
+        ],
+        "comparison": "与 TEN-VAD 正面对比误触率与延迟；常与 Smart-Turn 组合用于实时打断。",
         "researched_at": "2026-12-29"
       }
     },
@@ -27918,108 +28273,503 @@
       }
     },
     {
-      "id": "mundus-dev",
-      "name": "Mundus Dev",
-      "summary": "Speridlabs 开源的消费级单卡 3D 大世界模型：从文本、1–4 张照片或 360° 全景图本地生成可探索 3D Gaussian Splatting 场景（.sog/.ply），支持直接导入 Unreal 5.9、Unity 与 Blender 5.3。",
-      "category": "game",
+      "id": "smart-turn",
+      "name": "Smart-Turn (Pipecat)",
+      "summary": "开源语义级话轮检测（Turn-taking）模型：判断用户是短暂思考停顿还是真的说完了。",
+      "category": "voice",
       "subcategory": null,
       "tags": [
         "开源",
-        "3d-world-model",
-        "3dgs",
-        "gaussian-splatting",
-        "blender",
-        "unity",
-        "unreal",
-        "3d生成",
-        "消费级gpu"
+        "turn-taking",
+        "vad",
+        "全双工",
+        "打断",
+        "bsd-2-clause"
       ],
-      "source_url": "https://github.com/speridlabs/mundus-dev",
-      "preview_url": "https://huggingface.co/spaces/speridlabs/mundus-dev",
-      "post_url": "https://x.com/speridlabs/status/2137957621554364627",
-      "author": "Speridlabs (@speridlabs)",
+      "source_url": "https://github.com/pipecat-ai/smart-turn",
+      "preview_url": null,
+      "post_url": null,
+      "author": "Daily / pipecat-ai",
       "models": [
-        "Mundus Dev",
-        "iris-360"
+        "Smart-Turn"
       ],
-      "first_seen": "2026-12-30",
-      "origin": "bookmark",
-      "stars": 116,
-      "notes": "2026-12-30 核查 GitHub API（speridlabs/mundus-dev，116 星、11 fork、Python、自定义 Mundus Dev Open Weights License Agreement、最新推送 2026-12-29）与 Hugging Face（speridlabs/mundus-dev，73 likes）及研究页 https://speridlabs.com/research/mundus。另有商业平台闭源架构版 Mundus Pro（https://app.speridlabs.com/）。",
+      "first_seen": "2026-12-29",
+      "origin": "user-request",
+      "stars": 1745,
+      "notes": "2026-12-29 查询 GitHub API：1745 星、118 fork，语言 Python，许可 BSD-2-Clause，最新推送 2026-11-09，最新 release -。",
       "analysis": {
-        "depth": "full",
-        "core_tech": "两阶段 3D 世界生成管线：iris-360 全景模型 + mundus-dev 3D Gaussian Splatting 世界模型，输出 .sog（压缩 Web 格式）与 .ply（引擎导入格式）。",
-        "method": "支持纯文本（本地 GPU 自动扩写提示词，可设 enhance=False 关闭）、1–4 张不同机位照片、照片+文本、或 2:1 等距柱状投影全景图（宽≥2048px）作为输入；先由 iris-360 生成 360° 全景，再由 mundus-dev 重建或补全显式 3DGS 场景。提供 fast（仅生成起点可见区域，约 1 分钟/RTX 4090，首次下载 20 GB）与 dev（同时生成遮挡隐藏区域以支持漫游，11–15 分钟/RTX 4090，首次下载 64 GB）两个变体，且支持把 fast 的全景结果交给 dev 续扩。",
+        "depth": "light",
+        "core_tech": "Python / ONNX，BSD-2-Clause 许可。",
+        "method": "结合声学/语义特征判断用户停顿是否为话轮结束（End-of-Turn），降低 AI 助手过早抢话或反应迟钝的问题。",
         "features": [
-          "直连主流 3D 引擎：导出 world.ply（50–190 MB）可直接导入 Blender 5.3（免插件）、Unreal Engine 5.9（Gaussian Splat 实验插件）、Unity（UnityGaussianSplatting）；导出 world.sog（8–27 MB）可用 SuperSplat 或 three.js（Spark）网页嵌入",
-          "支持 Blender 灰模（blockout）结合不同提示词批量生成多风格 3D 世界，适配游戏关卡概念与环境原型",
-          "多输入形态统一管线（文生 3D、1–4 图多视角补全、图+文控景、自带全景图时跳过 iris-360 下载）",
-          "提供官方 Hugging Face Spaces 在线免费试玩 fast 变体与简洁 Python API（MundusPipeline）"
+          "弥补传统能量/VAD 无法区分停顿思考和说完话的短板",
+          "可直接挂载进 Pipecat 与自定义语音管线"
         ],
         "highlights": [
-          "单张 24 GB 消费级显卡（RTX 4090）即可本地完整跑通，RTX 5090 上 fast 变体不到 1 分钟、dev 变体 6–14 分钟（官方自测 2–5 场景，不含首次加载权重）",
-          "开源协议对中小团队友好：年营收低于 500 万美元且在自有硬件运行生成时，可免费商用其输出的 3D 资产且无需署名或分成",
-          "明确给出坐标系约定（+X 右、+Y 下、+Z 前，1 单位约 1 米，90° 垂直视场角），方便接入自定义渲染器"
+          "显著提升实时语音助手自然对话体感的轻量关键组件"
         ],
         "limitations": [
-          "漫游半径受限：官方注明多数 dev 场景仅在距起点 0.5–1.5 米内保持完整，超出范围会出现空洞与拉伸伪影",
-          "仅生成静态视觉外观：不含碰撞体（需手动加地板/墙体碰撞）、无动态水体/烟雾/人物，且隐藏区域属生成脑补不可用于真实空间测绘",
-          "硬件与系统门槛偏高：需 Linux x86-64、24 GB NVIDIA GPU（驱动 ≥580）、gcc；dev 变体建议 64 GB 系统内存（32 GB 约慢 1.5 倍）且独占显存",
-          "非 OSI 标准开源协议：营收 ≥500 万美元、托管为第三方 API/服务、或将模型嵌入商业产品分发均须另购商业许可，且禁止用于训练竞品模型"
+          "跨语种（尤其纯中文口语）准确率建议在本地实测验证"
         ],
-        "comparison": "相比视频扩散类世界模型（仅输出 2D 像素流、难以进管线），Mundus Dev 直接落地可导入 Blender 5.3 / UE 5.9 / Unity 的显式 3DGS 资产，更贴近游戏场景原型与灰模风格化工作流；但有效移动范围（0.5–1.5 m）与静态无碰撞特性意味着目前定位仍是局部场景/背景原型，而非大地图可玩关卡。",
-        "researched_at": "2026-12-30"
+        "comparison": "与 Silero VAD / TEN-VAD 互补：VAD 管有没有人声，Smart-Turn 管对方说完没。",
+        "researched_at": "2026-12-29"
       }
     },
     {
-      "id": "beating-neural-nets",
-      "name": "Beating Neural Nets with Code · Heuristic Learning（翁家翌）",
-      "summary": "OpenAI 研究工程师翁家翌（Jiayi Weng）提出的“启发式学习（Heuristic Learning）”研究与可复现代码库：让 Coding Agent 直接在仿真/评测反馈中搜索极简代码策略而非训练神经网络，含 365 字节机器人灵巧手转笔、ImageNet 66.0% 无神经网络分类器等实验。",
-      "category": "insights",
+      "id": "spark-tts",
+      "name": "Spark-TTS",
+      "summary": "基于单一 LLM 架构的高效开源语音合成与克隆推理框架（Apache-2.0）。",
+      "category": "voice",
       "subcategory": null,
       "tags": [
         "开源",
-        "观点与洞察",
-        "heuristic-learning",
-        "coding-agent",
-        "robotics",
-        "具身智能",
-        "代码搜索"
+        "tts",
+        "声音克隆",
+        "apache-2.0"
       ],
-      "source_url": "https://github.com/Trinkle23897/beating-neural-nets",
-      "preview_url": "https://trinkle23897.github.io/beating-neural-nets",
-      "post_url": "https://x.com/MaxForAI/status/2138030020224487852",
-      "author": "Jiayi Weng (@Trinkle23897) / 转发解读 @MaxForAI",
+      "source_url": "https://github.com/SparkAudio/Spark-TTS",
+      "preview_url": null,
+      "post_url": null,
+      "author": "SparkAudio",
       "models": [
-        "GPT-6.3 Astra"
+        "Spark-TTS"
       ],
-      "first_seen": "2026-12-30",
-      "origin": "bookmark",
-      "stars": 320,
-      "notes": "2026-12-30 核查 GitHub API（Trinkle23897/beating-neural-nets，320 星、22 fork、无显式 LICENSE、最新推送 2026-12-29）与对照项目 unitreerobotics/unitree_dex5s_pen_spin（95 星、BSD-3-Clause）。注：转发推文称“实体机器人跑通”，但核查原项目与独立复测（CellCog 2026-12-29）确认 365 字节转笔目前仅在宇树 Dex5S 物理仿真器中验证，尚未在真机实测。",
+      "first_seen": "2026-12-29",
+      "origin": "user-request",
+      "stars": 10962,
+      "notes": "2026-12-29 查询 GitHub API：10962 星、1149 fork，语言 Python，许可 Apache-2.0，最新推送 2025-04-09，最新 release -。",
       "analysis": {
-        "depth": "full",
-        "core_tech": "Heuristic Learning（启发式学习）：用前沿 Coding Agent（GPT-6.3 Astra）在闭环仿真/评测环境中反复编写、观察、改写纯代码策略，运行时完全脱离大模型与神经网络权重。",
-        "method": "以宇树 Dex5S 灵巧手转笔为例（unitree/365b.py）：屏蔽人类动作示范与外部奖励函数，仅提供物理仿真器与任务规则，让 Coding Agent 自主观察轨迹并迭代出 365 字节 Python 程序（176 个字符编码 8 组 22 关节手势）；落笔瞬间按高度与朝向选定起始相位，随后每 120 ms 开环循环切换手势（0.96 s/轮）。同理在 Atari 57、MuJoCo 11、ImageNet、19×19 围棋与 CIFAR-100 上由 Agent 直接搜索 C++/Python 代码策略。",
+        "depth": "light",
+        "core_tech": "Python + PyTorch，Apache-2.0 许可。",
+        "method": "简化传统声学解码链路，基于双向量化编码与 LLM 统一生成。",
         "features": [
-          "核心范式洞察：把大模型当“离线算法与代码搜索器”，把生成出的极简程序当“条件反射 / 智能缓存（cache）”，推理期零神经网络开销",
-          "涵盖 7 组完整可复现实验与存档结果：Atari 57、MuJoCo 11、宇树灵巧手 365B 转笔、ImageNet 无神经网络分类、4 项视觉任务（分类/单样本/分割/深度）、19×19 围棋、CIFAR-100",
-          "公开了生成 ImageNet 与围棋策略所使用的 Prompt、Skill 与任务说明，以及 verify.py 一键核验脚本",
-          "展示“在线快速修代码”式泛化设想：笔杆加粗 10% 时，读取 8 秒旧轨迹重算关节角并改写代码仅需 1.3 秒，成功率从 84.9% 回升至 90.1%"
+          "零样本克隆与声线属性控制",
+          "Apache-2.0 开源许可"
         ],
         "highlights": [
-          "365 字节 Python 代码在 1,024 次随机落笔仿真测试中达 89.2% 成功率（913/1024，60 秒不落且净转 ≥10 圈）；第三方独立复测（CellCog 128 次）复现 87%",
-          "同一套启发式学习范式下，无神经网络纯代码分类器在 ImageNet 达到 66.0% Top-1（作者自报超过 TorchVision AlexNet）；19×19 围棋让 Agent 写程序胜率 75%，远高于直接下棋的 18.75%",
-          "引发具身智能路线核心讨论：当 Coding Agent 足够强时，大量重复性控制与感知任务是否应从“训练端到端 NN”转向“按需搜索/缓存可执行代码”"
+          "架构简洁清晰，研究与微调门槛低"
         ],
         "limitations": [
-          "Sim-to-Real 鸿沟尚未跨越：365 字节转笔目前仅在仿真器验证（宇树原版 SuperMimic 网络已展示真机）；开环定时节拍在第三方抗扰测试中，摩擦力下降 30%→40% 时成功率断崖下跌（114/128→64/128），无法感知打滑并闭环纠偏",
-          "与宇树原版 6.9% 的对比并非同等任务口径（宇树策略学的是手持起转模仿人类动作，翁家翌代码学的是空中接笔任意方式旋转），作者本人也在注释中说明了口径差异",
-          "365 字节仅计入运行时控制程序，不含背后搜索试错所消耗的 GPT-6.3 Astra 算力与高保真仿真器成本；无高质量可验证仿真/测试环境时该方法难以成立",
-          "仓库未附显式开源许可证（license: null），且部分结果数据使用 Git LFS 托管"
+          "仓库最新推送停留于 2025-04，活跃度不及 VoxCPM/F5-TTS/CosyVoice"
         ],
-        "comparison": "与传统端到端具身大模型/强化学习（需海量人类遥操作示范或长周期 GPU 训权重）形成鲜明对照：启发式学习把算力前置到“代码搜索”，换取运行时极致轻量与可解释修改，但在强随机扰动、需要高频率闭环视觉/触觉反馈的真实物理环境中，开环代码仍需与闭环感知或学习策略结合。",
-        "researched_at": "2026-12-30"
+        "comparison": "可作为 LLM 驱动 TTS 架构对比参考。",
+        "researched_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "ten-vad",
+      "name": "TEN-VAD",
+      "summary": "TEN 开源的高性能超低延迟轻量 C/ONNX 语音活动检测器（VAD）。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "vad",
+        "c",
+        "onnx",
+        "低延迟",
+        "轻量"
+      ],
+      "source_url": "https://github.com/TEN-framework/ten-vad",
+      "preview_url": "https://huggingface.co/TEN-framework/ten-vad",
+      "post_url": null,
+      "author": "TEN-framework",
+      "models": [
+        "TEN-VAD v1.0"
+      ],
+      "first_seen": "2026-12-29",
+      "origin": "user-request",
+      "stars": 2344,
+      "notes": "2026-12-29 查询 GitHub API：2344 星、187 fork，语言 C，许可 NOASSERTION，最新推送 2026-12-07，最新 release v1.0-ONNX (2025-07-11)。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "C + ONNX，仓库 license 显示 NOASSERTION（商用前请核查）。",
+        "method": "面向实时对话 Agent 优化的轻量低延迟语音端点检测模型。",
+        "features": [
+          "C/ONNX 原生部署，极低延迟",
+          "轻量级体积适合嵌入式与桌面端",
+          "2026-12-07 仍在活跃更新"
+        ],
+        "highlights": [
+          "实时性面向全双工对话优化，是 Silero VAD 之外最重要的轻量备选"
+        ],
+        "limitations": [
+          "社区生态广度暂不如 Silero VAD，需核对许可证细则"
+        ],
+        "comparison": "与 Silero VAD 一起纳入实时助手语音链路延迟/误触发对比。",
+        "researched_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "insight-taalas-hc1-hardwired-silicon",
+      "name": "Taalas HC1：将大模型权重直接固化进晶体管的推理芯片洞察",
+      "summary": "前 AMD GPU 架构师团队将 Llama 3.1 8B 权重直接硬连线到台积电 6nm 芯片金属层/晶体管中，单用户推理速度达 17,000 tokens/秒。",
+      "category": "insights",
+      "subcategory": null,
+      "tags": [
+        "观点",
+        "架构拆解",
+        "ASIC",
+        "推理硬件",
+        "内存墙",
+        "端边推理"
+      ],
+      "source_url": null,
+      "preview_url": "https://taalas.com/products/",
+      "post_url": "https://taalas.com/the-path-to-ubiquitous-ai/",
+      "author": "Taalas（Ljubisa Bajic 等）",
+      "models": [
+        "Llama 3.1 8B"
+      ],
+      "first_seen": "2026-02-22",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "2026-12-28 微信收藏历史回溯收录（原收藏公众号文章日期 2026-02-22），已核验 Taalas 官方产品页与公告文章及 NYU Shanghai RITS 报道。无开源仓库，归入 insights（观点与洞察）分类。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "放弃通用 GPU 的「内存读取-计算」冯·诺依曼瓶颈，采用 hardwired silicon 方案将模型权重直接蚀刻固化在 TSMC 6nm（N6）芯片晶体管上，在单晶体管内完成 4-bit 存储与乘法。",
+        "method": "HC1 芯片面积 815 mm²、530 亿晶体管，单卡功耗约 200W；双路 x86 服务器可装载 10 张 HC1，总功耗约 2,500W 且无需液冷。通过可配置上下文窗口与 LoRA 适配器保留一定微调灵活性。",
+        "features": [
+          "官方宣称 Llama 3.1 8B 单用户输出达 17,000 tokens/秒（对比 H200 约 230 tokens/秒）",
+          "官方宣称较 Cerebras 单用户吞吐快 10 倍、制造成本低 20 倍、功耗低 10 倍",
+          "风冷 2,500W 10 卡整机方案，大幅降低部署门槛",
+          "支持可配置上下文长度与 LoRA 低秩微调"
+        ],
+        "highlights": [
+          "为 AI 推理「内存墙」提供了与通用 GPU / 晶圆级芯片截然不同的极简物理路径",
+          "展示了专用固化芯片在实时交互、长文档瞬时生成等超低延迟场景的量级优势"
+        ],
+        "limitations": [
+          "单芯片强绑定单一基座模型（如 Llama 3.1 8B），模型快速迭代时存在沉没成本风险",
+          "性能与能效对比数据主要来自厂商官方披露，需持续观察大规模独立第三方评测"
+        ],
+        "comparison": "相对于追求通用可编程性的 GPU（H200/B200）和大规模 SRAM 方案（Cerebras），Taalas HC1 押注「模型定型后的极致专用化」，在成本、功耗与单用户极速响应上形成错位竞争。",
+        "researched_at": "2026-12-28"
+      }
+    },
+    {
+      "id": "voxcpm",
+      "name": "VoxCPM (VoxCPM2)",
+      "summary": "OpenBMB 开源的无分词器（Tokenizer-Free）多语种 TTS（2.0.3）：高拟真克隆与创意声线设计。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "tts",
+        "中文",
+        "声音克隆",
+        "多语种",
+        "apache-2.0"
+      ],
+      "source_url": "https://github.com/OpenBMB/VoxCPM",
+      "preview_url": "https://voxcpm.com",
+      "post_url": null,
+      "author": "OpenBMB",
+      "models": [
+        "VoxCPM2"
+      ],
+      "first_seen": "2026-12-29",
+      "origin": "user-request",
+      "stars": 45168,
+      "notes": "2026-12-29 查询 GitHub API：45168 星、5149 fork，语言 Python，许可 Apache-2.0，最新推送 2026-11-09，最新 release 2.0.3 (2026-05-11)。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "Python + PyTorch，Apache-2.0 许可。",
+        "method": "无离散音频分词器（Tokenizer-Free）连续表示生成架构，减少量化损失并提升自然度与保真度。",
+        "features": [
+          "多语种自然语音生成",
+          "创意声线设计（Voice Design）",
+          "高拟真零样本克隆"
+        ],
+        "highlights": [
+          "4.5 万+ 星标、Apache-2.0 许可，是当前热度最高的开源高质量 TTS 之一"
+        ],
+        "limitations": [
+          "模型体量大于 82M 级轻量方案，需 GPU 支撑流畅实时对话"
+        ],
+        "comparison": "与 IndexTTS v2.5、CosyVoice 并列为 Colab 高音质中文 TTS 必测三强。",
+        "researched_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "voxt-dictation",
+      "name": "Voxt Dictation（SGLang 博客）",
+      "summary": "SGLang 团队披露 Voxt 语音听写加速方案：将 speculative decoding 引入 ASR。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "语音",
+        "asr",
+        "推理",
+        "博客"
+      ],
+      "source_url": "https://sglang.io/blog/voxt-dictation",
+      "preview_url": null,
+      "post_url": "https://x.com/GenAI_is_real/status/2133542173712842764",
+      "author": "GenAI_is_real",
+      "models": [],
+      "first_seen": "2026-12-18",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "作者明确说明商用输入法本体不开源，但部分核心加速技术已在 SGLang 开源。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "ASR 上的 speculative decoding 投机解码加速技术。",
+        "method": "通过小模型草稿+主模型验证降低语音转文字的首字与整句延迟。",
+        "features": [
+          "低延迟语音听写原理拆解",
+          "ASR 投机解码开源技术参考"
+        ],
+        "highlights": [
+          "对自研语音输入法（低延迟本地/云端 ASR）极具参考价值"
+        ],
+        "limitations": [
+          "Voxt 产品本身闭源，仅为技术博客分享"
+        ],
+        "comparison": "和 fishaudio/realtime1-mini-thinker（端到端全双工语音模型）属于不同层级的语音优化。",
+        "researched_at": "2026-12-19"
+      }
+    },
+    {
+      "id": "yogurt",
+      "name": "Yogurt（FrigadeHQ）",
+      "summary": "开源免费的本地 AI 会议纪要应用（Granola 替代）：不往会议里加机器人，直接录麦克风和系统声音，转写、总结和问答全部在本机完成。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "本地模型",
+        "会议纪要",
+        "whisper",
+        "llama.cpp",
+        "mcp",
+        "隐私"
+      ],
+      "source_url": "https://github.com/FrigadeHQ/yogurt",
+      "preview_url": "https://yogurt.so",
+      "post_url": "https://x.com/benou_irl/status/2121966471379087670",
+      "author": "Frigade",
+      "models": [
+        "Whisper large-v3-turbo（whisper.cpp）",
+        "Apple SpeechAnalyzer",
+        "Gemma 4、gpt-oss 等本地开放权重模型"
+      ],
+      "first_seen": "2026-11-15",
+      "origin": "daily-digest",
+      "stars": 1655,
+      "notes": "星标 1655（2026-11-16 查询），仓库创建于 2026-11-10。首次需下载约 5GB 起、最高 14GB 以上模型（官方 FAQ）。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "TypeScript pnpm 单仓（app/、packages/、catalog/、site/），桌面应用支持 macOS 14.4+（Apple Silicon）、Windows 10 x64、Ubuntu 22.04 AppImage，至少 8GB 内存；转写用 whisper.cpp（Mac 上叠加 Apple SpeechAnalyzer 实时字），总结与问答用 llama.cpp 跑本地开放权重模型；内置只读本地 MCP 服务器。MIT。",
+        "method": "通过检测哪个应用在用麦克风（浏览器会议看标签页标题或日历事件）提示录音，录下麦克风与系统音频而不加入会议机器人；本地转写后用本地模型生成纪要，问答链接回原始片段；MCP 访问默认关闭，开启后走 0600 权限的 socket 或随机命名管道，只读。",
+        "features": [
+          "实时转写与会后总结，支持 99 种语言的多语模式",
+          "Mac 上读取 Zoom/Teams/Meet 的发言人名",
+          "跨会议带出处问答、文件夹与全文搜索、Markdown 导出",
+          "本地只读 MCP，让你的助手应用读取纪要"
+        ],
+        "highlights": [
+          "完全离线可用，无需账号，MIT",
+          "按机器性能自动挑选能跑好的模型",
+          "MCP 访问的安全设计写得很细（socket 权限、命名管道）"
+        ],
+        "limitations": [
+          "模型下载大（约 5–14GB+），低配机器体验受限",
+          "发言人识别和日历只在 Mac 上可用",
+          "不进会议意味着需要你自己告知对方正在录音"
+        ],
+        "comparison": "与库内 cicada-知了（会议纪要 + 同声传译客户端）定位最接近：Yogurt 强调全本地模型和 MCP 接入，知了侧重实时同传和多平台；与 smitline（让 Agent 自己进会议打电话）方向相反，Yogurt 只做人类会议的本地记录。",
+        "researched_at": "2026-11-16"
+      }
+    },
+    {
+      "id": "atlas-tts",
+      "name": "atlas-tts",
+      "summary": "超极速纯英文单音色 CPU 神经 TTS（945,296 参数、总包 8 MB、零运行时依赖）：用 Blood 语言 + 少量 C 矩阵乘法从零构建，每时间片预测 135 个音高/音色参数并由数学声码器合成 24 kHz 流式语音。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "tts",
+        "端侧",
+        "cpu",
+        "轻量",
+        "流式",
+        "英文",
+        "血语言",
+        "blood",
+        "apache-2.0"
+      ],
+      "source_url": "https://huggingface.co/devpatel19/atlas-tts",
+      "preview_url": null,
+      "post_url": null,
+      "author": "devpatel19",
+      "models": [
+        "atlas-tts",
+        "tiny-voca-english"
+      ],
+      "first_seen": "2026-12-31",
+      "origin": "user-request",
+      "stars": 7,
+      "notes": "2026-12-31 核查 Hugging Face API（devpatel19/atlas-tts，创建于 2026-12-30、更新于 2026-12-30/31、7 likes、pipeline_tag: text-to-speech、Apache-2.0）。stars 字段记录 HF likes。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Blood 语言 + 少量 C 矩阵乘法从零实现，945,296 参数，总包 8 MB，零运行时依赖，24 kHz 单声道支持流式合成。",
+        "method": "采用“轻量神经网络预测声学参数 + 数学声码器合成”而非直接生成波形：每个时间片预测 135 个音高/音色参数后交由解析/数学声码器合成 24 kHz 音频。权重由 tiny-voca-english（4.54M）在 411,468 句 Gutenberg / Wikipedia 文本上蒸馏得到，全程无真人录音。",
+        "features": [
+          "极致轻量化：945,296 参数、总包仅 8 MB、零运行时外部依赖，支持流式 24 kHz 单声道输出",
+          "极速 CPU 吞吐：无需 GPU 或 ONNX/Python 运行时即可在消费级及服务器 CPU 上跑出千倍级实时率",
+          "蒸馏自 tiny-voca-english（4.54M），训练语料为 411,468 句 Gutenberg / Wikipedia，规避真人录音版权风险",
+          "Apache-2.0 宽松开源协议"
+        ],
+        "highlights": [
+          "M5 Pro 单核 2,923× RT（关闭矩阵单元 1,842× RT），18 核并发 6.7 秒读完 53 小时《战争与和平》",
+          "AMD EPYC 7B12 单核 752× RT，首包延迟 1.70 ms（对比 Pingo 0.44 ms）",
+          "DNSMOS 3.93，5 条短句测试 WER 4.1%（误差多为数字读法）"
+        ],
+        "limitations": [
+          "仅支持英文单音色，无音色克隆、无多说话人、无情绪控制",
+          "自然度略逊于中量级方案：DNSMOS 3.93 低于 mesm-tts（4.06–4.09）与 Kokoro（4.23）",
+          "平台支持有限：当前仅支持 Apple Silicon（macOS 15+）和 x86-64 Linux（AVX2），暂不支持 Windows、Intel Mac 或 ARM Linux"
+        ],
+        "comparison": "定位与 Kokoro / mesm-tts 等自然度优先方案不同：atlas-tts 以极致体量（8 MB）与千倍实时率 CPU 吞吐为核心卖点，适合纯英文播报、批量离线合成或超低算力嵌入式/实时助手预览；若对英文自然度或中文支持有要求，仍需结合 Kokoro 或中文端侧方案（如 mili-tts）。",
+        "researched_at": "2026-12-31"
+      }
+    },
+    {
+      "id": "chibi-tts",
+      "name": "chibi-tts（含 chibi-yomi）",
+      "summary": "仅 3.1 MB、纯浏览器离线运行的超轻量日语 24 kHz TTS（用 tiny-voca 架构蒸馏 Irodori-TTS），体积仅为 irodori-cpu 的 1/170，配套轻量日语读音/重音模块 chibi-yomi。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "tts",
+        "语音合成",
+        "浏览器",
+        "蒸馏",
+        "python",
+        "apache-2.0"
+      ],
+      "source_url": "https://github.com/simulacra-inc/chibi-tts",
+      "preview_url": "https://nyosegawa.com/posts/chibi-tts-and-chibi-yomi/",
+      "post_url": "https://x.com/izutorishima/status/2134508086052401354",
+      "author": "gyakuse / izutorishima",
+      "models": [
+        "Irodori-TTS",
+        "tiny-voca"
+      ],
+      "first_seen": "2026-12-20",
+      "origin": "bookmark",
+      "stars": 112,
+      "notes": "星标查询于 2026-12-20（4 forks，Apache-2.0）；配套日语读音与音高重音（g2p）仓库 simulacra-inc/chibi-yomi（24★，Apache-2.0）。@izutorishima 评价其虽然原则上偏爱词典式 g2p，但将词典式 g2p 蒸馏压缩到极致（3.1 MB 纯浏览器运行）且保持音质令人服气。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "基于 tiny-voca 轻量架构对 Irodori-TTS 进行知识蒸馏（Python / ONNX Web，Apache-2.0），输出 24 kHz 日语语音；前端由蒸馏版 chibi-yomi 预测读音与高低音重音。",
+        "method": "用大型高质量日语 TTS（Irodori-TTS）做教师模型蒸馏到约 3.1 MB 超小网络，并同步压缩日语 g2p 模块，实现浏览器端免后端极速合成。",
+        "features": [
+          "约 3.1 MB 极致体积，可直接嵌入网页浏览器离线合成 24 kHz 音频",
+          "配套 chibi-yomi 处理日语汉字读音与音高重音（pitch accent）",
+          "博客文章内嵌即点即用交互试听 Demo"
+        ],
+        "highlights": [
+          "体积仅为作者此前 irodori-cpu 的 1/170，却在社区实听中获得高音质评价",
+          "Apache-2.0 开源，为端侧/浏览器多语种极小 TTS 提供了完整蒸馏范式"
+        ],
+        "limitations": [
+          "仅专注日语单语种，音色多样性与表现力上限弱于教师模型 Irodori-TTS",
+          "神经蒸馏版 g2p 面对生僻词、新造词时不如持续更新的完整词典灵活"
+        ],
+        "comparison": "处于 `tiny-voca`（4.5M/18MB 英语端侧）与 `Irodori-TTS`（高质量 Flow Matching 日语大模型）的交汇点，专攻浏览器极小体积日语语音。",
+        "researched_at": "2026-12-20"
+      }
+    },
+    {
+      "id": "edge-tts",
+      "name": "edge-tts（云端对照基准）",
+      "summary": "免 API Key 调用微软 Edge 在线神经语音的 Python/CLI 工具（注意：非本地离线，仅作云端音质/延迟对照）。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "tts",
+        "云端对照",
+        "中英",
+        "cli"
+      ],
+      "source_url": "https://github.com/rany2/edge-tts",
+      "preview_url": "https://pypi.org/project/edge-tts/",
+      "post_url": null,
+      "author": "rany2",
+      "models": [
+        "Microsoft Edge Neural TTS (cloud)"
+      ],
+      "first_seen": "2026-12-29",
+      "origin": "user-request",
+      "stars": 13013,
+      "notes": "2026-12-29 查询 GitHub API：13013 星、1296 fork，语言 Python，许可 NOASSERTION，最新推送 2026-12-27，最新 release 7.4.3 (2026-12-26)。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "Python CLI/库；依赖公网访问微软 Edge 在线服务（非端侧离线部署）。",
+        "method": "封装微软 Edge 朗读接口输出 MP3 与 SRT 字幕，零本地算力消耗。",
+        "features": [
+          "零算力零显卡成本",
+          "中英神经音色成熟稳定",
+          "支持导出 SRT 字幕"
+        ],
+        "highlights": [
+          "适合作为单机本地 TTS 评测时的免费云端音质/延迟参考线"
+        ],
+        "limitations": [
+          "并非真正本地离线方案，存在联网延迟、隐私、限流及服务条款变动风险，不宜作为核心离线底座"
+        ],
+        "comparison": "与所有单机 TTS 的本质区别在于它走云端；只建议做开发原型与音质基准对照。",
+        "researched_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "faster-whisper",
+      "name": "faster-whisper",
+      "summary": "基于 CTranslate2 的 Whisper 加速推理库：支持 FP16/INT8 量化，适合单卡 GPU 或 CPU 批处理与实时转写。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "asr",
+        "whisper",
+        "ctranslate2",
+        "int8",
+        "python",
+        "mit"
+      ],
+      "source_url": "https://github.com/SYSTRAN/faster-whisper",
+      "preview_url": null,
+      "post_url": null,
+      "author": "SYSTRAN",
+      "models": [
+        "Whisper (含 large-v3 / turbo)"
+      ],
+      "first_seen": "2026-12-29",
+      "origin": "user-request",
+      "stars": 27909,
+      "notes": "2026-12-29 查询 GitHub API：27909 星、2486 fork，语言 Python，许可 MIT，最新推送 2026-12-21，最新 release v1.2.1 (2025-10-31)。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "Python + CTranslate2，MIT 许可；支持 CUDA FP16/INT8 与 CPU INT8。",
+        "method": "将 Hugging Face Whisper 权重转换至 CTranslate2 引擎，通过算子融合与低比特量化显著减少显存占用与推理耗时。",
+        "features": [
+          "支持 INT8/FP16 量化，单卡 T4/消费级 GPU 即可流畅运行",
+          "可配合内置 Silero VAD 过滤静音减少幻觉",
+          "广泛被语音助手与会议纪要应用作为后端"
+        ],
+        "highlights": [
+          "Python 生态下 Colab/Linux GPU 测试 Whisper 最省心的基准实现"
+        ],
+        "limitations": [
+          "不支持 Apple Silicon Metal 原生加速（Mac 端推荐 whisper.cpp 或 mlx-whisper）"
+        ],
+        "comparison": "Colab T4 / Linux GPU 基准首选 faster-whisper；Mac-Studio 本机首选 whisper.cpp 或 mlx。",
+        "researched_at": "2026-12-29"
       }
     },
     {
@@ -28082,60 +28832,6 @@
       }
     },
     {
-      "id": "atlas-tts",
-      "name": "atlas-tts",
-      "summary": "超极速纯英文单音色 CPU 神经 TTS（945,296 参数、总包 8 MB、零运行时依赖）：用 Blood 语言 + 少量 C 矩阵乘法从零构建，每时间片预测 135 个音高/音色参数并由数学声码器合成 24 kHz 流式语音。",
-      "category": "voice",
-      "subcategory": null,
-      "tags": [
-        "开源",
-        "tts",
-        "端侧",
-        "cpu",
-        "轻量",
-        "流式",
-        "英文",
-        "血语言",
-        "blood",
-        "apache-2.0"
-      ],
-      "source_url": "https://huggingface.co/devpatel19/atlas-tts",
-      "preview_url": null,
-      "post_url": null,
-      "author": "devpatel19",
-      "models": [
-        "atlas-tts",
-        "tiny-voca-english"
-      ],
-      "first_seen": "2026-12-31",
-      "origin": "user-request",
-      "stars": 7,
-      "notes": "2026-12-31 核查 Hugging Face API（devpatel19/atlas-tts，创建于 2026-12-30、更新于 2026-12-30/31、7 likes、pipeline_tag: text-to-speech、Apache-2.0）。stars 字段记录 HF likes。",
-      "analysis": {
-        "depth": "full",
-        "core_tech": "Blood 语言 + 少量 C 矩阵乘法从零实现，945,296 参数，总包 8 MB，零运行时依赖，24 kHz 单声道支持流式合成。",
-        "method": "采用“轻量神经网络预测声学参数 + 数学声码器合成”而非直接生成波形：每个时间片预测 135 个音高/音色参数后交由解析/数学声码器合成 24 kHz 音频。权重由 tiny-voca-english（4.54M）在 411,468 句 Gutenberg / Wikipedia 文本上蒸馏得到，全程无真人录音。",
-        "features": [
-          "极致轻量化：945,296 参数、总包仅 8 MB、零运行时外部依赖，支持流式 24 kHz 单声道输出",
-          "极速 CPU 吞吐：无需 GPU 或 ONNX/Python 运行时即可在消费级及服务器 CPU 上跑出千倍级实时率",
-          "蒸馏自 tiny-voca-english（4.54M），训练语料为 411,468 句 Gutenberg / Wikipedia，规避真人录音版权风险",
-          "Apache-2.0 宽松开源协议"
-        ],
-        "highlights": [
-          "M5 Pro 单核 2,923× RT（关闭矩阵单元 1,842× RT），18 核并发 6.7 秒读完 53 小时《战争与和平》",
-          "AMD EPYC 7B12 单核 752× RT，首包延迟 1.70 ms（对比 Pingo 0.44 ms）",
-          "DNSMOS 3.93，5 条短句测试 WER 4.1%（误差多为数字读法）"
-        ],
-        "limitations": [
-          "仅支持英文单音色，无音色克隆、无多说话人、无情绪控制",
-          "自然度略逊于中量级方案：DNSMOS 3.93 低于 mesm-tts（4.06–4.09）与 Kokoro（4.23）",
-          "平台支持有限：当前仅支持 Apple Silicon（macOS 15+）和 x86-64 Linux（AVX2），暂不支持 Windows、Intel Mac 或 ARM Linux"
-        ],
-        "comparison": "定位与 Kokoro / mesm-tts 等自然度优先方案不同：atlas-tts 以极致体量（8 MB）与千倍实时率 CPU 吞吐为核心卖点，适合纯英文播报、批量离线合成或超低算力嵌入式/实时助手预览；若对英文自然度或中文支持有要求，仍需结合 Kokoro 或中文端侧方案（如 mili-tts）。",
-        "researched_at": "2026-12-31"
-      }
-    },
-    {
       "id": "mili-tts",
       "name": "mili-tts",
       "summary": "纯中文极小端侧 Rust + GGUF 神经 TTS（零 C/ONNX 依赖，Apache-2.0）：Mac-Studio M1 Ultra 实测 Q8_0 模型共 7.7 MiB、二进制 3.7 MiB、加载 2.53–7.30 ms、负载下 >9.7× RT（官方空载 27.9–29.5× RT）。",
@@ -28190,350 +28886,188 @@
       }
     },
     {
-      "id": "sand3d",
-      "name": "Sand3D (Sandflow)",
-      "summary": "法国团队 Sandflow 开源的面向 LLM 的 3D 专用 Python DSL 与 10 万级 3D-as-code 数据集（★3,231，Apache-2.0）：支持 GLB/URDF/USDA/IFC 导出，官方称比原生 Blender Python 省 2–6× token。",
-      "category": "game",
+      "id": "sherpa-onnx",
+      "name": "sherpa-onnx",
+      "summary": "基于 Next-gen Kaldi 与 ONNX Runtime 的跨平台离线语音引擎：零 Python 依赖覆盖 STT、TTS、VAD、声纹与语音增强。",
+      "category": "voice",
       "subcategory": null,
       "tags": [
         "开源",
-        "3d",
-        "3d建模",
-        "dsl",
-        "python",
-        "llm",
-        "3d-as-code",
-        "glb",
-        "urdf",
-        "usda",
-        "ifc",
-        "blender",
-        "数据集",
+        "asr",
+        "tts",
+        "vad",
+        "onnx",
+        "c++",
+        "跨平台",
         "apache-2.0"
       ],
-      "source_url": "https://github.com/Sandflow-ai/sand3d",
-      "preview_url": "https://sandflow.ai/sand3d/",
+      "source_url": "https://github.com/k2-fsa/sherpa-onnx",
+      "preview_url": "https://k2-fsa.github.io/sherpa/onnx/index.html",
       "post_url": null,
-      "author": "Sandflow-ai（法国）",
-      "models": [],
-      "first_seen": "2026-12-31",
+      "author": "k2-fsa",
+      "models": [
+        "SenseVoice",
+        "Paraformer",
+        "Whisper",
+        "Kokoro",
+        "Piper",
+        "Silero VAD"
+      ],
+      "first_seen": "2026-12-29",
       "origin": "user-request",
-      "stars": 3231,
-      "notes": "2026-12-31 自原版 macOS 微信 KingBright 自聊历史挖掘并核查 GitHub API（Sandflow-ai/sand3d，3,231 星、335 fork、Apache-2.0、创建于 2026-11-03、最新推送 2026-12-18）。发布页：https://sandflow.ai/press/3d-as-code-dataset/ 。同组织已收录项目：dust-sandflow（llm-tools）。",
+      "stars": 16955,
+      "notes": "2026-12-29 查询 GitHub API：16955 星、2091 fork，语言 C++，许可 Apache-2.0，最新推送 2026-12-28，最新 release asr-models-rknn (2026-12-28)。",
       "analysis": {
-        "depth": "full",
-        "core_tech": "面向 LLM 的 3D 专用 Python DSL（Sand3D）+ 10 万级 3D-as-code 数据集，Apache-2.0 协议。",
-        "method": "用语义紧凑、确定性高的高层 Python 原语替代冗长易错的原生 Blender Python（bpy）API，使 LLM 能以更少 token 稳定编写可运行、可编辑的程序化 3D 建模脚本，并统一导出为多行业通用格式（GLB / URDF / USDA / IFC）。",
+        "depth": "light",
+        "core_tech": "C++ + ONNX Runtime，Apache-2.0 许可；支持 Linux/macOS/Windows/Android/iOS/WebAssembly 与 RKNN 等 NPU。",
+        "method": "把主流开源语音模型统一转换为 ONNX 计算图并提供多语言绑定（C/C++/Python/Rust/Go/Swift/Kotlin），实现真正单机离线运行。",
         "features": [
-          "多格式统一导出：覆盖游戏/Web（GLB）、机器人仿真（URDF）、影视与工业管线（USDA/OpenUSD）、建筑 BIM（IFC）",
-          "官方配套 10 万级 3D-as-code 数据集（https://sandflow.ai/press/3d-as-code-dataset/），可用于微调或评测 LLM 3D 代码生成能力",
-          "官方称相比原生 Blender Python 可节省 2–6× token，降低长脚本生成幻觉与语法报错",
-          "Apache-2.0 宽松开源协议，社区认可度高（3,231 星、335 fork）"
+          "统一托管流式/非流式 ASR、TTS、VAD、说话人分离与语音增强",
+          "支持 RKNN/CoreML/CPU/CUDA 等多种端侧后端",
+          "零 Python 运行时依赖，易于嵌入桌面与移动 App"
         ],
         "highlights": [
-          "精准切中“LLM 程序化 3D 资产生成”痛点：把 bpy 庞大的上下文状态机封装为简洁可组合的 DSL",
-          "同时打通游戏资产（GLB/USDA）与具身仿真资产（URDF），契合程序化 3D 生产管线与机器人仿真需求",
-          "附带 10 万级开源代码化 3D 数据集，稀缺性较高"
+          "单机/端侧实时 AI 助手部署兼容性最强",
+          "几乎每日迭代，持续适配最新开源 ASR/TTS 模型"
         ],
         "limitations": [
-          "“省 2–6× token”为官方自报指标，实际复杂场景的几何保真度与材质/骨骼绑定覆盖率需在具体管线中验证",
-          "面向结构化/硬表面与参数化建模场景更优，复杂有机角色雕刻、精细 UV 与物理布料模拟仍需配合专业 DCC 或专项工具"
+          "需自行挑选并下载对应模型权重与配置参数，调优门槛略高于开箱即用 SDK"
         ],
-        "comparison": "归入 `game` 分类，与 Blender MCP / bpy Agent 路线形成互补：后者直接操纵完整 DCC 功能面但 token 开销大、状态易错；Sand3D 通过定制 DSL + 10 万级数据集把 3D 建模变成更适合 LLM 的“代码资产”，在 GLB/URDF/USDA 批量生成与可复现版本控制上更具工程优势。",
-        "researched_at": "2026-12-31"
+        "comparison": "如果要在 Mac/PC/手机/嵌入式上统一落地 SenseVoice + Kokoro/Piper + Silero VAD，sherpa-onnx 是最稳的底座。",
+        "researched_at": "2026-12-29"
       }
     },
     {
-      "id": "insight-lecun-platonic-jepa",
-      "name": "LeCun & Balestriero：用 JEPA 证明并改进柏拉图表征假说（arXiv:2610.39302）",
-      "summary": "Randall Balestriero 与 Yann LeCun 提出并证明“柏拉图表征定理”：在 Good Views 条件下，不同模态独立训练的 JEPA 仅差一个旋转变换即可对齐；109M 文本 JEPA 在跨模态对齐（WIT-1024）上以 0.184 超过 Qwen2.5-72B（0.154），样本效率约为 next-token prediction 的 42 倍。",
+      "id": "tiny-voca",
+      "name": "tiny-voca",
+      "summary": "从零训练的 4.5M 参数（18 MB）双音色英语 TTS 模型，含波形生成器，4 核 CPU 推理达 70 倍实时，支持 PyTorch、ONNX Runtime 与浏览器 Web 运行。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "tts",
+        "语音合成",
+        "端侧",
+        "onnx",
+        "python",
+        "apache-2.0"
+      ],
+      "source_url": "https://github.com/n4ze3m/tiny-voca",
+      "preview_url": "https://tiny-voca.n4ze3m.com",
+      "post_url": "https://x.com/izutorishima/status/2134508086052401354",
+      "author": "n4ze3m",
+      "models": [],
+      "first_seen": "2026-12-20",
+      "origin": "bookmark",
+      "stars": 1051,
+      "notes": "星标查询于 2026-12-20（124 forks，最近推送 2026-12-20，Apache-2.0）。代码、权重、训练配方与数据集全开源；社区已衍生德语版 marselnenaj/tiny-voca-de（157★，270x CPU 实时）、ESP32-S3 单片机移植 ngxson/tiny-voca-esp32s3（16★）与日语蒸馏版 chibi-tts。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "4,537,291 参数（约 18 MB，含波形生成器）端到端轻量声学模型（Python / ONNX Runtime / ONNX Runtime Web，Apache-2.0）。",
+        "method": "从零全开源训练配方，内置美式英语男女双音色（F2/M2，24 kHz），无需 GPU 即可在 CPU、浏览器甚至嵌入式设备上高速合成。",
+        "features": [
+          "18 MB 完整模型含 vocoder，4 核 CPU 约 70× 实时",
+          "跨 PyTorch / ONNX Runtime / ONNX Runtime Web 一致运行",
+          "代码、权重、训练脚本与数据集全部开源"
+        ],
+        "highlights": [
+          "短时间拿下 1,051★ 并催生德语、日语（chibi-tts）与 ESP32-S3 移植，验证了极小参数 TTS 架构的通用性"
+        ],
+        "limitations": [
+          "原版仅含 2 个美式英语固定音色，不支持零样本克隆或复杂情感控制"
+        ],
+        "comparison": "相比重型 Flow Matching / LLM TTS，tiny-voca 主打极致体积、零 GPU 成本与端侧/嵌入式可移植性。",
+        "researched_at": "2026-12-20"
+      }
+    },
+    {
+      "id": "whisper-cpp",
+      "name": "whisper.cpp",
+      "summary": "OpenAI Whisper 的纯 C/C++ 高性能移植版：零依赖单机运行，支持 Apple Silicon Metal/CoreML 与量化。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "asr",
+        "whisper",
+        "c++",
+        "metal",
+        "量化",
+        "mit"
+      ],
+      "source_url": "https://github.com/ggml-org/whisper.cpp",
+      "preview_url": null,
+      "post_url": null,
+      "author": "ggml-org",
+      "models": [
+        "Whisper (tiny/base/small/medium/large-v3-turbo)"
+      ],
+      "first_seen": "2026-12-29",
+      "origin": "user-request",
+      "stars": 56546,
+      "notes": "2026-12-29 查询 GitHub API：56546 星、6478 fork，语言 C++，许可 MIT，最新推送 2026-12-11，最新 release v1.9.6 (2026-11-23)。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "C/C++（ggml），MIT 许可；支持 Apple Silicon Metal/Accelerate、CoreML、CUDA、Vulkan 与量化权重。",
+        "method": "使用 ggml 张量库与整型量化在纯 C/C++ 环境下完成 Whisper 编码器-解码器推理，免除 Python/PyTorch 依赖。",
+        "features": [
+          "支持 tiny 到 large-v3-turbo 全系列及 Q4/Q5/Q8 量化",
+          "Mac Apple Silicon 可直走 Metal/CoreML 加速",
+          "内置流式麦克风示例与 HTTP Server 模式"
+        ],
+        "highlights": [
+          "社区最成熟、部署门槛最低的跨平台离线 ASR 方案",
+          "5.6 万+ 星标，生态绑定极其丰富"
+        ],
+        "limitations": [
+          "自回归架构在短句实时首字延迟（TTFA）和中文准确率上通常逊于非自回归 SenseVoice/Paraformer"
+        ],
+        "comparison": "多语种通用性与生态成熟度第一；Mac-Studio 本地实时转写建议直接测 large-v3-turbo 量化版 vs SenseVoice。",
+        "researched_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "insight-chrisdemeke-verifiable-evals",
+      "name": "没有可衡量标准时，让前沿模型互评是徒劳的（ChrisDemeke）",
+      "summary": "用“证明给我看（Show me）”的可验证结果替代主观模型互评：声称有漏洞就给可复现的失败回归测试，声称有性能问题就给双实现基准测试数据。",
       "category": "insights",
       "subcategory": null,
       "tags": [
-        "观点与洞察",
-        "jepa",
-        "表征学习",
-        "多模态",
-        "scaling-law",
-        "lecun",
-        "论文"
-      ],
-      "source_url": "https://arxiv.org/abs/2610.39302",
-      "preview_url": "https://arxiv.org/pdf/2610.39302v1",
-      "post_url": null,
-      "author": "Randall Balestriero, Yann LeCun",
-      "models": [
-        "Text JEPA (109M)",
-        "DINOv2",
-        "CLIP",
-        "Qwen2.5-72B"
-      ],
-      "first_seen": "2026-12-31",
-      "origin": "user-request",
-      "stars": null,
-      "notes": "2026-12-31 自原版 macOS 微信 KingBright 自聊历史挖掘并核查 arXiv API（2610.39302v1，2026-10-29 发布，cs.AI / cs.CV / stat.ML）。WIT-1024 对齐数值（0.184 vs 0.154）来自微信摘录，论文摘要确认 42× 样本效率、109M 超过至多 72B LLM 与 CLIP 文本编码器、COCO CIDEr 0.838 与 ImageNet-100 top-5 64% vs ≤56%。",
-      "analysis": {
-        "depth": "full",
-        "core_tech": "柏拉图表征定理（Platonic Representation Theorem）与 Joint-Embedding Predictive Architectures（JEPA）正样本视角理论（Good Views vs Bad Views）。",
-        "method": "将柏拉图表征假说（PRH）从经验猜想推进为可证明定理：当各模态独立训练的 JEPA 使用同一场景的两次观测（good views）作为正样本对时，其学到的表征仅差一个正交/旋转变换即可对齐。论文同时证明 next-token prediction 本质上是一种采用 bad views（同一文档片段）的 JEPA，从理论上解释了纯语言模型为何必须依赖极大参数规模才能勉强对齐视觉表征。",
-        "features": [
-          "给出跨模态表征对齐的数学定理与对齐 scaling law（论文称可在种子噪声范围内预测未见训练）",
-          "从 14.5 万条 caption 到 9.4 亿张网络图像文本的系统性实证验证",
-          "展示仅用一个旋转变换即可将独立训练的编码器组合为图像描述模型（COCO CIDEr 0.838）",
-          "在无配对（pair-free）基准上无需成对数据即可实现跨模态零样本分类（ImageNet-100 top-5 64% vs 8B 以下 LLM 最高 56%）"
-        ],
-        "highlights": [
-          "样本效率：相同语料下，Good Views JEPA 达到同等跨模态对齐度所需的训练样本量比 next-token prediction 少 42 倍",
-          "参数效率：109M 文本 JEPA 与 DINOv2 / CLIP 图像编码器的对齐度超过所有被评测的 LLM（最高 72B）以及 CLIP 文本编码器（WIT-1024 上 0.184 vs Qwen2.5-72B 0.154）",
-          "核心观点：决定多模态统一表征的关键杠杆是“正样本视角设计（positive views）”，而非单纯堆砌规模"
-        ],
-        "limitations": [
-          "研究聚焦于表征对齐与判别/检索/轻量映射能力，不等同于已全面替代大模型在复杂推理、长文本生成与工具调用上的通用能力",
-          "WIT-1024 精确小数（0.184 vs 0.154）未在 arXiv 摘要文本中直接列出，已标注来自微信摘录，引用时可回查论文正文表格"
-        ],
-        "comparison": "对多模态与世界模型路线具有重要启发性：与“盲目扩大 next-token 自回归规模”相比，JEPA + Good Views 提供了以小搏大、可理论预测对齐效率的替代路径，也为小参数端侧多模态/感知模型设计提供了强有力支撑。",
-        "researched_at": "2026-12-31"
-      }
-    },
-    {
-      "id": "phonedive-minicpm",
-      "name": "PhoneDive (MiniCPM-o 5.5)",
-      "summary": "Karthik 基于 OpenBMB 全模态模型 MiniCPM-o 5.5 在 DGX Spark 上实现的实时全双工手机操控 Agent，支持同时看、听、说并边思考边行动。",
-      "category": "agent-eng",
-      "subcategory": "phone-computer-use",
-      "tags": [
-        "开源模型",
-        "phone-use",
-        "skydive",
-        "全双工",
-        "omni",
-        "minicpm",
-        "dgx-spark",
-        "本地部署"
-      ],
-      "source_url": "https://github.com/OpenBMB/MiniCPM",
-      "preview_url": null,
-      "post_url": "https://x.com/karthikdanii/status/2138331246921171312",
-      "author": "Karthik (@karthikdanii)",
-      "models": [
-        "MiniCPM-o 5.5"
-      ],
-      "first_seen": "2026-12-31",
-      "origin": "bookmark",
-      "stars": 12317,
-      "notes": "2026-12-31 书签收录。推文展示基于 OpenBMB/MiniCPM（12,317 星、861 fork、Apache-2.0）最新 Omni 模型 MiniCPM-o 5.5 在 DGX Spark 上运行的 PhoneDive 演示；stars 字段记录上游模型仓库 OpenBMB/MiniCPM。另 GitHub 存在其他同名社区实现（tamtom/phonedive 69 星、hl-yang96/PhoneDive 7 星）。",
-      "analysis": {
-        "depth": "light",
-        "core_tech": "OpenBMB MiniCPM-o 5.5 全模态（视觉+语音+实时交互）模型 + DGX Spark 本地高速推理 + 手机端操作执行链路。",
-        "method": "将端侧全双工 Omni 模型（同时输入屏幕画面与用户语音，边思考边输出语音与操作指令）部署在本地 DGX Spark 上，实现类似 OpenAI Skydive 的低延迟语音+视觉手机操控体验。",
-        "features": [
-          "全双工交互：同时看屏幕、听语音、说话反馈并执行手机操作",
-          "基于开源端侧 Omni 模型 MiniCPM-o 5.5，无需依赖云端闭源实时 API",
-          "利用 DGX Spark 本地高带宽算力实现高速响应"
-        ],
-        "highlights": [
-          "验证了开源端侧 Omni 模型直接驱动 Skydive 风格全双工 Phone Use 的可行路径",
-          "与纯云端 Gemini Live / OpenAI Realtime 方案相比，具备本地隐私与零调用费优势"
-        ],
-        "limitations": [
-          "推文仅附上游模型仓库 OpenBMB/MiniCPM 链接，暂未公开 PhoneDive 本体的独立开源代码仓库",
-          "演示硬件为 DGX Spark，在普通消费级桌面或手机端侧的实测延迟与操控成功率尚待验证"
-        ],
-        "comparison": "属于 Skydive / DeskDive / OpenDive 家族向移动端与开源 Omni 模型延伸的新样本：相比 OpenDive（macOS + 专用小模型）和 DeskDive（跨平台 Rust HUD + 任意模型），PhoneDive 聚焦手机操控并直接采用 MiniCPM-o 5.5 全模态单模型闭环。",
-        "researched_at": "2026-12-31"
-      }
-    },
-    {
-      "id": "woodxbt-browser-3d-games",
-      "name": "woodxbt 零引擎浏览器 3D 游戏与 Skill 合集",
-      "summary": "wood 用 Claude Opus 5.6 历时 9 小时、零游戏引擎全靠纯代码打造的浏览器《地铁跑酷》风格 3D 游戏，并在 woodxbt.xyz 分享配套游戏 Skill、提示词与代码。",
-      "category": "game",
-      "subcategory": null,
-      "tags": [
-        "ai游戏",
-        "浏览器游戏",
-        "零引擎",
-        "claude-opus",
-        "skill",
-        "提示词",
-        "webgl"
-      ],
-      "source_url": "https://www.woodxbt.xyz/",
-      "preview_url": "https://www.woodxbt.xyz/",
-      "post_url": "https://x.com/woodxbt/status/2138323810407628885",
-      "author": "wood (@woodxbt)",
-      "models": [
-        "Claude Opus 5.6"
-      ],
-      "first_seen": "2026-12-31",
-      "origin": "bookmark",
-      "stars": null,
-      "notes": "2026-12-31 书签收录。作者在 woodxbt.xyz 持续发布零引擎纯代码浏览器 3D 游戏原型（含《地铁跑酷》风格跑酷、No Chute 翼装跳伞、火山滑雪等）及配套游戏开发 Skill 与提示词。",
-      "analysis": {
-        "depth": "light",
-        "core_tech": "Claude Opus 5.6 代码生成 + 纯 Web/WebGL 零传统游戏引擎架构 + 可复用游戏开发 Skill 与提示词模板。",
-        "method": "不依赖 Unity / Unreal / Godot 等重型引擎，通过结构化游戏 Skill 与提示词驱动 Claude Opus 5.6 在约 9 小时内纯代码迭代出可在浏览器直接运行的 3D 跑酷原型，并将可复用 Skill/代码公开在个人站点供复刻。",
-        "features": [
-          "浏览器即点即玩，免安装、免账号，包体极轻（同站翼装跳伞原型约 3 MB）",
-          "同步公开配套游戏开发 Skill、提示词与代码思路，便于开发者借鉴 AI 辅助单人 3D 原型工作流",
-          "涵盖多种快节奏 3D 动作玩法（跑酷、翼装跳伞、火山逃生等）"
-        ],
-        "highlights": [
-          "展示了单人 + 前沿 Coding 模型在 9 小时内零引擎交付可玩 3D 浏览器原型的效率上限",
-          "附带可复用的游戏 Skill 模板，具备直接工程参考价值"
-        ],
-        "limitations": [
-          "“AAA 级别”属社媒宣传口径，实际定位于轻量浏览器可玩原型，美术资产管线、关卡深度与长线可维护性仍不及商业引擎项目",
-          "未托管标准 GitHub 开源仓库与显式开源协议，代码复用边界需以站点说明为准"
-        ],
-        "comparison": "与传统 WebGL 引擎或 Three.js 模板库相比，其核心价值不在于底层引擎能力，而在于把 AI 生成可玩 3D 游戏的经验沉淀为可复用的 Skill 与提示词工作流。",
-        "researched_at": "2026-12-31"
-      }
-    },
-    {
-      "id": "jankrom-flashlight-time-game",
-      "name": "手电筒时间流逝 C++ 自研引擎游戏（Justin Ankrom）",
-      "summary": "OpenAI 产品人员 Justin Ankrom 用 GPT-6.3 Astra 构建的“仅手电筒光照区域时间流动”3D 物理游戏：AI 用 C++ 从零编写游戏引擎与物理引擎，支持最高 1,000 万粒子 GPU 流体模拟。",
-      "category": "game",
-      "subcategory": null,
-      "tags": [
-        "ai游戏",
-        "c++",
-        "自研引擎",
-        "物理引擎",
-        "gpu流体模拟",
-        "gpt-6.3-astra",
-        "创意机制"
+        "观点",
+        "方法论",
+        "评测",
+        "llm-as-a-judge",
+        "基准测试",
+        "工程实践"
       ],
       "source_url": null,
       "preview_url": null,
-      "post_url": "https://x.com/jankrom123/status/2138474705061310571",
-      "author": "Justin Ankrom (@jankrom123)",
-      "models": [
-        "GPT-6.3 Astra"
-      ],
-      "first_seen": "2026-12-31",
+      "post_url": "https://x.com/ChrisDemeke/status/2136885763455529148",
+      "author": "ChrisDemeke（@ChrisDemeke）",
+      "models": [],
+      "first_seen": "2026-12-26",
       "origin": "bookmark",
       "stars": null,
-      "notes": "2026-12-31 书签收录（原帖 926 条回复，引发广泛讨论）。作者为 OpenAI 新产品方向成员 Justin Ankrom，系自述性能指标，尚未公开源码或可下载构建。",
-      "analysis": {
-        "depth": "light",
-        "core_tech": "GPT-6.3 Astra 辅助从零编写的 C++ 自定义游戏引擎与物理引擎 + GPU 粒子流体模拟。",
-        "method": "围绕“时间仅在手电筒光锥照射范围内流动”的单一高概念玩法，直接让 GPT-6.3 Astra 用 C++ 从零构建定制渲染与物理引擎，结合程序化水粒子与 GPU 流体模拟支撑大规模局部时间冻结/解冻交互。",
-        "features": [
-          "高辨识度核心机制：手电筒光照区域内时间流动、光锥外时间静止",
-          "AI 协助从零构建 C++ 游戏引擎与物理引擎，摆脱通用引擎框架束缚",
-          "作者自报支持程序化水粒子及最高 1,000 万水粒子的 GPU 流体模拟"
-        ],
-        "highlights": [
-          "验证了前沿 Coding 模型切入 C++ 原生底层游戏引擎与大规模 GPU 物理仿真的潜力",
-          "以极简高概念机制结合高密度 GPU 流体视觉表现，成为当日 X 平台热议标杆案例（926 回复）"
-        ],
-        "limitations": [
-          "目前仅为演示帖，未开源 C++ 引擎源码、未提供可执行包或独立帧率/显存基准测试",
-          "1,000 万粒子 GPU 流体模拟为作者自报上限，未披露测试 GPU 型号与实时帧率"
-        ],
-        "comparison": "相比浏览器 JS/WebGL 类 AI 游戏原型（如 woodxbt），该案例把 AI 代码生成推进到了原生 C++ 引擎与千万级 GPU 粒子流体仿真层级，对自研高性能 3D 物理游戏管线具有直接启发。",
-        "researched_at": "2026-12-31"
-      }
-    },
-    {
-      "id": "haloengine-3d-physics",
-      "name": "HaloEngine（Lida 自研 3D 物理仿真引擎）",
-      "summary": "VTuber 与 AI 创作者 Lida 展示的自研 3D 引擎 HaloEngine 物理仿真架构，融合 NatuPy、NumPy/SciPy、NVIDIA PhysicsNeMo、Rapier、Direct3D 11 与有限元法（FEM），并兼顾 Mac 跨平台开发。",
-      "category": "game",
-      "subcategory": null,
-      "tags": [
-        "3d引擎",
-        "物理仿真",
-        "fem",
-        "rapier",
-        "physicsnemo",
-        "direct3d11",
-        "跨平台"
-      ],
-      "source_url": null,
-      "preview_url": null,
-      "post_url": "https://x.com/LidaMidorin/status/2138314486478217644",
-      "author": "Lida (@LidaMidorin)",
-      "models": [],
-      "first_seen": "2026-12-31",
-      "origin": "bookmark",
-      "stars": null,
-      "notes": "2026-12-31 书签收录。个人自研 3D 物理仿真引擎技术栈展示，目前未公开开源代码仓库。",
-      "analysis": {
-        "depth": "light",
-        "core_tech": "Direct3D 11 渲染 + Rapier 刚体物理 + 有限元法（FEM）+ NVIDIA PhysicsNeMo + NatuPy / NumPy / SciPy 混合物理仿真栈。",
-        "method": "在自研 3D 引擎中并非单一依赖传统游戏物理库，而是将实时刚体引擎（Rapier）与科学计算/有限元法（NumPy/SciPy/FEM）及神经物理仿真框架（NVIDIA PhysicsNeMo）组合并做自主定制，同时推进 Mac 跨平台开发适配。",
-        "features": [
-          "传统刚体（Rapier）+ 有限元形变（FEM）+ AI 物理代理（NVIDIA PhysicsNeMo）三类仿真范式融合",
-          "结合 Python 科学计算生态（NatuPy / NumPy / SciPy）加速物理算法原型验证",
-          "兼顾 Windows（Direct3D 11）与 macOS 开发环境"
-        ],
-        "highlights": [
-          "展示了独立开发者将游戏实时物理（Rapier）与工程级 FEM / NVIDIA PhysicsNeMo 结合的技术选型思路"
-        ],
-        "limitations": [
-          "尚未开源代码或发布公开测试版，无法核验实际帧率与精度指标",
-          "部分工具链强依赖 NVIDIA 生态（如 PhysicsNeMo）与 Direct3D 11，在 Mac 端仍存在兼容受限部分"
-        ],
-        "comparison": "与纯 Rust/C++ 游戏物理管线相比，HaloEngine 偏向“实时引擎 + 科学计算 FEM + 神经物理（PhysicsNeMo）”混合路线，可作为角色软体、布料或连续介质形变仿真的技术栈参考。",
-        "researched_at": "2026-12-31"
-      }
-    },
-    {
-      "id": "procthreetree",
-      "name": "TreeGen Studio (ProcThreeTree)",
-      "summary": "MIT 开源的浏览器端程序化 3D 树木/植物/森林编辑器（WebGL2/WebGPU，★2,309）：支持手绘枝干与地形刷绘制、1,837 个植物模型（v2.19.0 新增波希米亚植物），可导出 GLB/Unity/Unreal/Godot/Blender/Three.js 及 2D 像素风循环风动精灵。",
-      "category": "game",
-      "subcategory": null,
-      "tags": [
-        "开源",
-        "3d",
-        "程序化生成",
-        "树木",
-        "植被",
-        "blender",
-        "unity",
-        "unreal",
-        "godot",
-        "threejs",
-        "webgl2",
-        "webgpu",
-        "2d像素",
-        "mit",
-        "重点跟进"
-      ],
-      "source_url": "https://github.com/SamG-Coder/ProcThreeTree",
-      "preview_url": "https://samg-coder.github.io/ProcThreeTree/",
-      "post_url": null,
-      "author": "SamG-Coder",
-      "models": [],
-      "first_seen": "2026-12-31",
-      "origin": "user-request",
-      "stars": 2309,
-      "notes": "2026-12-31 核查 GitHub API（SamG-Coder/ProcThreeTree，2,309 星、322 fork、JavaScript、MIT 许可可商用、创建于 2026-12-11、最新推送 2026-12-30）。最新发布 v2.19.0（2026-12-18）：TreeGen.zip（离线编辑器，25.1 MB / 25,105,672 字节，231 下载），配套发布 TreeGen-Engines.zip（37.9 MB）、TreeGen-Oak.zip（13.5 MB）、TreeGen-Guide.zip（9.4 MB）、TreeGen-2D-projects.zip（6.1 MB）、TreeGen-Blender.zip（3.4 MB）、threejs-tree-gen-2.19.0.tgz（954 KB）、TreeGen-Unity/Unreal/Godot.zip 及 SHA256SUMS。同作者已收录项目：solstice（game）。【重点持续跟进对象】后续每日巡检跟踪新 release 与引擎插件更新。",
+      "notes": "2026-12-27 书签抓取并补开原帖核对全文（原文时间线显示 2026-12-26T18:04:02Z，内嵌/页面时间 2026-12-25T22:08:00Z）。属于纯观点/工程方法论帖，无配套仓库；2026-12-28 按新规则归入 insights（观点与洞察）分类。",
       "analysis": {
         "depth": "full",
-        "core_tech": "浏览器端 WebGL2 / WebGPU 程序化 3D 植被与森林生成引擎（JavaScript / Three.js）+ Blender 生成器（dist/blender）+ 多引擎导出包。",
-        "method": "以植物学叶簇/冠形配置与参数化分枝规则驱动实时 3D 树木、灌木、草本与野花生成，支持手绘枝干引导和地形绘制；除 3D 网格导出外，内置 2D 像素风风动循环精灵导出流程，并打包为可离线运行的 TreeGen.zip 编辑器。",
+        "core_tech": "核心命题：让一个前沿模型去评判另一个模型的工作（LLM-as-a-Judge），如果没有提前定义“什么才算成功”的可衡量标准，就会退化为无休止的偏好争论——就像苹果地图说谷歌地图走榆树街不如走主街，却不告诉你是否封路、是否省 10 分钟。",
+        "method": "提高抽象层次，把评审基准从“实现细节偏好”抬升为“与具体实现无关、可衡量且可验证的结果（outcomes）”。要求模型在给出批评时提交客观证据（“证明给我看”）。",
         "features": [
-          "庞大植物资产库：v2.19.0 已达 1,837 个程序化植物模型（基础含 105+ 树种与 15+ 林地元素，新增 Bohemia 100 种及 Czechia 合集 309 种，支持 Kew 学名去重与 17 种离线语言）",
-          "交互式编辑：支持浏览器端手绘枝干、地形刷绘制、季节开花/结果日历调节以及 Leaves only（仅保留叶片）开关",
-          "全主流引擎直导：提供 GLB 与专用 Blender（dist/blender）、Unity、Unreal、Godot、Three.js 导出包",
-          "2D 游戏兼顾：支持导出带风动循环动画的 2D 像素风树木精灵表（Sprite）"
+          "漏洞评审：不接受空泛指控，必须给出能稳定复现该漏洞的失败测试（可留作回归测试）",
+          "性能评审：不对写法争论，必须对两种实现运行基准测试，量化节省的时间、金钱或算力",
+          "循环熔断：用客观指标阻断多 Agent 互评在无实际收益的偏好差异上空转烧 Token"
         ],
         "highlights": [
-          "MIT 开源协议，明确允许商用且离线包齐全（v2.19.0 全套 11 个资产文件含 SHA256SUMS 校验）",
-          "上线不到三周即达 2,309 星 / 322 fork，迭代极快（已发至 v2.19.0，持续扩充全球区域植物志）",
-          "同时打通 3D 写实/风格化植被与 2D 像素风循环动画精灵导出，游戏资产管线覆盖面极广"
+          "直击当下多 Agent 代码审查与自动化验收中最常见的“评审空转 / 风格党”痛点",
+          "可直接落地为仓库 PR / 自主迭代流水线的硬性门禁（无复现测试或基准对比不予立案）"
         ],
         "limitations": [
-          "作为纯前端程序化生成器，大规模复杂森林在低端设备上的实时 WebGL/WebGPU 渲染负载与导出面数仍需按目标游戏平台做 LOD 裁剪",
-          "季节性开花/结果窗口为近似 botanical 估算，具体区域生态写实度需按项目美术标准微调"
+          "适用于漏洞复现、性能、吞吐等可量化任务；对审美、文案风格、产品体验等主观维度仍需人工判断或明确 Rubric 评分细则",
+          "构造高质量复现测试和公平基准本身也有成本，需防止测试与真实生产分布脱节"
         ],
-        "comparison": "相比闭源植被软件（如 SpeedTree）或仅提供静态资产的 3D 模型库，TreeGen Studio 以 MIT 许可 + 零安装浏览器离线编辑器 + 1,837 种植物学预设 + 全引擎导出包（含 Unity/Unreal/Godot/Blender/Three.js 及 2D 像素风）形成极强性价比，尤其契合独立游戏与程序化 3D 场景生产管线。",
-        "researched_at": "2026-12-31"
+        "comparison": "可与库内自动化评审、Agent 闭环测试工具（dev-efficiency 分类）配合阅读；其思路强调先定客观验收器再跑多模型互评。",
+        "researched_at": "2026-12-28"
       }
     }
   ]
