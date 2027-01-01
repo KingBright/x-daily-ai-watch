@@ -147,6 +147,53 @@
 | angelo | Blender 分支，保留其建模、绑定、动画和渲染能力；内置 Agent 位于 scripts/addons_core/angelo_agent，布料求解器位于 intern/angelo_deformable，含 Metal 和 CUDA 实现。整体 GPL-3.0。 | 基于 Blender 的 AI 辅助 3D 创作软件，内置 Agent，并提供从二维纸样到多层布料模拟和服装换身的完整流程。 | ★707（2027-01-01） | GPL-3.0 | 14 种参数化服装纸样，可导入导出 DXF-AAMA 和 SVG；单层或多层服装缝合与垂坠模拟，含自碰撞 |
 | robin-in-c | C11；原生端使用 SDL2 和 OpenGL 3.3 或 OpenGL ES 3.0，浏览器端为 WebAssembly 和 WebGL2。代码 Apache-2.0，角色素材不属于开源代码许可。 | 不依赖游戏引擎、用纯 C11 驱动和渲染单个 3D 角色的跨平台运行时，含弹簧骨骼式衣摆和裙摆防穿插处理。 | ★122（2027-01-01） | Apache-2.0 | 桌面、Android、鸿蒙和浏览器运行；脚部贴地、头发和裙摆运动 |
 | unimate | Python 3.10、PyTorch、Accelerate；去噪模型支持骨骼图结构，同时提供训练和推理代码。代码 MIT，发布的权重为 CC BY-NC 4.0。 | 根据文字为不同结构的已绑定骨骼生成 3D 动作的统一模型，适用于人形、动物和物体。 | ★3054（2027-01-01） | MIT | 根据文字生成多种骨骼的动作；预处理自定义 GLB、glTF 和 FBX 绑定资产 |
+| human-in-motion | Three.js 浏览器应用，版本 0.01；身体和头部基于 Google GNM Body、GNM Head，骨骼肌肉来自 Écorché，手脚来自 MakeHuman。应用本身的源码和许可证未查到。 | 浏览器中的实时 3D 人体项目，组合开源解剖和人体数据，用物理优化与程序化控制生成动作。 | 预览可用；light | 未查到 | 浏览器实时展示人体运动；切换动作、镜头和身体部位 |
+| ecorche | 标准 glTF/GLB，使用 KHR_mesh_quantization 压缩；Python 工具负责筛选和整理数据。CC BY-SA 4.0。 | 包含成人男性全身骨骼和肌肉的开源 3D 解剖模型，每种结构都是单独命名的网格。 | ★25（2027-01-01） | 未查到 | 提供 634 个命名网格，包括骨骼、软骨、牙齿和深层及浅层肌肉；可在 Blender、Three.js 和 Babylon.js 中使用 |
+| siroino-sotai | Blender 5.2 LTS 制作，提供 FBX、Blender 文件、纹理和 UnityPackage；Unity 2022.3.22f1 和 VRChat SDK 3.10.4 验证，使用 lilToon。CC0 1.0。 | 免费 CC0 的通用 3D 人体底模，面向 VRChat 虚拟形象和服装制作，附换装和体形变形键。 | 预览可用；light | 未查到 | 下载 PC 版（16,704 三角面）和移动版（3,500 三角面）；支持 Unity Humanoid |
+| splat-model | PlayCanvas、3D Gaussian Splatting、.spz 压缩格式；前端源码仓库和素材许可证未查到。 | 用 PlayCanvas 加载 3D 高斯泼溅模型的在线时装展示间，可播放运镜和变装轨迹。 | 预览可用；light | 未查到 | 浏览 3D 时装；选择和暂停运镜 |
+| nobody | TypeScript、WebGPU、Web Audio；构建为单个 HTML 文件。MIT。人脸尺寸来自对 AI 生成人像的测量，以数值表写入代码。 | 不使用图片或扫描数据、完全由代码实时绘制的人物头部，可拉扯脸颊并把同一个人物从 8 岁调到 90 岁。 | ★1251（2027-01-01） | MIT | 拉扯脸颊；向人物泼水、吹风和落雪 |
+| black-velvet-rose | Three.js、Google Draco 压缩；身体动作准备使用 NVIDIA GEM-X 和 SOMA-X，面部动画使用 Google MediaPipe Face Landmarker。仓库未标注整体许可证。 | 浏览器中的高精度 3D 人物交互展台，可查看四边面线框、切换姿态和表情，并播放动捕舞蹈。 | ★1（2027-01-01） | 未查到 | 旋转视角；切换姿态、表情和灯光 |
+| humanoid-clips | Unity Package、C# 编辑器；包含 UAL1_Standard 和 UAL2_Standard。动画和模型为 Quaternius CC0；GitHub 未识别出整个仓库的标准许可证。 | Unity 人形动画片段包，把 Quaternius CC0 动作整理成可直接用于任意人形角色的动画。 | ★29（2027-01-01） | 未查到 | 为任意 Humanoid 角色播放动画；验证 86 个动作片段重定向后的骨骼误差 |
+| handcraft | JavaScript、glTF/GLB、Blender 5.2 工程和 Unreal Engine 5.9 插件；重定向代码位于 retarget/。MIT。 | 双手手部动画库，提供 64 个 60 FPS 的手部动作，可在浏览器预览并导出到 Blender 和 Unreal。 | ★626（2027-01-01） | MIT | 左右手通用的抓绳、执笔、传球等动作；浏览器预览 |
+| mimicduo | Python；主仓库面向 NVIDIA CUDA，另有 AMD ROCm 和 Apple Silicon Metal 版本。GitHub 未识别出标准许可证。 | 结合可微物理和强化学习的人形全身动作跟踪研究项目，用一个策略跟踪大量动作。 | ★50（2027-01-01） | 未查到 | 训练人形动作跟踪策略；提供训练、评估和安装文档 |
+| panorama-shader-editor | JavaScript、GLSL；源码包括 src/engine.js、src/base.js 和 src/export.js。GitHub 未标注许可证。 | 把全景画面做成可编辑程序化 3D 世界的浏览器编辑器，可调整几何、材质和光照并导出独立 HTML。 | ★8（2027-01-01） | 未查到 | 浏览多个 GLSL 世界；选择并移动、缩放物体 |
+| gothic-world | Blood 语言和 JavaScript；源码包括 src/acts.blood、src/bake.blood、src/bvh.blood。MIT。 | 完全用 Blood 语言编写的哥特城市作品，九个场景的水墨水彩画面、人物和音乐都由代码生成。 | ★41（2027-01-01） | MIT | 浏览九个哥特城市场景；拖动、缩放查看 |
+| anime-meadow | TypeScript、Clay Engine。MIT。 | 用 Clay Engine 完全以代码构建的动画风格草地场景，草、树、石头、天空和声音都由脚本生成。 | ★352（2027-01-01） | MIT | 草地随风弯曲并在走过时分开；六种形状的树木 |
+| model-building-skill | Python、SKILL.md；包括 scripts/bl.py、scripts/blender_side.py 和 scripts/check.py。GitHub 未标注许可证。 | 让编码 Agent 根据概念图构建、修改和检查 3D 模型的技能，无需打开 Blender 即可从任意角度渲染检查模型。 | ★4（2027-01-01） | 未查到 | 读取 .blend、.fbx、.glb、.obj、.stl、.ply；白模、线框、曲率等多种显示 |
+| oidn3-vulkan | C++、Vulkan；脚本可构建源码并将权重和代码嵌入。Apache-2.0。 | Intel Open Image Denoise 3 的非官方 Vulkan 移植，为光线追踪图像提供时域降噪和放大。 | ★35（2027-01-01） | Apache-2.0 | 时域降噪；1 至 3 倍放大 |
+| google-filament | C++；支持 Android、iOS、Linux、macOS、Windows 和 WASM；附 matc 材质编译器和 gltfio 等工具。Apache-2.0。 | Google 开源的跨平台实时物理渲染引擎，侧重小型化和移动端效率。 | ★21553（2027-01-01） | Apache-2.0 | 实时 PBR 渲染；跨桌面、移动端和网页 |
+| geolojs | JavaScript、Three.js，支持 WebGPU 和 WebGL 2；源码包括 src/banks.js、src/cleavage.js、src/batch.js。MIT。 | Three.js 程序化地质库，生成峡谷、天然拱门、河岸和土壤。 | ★92（2027-01-01） | MIT | 生成峡谷、拱门和河岸；浏览器探索和修改岩石 |
+| konstruktjs | JavaScript、Three.js；支持 WebGL 2 和 WebGPU，可在浏览器、Worker 和 Node.js 运行。MIT。 | Three.js 程序化建筑结构库，根据路径、尺寸和地形生成围栏、桥梁、长椅等结构。 | ★63（2027-01-01） | MIT | 沿地形生成围栏和门；连接平台、桥梁、梯子和滑梯 |
+| 00gamedevs-vfx-library | JavaScript、着色器和 TypeScript 类型声明；effects/ 下按类别分目录。MIT。 | Three.js 程序化 3D 特效库，提供一百多个不依赖纹理和模型的特效。 | ★327（2027-01-01） | MIT | README 列出 109 个、分为 10 类的特效；在线图库预览 |
+| super-dario | 单个 HTML 文件，内置自定义渲染器、物理、程序化角色和环境及音效。GitHub 未识别许可证。 | 运行在单个 HTML 文件中的 3D 平台游戏，渲染、物理、角色、环境和音效全部内置。 | ★138（2027-01-01） | 未查到 | 浏览器游玩；下载单个 HTML 文件离线打开 |
+| changthang-drive | JavaScript、Three.js、WebGL。基础版 ISC。 | 以青藏高原为背景的 Three.js 网页越野驾驶游戏，开源版包含 2.4 公里路线。 | ★100（2027-01-01） | ISC | 构建 2.4 公里开源版；在线游玩 20 公里完整版 |
+| openkfc | JavaScript 网页游戏；脚本包括烘焙和视角配置工具。MIT。 | 按 1:1 尺度重建北宋开封城的开放世界网页游戏。 | ★87（2027-01-01） | MIT | 探索 10×10 公里城市；查看建筑、人物和动物图鉴 |
+| selimagirel-openfx | 浏览器像素画工作室。MIT。 | 浏览器中的像素画工具，用于制作游戏特效和界面，并导出精灵图、图层和 JSON。 | ★111（2027-01-01） | MIT | 133 个预设、7 个合集；调整剑击和命中帧 |
+| hd2d-nano-banana-3-pipeline | Python 脚本、Godot 4、WebGL2、Google Nano Banana 3。GitHub 未标注许可证。 | 把一张二维概念图转换为 Godot 4 和 WebGL2 可玩 HD-2D 像素场景的流水线。 | ★18（2027-01-01） | 未查到 | 单图生成可玩场景；动态重光照 |
+| stained-glass-game-vfx | JavaScript、Three.js、WebGPU、TSL，WebGL 2 回退。MIT。 | Three.js WebGPU 制作的 15 秒彩色玻璃风格法术战斗特效示例，包含可复用的着色器和绑定角色。 | ★12（2027-01-01） | MIT | 暂停、拖动和四分之一速度播放；复用着色器、角色和场景代码 |
+| op-nova | Rust；可视化编辑器、CLI 和 16 个 MCP 工具。MIT。 | 用 Rust 编写的 AI 原生 2D 和 3D 游戏引擎，可与 AI 一起设计玩法、制作素材、试玩和发布。 | ★127（2027-01-01） | MIT | 文字生成游戏；内置试玩 |
+| threepipe | TypeScript、Three.js。Apache-2.0。 | 在浏览器中查找、制作、分享和嵌入 3D 内容的框架和素材平台。 | ★987（2027-01-01） | Apache-2.0 | 浏览器 3D 编辑和展示；素材目录和 API |
+| xiyouji | Rust 自研 DSL 和游戏引擎。MIT。 | 用 Rust 专用语言重写《西游记》，逐回、逐幕执行并检查故事状态和因果关系。 | ★100（2027-01-01） | MIT | 阅读一百回故事；逐幕对照 |
+| human-muscle-rig | Python、Rust 构建流程，Node 查看器；输出 GLB 和 USDZ。MIT；解剖数据来自 BodyParts3D。 | 从 BodyParts3D 解剖数据用脚本构建的可绑定 3D 人体模型，肌肉、骨骼和肌腱会随关节运动。 | ★98（2027-01-01） | MIT | 328 个肌肉、骨骼、肌腱、筋膜和眼睛结构；男女两种人体 |
+| portrait-orbit | WebGL 2、MediaPipe WASM、Hybrid Track 4；Hugging Face Space 标注 Apache-2.0。 | 在浏览器中运行的写实 3D 头像演示，可调整表情和视线并录制、导出表演。 | 预览可用；light | Apache-2.0 | 预设表演；跟随相机的眼神接触 |
+| nb3-pixel-craft | Python Agent Skill，结合图像生成模型和像素网格提取工具。GitHub 未识别标准许可证类型；部分人体素材标注 CC0。 | 让 AI Agent 制作像素风游戏角色、服装、宠物和场景素材的技能。 | ★2306（2027-01-01） | 未查到 | 行走、跑步、跳跃和日常动作；生成宠物、场景和道具 |
+| pixel-art-lightning-farm | JavaScript、Three.js；作者使用 Claude、Tripo 和 Three.js 制作。MIT。 | 用 Three.js 实时渲染的 3D 像素风互动场景，点击铜棒可让雷云向它放电。 | ★18（2027-01-01） | MIT | 点击引雷；收集闪电 |
+| terraweld | 3D 高斯泼溅、参考图条件修复模型。 | 腾讯等机构的研究项目，将稀疏且不一致的生成图像重建为可反复探索的持久 3D 世界。 | 预览可用；light | 未查到 | 从生成的多视图构建持久场景；恢复局部细节 |
+| kiln-mesh | 网格 VAE 和异步流模型。 | 使用异步流模型生成、编辑和优化艺术家风格网格的研究模型，支持三角形和四边形拓扑。 | 预览可用；light | 未查到 | 指定顶点预算；生成三角形或原生四边形网格 |
+| clay-engine | 桌面启动器和游戏引擎，提供开发文档。 | 面向编码 Agent 设计的游戏引擎，可用于制作 2D 和 3D 原生游戏。 | 预览可用；light | 未查到 | 与编码 Agent 协作制作游戏；2D 和 3D 游戏 |
+| aha3d-berlin-apartment | 浏览器 3D 渲染；作者称使用 AHA-3D v1.1 和 GPT Astra。 | 在浏览器中探索重建公寓的实时 3D 世界，可步行、查看不同视角并调整光照。 | 预览可用；light | 未查到 | 第一人称步行；自由观察 |
+| haifengban | Three.js 网页游戏；作者称使用 GPT Astra 制作。 | 受宫崎骏画风启发的浏览器滑板游戏，玩家从海边小镇一路向下滑行。 | 预览可用；light | 未查到 | 滑行；车顶跳跃 |
+| yanliu | Three.js；角色行走、跑步和待机动作改编自 100STYLE（CC BY 4.0）。 | 可在浏览器中步行、御剑和骑龙探索的中国风山水 3D 场景。 | 预览可用；light | 未查到 | 步行；御剑飞行 |
+| pinionfall | WebGPU；流形对偶轮廓算法；八叉树细节层次。 | 使用 WebGPU 生成整个程序化世界的浏览器游戏引擎，可从地表面连续飞到轨道和其他星球。 | 预览可用；light | 未查到 | 程序化地形；从地面到轨道的连续探索 |
+| kongkong-land | Three.js、Blender。 | 用 Claude、Three.js 和 Blender 制作的浏览器梗文化游乐园，包含碰碰车、过山车等多种游乐项目。 | 预览可用；light | 未查到 | 碰碰车；过山车 |
+| gait-motion | Python 标准库，输出 BVH 和 CSV。MIT。配套项目 na-bey/gait-motion-lab 同样为 MIT。 | 物理治疗师公开的人物步态教学项目，用纯 Python 生成行走和慢跑动作，并可视化受力与关节角度。 | ★312（2027-01-01） | MIT | 生成行走、慢跑及两者过渡的 BVH；导入 Blender |
+| megas | 动态 3D 高斯泼溅和热机械模拟。许可证以仓库各文件为准。 | 用热力耦合的动态 3D 高斯泼溅编辑场景的研究项目，可模拟物体受热变形。 | ★22（2027-01-01） | 未查到 | 热物理场景编辑；动态高斯模拟 |
+| keshin2d | Python、WebGL2。MIT。 | 从一张角色图片制作 2D 虚拟形象，并在浏览器中驱动表情、口型和头发摆动的工具。 | ★384（2027-01-01） | MIT | 从单张图片制作角色；调整面部和视线 |
+| digital-avatar-lina | Google GNM 参数化人体、骨骼蒙皮、面部混合变形和 3D 高斯泼溅。未查到开源仓库。 | Michael Guo 基于 Google GNM 和高斯泼溅构建的实时数字人，服务器只发送动画参数，由观众的浏览器渲染。 | 未查到 | 未查到 | 浏览器实时渲染；面部表情 |
+| painted-worlds | 浏览器材质编辑器和静态网页。 | fal 的浏览器材质工作室，可组合 500 种基础材质和 30 种效果，并导出贴图和 Unreal 材质包。 | 预览可用；light | 未查到 | 浏览和筛选材质；叠加效果图层 |
+| three-kingdoms-age-of-chaos | 浏览器游戏，托管于 Floot；作者称主要借助 AI 制作。 | 中国画风格的浏览器三国回合制游戏，著名武将拥有各自的特殊技能。 | 预览可用；light | 未查到 | 回合制战斗；名将专属技能 |
+| water-pro | Three.js、WebGPU。 | 面向 Three.js 和 WebGPU 的实时海水渲染组件，支持海浪、浮力物理和水下光学效果。 | 预览可用；light | 未查到 | 开放海域波浪；拍岸浪 |
+| gpu-etudes-volumetric-fog | GPU Études 浏览器教程。作者原帖标注 WebGPU。 | 交互式体积雾教程，逐步讲解渲染方法，并允许实时调整参数。 | 预览可用；light | 未查到 | 分步讲解体积雾；交互调整参数 |
 2026-11-27 每日精选补入 opengame：它不是再做一个 Agent，而是给已有编码 Agent 配游戏工作室工具链。和 ohmygame 的一体化桌面应用不同，这里强调 25 个模板和上架路径；传播帖里的「一键复刻 GTA6 / 黑神话」与 README 不符，应按模板 remix 理解。
 | slashfx | Rust 软件渲染器，材质特征 TOML + 刀刃路径，输出透明 flipbook | 程序化生成刀光序列帧，浏览器可调参，导出 Unity / Godot | ★35（2026-12-25），2026-12-24 建仓，MIT | MIT | 给 Unity 或 Godot 做可定制的刀光特效 |
 | fuji-drift | TypeScript + Three.js，120 Hz 驾驶模拟，服务端重放校验排行榜 | 富士山脚土路赛道的浏览器漂移赛车，含漂移分和计时赛 | ★95（2026-12-25），MIT，可在线玩 | MIT | 玩或研究带校验排行榜的浏览器赛车 |
@@ -282,6 +329,28 @@
 | brainmaxxing | Markdown、Obsidian、Python 脚本、Claude Code hooks 和 Agent skills。MIT。 | 把编码 Agent 的长期记忆保存在 Markdown 和 Obsidian 仓库中的技能与钩子集合。 | ★2058（2027-01-01） | MIT | 跨会话保存和读取记忆；从历史对话中提炼经验 |
 | undoodle | Claude Skill，文件为 skills/undoodle/SKILL.md。MIT。 | 让 Claude 避免反复绘制灯塔、飞蛾、蘑菇等常见图案的绘图技能。 | ★37（2027-01-01） | MIT | 减少代码绘图中的重复题材；提供常见绘图对象排行 |
 | a2ui | TypeScript 及多语言 SDK，包含流式协议、Web 和移动端渲染器。Apache-2.0。 | 生成式界面协议和框架，Agent 流式发送界面数据，应用用原生组件渲染。 | ★20638（2027-01-01） | Apache-2.0 | 流式传输动态界面；Web 和移动端原生渲染 |
+| text-to-cad | Python、cad 命令行和各编码 Agent 的插件。MIT。 | 让编码 Agent 用 Python 脚本设计零件和装配体的 CAD 工具，并在查看器中显示结果。 | ★29666（2027-01-01） | MIT | 由文字生成零件和装配体；安装到 Claude Code 等编码 Agent |
+| bottega | TypeScript、npm 包和桌面界面。Apache-2.0。 | 把笔记、计划和日志分别保存在应用中的 AI Agent，模型每次看到的是这些应用窗口组成的画面。 | ★240（2027-01-01） | Apache-2.0 | 读写文件；运行命令 |
+| pi-rich | TypeScript，Pi 多扩展包。MIT。 | Pi 编码 Agent 的扩展集合，用于使用模型自带搜索、调整响应优先级和查看用量。 | ★29（2027-01-01） | MIT | 使用模型原生搜索；切换 Grok 优先服务档位 |
+| answr | Go；支持 Apple Silicon Mac、Linux 和 Windows，具体支持情况见仓库。MIT。 | 在对话开始前预先编译回复的语音和聊天 Agent 框架，只有需要时才调用大模型。 | ★58（2027-01-01） | MIT | 同一 Agent 同时支持聊天和电话；预先准备回复 |
+| chatvault-mcp | Python、MCP。GPL-3.0。 | 在本机归档和搜索用户自己的桌面聊天记录，并通过 MCP 提供给 Claude、Codex 或 Cursor。 | ★582（2027-01-01） | GPL-3.0 | 搜索聊天原话；整理群聊 |
+| reed | Python、Agent Skill。源码可见，仅个人非商业使用免费。 | 从本地只读快照中查询用户自己的消息、邮件和编码 Agent 对话的工具。 | ★113（2027-01-01） | 未查到 | 跨多个消息和邮件来源搜索；查询 Codex、Claude Code 等对话 |
+| ichor | Ichor 自举编译器，原生支持 ARM64、x86-64 和 Wasm32。MIT。 | 完全自举、不使用垃圾回收和 LLVM 的系统编程语言，带有静态能力控制和内置数据库、HTTP 及界面库。 | ★266（2027-01-01） | MIT | 编译到原生平台和 WebAssembly；静态能力检查 |
+| tinydroid | Rust。GitHub 未识别标准许可证。 | 不启动完整虚拟手机、在单个进程中运行 Android 11 应用的轻量运行环境。 | ★4423（2027-01-01） | 未查到 | 拖入 APK 运行 Android 应用；低内存占用 |
+| quickjs-oxide | Rust；核心将函数编译为寄存器字节码。MIT。 | 用安全 Rust 重写、以兼容 QuickJS 行为为目标的 JavaScript 引擎。 | ★215（2027-01-01） | MIT | 原生和网页适配层；命令行运行时 |
+| jillclimb | Rust，无外部依赖的仓库描述。Apache-2.0。 | OpenAI 发布的实验性 Rust 运行时，用于执行不可信的 JavaScript 和 WebAssembly。 | ★948（2027-01-01） | Apache-2.0 | 运行 JavaScript；运行 WebAssembly |
+| stencil-tern | Rust；自带保留式 DOM、CSS 引擎、文字排版和 GPU 渲染，不使用 WebView。MIT。 | 用 Rust 原生界面栈编写的多路复用终端，会话在窗口关闭后仍会保留。 | ★3665（2027-01-01） | MIT | 多终端会话；会话跨窗口和屏幕保留 |
+| uiui | C++20。MIT。 | 仿照 UIKit 编程模型的跨平台 C++20 界面框架，支持 iOS、macOS、Android 和网页。 | ★541（2027-01-01） | MIT | 跨 iOS、macOS、Android 和 Web；动态字体 |
+| pocketnt | C++、Java；用户态 NT 内核实现。GPL-3.0。 | 不使用虚拟机、在 Android 上运行 Windows 程序的用户态兼容层。 | ★4368（2027-01-01） | GPL-3.0 | 运行 ARM64、x64 和 32 位 x86 Windows 程序；Linux 和 macOS 测试版 |
+| ftlc | C++；直接生成机器码。GitHub 未识别标准许可证类型。 | 强调编译速度的 C23 和 C++23 编译器，自带运行时和标准库。 | ★2265（2027-01-01） | 未查到 | 编译 C 和 C++；清晰的诊断和自动修复 |
+| kiseki-terminal | Rust 单二进制，内置 naga 校验着色器。MIT。 | 用 Rust 编写的终端主题管理器，统一配置多种终端和编码 Agent 的外观并支持回滚。 | ★19（2027-01-01） | MIT | 支持 Windows Terminal、Ghostty、iTerm2 等；混合分层主题 |
+| liquiddroid | Kotlin、Jetpack Compose、Rust、Rune。Apache-2.0。 | 为 Android Jetpack Compose 应用提供类似 Apple Liquid Glass 效果的界面组件库。 | ★283（2027-01-01） | Apache-2.0 | 液态玻璃组件；交互展示应用 |
+| arego | 作者称使用纯 Rust 和 Rune 编写；通过 MCP 连接 Agent。 | 可与 AI Agent 共同使用真实 HTML 和 CSS 进行设计的画布工具。 | 预览可用；light | 未查到 | 可视化设计画布；MCP 接入 Codex、Claude Code 等 |
+| yskills | TypeScript Agent Skills、Claude Code hook 和 mod。MIT。 | 作者管理多个并行 Claude Code 会话时使用的技能、钩子和修改工具。 | ★139（2027-01-01） | MIT | 恢复空闲会话；显示会话状态 |
+| product-engineering-skills | Python；支持 Claude Code、Codex、Cursor、Gemini CLI 等。MIT。 | 包含 39 个产品工程技能的工具包，覆盖决定做什么、实现、由第二个模型审查和发布。 | ★1332（2027-01-01） | MIT | 产品决策；编码实现 |
+| deepmind-robotics-antigravity | Python、MuJoCo。Apache-2.0。 | Google DeepMind 为 Antigravity 提供的机器人插件，帮助 Agent 在仿真中测试任务并部署到硬件。 | ★659（2027-01-01） | Apache-2.0 | 创建 MuJoCo 场景；编写机器人控制器 |
+| pydantic-monty | Rust；开源版提供 Python 3.15 沙箱。MIT。 | Pydantic 用 Rust 编写的 Python 沙箱解释器，用于低延迟运行 AI 生成的代码。 | ★10550（2027-01-01） | MIT | 运行 AI 生成的代码；作为 Python 包集成 |
+| xiaohongshu-minitool-cli | Node.js 20+，通过 npm 包 @skillbuilder/minitool-cli 安装；支持 Claude Code、Codex、Cursor 等。 | 小红书官方的小工具命令行和技能，让 AI Agent 按照官方规范开发和上传小红书小工具。 | 预览可用；light | 未查到 | 安装和检查开发环境；配置 Agent Skill 或 MCP |
 2026-11-27 每日精选补入 rigdepot 和 panel-firewall。前者做团队级技能和 MCP 同步，和 vercel-eve 的「单项目约定目录」不同；后者是运行时确定性防火墙，裁决不用模型，目前仍是早期沙箱软件，数字为自报。
 
 | seo-skills | 30 个 SKILL.md + 3 个预配置 MCP（AI SEO Tracker、Scribiz、Awesome Tools） | 把技术 SEO、GEO、内链、迁移等做成可合并的 PR 或仓库文件 | ★1550；部分技能通向作者的付费产品 | MIT | 要用编码 Agent 直接改站点 SEO，而不是只要审计 PDF |
@@ -387,6 +456,10 @@
 | skyphone | Rust CLI、桌面应用和 Android 应用 v0.3.5。MIT。 | 用 Rust 编写的第三方工具，把 ChatGPT Skydive 接到 Android 手机，通过语音或文字操控手机。 | ★1396（2027-01-01） | MIT | 语音控制 Android 真机或模拟器；截图、点击、滑动和打开应用 |
 | miniskydive | Python、Android 客户端，支持 MCP/Skill；接入 OpenAI Realtime 或 Gemini Live WebSocket。Apache-2.0。 | 南京大学 MiG 开源的全双工语音电脑操控 Agent，用户还没说完就可以开始操作。 | ★1856（2027-01-01） | Apache-2.0 | 全双工语音控制电脑；支持 macOS，Windows、Linux 和 Android 为预览版 |
 | phone-harness | Python、Agent Skill、adb、iPhone 镜像；另有 OpenClaw 集成和托管云手机。MIT。 | 让 Claude Code、Codex 等 Agent 操作真实 iPhone 和 Android 手机的工具。 | ★8002（2027-01-01） | MIT | 控制 iPhone 和 Android；读取屏幕并执行触控操作 |
+| skydivelight | Python；支持 Windows 和 macOS，以及 DeepSeek 和 Qwen4 等模型。Apache-2.0。 | 开源全双工电脑操控 Agent 框架，推理过程中持续接收音频和视频。 | ★301（2027-01-01） | Apache-2.0 | 实时音视频输入；持续观察屏幕 |
+| larrywg-freedive | Kotlin、Android 12+。MIT。 | Android 开源手机助手，可用语音或文字让它操作其他应用，并逐步显示执行过程。 | ★426（2027-01-01） | MIT | 语音和文字操控手机应用；查看每一步 |
+| benson | C#，支持 macOS、Windows 和 Linux。MIT。 | 开源桌面语音助手，查看屏幕后通过点击和输入完成用户交代的任务。 | ★435（2027-01-01） | MIT | 语音控制电脑；屏幕理解 |
+| flashcua | Python 和 Rust 网络组件。Apache-2.0。 | 使用开源视觉语言模型实时操作电脑的项目，强调从截屏到执行点击的低延迟。 | ★847（2027-01-01） | Apache-2.0 | 文字和语音指令；实时桌面操作 |
 
 | karpo-browser | TypeScript 库/CLI/MCP，Chrome CDP；System 1 决策模型 + System 2 规划模型 | 把点击/输入交给一次前向的决策模型，大模型只做规划、阅读和收尾 | 当天开源，★0；Browserbase 分数为自报 | Apache-2.0 | 要降低浏览器逐步操作的模型成本，并接到 Claude Code/Codex |
 | pocket-dev | Node 22 CLI，手机浏览器连本机；ISC | 在手机上继续本机 Claude Code/Codex 终端、聊天、Git 和文件 | ★1；电脑需开机且默认同一 Wi-Fi | ISC | 人在外面盯或接着改本机编程 Agent，而不是控制手机 |
@@ -488,6 +561,7 @@
 | mastra-factory | 薄 TypeScript 模板 + npm 包 @mastra/factory，Postgres，可选 Slack；默认可走 Mastra 平台 | 把 GitHub/Linear/Jira 的 issue 变成可审批的计划、实现和 PR | 模板仓 ★52；238/630 周 PR 数为团队自报 | 声明 Apache-2.0（根目录未见 LICENSE 文件） | 已在用 Mastra、想从看板或 Slack 开软件工厂的团队 |
 | lody | TypeScript + Rust（cli-rs）+ Loro/Flock CRDT + E2EE/iroh + ACP（9 扩展）+ turn-diff-store | local-first 共享编码智能体工作台：跨桌面/原生移动/Web/CLI 调度，并行 Git worktree、跨会话委托与 PR/CI 审查 | ★2,057（2026-12-25），lody-electron-v0.124.0（2026-12-22），活跃迭代（418 open issues） | Apache-2.0 | 重视 local-first、CRDT 同步、E2EE 与严谨 SSOT 契约的多端多 Agent 团队工作台 |
 | codync | Rust 主机程序、桌面和移动应用及中继服务。Apache-2.0。 | 开源的自托管多 Agent 工作台，可从手机、电脑或终端与自己电脑上的各种编码 Agent 对话。 | ★3091（2027-01-01） | Apache-2.0 | 连接 Claude Code、Codex、Cursor 等 40 多种 Agent（自报）；从 iPhone、Mac、Windows、Linux 和终端访问 |
+| agymate | Go、本地网页服务和 Antigravity 插件；只监听 127.0.0.1。MIT。 | 面向 Antigravity 的本地管理工具，只读分析会话和用量，并提供多 Agent 并发。 | ★53（2027-01-01） | MIT | 总览、账单、会话和子代理视图；环境检查和缓存管理 |
 2026-11-29 每日精选补入 Left to Solve：面向更广的开放数学题（Erdős、OEIS、Millennium 等），用 Lean 检查器计分；和 pequalnp 一样不能把「已解决」理解成千年问题已被攻克，题目面更宽、公共传播也更热。
 
 2026-11-27 每日精选补入 pequalnp：Brilliant 的公开 Agent 军团攻击 P vs NP 相关命题，和 axiom-stacks 形式化 Stacks Project 是同一类「Agent + Lean」，但这里有在线任务台和红队，并且明确问题仍未解决。
@@ -669,6 +743,28 @@
 | depth-pro-2 | Python、uv 命令行和模型权重；支持 Linux 和 Apple Silicon Mac。权重限研究用途。 | Apple 的单目度量深度模型，可从普通相机的图片、视频或实时画面估计以米为单位的深度。 | ★1552（2027-01-01） | 未查到 | 图片深度估计；视频和实时相机深度估计 |
 | openmotion | TypeScript 全栈应用、桌面客户端和云端版本。Apache-2.0。 | 开源 Agent 视频工作室，可根据参考视频制作可编辑的动态图形和视频。 | ★21875（2027-01-01） | Apache-2.0 | 根据参考视频制作动效；应用品牌套件 |
 | movieroll | Python 3.12、PyTorch、CUDA；提供基础模型和蒸馏模型，以及 Agent skills。GitHub 显示自定义或无法识别的许可证。 | 北京大学与腾讯混元的长视频生成框架，支持单事件和按顺序排列的多事件提示。 | ★1269（2027-01-01） | 未查到 | 单提示文生视频和图生视频；按顺序的多事件视频生成 |
+| the-72nd-chair | Python 工具和服务脚本。GitHub 未标注许可证。 | 虚构的 72 位猫咪交响乐团项目，每位乐手都有独立的乐谱、动作和完整音轨。 | ★4（2027-01-01） | 未查到 | 在线逐个收听每位乐手；查看全部乐手 |
+| unlimited-svg | Python。MIT。 | 百度开源的图像转 SVG 项目，并附带评估矢量化结果的基准。 | ★6368（2027-01-01） | MIT | 图像转 SVG；基准包含 15 类共 500 张图片和细粒度检查项 |
+| kawaii-shorts | Python、Style-Bert-VITS2、Agent Skill。代码 MIT，示例角色素材 CC BY-NC-ND 4.0。 | 根据角色 PSD 和脚本生成带配音、字幕和动作的竖屏短视频，可仅用 CPU 运行。 | ★18（2027-01-01） | MIT | 输出 1080×1920、30 FPS 视频；CPU 渲染 |
+| liteca | Python；提供 ComfyUI 等后端适配。Apache-2.0。 | 通过节省内存的特征缓存加速扩散模型生成的研究项目，支持多种视频模型。 | ★445（2027-01-01） | Apache-2.0 | 支持 MiniMax-H3、HunyuanVideo 1.0 和 Wan 2.1；ComfyUI 集成 |
+| sfumato-tela | C++20、CUDA，提供 CLI、服务器和 Agent Skill；支持 INT4 和 NVFP4 权重。GitHub 未识别标准许可证。 | 用 C++20 和 CUDA 编写的推理引擎，运行 MiniMax-H3 音视频生成、图像编辑和放大。 | ★3535（2027-01-01） | 未查到 | MiniMax-H3 视频和音频生成；Ideogram 4.6 图像编辑 |
+| muse-inference | Python 3.11+；支持 Apple Silicon、NVIDIA CUDA 和 AMD ROCm。Apache-2.0。 | Meta 的 Muse 模型本地推理工具，无需 API 密钥即可在自己的电脑上运行。 | ★796（2027-01-01） | Apache-2.0 | 本地运行 Muse 模型；支持三种硬件平台 |
+| nano-inkling | PyTorch、Triton、CUDA、C++。MIT。 | 为循环混合专家模型 Inkling 2 Mini 编写的轻量本地推理引擎，减少显存占用。 | ★36（2027-01-01） | MIT | 本地运行 Inkling 2 Mini；降低 GPU 内存使用 |
+| chjepa | Python；项目声明不使用 DINOv2、ImageNet 或 transformers。GitHub 未识别许可证。 | 不使用预训练视觉权重的联合嵌入预测架构实现，用于物理轨迹预测和机器人规划。 | ★63（2027-01-01） | 未查到 | 物理轨迹预测；多模态未来预测 |
+| stateflow | Python；分阶段训练脚本。GitHub 未识别许可证。 | 香港大学与 Adobe Research 的视频世界模型研究，模拟物体离开画面后状态如何继续变化。 | ★35（2027-01-01） | 未查到 | 训练和运行考虑画面外状态的视频世界模型 |
+| driverender | Python、PyTorch。Apache-2.0。 | 以几何为约束、用少量步骤生成新相机轨迹下驾驶视频的生成式渲染项目。 | ★136（2027-01-01） | Apache-2.0 | 沿新相机轨迹生成驾驶视频；1 至 4 步生成 |
+| localmaxxer | Rust 和应用前端；支持 Windows、Mac 和 Linux。MIT。 | 本地大模型运行工具，可从 SSD 流式读取权重，运行超出显存和内存的模型。 | ★1547（2027-01-01） | MIT | 离线本地推理；运行超过显存的模型 |
+| openblocks-ui | JavaScript。GitHub 未识别标准许可证类型。 | 让现有 AI 生成可交互界面的开源框架，例如图表、计算器和模拟实验。 | ★136（2027-01-01） | 未查到 | 交互图表；计算器 |
+| formalgen | Python、Lean。Apache-2.0。 | MIT 实验室的科研工具，将论文中的物理机制转换成数学模型，用 Lean 检查后进行模拟。 | ★140（2027-01-01） | Apache-2.0 | 提取机制；形式化检查 |
+| h3-ncnn-vulkan | C++、ncnn、Vulkan；文本编码器和 DiT 使用 BF16，视觉部分和 VAE 使用 FP32。Apache-2.0。 | 使用 ncnn 和 Vulkan 运行 MiniMax-H3，从文字、关键帧或多模态参考生成视频和立体声音频。 | ★3220（2027-01-01） | Apache-2.0 | 文字生成视频和音频；关键帧生成 |
+| litchicore | Python，包含 LitchiSim 模拟器。Apache-2.0。 | 面向物理 AI 和机器人学习的任务导向物理模拟器，根据任务决定需要模拟哪些交互。 | ★326（2027-01-01） | Apache-2.0 | 机器人任务仿真；接触和形变模拟 |
+| xirtus-soma | Rust，可选 Python 包；支持 Linux、macOS、Windows 和嵌入式环境。GitHub 未识别标准许可证类型。 | 不修改基础权重即可适配开放权重模型的打包格式、验证器和本地工具。 | ★228（2027-01-01） | 未查到 | 打包和验证模型适配；运行适配配方 |
+| physcast | 神经物理模拟器，在 MOVi-C 等数据集上评估。 | 南洋理工大学的神经模拟研究，用神经网络实时预测刚体物体的物理运动。 | 预览可用；light | 未查到 | 刚体运动预测；交互式查看预测与真实结果 |
+| minimax-h3-looped | Python；包含基础 DiT、细化增量、视频和音频 VAE 及编码器的统一检查点。GitHub 未识别标准许可证类型。 | 在 MiniMax-H3 上重复计算扩散 Transformer 深度的视频和立体声音频生成模型。 | ★17（2027-01-01） | 未查到 | 生成视频和 32 kHz 立体声音频 |
+| prism-roleplay-2-mini | Qwen3-4B LoRA 微调。 | 基于 Qwen3-4B 微调的小型角色扮演模型，适合配置较低的笔记本电脑。 | 未查到；light | 未查到 | 角色扮演对话；角色内心想法 |
+| inkling-2-mini-thinkingless | 对 5 层注意力输出权重进行闭式秩一编辑。Apache-2.0。 | 不经训练、直接编辑 Inkling 2 Mini 权重而得到的版本，旨在减少推理长度。 | 未查到；light | Apache-2.0 | 替换原版 Inkling 2 Mini；使用独立适配器 |
+| openfrontier-10k | Parquet 数据集，包含训练集、偏好数据和采样轨迹。MIT。 | 面向小型开放模型后训练的多教师推理数据集，包含经过程序验证的解答。 | 未查到；light | MIT | 监督微调；偏好优化 |
+| nvidia-dory-2 | Gated DeltaProduct 与注意力混合架构，GGUF 格式。OpenMDW 1.1。 | NVIDIA 的 40 亿参数循环语言模型，通过重复运行共享层增加每个 token 的计算量。 | 未查到；light | 未查到 | 通用推理；llama.cpp 运行 |
 2026-11-27 每日精选补入 ming-image-0-2-design、lingbot-navi、cloudflare-search-for-agents、inference-proofs 和 posts-design-mcp。前两者是蚂蚁系的开源模型（设计出图与带空间记忆的导航）；Cloudflare 把站内 Agent 搜索做成托管开关；Inference Proofs 比较的是可验证推理成本而不是智能；posts.design 把真实品牌发布图库接到 Agent 技能上。
 
 | inkling-2-mini | 26.4B looped MoE，中间 12 层循环 3 次，NVFP4/MXFP8，约 20GB | 开放权重本地多模态模型，官方强调 agentic coding 和少写思维链 | 2026-11-20 发布；多数基准为官方自报；AA Index 20.1 | Apache-2.0 | 要在笔记本上跑开放权重编程/Agent 模型 |
@@ -1104,6 +1200,36 @@
 | sculta-gen | MIT 开源，串联参数化 Python CAD、无头（headless）Blender PBR 材质处理与 Three.js 预览导出管线。 | 开源（MIT）图生 3D GLB 生成器：将单/多视图图像转换为参数化 Python CAD，并经无头 Blender 后处理输出保留独立可动部件与 PBR 材质的 GLB。 | ★15；light | MIT | 保留独立可动部件层级，避免常规图生 3D 合并为“一坨死网格”；结合参数化 Python CAD 与无头 Blender PBR 管线，适合机械/道具硬表面资产 |
 | opencities | MIT 开源，面向全球真实城市、小镇与国家公园的协作式 3D 地图与场景基础设施。 | 开源（MIT）真实世界 3D 城市、小镇与国家公园地图项目，可供游戏开发者直接复用真实城市地理 3D 场景而无需从头搭建。 | ★90；light | MIT | 覆盖城市、小镇与国家公园的 100% 开源 3D 地图资产；MIT 协议允许免费用于个人及商业项目二次创作 |
 
+## 2026-12-31 剩余书签补充：语音
+
+范围：剩余书签中新收录的语音、音乐和音频项目。
+
+| 项目 id | 技术路线 | 核心能力 | 成熟度 | 开源 | 适用场景 |
+| --- | --- | --- | --- | --- | --- |
+| gpt-sovits | Python、GPT 与 SoVITS 组合、WebUI。MIT。 | 支持少样本声音克隆的语音合成和声音转换工具，提供网页界面。 | ★66059（2027-01-01） | MIT | 零样本语音合成；少样本微调 |
+| kirinki | C++、Swift、Kotlin；支持 Core ML、ONNX 和 WebAssembly。代码 Apache-2.0。 | 可在手机、桌面和浏览器上运行的小型语音识别及听写整理 SDK。 | ★36（2027-01-01） | Apache-2.0 | Kirinki-Global 支持 12 种语言；iOS 键盘扩展 |
+| odelam-tts | Python 及浏览器运行版本；自定义许可证。 | Zyot Lab 的离线语音合成模型，用两步生成 31 种语言的语音。 | ★15（2027-01-01） | 未查到 | 31 种语言、23 种声音；浏览器本地合成 |
+| tinyasr | Rust 核心，支持 WebAssembly；使用 INT4 量化 Zipformer 模型。Apache-2.0。 | Telegram 发布的轻量语音识别库和 INT4 量化模型，可在手机、桌面和浏览器运行。 | ★14670（2027-01-01） | Apache-2.0 | 75 种语言；每个模型约 30–38 MiB |
+| neutts | C++ 运行时，提供 Python、Swift、Android 和 C 接口。GitHub 未识别出统一的标准许可证。 | Neuphonic 的端侧语音合成模型系列，不用 GPU 即可在手机和电脑上运行。 | ★6982（2027-01-01） | 未查到 | NeuTTS Mini 1 下载约 80 MB，支持九种语言；流式语音 |
+| macosasr | Python、Apple MLX、Qwen3-ASR 和 Qwen3-1.7B。MIT。 | Apple Silicon 上的本地流式听写工具，可把中文语音直接输出为中文、英文或法文。 | ★8（2027-01-01） | MIT | 连续流式听写；中文转自然英文或法文 |
+| infatoshi-phonon | Swift；使用 Parakeet TDT 0.6B v2 识别语音，Phonon refiner 1.7B 修正文本。GPL-3.0。 | 开源本地语音输入应用，识别后还会用本地模型修正文字。 | ★432（2027-01-01） | GPL-3.0 | 本地语音输入；文本修正 |
+| openai-live-esp32 | C、ESP-IDF、WebRTC、Opus。Apache-2.0。 | 在 ESP32 开发板上接入 OpenAI Live API 的实验性语音助手 SDK。 | ★1352（2027-01-01） | Apache-2.0 | 核心协议 SDK；Waveshare ESP32-S3 等开发板示例 |
+| open-cascade | Python、LiveKit、Qwen3-ASR、Gemma 4 31B 微调模型，以及 Breeze TTS 2 或 Fish Audio Drama 3。代码 Apache-2.0。 | 完全在本地运行的开源语音对话系统，由语音识别、语言模型和语音合成串联而成。 | ★174（2027-01-01） | Apache-2.0 | 本地语音对话；声音克隆 |
+| dettato | Python 命令行工具。代码 Apache-2.0。 | 把音乐录音转写为 MIDI 的工具，为每种乐器和鼓分别生成音轨。 | ★636（2027-01-01） | Apache-2.0 | 音频转 MIDI；按乐器分轨 |
+| deformer | Python；潜空间音乐分离模型，v1.0.0 论文版本约 155.8M 参数。GitHub 未识别许可证。 | Meta 发布的音乐音源分离模型，把立体声音乐分成 12 类乐器音轨。 | ★1227（2027-01-01） | 未查到 | 分离 12 类音轨；提供检查点、评估和导出脚本 |
+| opensing | Python 命令行；定义 .osing 声音格式和 .oscore 歌曲格式。MIT。 | 面向 AI Agent 的开放歌声格式和命令行歌声合成工具。 | ★7（2027-01-01） | MIT | 英语和日语歌声；打包模型和发音数据的单一声音文件 |
+| cuimao-voice-lab | Python；基于 Fish Audio Drama 3 和 Realtime1-Mini，测试环境为 RTX PRO 6000 Blackwell。GitHub 未标注许可证。 | Fish Audio 流式语音合成和双工语音推理的独立部署研究，提供试听、部署和测量记录。 | ★41（2027-01-01） | 未查到 | 在线试听；部署说明 |
+| anytts-zh | C99，无运行时内存分配；另含训练、量化、微调和 WASM。代码 Apache-2.0；全部预训练 BZNSYP 女声权重仅限非商业科研使用。 | 最小 351 KB 的中文神经语音合成引擎，用纯 C99 实现，可离线运行在浏览器中。 | ★118（2027-01-01） | Apache-2.0 | 中文语音合成；浏览器离线运行 |
+| llada3-live | Python，提供 SGLang 相关推理代码。Apache-2.0。 | 蚂蚁集团 inclusionAI 的开放全双工中英文语音对话模型，可以边听边说并委派后台任务。 | ★220（2027-01-01） | Apache-2.0 | 中英文实时语音对话；自然打断 |
+| sparklive | Python、Glitter 引擎，提供 MCP 服务和 Mac 参考客户端。代码 Apache-2.0；部分语音模型使用独立许可证。 | 可在单台 NVIDIA DGX Spark 上本地运行的实时 AI 虚拟形象，提供可打断的语音对话和口型同步视频。 | ★129（2027-01-01） | Apache-2.0 | 从一句话或照片创建虚拟形象；网页通话 |
+| sanotts | C、WASM、Python。代码 GPL-3.0；不同语言的语音数据许可证不同，部分中文权重仅限非商业使用。 | 覆盖多种语言的超小型神经语音合成模型系列，可在浏览器和 ESP32 等设备上运行。 | ★1302（2027-01-01） | GPL-3.0 | 多语言语音合成；浏览器实时运行 |
+| qwen3-asr | Python；Hugging Face 和 ModelScope 发布权重。Apache-2.0。 | 阿里通义千问的开源语音识别模型系列，支持语言识别和多语言转写。 | ★4112（2027-01-01） | Apache-2.0 | 语音转文字；语言识别 |
+| minicpm-o-5-5 | 35B-A3B 混合专家模型；相关代码位于 OpenBMB/MiniCPM-o。Apache-2.0。 | OpenBMB 开源的全模态全双工模型，可在同一时间线上同时听、看、说并调用工具。 | 预览可用；light | Apache-2.0 | 实时视觉和语音理解；语音对话 |
+| isocue-turn-adapt | ONNX，INT8 量化为 1.61 MB；支持 LiveKit 和 Pipecat。Apache-2.0。 | 极小的对话轮次检测模型，同时分析用户和语音 Agent 两侧音频，判断何时应该接话。 | 未查到；light | Apache-2.0 | 实时检测对话轮次；区分附和和完整发言 |
+| luokelabs-qwen3-asr-ane | Python、Core AI；配套 luokelabs/qwen3.5-0.8b-ane（Apple 神经网络引擎上的 Qwen3.5）和 Swift 演示 roundtable-demo。转录项目 Apache-2.0。 | 在 Mac 和 iPhone 的 Apple 神经网络引擎上运行 Qwen3-ASR，并提供配套文字整理模型和实时转写演示。 | ★33（2027-01-01） | Apache-2.0 | 端侧语音识别；实时听写演示 |
+| muse-talk | TypeScript。Apache-2.0。 | 非官方的 Muse 模板，创建可与用户对话、并逐句改变表情的角色空间。 | ★481（2027-01-01） | Apache-2.0 | 自定义角色对话；逐句表情变化 |
+| code-to-music | 浏览器音乐和演奏可视化。 | 展示用代码生成音乐的网页，其中包含将知名歌曲改编为管弦乐演奏的实验。 | 预览可用；light | 未查到 | 音乐曲库；管弦乐改编 |
+
 ## 专题：3D 人物建模与布料、服装系统
 
 ### 从图片、照片到角色
@@ -1169,3 +1295,42 @@
 - 低成本装饰性运动：anime-pilot、robin-in-c 的弹簧骨链和 flex-folds 的褶皱效果更简单，但不能替代多层布料的真实碰撞。
 - 动作：从素材提取人体动作用 sam-3d-body 或 video-into-blender-model；不用视频时，人体动作可用 ajian-motion，多种骨骼可用 unimate（发布权重限非商业）。sand3d 适合补充结构化道具。
 - 本专题依据源码、文档和页面整理，未在本地运行或实测；与现有「专题实测：2026-12 AI 3D 引擎横向测评」讨论的 3D 引擎选型不同。
+
+### 2026-12-31 剩余书签补充
+
+**人体、头部与解剖**
+
+| 项目 id | 技术路线 | 核心能力 | 主要局限 | 选型提示 |
+| --- | --- | --- | --- | --- |
+| human-in-motion | Three.js 浏览器应用，版本 0.01；身体和头部基于 Google GNM Body、GNM Head，骨骼肌肉来自 Écorché，手脚来自 MakeHuman。应用本身的源码和许可证未查到。 | 浏览器中的实时 3D 人体项目，组合开源解剖和人体数据，用物理优化与程序化控制生成动作。 | 仍是很早期的 0.01 版本；组合素材涉及 CC BY-SA 4.0 等不同许可 | 研究从解剖结构生成物理人体运动 |
+| ecorche | 标准 glTF/GLB，使用 KHR_mesh_quantization 压缩；Python 工具负责筛选和整理数据。CC BY-SA 4.0。 | 包含成人男性全身骨骼和肌肉的开源 3D 解剖模型，每种结构都是单独命名的网格。 | 只有一种成年男性身体；近百万三角形，移动端使用可能需要简化 | CC BY-SA 等许可下的解剖网格素材 |
+| siroino-sotai | Blender 5.2 LTS 制作，提供 FBX、Blender 文件、纹理和 UnityPackage；Unity 2022.3.22f1 和 VRChat SDK 3.10.4 验证，使用 lilToon。CC0 1.0。 | 免费 CC0 的通用 3D 人体底模，面向 VRChat 虚拟形象和服装制作，附换装和体形变形键。 | 下载包约 193 MB；第三方 SDK 和 lilToon 不包含在内 | CC0 底模，适合服装制作和 VRChat |
+| nobody | TypeScript、WebGPU、Web Audio；构建为单个 HTML 文件。MIT。人脸尺寸来自对 AI 生成人像的测量，以数值表写入代码。 | 不使用图片或扫描数据、完全由代码实时绘制的人物头部，可拉扯脸颊并把同一个人物从 8 岁调到 90 岁。 | 需要支持 WebGPU 的浏览器和 HTTPS；是单个虚构人物，不是通用捏人或角色导出工具 | 程序化头部渲染参考 |
+| black-velvet-rose | Three.js、Google Draco 压缩；身体动作准备使用 NVIDIA GEM-X 和 SOMA-X，面部动画使用 Google MediaPipe Face Landmarker。仓库未标注整体许可证。 | 浏览器中的高精度 3D 人物交互展台，可查看四边面线框、切换姿态和表情，并播放动捕舞蹈。 | 公开仓库主要是展示页面，不包含完整建模流程；书签称头发最终使用了人工制作的资产 | 观察高质量单角色拓扑和动作 |
+| human-muscle-rig | Python、Rust 构建流程，Node 查看器；输出 GLB 和 USDZ。MIT；解剖数据来自 BodyParts3D。 | 从 BodyParts3D 解剖数据用脚本构建的可绑定 3D 人体模型，肌肉、骨骼和肌腱会随关节运动。 | 默认头部是光滑的，面部需单独加载；项目本身不包含训练课程 | 需要可集成的骨骼和肌肉绑定模型 |
+| portrait-orbit | WebGL 2、MediaPipe WASM、Hybrid Track 4；Hugging Face Space 标注 Apache-2.0。 | 在浏览器中运行的写实 3D 头像演示，可调整表情和视线并录制、导出表演。 | 主要展示头像，不是全身人物或布料系统；训练和制作完整角色的流程未查到 | 浏览器写实头部和眼部渲染 |
+| digital-avatar-lina | Google GNM 参数化人体、骨骼蒙皮、面部混合变形和 3D 高斯泼溅。未查到开源仓库。 | Michael Guo 基于 Google GNM 和高斯泼溅构建的实时数字人，服务器只发送动画参数，由观众的浏览器渲染。 | 作者文章介绍的是特定数字人案例，不是通用人物制作工具；页面最多约 26.2 万个高斯点 | 基于 GNM 和高斯泼溅的实时数字人案例 |
+| bones-and-muscles | 浏览器交互式动画。 | 十节免费的交互式课程，以达·芬奇笔记风格讲解骨骼、关节和肌肉如何共同带动人体运动。 | 教学课程，不提供可导出的人物模型；开源情况未查到 | 人体解剖教学入门 |
+
+**服装、时装与相关展示**
+
+| 项目 id | 技术路线 | 核心能力 | 主要局限 | 选型提示 |
+| --- | --- | --- | --- | --- |
+| handref | Three.js、Draco；手势识别使用 Google MediaPipe Hand Landmarker。下装人体使用 MakeHuman CC0 网格。完整源码未查到。 | 免费的浏览器 3D 绘画参考工具，可调整手势，并观察衬衫、百褶裙和西裤随动作产生的褶皱。 | 用于绘画参考，不是服装导出或制作工具；提高布料网格精度会变慢 | 绘画时参考手势和衣物褶皱 |
+| splat-model | PlayCanvas、3D Gaussian Splatting、.spz 压缩格式；前端源码仓库和素材许可证未查到。 | 用 PlayCanvas 加载 3D 高斯泼溅模型的在线时装展示间，可播放运镜和变装轨迹。 | 源码和模型导出方式未查到；主要是外观展示，未查到实时布料模拟功能 | 网页时装和变装展示 |
+| nb3-pixel-craft | Python Agent Skill，结合图像生成模型和像素网格提取工具。GitHub 未识别标准许可证类型；部分人体素材标注 CC0。 | 让 AI Agent 制作像素风游戏角色、服装、宠物和场景素材的技能。 | 属于 2D 像素素材，不是 3D 建模或布料模拟；生成图像需要相应模型并可能产生费用 | 2D 像素角色及换装，不包含 3D 布料模拟 |
+
+**动作与动画**
+
+| 项目 id | 技术路线 | 核心能力 | 主要局限 | 选型提示 |
+| --- | --- | --- | --- | --- |
+| humanoid-clips | Unity Package、C# 编辑器；包含 UAL1_Standard 和 UAL2_Standard。动画和模型为 Quaternius CC0；GitHub 未识别出整个仓库的标准许可证。 | Unity 人形动画片段包，把 Quaternius CC0 动作整理成可直接用于任意人形角色的动画。 | 仅面向 Unity Humanoid；不生成新动作 | Unity 人形角色的现成动作 |
+| handcraft | JavaScript、glTF/GLB、Blender 5.2 工程和 Unreal Engine 5.9 插件；重定向代码位于 retarget/。MIT。 | 双手手部动画库，提供 64 个 60 FPS 的手部动作，可在浏览器预览并导出到 Blender 和 Unreal。 | 动作数量固定为 64 个；重点是手部，不包含全身运动 | 可导出的双手动作 |
+| mimicduo | Python；主仓库面向 NVIDIA CUDA，另有 AMD ROCm 和 Apple Silicon Metal 版本。GitHub 未识别出标准许可证。 | 结合可微物理和强化学习的人形全身动作跟踪研究项目，用一个策略跟踪大量动作。 | 面向物理仿真中的人形控制，不是服装或角色建模工具；许可证需查看仓库文件 | 物理人形动作跟踪研究 |
+| talktofit-3d-exercises | Three.js 浏览器应用。书签称每个动作文件约 160 KB，未使用实拍视频。源码仓库和许可证未查到。 | 浏览器中的 3D 健身动作库，可查看数百个动作的正确和错误示范。 | 未找到源码或导出健身动作用于其他项目的说明 | 健身动作教学参考 |
+| gait-motion | Python 标准库，输出 BVH 和 CSV。MIT。配套项目 na-bey/gait-motion-lab 同样为 MIT。 | 物理治疗师公开的人物步态教学项目，用纯 Python 生成行走和慢跑动作，并可视化受力与关节角度。 | 不含可渲染的身体或鞋子；换角色需要重新对应骨骼并调整接地 | 可解释的程序化行走和慢跑，适合交给 AI Agent |
+| keshin2d | Python、WebGL2。MIT。 | 从一张角色图片制作 2D 虚拟形象，并在浏览器中驱动表情、口型和头发摆动的工具。 | 属于 2D 网格变形，不是 3D 人物；头发摆动不等同于完整的 3D 布料模拟 | 2D 插画角色的表情、口型和头发摆动 |
+
+- google-gnm 新增 GNM Body 预览：可分别调整骨骼尺度、身体、头部、手部和表情，预览版使用 88 关节线性混合蒙皮，尚未包含训练好的姿势修正。[GNM Body](https://google.github.io/GNM/body/)
+- NeDO 应用案例：作者 @MENGYIZHANG10 展示了在 UE5 中用 nedo 引导布料，并用降阶有限元模型计算布料与软组织的双向接触；属于演示，未查到独立源码。[原帖](https://x.com/MENGYIZHANG10/status/2137807935019598166)
+- 解剖教学或运动分析可从 human-muscle-rig、ecorche 和 human-in-motion 入手；需要程序化步态时参考 gait-motion。handref 和 splat-model 分别适合绘画参考和时装展示，不能替代 nedo、threadfit 的布料模拟。

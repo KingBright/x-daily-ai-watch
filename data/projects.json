@@ -2,21 +2,21 @@
   "meta": {
     "generated_at": "2027-01-01",
     "timezone": "Asia/Shanghai",
-    "projects_total": 700,
+    "projects_total": 832,
     "category_counts": {
-      "game": 170,
-      "agent-eng": 241,
-      "llm-tools": 162,
-      "other": 78
+      "game": 217,
+      "agent-eng": 268,
+      "llm-tools": 184,
+      "other": 91
     },
     "subcategory_counts": {
-      "dev-efficiency": 120,
-      "phone-computer-use": 54,
-      "agent-fleet": 67
+      "dev-efficiency": 142,
+      "phone-computer-use": 58,
+      "agent-fleet": 68
     },
     "origin_counts": {
+      "bookmark": 443,
       "reply-on-popular-post": 44,
-      "bookmark": 311,
       "daily-digest": 281,
       "user-request": 40,
       "bookmark+daily-digest": 18,
@@ -24,12 +24,53 @@
       "user-request+bookmark": 1
     },
     "analysis_counts": {
-      "full": 541,
-      "light": 159
+      "full": 644,
+      "light": 188
     },
     "analysis_updated_at": "2027-01-01"
   },
   "projects": [
+    {
+      "id": "00gamedevs-vfx-library",
+      "name": "00GameDevs VFX Library",
+      "summary": "Three.js 程序化 3D 特效库，提供一百多个不依赖纹理和模型的特效。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "3d",
+        "vfx",
+        "threejs"
+      ],
+      "source_url": "https://github.com/00vchannel/00GameDevs-VFX-Library",
+      "preview_url": "https://00gamedevs.com/en/",
+      "post_url": "https://x.com/00GameDevs/status/2134982218170945967",
+      "author": "00vchannel",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 327,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：327 星，许可证 MIT。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "JavaScript、着色器和 TypeScript 类型声明；effects/ 下按类别分目录。MIT。",
+        "method": "每个特效都是独立的小型代码片段，由着色器实时生成视觉效果。",
+        "features": [
+          "README 列出 109 个、分为 10 类的特效",
+          "在线图库预览",
+          "实时调整参数后接入游戏"
+        ],
+        "highlights": [
+          "没有 PNG 纹理、GLB 模型或运行时依赖，并标注 GPU 负载"
+        ],
+        "limitations": [
+          "仅面向 Three.js",
+          "移植到其他引擎需要改写着色器"
+        ],
+        "comparison": "与 slashfx 相比覆盖更多种类的 3D 特效；slashfx 生成可导出的刀光序列帧。",
+        "researched_at": "2027-01-01"
+      }
+    },
     {
       "id": "gamefactory-3a",
       "name": "3AGameFactory（含 3AGameFactory-VFX）",
@@ -302,6 +343,49 @@
         ],
         "comparison": "和 earth-on-spawn、our-3d-reality 都把真实地球做成可逛的网页 3D。earth-on-spawn 强调整颗地球、可破坏和天气同步（作者自述，无源码）；our-3d-reality 目前把纽约中城做得很完整，并有跨年活动；本项目是多地点、步行尺度的小世界，范围更小但地点更多。三者都没有公开源码。",
         "researched_at": "2026-11-12"
+      }
+    },
+    {
+      "id": "aha3d-berlin-apartment",
+      "name": "AHA-3D 柏林公寓",
+      "summary": "在浏览器中探索重建公寓的实时 3D 世界，可步行、查看不同视角并调整光照。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "3d",
+        "场景重建",
+        "web",
+        "探索"
+      ],
+      "source_url": "https://kevinxu02.github.io/aha3d-berlin-apartment/",
+      "preview_url": "https://kevinxu02.github.io/aha3d-berlin-apartment/",
+      "post_url": "https://x.com/CongrongX/status/2134700348128604425",
+      "author": "CongrongX",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "补漏：X 书签。 未在本地运行。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "浏览器 3D 渲染；作者称使用 AHA-3D v1.1 和 GPT Astra。",
+        "method": "将重建的公寓转换为可运行的实时场景，提供第一人称和自由视角。",
+        "features": [
+          "第一人称步行",
+          "自由观察",
+          "自动游览",
+          "切换光照和画质",
+          "场景交互"
+        ],
+        "highlights": [
+          "把静态重建结果变成可探索的空间"
+        ],
+        "limitations": [
+          "当前链接是一个演示场景",
+          "AHA-3D 本身的源码未确认"
+        ],
+        "comparison": "与 gothic-world 等可探索网页场景类似；terraweld 更关注从生成视图重建持久场景的研究方法。",
+        "researched_at": "2027-01-01"
       }
     },
     {
@@ -620,6 +704,47 @@
           "作者建议使用高推理档位，耗时和费用可能较高"
         ],
         "comparison": "与 character-3d 几乎是同一类 Blender 技能；Anime Character Studio 更强调用转面视频确定头部，character-3d 提供更多原画叠加审查和局部修改工具。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
+      "id": "anime-meadow",
+      "name": "Anime Meadow",
+      "summary": "用 Clay Engine 完全以代码构建的动画风格草地场景，草、树、石头、天空和声音都由脚本生成。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "3d",
+        "程序化",
+        "场景"
+      ],
+      "source_url": "https://github.com/andrewtdiz/anime-meadow",
+      "preview_url": "",
+      "post_url": "https://x.com/TunaCookie_/status/2138068554851463581",
+      "author": "andrewtdiz",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 352,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：352 星，许可证 MIT。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "TypeScript、Clay Engine。MIT。",
+        "method": "按距离生成不同精度的草地，并用几何和公式生成树木、岩石、天空和天气元素。",
+        "features": [
+          "草地随风弯曲并在走过时分开",
+          "六种形状的树木",
+          "岩石、瀑布、鸟和蝴蝶"
+        ],
+        "highlights": [
+          "不依赖 Blender、下载模型或手绘纹理，适合作为 Agent 学习代码场景的参考"
+        ],
+        "limitations": [
+          "依赖 Clay Engine",
+          "主要是单个场景示例"
+        ],
+        "comparison": "与 anime-pilot 同属 Clay Engine 代码作品；anime-pilot 构建角色，Anime Meadow 构建环境。geolojs 更专注岩石和地质形态。",
         "researched_at": "2027-01-01"
       }
     },
@@ -1559,6 +1684,47 @@
       }
     },
     {
+      "id": "clay-engine",
+      "name": "Clay Engine",
+      "summary": "面向编码 Agent 设计的游戏引擎，可用于制作 2D 和 3D 原生游戏。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "游戏引擎",
+        "agent",
+        "2d",
+        "3d"
+      ],
+      "source_url": "https://clayengine.com/",
+      "preview_url": "https://clayengine.com/",
+      "post_url": "https://x.com/andrew_dizenzo/status/2136679090061259191",
+      "author": "andrew_dizenzo",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "补漏：X 书签。 未在本地运行。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "桌面启动器和游戏引擎，提供开发文档。",
+        "method": "让编码 Agent 使用引擎提供的开发方式创建游戏，支持 2D 和 3D 原生游戏。",
+        "features": [
+          "与编码 Agent 协作制作游戏",
+          "2D 和 3D 游戏",
+          "社区游戏展示"
+        ],
+        "highlights": [
+          "从设计上就以编码 Agent 为主要使用者"
+        ],
+        "limitations": [
+          "官网未确认源代码是否开放",
+          "需要安装桌面启动器"
+        ],
+        "comparison": "与 op-nova 都面向 AI 制作游戏；op-nova 公开了 Rust 源代码。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
       "id": "cloud-pass",
       "name": "Cloud Pass",
       "summary": "Meng To 用 GPT-6.2 Astra 做的无尽摩托车骑行 Three.js 演示，并把鱼眼推进、视差和粒子天空写成开源技能，收在 MengTo/Skills 里。",
@@ -1732,6 +1898,52 @@
         ],
         "comparison": "属于轻量独立网页推理小游戏案例，区别于大型 3D 动作/MMORPG 方向，侧重推理谜题设计与极低试玩门槛。",
         "researched_at": "2026-12-25"
+      }
+    },
+    {
+      "id": "digital-avatar-lina",
+      "name": "Digital Avatar Lina",
+      "summary": "Michael Guo 基于 Google GNM 和高斯泼溅构建的实时数字人，服务器只发送动画参数，由观众的浏览器渲染。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "3d人物",
+        "数字人",
+        "高斯泼溅",
+        "gnm"
+      ],
+      "source_url": "https://x.com/Michaelzsguo/status/2136301930636861575",
+      "preview_url": "",
+      "post_url": "https://x.com/Michaelzsguo/status/2137008355772157997",
+      "author": "Michaelzsguo",
+      "models": [
+        "Google GNM"
+      ],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "补漏：X 书签。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Google GNM 参数化人体、骨骼蒙皮、面部混合变形和 3D 高斯泼溅。未查到开源仓库。",
+        "method": "先将 GNM 拟合到人物图像，得到约 3.7 万顶点的身体网格；约 23.8 万个高斯点绑定在网格三角形上，通过可微渲染、光流对齐和多视角生成图像学习外观。头发根部和衣物依附于同一身体表面。",
+        "features": [
+          "浏览器实时渲染",
+          "面部表情",
+          "全身动作",
+          "动作重定向",
+          "带深度的背景场景"
+        ],
+        "highlights": [
+          "自报直播服务器仅使用 2 vCPU 的云主机，渲染在观众设备上完成"
+        ],
+        "limitations": [
+          "作者文章介绍的是特定数字人案例，不是通用人物制作工具",
+          "页面最多约 26.2 万个高斯点",
+          "所读文章未说明衣物使用独立布料模拟"
+        ],
+        "comparison": "与 google-gnm 相比，Lina 是基于 GNM 的完整应用案例；portrait-orbit 专注写实头部，Lina 覆盖全身；衣服主要随身体表面移动，不同于 nedo 的物理布料模拟。",
+        "researched_at": "2027-01-01"
       }
     },
     {
@@ -2311,6 +2523,45 @@
       }
     },
     {
+      "id": "gpu-etudes-volumetric-fog",
+      "name": "GPU Études：体积雾",
+      "summary": "交互式体积雾教程，逐步讲解渲染方法，并允许实时调整参数。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "渲染",
+        "体积雾",
+        "教程",
+        "webgpu"
+      ],
+      "source_url": "https://gpu.krupitskas.com/volumetric-fog/",
+      "preview_url": "https://gpu.krupitskas.com/volumetric-fog/",
+      "post_url": "https://x.com/krupitskas/status/2135120319002112410",
+      "author": "krupitskas",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "补漏：X 书签。 未在本地运行。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "GPU Études 浏览器教程。作者原帖标注 WebGPU。",
+        "method": "将作者原有的体积雾技术移植为网页交互示例，并配合分步解释。",
+        "features": [
+          "分步讲解体积雾",
+          "交互调整参数"
+        ],
+        "highlights": [
+          "适合通过调参理解体积雾渲染"
+        ],
+        "limitations": [
+          "专注单一渲染技术"
+        ],
+        "comparison": "与 google-filament 的完整渲染引擎相比，这是针对一种效果的教学项目。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
       "id": "gtagentclinic",
       "name": "GTAgentClinic",
       "summary": "ETH 医疗 AI 实验室开源的 3D 医院模拟：人可以亲自值班，也可以让 Claude Code、Codex 或本地模型经 MCP/REST 扮演住院医师。",
@@ -2407,6 +2658,52 @@
         ],
         "comparison": "作为 GPT-6.3 Astra 3D 编码能力的轻量级标杆样本，与 `Silverscreen`、`falcon-view` 共同反映当下模型在原生图形编程上的跃升。",
         "researched_at": "2026-12-19"
+      }
+    },
+    {
+      "id": "gait-motion",
+      "name": "Gait Motion / Gait Motion Lab",
+      "summary": "物理治疗师公开的人物步态教学项目，用纯 Python 生成行走和慢跑动作，并可视化受力与关节角度。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "3d人物",
+        "动作",
+        "步态",
+        "blender"
+      ],
+      "source_url": "https://github.com/na-bey/gait-motion",
+      "preview_url": "https://github.com/na-bey/gait-motion-lab",
+      "post_url": "https://x.com/proxyhikaru/status/2134599407987478831",
+      "author": "na-bey",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 312,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：312 星，许可证 MIT。 相关书签帖：https://x.com/spaf9e/status/2135272586166878635。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Python 标准库，输出 BVH 和 CSV。MIT。配套项目 na-bey/gait-motion-lab 同样为 MIT。",
+        "method": "按步态周期设置大腿前摆、膝屈曲和脚部角度，先确定支撑和摆动阶段的脚部高度，再用二维逆运算求膝关节位置，并分配骨盆到胸廓的旋转。第二版进一步同时展示身体重心、足底压力中心、地面反力和肌肉示意路径。",
+        "features": [
+          "生成行走、慢跑及两者过渡的 BVH",
+          "导入 Blender",
+          "查看膝角和接地数据",
+          "第二版提供五种虚构体型和受力分析",
+          "附 AI Agent 操作说明"
+        ],
+        "highlights": [
+          "无需动作捕捉数据或网络，便于把解剖学和生物力学知识交给 AI Agent"
+        ],
+        "limitations": [
+          "不含可渲染的身体或鞋子",
+          "换角色需要重新对应骨骼并调整接地",
+          "初版不计算足底压力、鞋子或衣物变形",
+          "不能用于医疗步态分析"
+        ],
+        "comparison": "与 humanoid-clips、mimicduo 等动作资源或重定向工具相比，Gait Motion 是可解释的程序化步态生成；与 human-muscle-rig 结合时，前者提供步态参数，后者提供完整解剖模型。",
+        "researched_at": "2027-01-01"
       }
     },
     {
@@ -2535,6 +2832,48 @@
       }
     },
     {
+      "id": "geolojs",
+      "name": "GeoloJS",
+      "summary": "Three.js 程序化地质库，生成峡谷、天然拱门、河岸和土壤。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "3d",
+        "程序化",
+        "threejs",
+        "地形"
+      ],
+      "source_url": "https://github.com/maxliebscher/GeoloJS",
+      "preview_url": "https://maxliebscher.github.io/GeoloJS/",
+      "post_url": "https://x.com/maxliebscher/status/2135187154737525243",
+      "author": "maxliebscher",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 92,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：92 星，许可证 MIT。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "JavaScript、Three.js，支持 WebGPU 和 WebGL 2；源码包括 src/banks.js、src/cleavage.js、src/batch.js。MIT。",
+        "method": "用程序化几何生成不同地质形态，演示中包含 14 个以真实地点为灵感的地质场景。",
+        "features": [
+          "生成峡谷、拱门和河岸",
+          "浏览器探索和修改岩石",
+          "支持无界面几何处理"
+        ],
+        "highlights": [
+          "针对地质结构提供专门的生成方法"
+        ],
+        "limitations": [
+          "专注岩石和地质环境",
+          "不提供角色或通用游戏功能"
+        ],
+        "comparison": "与 konstruktjs 出自同一作者，后者生成人工围栏和花园结构；与 anime-meadow 相比是可复用的地质组件。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
       "id": "godogen",
       "name": "Godogen",
       "summary": "单条提示词生成真正可运行的 Godot 开源游戏项目（MIT，7.7K★）。",
@@ -2625,6 +2964,47 @@
       }
     },
     {
+      "id": "google-filament",
+      "name": "Google Filament",
+      "summary": "Google 开源的跨平台实时物理渲染引擎，侧重小型化和移动端效率。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "3d",
+        "渲染",
+        "pbr"
+      ],
+      "source_url": "https://github.com/google/filament",
+      "preview_url": "https://google.github.io/filament/",
+      "post_url": "https://x.com/EeAkkzdtv/status/2136744921889734816",
+      "author": "google",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 21553,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：21553 星，许可证 Apache-2.0。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "C++；支持 Android、iOS、Linux、macOS、Windows 和 WASM；附 matc 材质编译器和 gltfio 等工具。Apache-2.0。",
+        "method": "使用基于物理的材质实时渲染场景，材质先由独立工具编译，再交给运行时加载。",
+        "features": [
+          "实时 PBR 渲染",
+          "跨桌面、移动端和网页",
+          "加载 glTF 模型"
+        ],
+        "highlights": [
+          "成熟的官方项目，适合移动设备"
+        ],
+        "limitations": [
+          "是渲染引擎，不是完整游戏引擎",
+          "资产工具必须与运行时使用相同版本"
+        ],
+        "comparison": "与 raysynapse、threert 都是实时 3D 渲染运行时；Filament 更偏跨平台和移动端。库内 liyue-filament 只是名称相近的服装搭配演示，未查到两者关系。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
       "id": "google-gnm",
       "name": "Google GNM (GNM Head)",
       "summary": "Google 开源的参数化 3D 人体模型与感知技术栈生态（Apache-2.0），首发 GNM Head 专注高精度三维头部参数化建模与感知。",
@@ -2664,6 +3044,51 @@
         ],
         "comparison": "相比 2D 视频数字人（如 SenseNova-Realita），GNM 走可编辑、可驱动的底层 3D 参数化几何路线，与游戏引擎和实时渲染（如 Humanoit）高度契合。",
         "researched_at": "2026-12-21"
+      }
+    },
+    {
+      "id": "hd2d-nano-banana-3-pipeline",
+      "name": "HD-2D Nano Banana 3 Pipeline",
+      "summary": "把一张二维概念图转换为 Godot 4 和 WebGL2 可玩 HD-2D 像素场景的流水线。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "2d",
+        "godot",
+        "webgl",
+        "场景"
+      ],
+      "source_url": "https://github.com/dominonotesexpert/hd2d-nano-banana-3-pipeline",
+      "preview_url": "https://dominonotesexpert.github.io/hd2d-nano-banana-3-pipeline/",
+      "post_url": "https://x.com/dextune/status/2135208453656223912",
+      "author": "dominonotesexpert",
+      "models": [
+        "Nano Banana 3"
+      ],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 18,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：18 星，许可证 GitHub 未识别。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Python 脚本、Godot 4、WebGL2、Google Nano Banana 3。GitHub 未标注许可证。",
+        "method": "用 Nano Banana 3 分解图层并获取相机空间法线和度量深度，再经确定性像素修正和 Godot 着色器生成水面、雾和动态光照。",
+        "features": [
+          "单图生成可玩场景",
+          "动态重光照",
+          "水面反射和雾",
+          "网页预览"
+        ],
+        "highlights": [
+          "把图像模型的分层和深度结果与确定性游戏着色器结合起来"
+        ],
+        "limitations": [
+          "依赖 Nano Banana 3",
+          "60 FPS 为项目方自报",
+          "许可证未明确"
+        ],
+        "comparison": "与 panorama-shader-editor 都从图像创建可探索场景；它输出的是 HD-2D 透景，而不是完整的三维世界。",
+        "researched_at": "2027-01-01"
       }
     },
     {
@@ -2711,6 +3136,50 @@
       }
     },
     {
+      "id": "handcraft",
+      "name": "Handcraft",
+      "summary": "双手手部动画库，提供 64 个 60 FPS 的手部动作，可在浏览器预览并导出到 Blender 和 Unreal。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "3d",
+        "手部",
+        "动作",
+        "blender",
+        "unreal"
+      ],
+      "source_url": "https://github.com/kevintngo/handcraft",
+      "preview_url": "https://kevintngo.github.io/handcraft/",
+      "post_url": "https://x.com/kevin_t_ngo/status/2133386896122532138",
+      "author": "kevintngo",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 626,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：626 星，许可证 MIT。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "JavaScript、glTF/GLB、Blender 5.2 工程和 Unreal Engine 5.9 插件；重定向代码位于 retarget/。MIT。",
+        "method": "提供预先制作的手与物体交互动作，保留抓取时手指收紧、承重时手腕让位和指腹压扁等细节，并可适配到其他手部结构。",
+        "features": [
+          "左右手通用的抓绳、执笔、传球等动作",
+          "浏览器预览",
+          "导出完整交互 GLB",
+          "在 Blender 和 Unreal 中使用"
+        ],
+        "highlights": [
+          "同时提供参考手和物体的完整交互，便于保留接触关系"
+        ],
+        "limitations": [
+          "动作数量固定为 64 个",
+          "重点是手部，不包含全身运动"
+        ],
+        "comparison": "与 video-into-blender-model 从视频恢复手指动作不同，Handcraft 提供预制手部交互；与 ajian-motion、neko-animator 可互补，补充手部细节。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
       "id": "hard-rock-hero",
       "name": "Hard Rock Hero",
       "summary": "Wavedash 上的节奏/摇滚小游戏（Three.js 网页版）。",
@@ -2747,6 +3216,95 @@
         ],
         "comparison": "与 poke-bonk 同属可直接游玩的网页游戏成品；poke-bonk 内容量和商业化更强，本作更像玩法原型。",
         "researched_at": "2026-11-10"
+      }
+    },
+    {
+      "id": "human-muscle-rig",
+      "name": "Human Muscle Rig",
+      "summary": "从 BodyParts3D 解剖数据用脚本构建的可绑定 3D 人体模型，肌肉、骨骼和肌腱会随关节运动。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "3d人物",
+        "人体",
+        "解剖",
+        "绑定"
+      ],
+      "source_url": "https://github.com/robin38n/human-muscle-rig",
+      "preview_url": "https://robin38n.github.io/human-muscle-rig/",
+      "post_url": "https://x.com/thegreatest_sv/status/2135450765812752518",
+      "author": "robin38n",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 98,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：98 星，许可证 MIT。 来源是一条推荐多个 3D 项目的书签，因其与 3D 人物建模直接相关而单独收录。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Python、Rust 构建流程，Node 查看器；输出 GLB 和 USDZ。MIT；解剖数据来自 BodyParts3D。",
+        "method": "将人体合并为一个网格，用调色板纹理分别标识各解剖结构；姿势由受限关节角度定义，软组织共享一个变形晶格，部分程序根据姿势计算肌肉拉伸。",
+        "features": [
+          "328 个肌肉、骨骼、肌腱、筋膜和眼睛结构",
+          "男女两种人体",
+          "高亮主动肌、辅助肌和保持肌",
+          "X 光和分层查看",
+          "烘焙并检查动作"
+        ],
+        "highlights": [
+          "提供可直接集成到网页、Android 和 RealityKit 的发布文件"
+        ],
+        "limitations": [
+          "默认头部是光滑的，面部需单独加载",
+          "项目本身不包含训练课程",
+          "主分支为 122 个关节，已发布版本可能不同"
+        ],
+        "comparison": "与 ecorche 同为解剖人体参考，human-muscle-rig 更侧重把完整骨骼和肌肉资产集成到应用；google-gnm 生成和变形外表面人体，不提供独立肌肉。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
+      "id": "human-in-motion",
+      "name": "Human in Motion",
+      "summary": "浏览器中的实时 3D 人体项目，组合开源解剖和人体数据，用物理优化与程序化控制生成动作。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "3d",
+        "人物",
+        "人体",
+        "物理",
+        "threejs"
+      ],
+      "source_url": "",
+      "preview_url": "https://human-in-motion.ai/",
+      "post_url": "https://x.com/liyue_ai/status/2137945132704071859",
+      "author": "liyue_ai",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "补漏：X 书签。 相关书签帖：https://x.com/eichiyorozu/status/2136515384371302558。 未在本地运行。 源码未查到，预览链接为项目页面。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "Three.js 浏览器应用，版本 0.01；身体和头部基于 Google GNM Body、GNM Head，骨骼肌肉来自 Écorché，手脚来自 MakeHuman。应用本身的源码和许可证未查到。",
+        "method": "离线进行基于物理的动作优化，运行时结合实时程序化控制；肌肉力量参考 OpenSim 步态数据，全部画面由 Three.js 实时渲染。",
+        "features": [
+          "浏览器实时展示人体运动",
+          "切换动作、镜头和身体部位",
+          "分别调整身体各部位"
+        ],
+        "highlights": [
+          "不直接回放动捕动画，而是结合物理求解动作",
+          "页面逐项列出了所用数据及许可"
+        ],
+        "limitations": [
+          "仍是很早期的 0.01 版本",
+          "组合素材涉及 CC BY-SA 4.0 等不同许可",
+          "未找到可复用的应用源码"
+        ],
+        "comparison": "与 google-gnm 相比，它在 GNM 身体上进一步加入肌肉、骨骼和运动；与 sam-3d-body 从图像恢复人体不同，它自主生成运动。",
+        "researched_at": "2027-01-01"
       }
     },
     {
@@ -3119,6 +3677,93 @@
       }
     },
     {
+      "id": "keshin2d",
+      "name": "Keshin2D",
+      "summary": "从一张角色图片制作 2D 虚拟形象，并在浏览器中驱动表情、口型和头发摆动的工具。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "角色",
+        "2d",
+        "头像",
+        "webgl"
+      ],
+      "source_url": "https://github.com/rotejin/Keshin2D",
+      "preview_url": "https://rotejin.github.io/Keshin2D/",
+      "post_url": "https://x.com/rotejin/status/2134082319753609703",
+      "author": "rotejin",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 384,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：384 星，许可证 MIT。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Python、WebGL2。MIT。",
+        "method": "把一张角色图拆分成多个部件，在 WebGL2 中逐帧变形网格，实现脸部朝向、视线、眨眼、表情、口型以及头发和饰品摆动。",
+        "features": [
+          "从单张图片制作角色",
+          "调整面部和视线",
+          "表情和口型",
+          "手势表演",
+          "切换迷你形态"
+        ],
+        "highlights": [
+          "不需要专用建模软件"
+        ],
+        "limitations": [
+          "属于 2D 网格变形，不是 3D 人物",
+          "头发摆动不等同于完整的 3D 布料模拟"
+        ],
+        "comparison": "与 portrait-orbit 的 3D 写实头部相比更轻量，适合二维插画；nb3-pixel-craft 生成像素精灵图，而 Keshin2D 实时驱动连续变形。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
+      "id": "kiln-mesh",
+      "name": "Kiln",
+      "summary": "使用异步流模型生成、编辑和优化艺术家风格网格的研究模型，支持三角形和四边形拓扑。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "3d",
+        "网格",
+        "拓扑",
+        "研究"
+      ],
+      "source_url": "https://dolphinqiao.github.io/kiln/",
+      "preview_url": "https://dolphinqiao.github.io/kiln/",
+      "post_url": "https://x.com/Stefan_3D_AI/status/2128720807044255851",
+      "author": "Stefan_3D_AI",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "补漏：X 书签。 未在本地运行。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "网格 VAE 和异步流模型。",
+        "method": "网格 VAE 将每个顶点的潜变量绑定到三维锚点；流模型为各锚点设置独立噪声程度，固定部分锚点即可只修改局部区域。",
+        "features": [
+          "指定顶点预算",
+          "生成三角形或原生四边形网格",
+          "局部形状编辑",
+          "局部拓扑优化"
+        ],
+        "highlights": [
+          "编辑局部时不需要重建整个网格"
+        ],
+        "limitations": [
+          "最多约 2 万顶点",
+          "原帖称仅发布论文，代码尚未公开",
+          "自报 A800 上每个网格约 14.8 秒"
+        ],
+        "comparison": "与 sand3d 等生成 3D 资产的项目相比，Kiln 专注把已有形状转换成可控拓扑的网格，可用于人物或普通物体。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
       "id": "kimodo-qwen-adapter",
       "name": "Kimodo Qwen Adapter",
       "summary": "用 Qwen3-Embedding-0.6B 替换 NVIDIA Kimodo 动作模型中较大的文本编码器，降低显存占用。",
@@ -3159,6 +3804,90 @@
           "动作质量是否完全保持未独立验证"
         ],
         "comparison": "与 ajian-motion、neko-animator 都用于生成或制作角色动作；它只优化 Kimodo 的文本编码部分。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
+      "id": "kongkong-land",
+      "name": "KongKong Land",
+      "summary": "用 Claude、Three.js 和 Blender 制作的浏览器梗文化游乐园，包含碰碰车、过山车等多种游乐项目。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "网页游戏",
+        "threejs",
+        "乐园"
+      ],
+      "source_url": "https://kongkong.meme",
+      "preview_url": "https://kongkong.meme",
+      "post_url": "https://x.com/Just_xuxu/status/2133318429918802036",
+      "author": "Just_xuxu",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "补漏：X 书签。 未在本地运行。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "Three.js、Blender。",
+        "method": "将 Blender 制作的资产放入 Three.js 网页场景，组合成可游览的游乐园。",
+        "features": [
+          "碰碰车",
+          "过山车",
+          "跳楼机",
+          "钓鱼",
+          "祈福抽签",
+          "好友对战"
+        ],
+        "highlights": [
+          "作者称由个人在一周内完成"
+        ],
+        "limitations": [
+          "部分功能在网站上显示为即将推出",
+          "源码未查到"
+        ],
+        "comparison": "与 yanliu 以探索为主不同，KongKong Land 包含更多独立小游戏。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
+      "id": "konstruktjs",
+      "name": "KonstruktJS",
+      "summary": "Three.js 程序化建筑结构库，根据路径、尺寸和地形生成围栏、桥梁、长椅等结构。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "3d",
+        "程序化",
+        "threejs"
+      ],
+      "source_url": "https://github.com/maxliebscher/KonstruktJS",
+      "preview_url": "https://maxliebscher.github.io/KonstruktJS/",
+      "post_url": "https://x.com/BeyondTheBoxCN/status/2133864862660923821",
+      "author": "maxliebscher",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 63,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：63 星，许可证 MIT。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "JavaScript、Three.js；支持 WebGL 2 和 WebGPU，可在浏览器、Worker 和 Node.js 运行。MIT。",
+        "method": "输入路径、尺寸和地形采样，输出 Three.js 分组和命名部件计划；会根据坡度保持立柱竖直并连接可动部件。",
+        "features": [
+          "沿地形生成围栏和门",
+          "连接平台、桥梁、梯子和滑梯",
+          "生成多种花园结构"
+        ],
+        "highlights": [
+          "同一套几何代码可用于浏览器和 Node.js"
+        ],
+        "limitations": [
+          "主要面向花园和结构化物体",
+          "录制演示需要 Chrome 和 FFmpeg"
+        ],
+        "comparison": "与 sand3d 都适合结构化建模；KonstruktJS 直接输出 Three.js 场景并考虑地形贴合，geolojs 则生成自然地质。",
         "researched_at": "2027-01-01"
       }
     },
@@ -3441,6 +4170,46 @@
       }
     },
     {
+      "id": "megas",
+      "name": "MeGAS",
+      "summary": "用热力耦合的动态 3D 高斯泼溅编辑场景的研究项目，可模拟物体受热变形。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "3d",
+        "高斯泼溅",
+        "物理",
+        "研究"
+      ],
+      "source_url": "https://github.com/zju3dv/MeGAS",
+      "preview_url": "",
+      "post_url": "https://x.com/LiuGuang710820/status/2135051189863718993",
+      "author": "zju3dv",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 22,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：22 星，许可证 NOASSERTION。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "动态 3D 高斯泼溅和热机械模拟。许可证以仓库各文件为准。",
+        "method": "在动态高斯场景中加入热物理过程，使物体在温度变化下发生相应形变。",
+        "features": [
+          "热物理场景编辑",
+          "动态高斯模拟"
+        ],
+        "highlights": [
+          "比只考虑碰撞和重力的模拟增加了温度因素"
+        ],
+        "limitations": [
+          "研究项目",
+          "硬件和运行要求需查看仓库文档"
+        ],
+        "comparison": "与 4trix-3dgs、terraweld 主要表示静态场景不同，MeGAS 模拟随物理过程变化的高斯场景。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
       "id": "mela-tycoon",
       "name": "Mela Tycoon",
       "summary": "用 Claude Fable 5.2 一个提示词两小时做出的印度庙会版《过山车大亨》网页模拟经营游戏，含 62 个 Blender 脚本生成的 3D 模型。",
@@ -3489,6 +4258,48 @@
       }
     },
     {
+      "id": "mimicduo",
+      "name": "MimicDuo",
+      "summary": "结合可微物理和强化学习的人形全身动作跟踪研究项目，用一个策略跟踪大量动作。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "3d",
+        "动作",
+        "人形",
+        "强化学习",
+        "可微物理"
+      ],
+      "source_url": "https://github.com/mimicduo/MimicDuo",
+      "preview_url": "https://mimicduo.github.io",
+      "post_url": "https://x.com/yu_mingrui/status/2138142952157520007",
+      "author": "mimicduo",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 50,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：50 星，许可证 NOASSERTION。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Python；主仓库面向 NVIDIA CUDA，另有 AMD ROCm 和 Apple Silicon Metal 版本。GitHub 未识别出标准许可证。",
+        "method": "用短时间窗口的可微模拟修正局部姿态，同时处理较长时间尺度上的朝向和步态偏移；训练中加入失败课程。",
+        "features": [
+          "训练人形动作跟踪策略",
+          "提供训练、评估和安装文档",
+          "支持 CUDA、ROCm 和 Metal 分支"
+        ],
+        "highlights": [
+          "项目方自报可在数分钟内训练并跟踪大规模人形动作（书签中的具体数字未验证）"
+        ],
+        "limitations": [
+          "面向物理仿真中的人形控制，不是服装或角色建模工具",
+          "许可证需查看仓库文件"
+        ],
+        "comparison": "与 unimate 根据文字为任意骨骼生成动作不同，MimicDuo 通过物理控制跟踪已有参考动作；也可作为 ajian-motion 等动作输出的物理跟踪参考。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
       "id": "modretro-chromatic-codex-edition",
       "name": "ModRetro Chromatic: Codex Edition",
       "summary": "OpenAI 与 ModRetro 合作的掌机：用 Codex 插件设计关卡、做精灵动画、生成 ROM 烧进卡带在真机上玩。",
@@ -3528,6 +4339,47 @@
         ],
         "comparison": "同类「AI 驱动游戏产出」中，portals、3d-os-scenario-skills 面向网页或现代引擎；这款是唯一面向 8 位复古硬件的。",
         "researched_at": "2026-11-10"
+      }
+    },
+    {
+      "id": "model-building-skill",
+      "name": "Model Building Skill",
+      "summary": "让编码 Agent 根据概念图构建、修改和检查 3D 模型的技能，无需打开 Blender 即可从任意角度渲染检查模型。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "3d",
+        "skill",
+        "blender",
+        "agent"
+      ],
+      "source_url": "https://github.com/loopix8000/model-building-skill",
+      "preview_url": "",
+      "post_url": "https://x.com/opg_092/status/2135900368714530996",
+      "author": "loopix8000",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 4,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：4 星，许可证 GitHub 未识别。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Python、SKILL.md；包括 scripts/bl.py、scripts/blender_side.py 和 scripts/check.py。GitHub 未标注许可证。",
+        "method": "Agent 建模后调用独立查看工具渲染模型，以多种材质模式检查形状，并对比修改前后的结果。",
+        "features": [
+          "读取 .blend、.fbx、.glb、.obj、.stl、.ply",
+          "白模、线框、曲率等多种显示",
+          "局部放大和前后对比"
+        ],
+        "highlights": [
+          "为 Agent 提供不依赖 Blender 界面的视觉检查环节"
+        ],
+        "limitations": [
+          "说明和工具消息为韩文",
+          "仓库很小，许可证不明确"
+        ],
+        "comparison": "与 character-3d、anime-character-studio 相比是通用 3D 模型检查和建模技能，不专做人物；与 sand3d、bob 相比更强调建模后的检查。",
+        "researched_at": "2027-01-01"
       }
     },
     {
@@ -3668,6 +4520,49 @@
         ],
         "comparison": "相比视频扩散类世界模型（仅输出 2D 像素流、难以进管线），Mundus Dev 直接落地可导入 Blender 5.3 / UE 5.9 / Unity 的显式 3DGS 资产，更贴近游戏场景原型与灰模风格化工作流；但有效移动范围（0.5–1.5 m）与静态无碰撞特性意味着目前定位仍是局部场景/背景原型，而非大地图可玩关卡。",
         "researched_at": "2026-12-30"
+      }
+    },
+    {
+      "id": "nb3-pixel-craft",
+      "name": "NB3 Pixel Craft",
+      "summary": "让 AI Agent 制作像素风游戏角色、服装、宠物和场景素材的技能。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "像素",
+        "游戏角色",
+        "服装",
+        "skill"
+      ],
+      "source_url": "https://github.com/cayden970207/nb3-pixel-craft",
+      "preview_url": "",
+      "post_url": "https://x.com/Cayden970207/status/2132004764976324907",
+      "author": "cayden970207",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 2306,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：2306 星，许可证 NOASSERTION。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Python Agent Skill，结合图像生成模型和像素网格提取工具。GitHub 未识别标准许可证类型；部分人体素材标注 CC0。",
+        "method": "以带双骨反向动力学的 8 方向等距或 4 方向俯视人体模板作为基础，生成图像后提取为对齐的像素图并组装精灵表。",
+        "features": [
+          "行走、跑步、跳跃和日常动作",
+          "生成宠物、场景和道具",
+          "同一身体更换服装",
+          "导出到游戏引擎"
+        ],
+        "highlights": [
+          "换装和角色动作围绕统一模板生成"
+        ],
+        "limitations": [
+          "属于 2D 像素素材，不是 3D 建模或布料模拟",
+          "生成图像需要相应模型并可能产生费用"
+        ],
+        "comparison": "与 hd2d-nano-banana-3-pipeline 相比更专注角色精灵和换装；3D 服装模拟应参考 nedo。",
+        "researched_at": "2027-01-01"
       }
     },
     {
@@ -3815,6 +4710,135 @@
       }
     },
     {
+      "id": "nobody",
+      "name": "Nobody",
+      "summary": "不使用图片或扫描数据、完全由代码实时绘制的人物头部，可拉扯脸颊并把同一个人物从 8 岁调到 90 岁。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "3d",
+        "人物",
+        "头部",
+        "webgpu"
+      ],
+      "source_url": "https://github.com/EddizEge/nobody",
+      "preview_url": "https://lab.edizegemercan.com/posts/nobody/",
+      "post_url": "https://x.com/ediz_mercan/status/2137246468540932435",
+      "author": "EddizEge",
+      "models": [
+        "Claude Opus 5.6"
+      ],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 1251,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：1251 星，许可证 MIT。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "TypeScript、WebGPU、Web Audio；构建为单个 HTML 文件。MIT。人脸尺寸来自对 AI 生成人像的测量，以数值表写入代码。",
+        "method": "用纯代码描述皮肤、口腔、头发等结构，由 WebGPU 实时绘制；通过参数和交互改变同一张脸的年龄及局部形变。",
+        "features": [
+          "拉扯脸颊",
+          "向人物泼水、吹风和落雪",
+          "用滑块调整 8 至 90 岁的外貌"
+        ],
+        "highlights": [
+          "没有图片文件、3D 扫描或运行时依赖库，单文件约 3.3 MB"
+        ],
+        "limitations": [
+          "需要支持 WebGPU 的浏览器和 HTTPS",
+          "是单个虚构人物，不是通用捏人或角色导出工具"
+        ],
+        "comparison": "与 google-gnm、snaphead、anyone3d 相比，Nobody 不输出可编辑的角色网格，而是展示程序化实时人物；anime-pilot 也是用代码构建单个完整角色。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
+      "id": "oidn3-vulkan",
+      "name": "OIDN3 Vulkan",
+      "summary": "Intel Open Image Denoise 3 的非官方 Vulkan 移植，为光线追踪图像提供时域降噪和放大。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "渲染",
+        "vulkan",
+        "降噪"
+      ],
+      "source_url": "https://github.com/ZDisket/oidn3-vulkan",
+      "preview_url": "",
+      "post_url": "https://x.com/ZDi____/status/2137005982467428692",
+      "author": "ZDisket",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 35,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：35 星，许可证 Apache-2.0。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "C++、Vulkan；脚本可构建源码并将权重和代码嵌入。Apache-2.0。",
+        "method": "时域过滤器结合运动矢量、相机抖动和前几帧，在一次网络计算中完成降噪和放大；空间过滤器只使用当前帧。",
+        "features": [
+          "时域降噪",
+          "1 至 3 倍放大",
+          "单帧降噪",
+          "直接记录到渲染器的命令缓冲区"
+        ],
+        "highlights": [
+          "可嵌入自研 Vulkan 渲染器"
+        ],
+        "limitations": [
+          "非官方移植，基于 OIDN 3 alpha",
+          "部分设备能力需要特定硬件布局"
+        ],
+        "comparison": "与 google-filament、raysynapse 等渲染引擎相比，它只负责渲染后的降噪和放大，可作为这些渲染管线的补充。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
+      "id": "op-nova",
+      "name": "OP Nova",
+      "summary": "用 Rust 编写的 AI 原生 2D 和 3D 游戏引擎，可与 AI 一起设计玩法、制作素材、试玩和发布。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "游戏引擎",
+        "ai",
+        "mcp",
+        "rust"
+      ],
+      "source_url": "https://github.com/ZSeven-W/op-nova",
+      "preview_url": "",
+      "post_url": "https://x.com/FiniYang/status/2136751049180598738",
+      "author": "ZSeven-W",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 127,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：127 星，许可证 MIT。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Rust；可视化编辑器、CLI 和 16 个 MCP 工具。MIT。",
+        "method": "AI 根据玩家目标、世界规则和胜负条件生成操作、交互和关卡，编辑器、命令行和 MCP 共用同一项目。",
+        "features": [
+          "文字生成游戏",
+          "内置试玩",
+          "生成场景和角色",
+          "分别指定策划、生图、建模模型",
+          "发布小游戏"
+        ],
+        "highlights": [
+          "覆盖从设计到发布的多个环节"
+        ],
+        "limitations": [
+          "项目仍在早期，README 专门列出与 Godot 的能力差距"
+        ],
+        "comparison": "与只提供插件或技能的方案不同，OP Nova 是独立引擎；rivetland 也由 AI 构建游戏世界，OP Nova 同时提供通用游戏制作工具。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
       "id": "ohmygame",
       "name": "OhMyGame",
       "summary": "开源的 AI 游戏工作室桌面应用：描述想法后，Agent 写设计、做资产、写代码，并在预览里自己试玩，再发布成可打开的链接。",
@@ -3911,6 +4935,48 @@
       }
     },
     {
+      "id": "selimagirel-openfx",
+      "name": "OpenFX（selimagirel）",
+      "summary": "浏览器中的像素画工具，用于制作游戏特效和界面，并导出精灵图、图层和 JSON。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "像素",
+        "2d",
+        "vfx",
+        "ui"
+      ],
+      "source_url": "https://github.com/selimagirel/OpenFX",
+      "preview_url": "https://openfx.vercel.app/",
+      "post_url": "https://x.com/BeyondTheBoxCN/status/2135254011737764275",
+      "author": "selimagirel",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 111,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：111 星，许可证 MIT。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "浏览器像素画工作室。MIT。",
+        "method": "提供预设特效和界面模板，用户调整颜色、帧和触发时机后导出为游戏可用素材。",
+        "features": [
+          "133 个预设、7 个合集",
+          "调整剑击和命中帧",
+          "导出 PNG 精灵图、分层素材和 JSON"
+        ],
+        "highlights": [
+          "同时覆盖特效和像素游戏界面"
+        ],
+        "limitations": [
+          "只输出二维像素素材",
+          "名称与影视行业的 OpenFX 标准相同，但不是同一项目"
+        ],
+        "comparison": "与 slashfx、00gamedevs-vfx-library 都做游戏特效；OpenFX 面向二维像素画并包含游戏界面。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
       "id": "opengame",
       "name": "OpenGame",
       "summary": "OpenDesign 开源的游戏工作室工具链：把已有的 Claude Code、Codex、DeepSeek 等编码 Agent 接上技能、MCP 和 25 个可玩模板，用于 remix、试玩检查和小游戏发行，而不是再做一个新的 Agent。",
@@ -4002,6 +5068,47 @@
         ],
         "comparison": "类似游戏界的 Mobbin / Game UI Database，但原生面向 Coding Agent 开放免费 MCP 与 CLI。",
         "researched_at": "2026-12-22"
+      }
+    },
+    {
+      "id": "openkfc",
+      "name": "OpenKFC（汴水行旅）",
+      "summary": "按 1:1 尺度重建北宋开封城的开放世界网页游戏。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "游戏",
+        "开放世界",
+        "历史"
+      ],
+      "source_url": "https://github.com/Comedian1926/OpenKFC",
+      "preview_url": "",
+      "post_url": "https://x.com/Comedian1926/status/2135912263722962972",
+      "author": "Comedian1926",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 87,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：87 星，许可证 MIT。 相关书签帖：https://x.com/Comedian1926/status/2135771575643496575。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "JavaScript 网页游戏；脚本包括烘焙和视角配置工具。MIT。",
+        "method": "按统一尺度构建历史城市，包含建筑、河流桥梁、人物、动物和四季天气；README 还描述了迭代改进游戏版本的流程。",
+        "features": [
+          "探索 10×10 公里城市",
+          "查看建筑、人物和动物图鉴",
+          "体验四季天气"
+        ],
+        "highlights": [
+          "README 自报包含 145,825 栋建筑"
+        ],
+        "limitations": [
+          "城市规模较大，运行性能未验证",
+          "城市数据真实性未逐项核对"
+        ],
+        "comparison": "与 flyaroundbkk、opencities 生成现代真实城市不同，OpenKFC 重建历史城市并加入探索玩法。",
+        "researched_at": "2027-01-01"
       }
     },
     {
@@ -4196,6 +5303,93 @@
       }
     },
     {
+      "id": "painted-worlds",
+      "name": "Painted Worlds",
+      "summary": "fal 的浏览器材质工作室，可组合 500 种基础材质和 30 种效果，并导出贴图和 Unreal 材质包。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "3d",
+        "材质",
+        "纹理",
+        "unreal"
+      ],
+      "source_url": "https://kennethfal-painted-worlds.static.hf.space/",
+      "preview_url": "https://kennethfal-painted-worlds.static.hf.space/",
+      "post_url": "https://x.com/PSDWizzard/status/2135101019264778523",
+      "author": "PSDWizzard",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "补漏：X 书签。 未在本地运行。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "浏览器材质编辑器和静态网页。",
+        "method": "在基础材质上叠加智能图层和遮罩，实时预览表面、颜色、高度和法线效果。",
+        "features": [
+          "浏览和筛选材质",
+          "叠加效果图层",
+          "预览",
+          "导出 1K 贴图和 Unreal 包",
+          "备份设置"
+        ],
+        "highlights": [
+          "无需安装本地软件即可制作多种材质"
+        ],
+        "limitations": [
+          "页面说明导出为 1K 贴图",
+          "素材授权未查到"
+        ],
+        "comparison": "与 panorama-shader-editor 编写着色器不同，Painted Worlds 通过图层组合现成材质。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
+      "id": "panorama-shader-editor",
+      "name": "Panorama Shader Editor",
+      "summary": "把全景画面做成可编辑程序化 3D 世界的浏览器编辑器，可调整几何、材质和光照并导出独立 HTML。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "3d",
+        "程序化",
+        "glsl",
+        "编辑器"
+      ],
+      "source_url": "https://github.com/gokayfem/panorama-shader-editor",
+      "preview_url": "https://gokayfem.github.io/panorama-shader-editor/",
+      "post_url": "https://x.com/gokayfem/status/2138372127212380181",
+      "author": "gokayfem",
+      "models": [
+        "Iris360 Pro"
+      ],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 8,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：8 星，许可证 GitHub 未识别。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "JavaScript、GLSL；源码包括 src/engine.js、src/base.js 和 src/export.js。GitHub 未标注许可证。",
+        "method": "作者用 Iris360 Pro 生成全景图，再以 GLSL 重建场景；编辑器暴露几何、材质和光照参数，用户可直接选择物体修改。",
+        "features": [
+          "浏览多个 GLSL 世界",
+          "选择并移动、缩放物体",
+          "调整材质和光照",
+          "导出独立 HTML"
+        ],
+        "highlights": [
+          "无需安装或 API 密钥即可在浏览器中使用"
+        ],
+        "limitations": [
+          "仓库较小且未标注许可证",
+          "项目描述和 README 对内置世界的数量不一致"
+        ],
+        "comparison": "与 flyaroundbkk 从地图数据生成城市不同，它从全景画面构建可编辑的着色器场景；与 hy-world-3 相比更轻量但场景范围较小。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
       "id": "papertrails",
       "name": "Papertrails",
       "summary": "浏览器里可漫游的无限纸艺世界：走到哪，树木和房屋就像立体书一样从地面翻起来。",
@@ -4340,6 +5534,86 @@
         ],
         "comparison": "库内没有同类的 Blender 物理引擎。最接近的是 three-voxel-destruction：它在浏览器里用 GPU 刚体做体素破坏演示；Physika 是面向 Blender 和离线烘焙的通用刚体加断裂引擎，并专门为 Agent 设计了 JSON 报告和技能。和 blender-skills、scenario-blender-plugin 同属 Agent 驱动 Blender 的工具，但 Physika 解决的是物理模拟而不是建模或生成。",
         "researched_at": "2026-12-17"
+      }
+    },
+    {
+      "id": "pinionfall",
+      "name": "Pinionfall",
+      "summary": "使用 WebGPU 生成整个程序化世界的浏览器游戏引擎，可从地表面连续飞到轨道和其他星球。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "游戏引擎",
+        "webgpu",
+        "程序化生成"
+      ],
+      "source_url": "https://pinionfall.com",
+      "preview_url": "https://pinionfall.com",
+      "post_url": "https://x.com/BeyondTheBoxCN/status/2134348941407727794",
+      "author": "BeyondTheBoxCN",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "补漏：X 书签。 未在本地运行。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "WebGPU；流形对偶轮廓算法；八叉树细节层次。",
+        "method": "在 GPU 上根据密度场生成流形地形网格，并为每个天体使用八叉树流式加载不同细节的地形。",
+        "features": [
+          "程序化地形",
+          "从地面到轨道的连续探索",
+          "跨星球切换"
+        ],
+        "highlights": [
+          "自报场景切换无需加载画面"
+        ],
+        "limitations": [
+          "源代码许可证未查到",
+          "需要支持 WebGPU 的浏览器"
+        ],
+        "comparison": "与 google-filament 等通用渲染引擎相比，Pinionfall 专注程序化行星世界。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
+      "id": "pixel-art-lightning-farm",
+      "name": "Pixel Art Lightning Farm",
+      "summary": "用 Three.js 实时渲染的 3D 像素风互动场景，点击铜棒可让雷云向它放电。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "threejs",
+        "像素",
+        "3d"
+      ],
+      "source_url": "https://github.com/iamtechartist/pixel-art-lightning-farm",
+      "preview_url": "https://iamtechartist.com/pixel-art-lightning-farm/",
+      "post_url": "https://x.com/techartist_/status/2130400200867119512",
+      "author": "iamtechartist",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 18,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：18 星，许可证 MIT。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "JavaScript、Three.js；作者使用 Claude、Tripo 和 Three.js 制作。MIT。",
+        "method": "每帧先以低分辨率渲染 3D 场景，再添加描边并映射到 48 色调色板。",
+        "features": [
+          "点击引雷",
+          "收集闪电",
+          "下载源码修改"
+        ],
+        "highlights": [
+          "展示了实时 3D 场景转像素画面的完整方法"
+        ],
+        "limitations": [
+          "是单个互动演示场景，不是完整游戏引擎"
+        ],
+        "comparison": "与 anime-meadow 同样是浏览器 3D 场景，这个项目强调像素化渲染。",
+        "researched_at": "2027-01-01"
       }
     },
     {
@@ -4528,6 +5802,50 @@
         ],
         "comparison": "和 solstice 对比：solstice 是人工主导的高质量渲染引擎（虚拟化几何加全局光照），portals 是 AI 量产的内容。和 moss-keeper、bee-x9 相比，portals 规模最大，开源也最完整。",
         "researched_at": "2026-12-23"
+      }
+    },
+    {
+      "id": "portrait-orbit",
+      "name": "PortraitOrbit",
+      "summary": "在浏览器中运行的写实 3D 头像演示，可调整表情和视线并录制、导出表演。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "3d人物",
+        "面部",
+        "表情",
+        "webgl",
+        "头像"
+      ],
+      "source_url": "https://huggingface.co/spaces/rafaelcaricio/portrait-acting-studio",
+      "preview_url": "https://huggingface.co/spaces/rafaelcaricio/portrait-acting-studio",
+      "post_url": "https://x.com/rafaelcaricio/status/2136506513988685832",
+      "author": "rafaelcaricio",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "补漏：X 书签。 相关书签帖：https://x.com/rafaelcaricio/status/2135384280406860105。 未在本地运行。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "WebGL 2、MediaPipe WASM、Hybrid Track 4；Hugging Face Space 标注 Apache-2.0。",
+        "method": "使用可变形面部网格、照片级皮肤纹理和体积头发渲染头像；作者称曾用 Nano Banana 3 生成多角度一致表情，并把高斯点绑定到网格上。",
+        "features": [
+          "预设表演",
+          "跟随相机的眼神接触",
+          "选择表情并调整面部和视线",
+          "360 度查看",
+          "录制和导出"
+        ],
+        "highlights": [
+          "静态网页即可在浏览器中运行，包括精细的眼睑和角膜效果"
+        ],
+        "limitations": [
+          "主要展示头像，不是全身人物或布料系统",
+          "训练和制作完整角色的流程未查到"
+        ],
+        "comparison": "与 google-gnm 相比是一个具体的写实头像演示；4trix-3dgs 使用高斯泼溅表示场景或物体，这里的形变由绑定面部驱动。",
+        "researched_at": "2027-01-01"
       }
     },
     {
@@ -4807,6 +6125,49 @@
       }
     },
     {
+      "id": "splat-model",
+      "name": "SPLAT MODEL",
+      "summary": "用 PlayCanvas 加载 3D 高斯泼溅模型的在线时装展示间，可播放运镜和变装轨迹。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "3d",
+        "3dgs",
+        "服装",
+        "时尚",
+        "playcanvas"
+      ],
+      "source_url": "",
+      "preview_url": "https://splat-model.deepmint.studio/",
+      "post_url": "https://x.com/wquguru/status/2135044438225526790",
+      "author": "wquguru",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "补漏：X 书签。 未在本地运行。 源码未查到，预览链接为项目页面。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "PlayCanvas、3D Gaussian Splatting、.spz 压缩格式；前端源码仓库和素材许可证未查到。",
+        "method": "加载预生成的 .spz 高斯人物和服装，按预设或导入的镜头轨迹播放，并在展示过程中切换服装。",
+        "features": [
+          "浏览 3D 时装",
+          "选择和暂停运镜",
+          "调整播放速度",
+          "导入 Blender 相机轨迹 JSON"
+        ],
+        "highlights": [
+          "展示了高斯泼溅人物用于时装展示的完整网页形式"
+        ],
+        "limitations": [
+          "源码和模型导出方式未查到",
+          "主要是外观展示，未查到实时布料模拟功能"
+        ],
+        "comparison": "与 4trix-3dgs 都使用高斯泼溅表现人物；4trix-3dgs 从单张照片生成人物，SPLAT MODEL 负责展示时装。liyue-filament 也是网页换装演示。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
       "id": "sand3d",
       "name": "Sand3D (Sandflow)",
       "summary": "法国团队 Sandflow 开源的面向 LLM 的 3D 专用 Python DSL 与 10 万级 3D-as-code 数据集（★3,231，Apache-2.0）：支持 GLB/URDF/USDA/IFC 导出，官方称比原生 Blender Python 省 2–6× token。",
@@ -5081,6 +6442,50 @@
       }
     },
     {
+      "id": "siroino-sotai",
+      "name": "SiroinoSotai（しろいの素体）",
+      "summary": "免费 CC0 的通用 3D 人体底模，面向 VRChat 虚拟形象和服装制作，附换装和体形变形键。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "3d",
+        "人物",
+        "底模",
+        "vrchat",
+        "cc0"
+      ],
+      "source_url": "",
+      "preview_url": "https://booth.pm/ja/items/8268676",
+      "post_url": "https://x.com/kagetica/status/2137556208194363453",
+      "author": "kagetica",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "补漏：X 书签。 未在本地运行。 源码未查到，预览链接为项目页面。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "Blender 5.2 LTS 制作，提供 FBX、Blender 文件、纹理和 UnityPackage；Unity 2022.3.22f1 和 VRChat SDK 3.10.4 验证，使用 lilToon。CC0 1.0。",
+        "method": "提供固定拓扑的人形底模，用 66 个辅助换装形态键和 27 个体形变化形态键调整身体；另有 PC 和移动端两档网格。",
+        "features": [
+          "下载 PC 版（16,704 三角面）和移动版（3,500 三角面）",
+          "支持 Unity Humanoid",
+          "可用于 VRChat、游戏和视频"
+        ],
+        "highlights": [
+          "个人和企业均可免费商用，无需署名"
+        ],
+        "limitations": [
+          "下载包约 193 MB",
+          "第三方 SDK 和 lilToon 不包含在内",
+          "标志不在 CC0 范围内",
+          "是固定底模素材，不是从图片生成角色的工具"
+        ],
+        "comparison": "与 anime-body 相比，它是可直接下载的成品底模，不能按数值连续生成不同人体；可作为 angelo、garmentcode 制作服装时的穿着对象。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
       "id": "sleepy-character-lab",
       "name": "SleepyZone Character Studio",
       "summary": "DeepSeek Harness 的本地角色设计工作台，用角色卡和素材库保持同一角色的脸、发型和服装一致。",
@@ -5256,6 +6661,47 @@
       }
     },
     {
+      "id": "stained-glass-game-vfx",
+      "name": "Stained Glass Game VFX",
+      "summary": "Three.js WebGPU 制作的 15 秒彩色玻璃风格法术战斗特效示例，包含可复用的着色器和绑定角色。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "3d",
+        "vfx",
+        "threejs",
+        "webgpu"
+      ],
+      "source_url": "https://github.com/iamtechartist/stained-glass-game-vfx",
+      "preview_url": "https://iamtechartist.com/stained-glass-game-vfx/",
+      "post_url": "https://x.com/techartist_/status/2130039155346534765",
+      "author": "iamtechartist",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 12,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：12 星，许可证 MIT。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "JavaScript、Three.js、WebGPU、TSL，WebGL 2 回退。MIT。",
+        "method": "将着色器、两个带动画的绑定角色、哥特大厅和代码生成的音轨编排成可暂停和拖动的循环时间线。",
+        "features": [
+          "暂停、拖动和四分之一速度播放",
+          "复用着色器、角色和场景代码"
+        ],
+        "highlights": [
+          "一个小型项目包含完整的特效、角色和声音实现"
+        ],
+        "limitations": [
+          "是单个特效序列",
+          "README 列出的内容与书签中「八种攻击法术」的描述不完全相同"
+        ],
+        "comparison": "与 00gamedevs-vfx-library 的大量独立特效相比，它展示一个完整编排的战斗片段。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
       "id": "starglade-astra",
       "name": "Starglade",
       "summary": "用 GPT-6.3 Astra、three.js 和 fal 做的 5v5 浏览器 MOBA：200 个可选英雄、三张地图、三条兵线，支持单机人机对战，也可部署服务器进行 1～10 人联机。",
@@ -5347,6 +6793,46 @@
         ],
         "comparison": "相比商业昂贵的 Houdini 和偏通用多边形编辑的 Blender，Stream 走极致轻量的 Rust 开源程序化节点编辑器路线。",
         "researched_at": "2026-12-26"
+      }
+    },
+    {
+      "id": "super-dario",
+      "name": "Super Dario: The Crown Conduit",
+      "summary": "运行在单个 HTML 文件中的 3D 平台游戏，渲染、物理、角色、环境和音效全部内置。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "游戏",
+        "3d",
+        "单文件",
+        "程序化"
+      ],
+      "source_url": "https://github.com/ChetasLua/super-mario-realism",
+      "preview_url": "https://chetaslua.github.io/super-mario-realism/",
+      "post_url": "https://x.com/chetaslua/status/2136831453707305115",
+      "author": "ChetasLua",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 138,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：138 星，许可证 GitHub 未识别。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "单个 HTML 文件，内置自定义渲染器、物理、程序化角色和环境及音效。GitHub 未识别许可证。",
+        "method": "角色和环境由程序构建，整个游戏打包为一个可直接在浏览器打开的文件。",
+        "features": [
+          "浏览器游玩",
+          "下载单个 HTML 文件离线打开",
+          "完成夺取核心、恢复供水和救援等任务"
+        ],
+        "highlights": [
+          "整个 3D 游戏不依赖外部素材文件"
+        ],
+        "limitations": [
+          "GitHub 未识别标准许可证，复用前需查看仓库权利说明"
+        ],
+        "comparison": "与 recreate-aaa 从视频重建游戏不同，这是一款可直接玩的成品；与 changthang-drive 相比采用单文件分发。",
+        "researched_at": "2027-01-01"
       }
     },
     {
@@ -5521,6 +7007,46 @@
         ],
         "comparison": "比库内 Inkline Town、Hard Rock Hero 等完整一些的网页游戏轻得多，更接近一个实验小品，和作者的 stick-scene（生成讲解动画）不是同一类工具。",
         "researched_at": "2026-11-18"
+      }
+    },
+    {
+      "id": "terraweld",
+      "name": "TerraWeld",
+      "summary": "腾讯等机构的研究项目，将稀疏且不一致的生成图像重建为可反复探索的持久 3D 世界。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "3d",
+        "高斯泼溅",
+        "世界重建",
+        "研究"
+      ],
+      "source_url": "https://ealicesora.github.io/TerraWeld/",
+      "preview_url": "https://ealicesora.github.io/TerraWeld/",
+      "post_url": "https://x.com/HuggingPapers/status/2137764612195926183",
+      "author": "HuggingPapers",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "补漏：X 书签。 未在本地运行。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "3D 高斯泼溅、参考图条件修复模型。",
+        "method": "先构建一致的几何骨架并初始化与表面对齐的高斯点，再参考邻近视图修复各位置的渲染图，并将修复细节优化回同一个场景。",
+        "features": [
+          "从生成的多视图构建持久场景",
+          "恢复局部细节",
+          "室内外和想象场景重建"
+        ],
+        "highlights": [
+          "处理不同生成视图之间的不一致问题"
+        ],
+        "limitations": [
+          "本次查阅的项目页未确认可下载的代码"
+        ],
+        "comparison": "与 4trix-3dgs 相比更关注不一致生成视图的融合；driverender 生成新视角的驾驶视频，不构建持久场景。",
+        "researched_at": "2027-01-01"
       }
     },
     {
@@ -6259,6 +7785,47 @@
       }
     },
     {
+      "id": "water-pro",
+      "name": "Water Pro v4",
+      "summary": "面向 Three.js 和 WebGPU 的实时海水渲染组件，支持海浪、浮力物理和水下光学效果。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "threejs",
+        "webgpu",
+        "水体",
+        "渲染"
+      ],
+      "source_url": "https://threejsroadmap.com/assets/water-pro-v4",
+      "preview_url": "https://threejsroadmap.com/assets/water-pro-v4",
+      "post_url": "https://x.com/dangreenheck/status/2134029765288054925",
+      "author": "dangreenheck",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "补漏：X 书签。 未在本地运行。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "Three.js、WebGPU。",
+        "method": "在 WebGPU 上渲染开放海域波浪、拍岸浪和水下光学效果，并计算漂浮物体的物理行为。",
+        "features": [
+          "开放海域波浪",
+          "拍岸浪",
+          "漂浮物理",
+          "水下光学"
+        ],
+        "highlights": [
+          "把水体渲染和浮力集中在一个组件中"
+        ],
+        "limitations": [
+          "通过 Three.js Roadmap 页面分发，具体授权和价格未查到"
+        ],
+        "comparison": "与 thunder-passage 单个风暴海面演示相比，Water Pro 是可集成到其他项目的水体组件。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
       "id": "water-world",
       "name": "Water World",
       "summary": "Three.js 开源水世界场景：石亭、叠岩、瀑布与清澈泻湖实时渲染。",
@@ -6731,6 +8298,47 @@
       }
     },
     {
+      "id": "gothic-world",
+      "name": "gothic-world",
+      "summary": "完全用 Blood 语言编写的哥特城市作品，九个场景的水墨水彩画面、人物和音乐都由代码生成。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "程序化",
+        "blood",
+        "艺术"
+      ],
+      "source_url": "https://github.com/kevintngo/gothic-world",
+      "preview_url": "https://kevintngo.github.io/gothic-world/",
+      "post_url": "https://x.com/kevin_t_ngo/status/2138032365360628090",
+      "author": "kevintngo",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 41,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：41 星，许可证 MIT。 相关书签帖：https://x.com/kevin_t_ngo/status/2138032363586404402。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Blood 语言和 JavaScript；源码包括 src/acts.blood、src/bake.blood、src/bvh.blood。MIT。",
+        "method": "所有线条、水彩渲染、人物和音乐均由程序绘制或演奏，不使用照片或图像生成模型。",
+        "features": [
+          "浏览九个哥特城市场景",
+          "拖动、缩放查看",
+          "本地直接打开 index.html"
+        ],
+        "highlights": [
+          "展示了用 Blood 语言制作完整视觉和音乐作品的方式"
+        ],
+        "limitations": [
+          "是单个成品作品，不是通用场景编辑器",
+          "修改或扩展需要了解 Blood"
+        ],
+        "comparison": "与 three-swords 都是纯代码生成的完整视觉作品；与 anime-meadow 相比，画面风格是二维水墨水彩。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
       "id": "holtsetio-softbodies",
       "name": "holtsetio softbodies",
       "summary": "使用 Three.js 和 WebGPU 在浏览器中实时模拟带碰撞软体的示例项目。",
@@ -6770,6 +8378,46 @@
           "部分素材授权需查看项目署名说明"
         ],
         "comparison": "与 nedo、threadfit 相比，它侧重体积软体的形变；threadfit 侧重薄布和多层服装。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
+      "id": "humanoid-clips",
+      "name": "humanoid-clips",
+      "summary": "Unity 人形动画片段包，把 Quaternius CC0 动作整理成可直接用于任意人形角色的动画。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "3d",
+        "动作",
+        "unity",
+        "动画"
+      ],
+      "source_url": "https://github.com/IAFahim/humanoid-clips",
+      "preview_url": "",
+      "post_url": "https://x.com/dextune/status/2135374803251179885",
+      "author": "IAFahim",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 29,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：29 星，许可证 NOASSERTION。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Unity Package、C# 编辑器；包含 UAL1_Standard 和 UAL2_Standard。动画和模型为 Quaternius CC0；GitHub 未识别出整个仓库的标准许可证。",
+        "method": "将现成 FBX 动作导入 Unity Humanoid 系统，并提供目录和测试，验证重定向到其他骨架后的结果。",
+        "features": [
+          "为任意 Humanoid 角色播放动画",
+          "验证 86 个动作片段重定向后的骨骼误差"
+        ],
+        "highlights": [
+          "基础动画素材可免费商用"
+        ],
+        "limitations": [
+          "仅面向 Unity Humanoid",
+          "不生成新动作"
+        ],
+        "comparison": "与 ajian-motion、unimate 这类生成动作的项目相比，它分发固定的动画库；可作为 bloodlathe、mazat 导出角色的现成动作素材。",
         "researched_at": "2027-01-01"
       }
     },
@@ -7362,6 +9010,47 @@
       }
     },
     {
+      "id": "threepipe",
+      "name": "threepipe",
+      "summary": "在浏览器中查找、制作、分享和嵌入 3D 内容的框架和素材平台。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "3d",
+        "web",
+        "threejs"
+      ],
+      "source_url": "https://github.com/repalash/threepipe",
+      "preview_url": "http://threepipe.org/",
+      "post_url": "https://x.com/repalash/status/2138214008645624154",
+      "author": "repalash",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 987,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：987 星，许可证 Apache-2.0。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "TypeScript、Three.js。Apache-2.0。",
+        "method": "在 Three.js 上提供可扩展的 3D 查看和编辑能力，并整合模型、材质和环境素材。",
+        "features": [
+          "浏览器 3D 编辑和展示",
+          "素材目录和 API",
+          "分享项目",
+          "嵌入网站"
+        ],
+        "highlights": [
+          "素材目录会标注各素材的许可证"
+        ],
+        "limitations": [
+          "在线素材和云存储功能需要网络"
+        ],
+        "comparison": "与 panorama-shader-editor 相比，threepipe 更偏向完整的 3D 场景查看和嵌入；google-filament 是更底层的渲染引擎。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
       "id": "threepp",
       "name": "threepp",
       "summary": "C++/Vulkan 风格的 Three.js 移植库，帖中用来做越野赛车演示。",
@@ -7538,6 +9227,48 @@
       }
     },
     {
+      "id": "ecorche",
+      "name": "Écorché",
+      "summary": "包含成人男性全身骨骼和肌肉的开源 3D 解剖模型，每种结构都是单独命名的网格。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "3d",
+        "人物",
+        "人体",
+        "解剖",
+        "gltf"
+      ],
+      "source_url": "https://github.com/Charleeh/ecorche",
+      "preview_url": "https://charleeh.github.io/ecorche/",
+      "post_url": "https://x.com/liyue_ai/status/2137945132704071859",
+      "author": "Charleeh",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 25,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：25 星，许可证 NOASSERTION。 发现于 Human in Motion 的来源列表。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "标准 glTF/GLB，使用 KHR_mesh_quantization 压缩；Python 工具负责筛选和整理数据。CC BY-SA 4.0。",
+        "method": "合并 BodyParts3D 和 Z-Anatomy 两套解剖数据，按明确的解剖规则修正肌肉交叉，并将左右两侧处理为镜像。",
+        "features": [
+          "提供 634 个命名网格，包括骨骼、软骨、牙齿和深层及浅层肌肉",
+          "可在 Blender、Three.js 和 Babylon.js 中使用"
+        ],
+        "highlights": [
+          "模型约 13.7 MB，可直接作为网页或 3D 工具中的解剖参考"
+        ],
+        "limitations": [
+          "只有一种成年男性身体",
+          "近百万三角形，移动端使用可能需要简化",
+          "衍生作品需遵循相同方式共享"
+        ],
+        "comparison": "google-gnm 和 anime-body 生成可调的人体外形，ecorche 提供身体内部的骨骼和肌肉结构；是 human-in-motion 所使用的素材。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
       "id": "qingming-3d",
       "name": "三维《清明上河图》多模型对照",
       "summary": "同一份提示词让 Claude Fable 5.2/Opus 5.5/Sonnet/Haiku、GPT-6 Astra、Gemini 4 Hydrogen/Carbon、DeepSeek 各自用 three.js 做可拖动浏览的 3D《清明上河图》，附在线对照页与 token/用时数据。",
@@ -7637,6 +9368,46 @@
         ],
         "comparison": "和 3d-os-scenario-skills 都是 AI 资产生成路线，但本作是成品游戏。和 bee-x9 相比，本作有完整玩法和叙事。",
         "researched_at": "2026-11-10"
+      }
+    },
+    {
+      "id": "three-kingdoms-age-of-chaos",
+      "name": "乱世三国",
+      "summary": "中国画风格的浏览器三国回合制游戏，著名武将拥有各自的特殊技能。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "网页游戏",
+        "回合制",
+        "三国"
+      ],
+      "source_url": "https://threekingdoms.floot.app",
+      "preview_url": "https://threekingdoms.floot.app",
+      "post_url": "https://x.com/yyjhao/status/2137357935802237119",
+      "author": "yyjhao",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "补漏：X 书签。 未在本地运行。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "浏览器游戏，托管于 Floot；作者称主要借助 AI 制作。",
+        "method": "以中国画风格渲染场景，使用经典回合制战斗系统。",
+        "features": [
+          "回合制战斗",
+          "名将专属技能",
+          "中国画风格画面"
+        ],
+        "highlights": [
+          "可直接在浏览器中游玩"
+        ],
+        "limitations": [
+          "多人模式尚未确认",
+          "源码未查到"
+        ],
+        "comparison": "与 xiyouji 同样改编中国历史或文学题材，但乱世三国是可玩的回合制游戏。",
+        "researched_at": "2027-01-01"
       }
     },
     {
@@ -7794,6 +9565,172 @@
       }
     },
     {
+      "id": "haifengban",
+      "name": "海风坂",
+      "summary": "受宫崎骏画风启发的浏览器滑板游戏，玩家从海边小镇一路向下滑行。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "网页游戏",
+        "滑板",
+        "3d"
+      ],
+      "source_url": "https://haifengban.mark-bai.chatgpt.site/",
+      "preview_url": "https://haifengban.mark-bai.chatgpt.site/",
+      "post_url": "https://x.com/MarkBaii/status/2136839999320670540",
+      "author": "MarkBaii",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "补漏：X 书签。 未在本地运行。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "Three.js 网页游戏；作者称使用 GPT Astra 制作。",
+        "method": "在浏览器中运行沿坡道下降的滑板关卡，支持多语言界面。",
+        "features": [
+          "滑行",
+          "车顶跳跃",
+          "空中翻身",
+          "子弹时间",
+          "中英日韩界面"
+        ],
+        "highlights": [
+          "可直接在浏览器中游玩的完整小型 3D 游戏"
+        ],
+        "limitations": [
+          "源码和许可证未查到"
+        ],
+        "comparison": "与 changthang-drive 一样是浏览器中的移动探索游戏，海风坂以滑板技巧动作为主。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
+      "id": "yanliu",
+      "name": "烟柳 · 凝光云隐",
+      "summary": "可在浏览器中步行、御剑和骑龙探索的中国风山水 3D 场景。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "3d",
+        "threejs",
+        "探索",
+        "场景"
+      ],
+      "source_url": "https://yanliu.life-benchmark.com",
+      "preview_url": "https://yanliu.life-benchmark.com",
+      "post_url": "https://x.com/elidlicom/status/2135337131086361023",
+      "author": "elidlicom",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "补漏：X 书签。 未在本地运行。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "Three.js；角色行走、跑步和待机动作改编自 100STYLE（CC BY 4.0）。",
+        "method": "使用 Three.js 渲染山水和水镇场景，角色动作基于公开的动捕数据改编。",
+        "features": [
+          "步行",
+          "御剑飞行",
+          "骑龙",
+          "敲钟",
+          "昼夜切换",
+          "保存无界面截图"
+        ],
+        "highlights": [
+          "在一个网页场景中提供多种移动方式，并注明了动作数据来源"
+        ],
+        "limitations": [
+          "场景本身的完整源码未查到"
+        ],
+        "comparison": "与 gothic-world 相比采用中国山水题材；其角色动作可与 ajian-motion 等动作项目对照。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
+      "id": "changthang-drive",
+      "name": "羌塘无人区（Changthang Drive）",
+      "summary": "以青藏高原为背景的 Three.js 网页越野驾驶游戏，开源版包含 2.4 公里路线。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "游戏",
+        "threejs",
+        "驾驶"
+      ],
+      "source_url": "https://github.com/www222fff/changthang-drive",
+      "preview_url": "https://tibet.hashneuron.space/",
+      "post_url": "https://x.com/BlockInsight214/status/2136658859448234196",
+      "author": "www222fff",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 100,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：100 星，许可证 ISC。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "JavaScript、Three.js、WebGL。基础版 ISC。",
+        "method": "用 Three.js 构建高原地形和驾驶场景，玩家沿湖驶向北岸垭口。",
+        "features": [
+          "构建 2.4 公里开源版",
+          "在线游玩 20 公里完整版"
+        ],
+        "highlights": [
+          "开源基础版可商用和再分发"
+        ],
+        "limitations": [
+          "完整版新增地图和核心玩法闭源",
+          "第三方依赖和素材另有许可"
+        ],
+        "comparison": "与 flyaroundbkk 都是浏览器中的真实地理风格场景；Changthang Drive 专注越野驾驶，Fly around Bangkok 提供从地图数据生成城市的流程。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
+      "id": "xiyouji",
+      "name": "西游记（Rust 可执行版）",
+      "summary": "用 Rust 专用语言重写《西游记》，逐回、逐幕执行并检查故事状态和因果关系。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "rust",
+        "交互叙事",
+        "dsl"
+      ],
+      "source_url": "https://github.com/book-into-code/xiyouji",
+      "preview_url": "https://book-into-code.github.io/xiyouji/",
+      "post_url": "https://x.com/ewind_dev/status/2134891515612905899",
+      "author": "book-into-code",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 100,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：100 星，许可证 MIT。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Rust 自研 DSL 和游戏引擎。MIT。",
+        "method": "把故事事件写成改变状态的代码，整个事件链由编译器和测试检查；网站可拖动回次查看当时的状态。",
+        "features": [
+          "阅读一百回故事",
+          "逐幕对照",
+          "查看状态机",
+          "删除某个事件并观察后续影响"
+        ],
+        "highlights": [
+          "覆盖二十卷一百回、501 幕事件（自报）"
+        ],
+        "limitations": [
+          "故事是重新改写的版本",
+          "基于已有文学名著"
+        ],
+        "comparison": "与 op-nova 等通用游戏引擎不同，这是一个完整的特定交互叙事作品。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
       "id": "crimson-loong",
       "name": "赤龍 Crimson Loong",
       "summary": "Fable 5.2 用纯 three.js 做的 90 秒双龙动画短片，单个 HTML 文件，网格、贴图、配乐全部由代码生成。",
@@ -7839,6 +9776,49 @@
         ],
         "comparison": "与 port-of-halvard、room-at-dawn 同属「Fable/前沿模型纯代码程序化场景」：crimson-loong 偏东方奇幻与动画叙事，room-at-dawn 偏写实室内与烘焙光照，port-of-halvard 偏大规模实例化工业场景。三者都有源码，是研究程序化美术的好样本。",
         "researched_at": "2026-12-31"
+      }
+    },
+    {
+      "id": "black-velvet-rose",
+      "name": "黑丝绒玫瑰",
+      "summary": "浏览器中的高精度 3D 人物交互展台，可查看四边面线框、切换姿态和表情，并播放动捕舞蹈。",
+      "category": "game",
+      "subcategory": null,
+      "tags": [
+        "3d",
+        "人物",
+        "动作捕捉",
+        "threejs"
+      ],
+      "source_url": "https://github.com/lxfater/black-velvet-rose",
+      "preview_url": "https://lxfater.github.io/black-velvet-rose/",
+      "post_url": "https://x.com/MinLiBuilds/status/2135257051291062368",
+      "author": "lxfater",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 1,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：1 星，许可证 GitHub 未识别。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Three.js、Google Draco 压缩；身体动作准备使用 NVIDIA GEM-X 和 SOMA-X，面部动画使用 Google MediaPipe Face Landmarker。仓库未标注整体许可证。",
+        "method": "预先制作并压缩人物模型，离线处理身体和面部动捕数据；浏览器用 Three.js 播放保存的动作轨道，并实时计算发丝和 PBR 光照。",
+        "features": [
+          "旋转视角",
+          "切换姿态、表情和灯光",
+          "查看四边面线框",
+          "播放语音问候和舞蹈"
+        ],
+        "highlights": [
+          "书签介绍称模型压缩到 20 MB、可在网页端 60 FPS 运行（转述，未验证）"
+        ],
+        "limitations": [
+          "公开仓库主要是展示页面，不包含完整建模流程",
+          "书签称头发最终使用了人工制作的资产",
+          "页面描述为 55 维微表情，转述帖写的是 52 维"
+        ],
+        "comparison": "与 pocora、charbaby 相比，它是一个完成度较高的单角色展示案例，不是通用角色生成工具；动作来源与 video-into-blender-model 类似，都来自视频估计。",
+        "researched_at": "2027-01-01"
       }
     },
     {
@@ -8218,6 +10198,46 @@
       }
     },
     {
+      "id": "answr",
+      "name": "Answr",
+      "summary": "在对话开始前预先编译回复的语音和聊天 Agent 框架，只有需要时才调用大模型。",
+      "category": "agent-eng",
+      "subcategory": "dev-efficiency",
+      "tags": [
+        "开源",
+        "语音agent",
+        "聊天",
+        "预编译"
+      ],
+      "source_url": "https://github.com/fonoster/answr",
+      "preview_url": "https://fonoster.com",
+      "post_url": "https://x.com/pedrosanders_/status/2136920433785974872",
+      "author": "fonoster",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 58,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：58 星，许可证 MIT。 相关书签帖：https://x.com/pedrosanders_/status/2136920430002819453。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Go；支持 Apple Silicon Mac、Linux 和 Windows，具体支持情况见仓库。MIT。",
+        "method": "提前把 Agent 的对话内容和可能回复编译好，对话时优先使用预编译结果，从而降低延迟。",
+        "features": [
+          "同一 Agent 同时支持聊天和电话",
+          "预先准备回复",
+          "不需要每次都调用大模型"
+        ],
+        "highlights": [
+          "常见问题可以快速、低成本地回答"
+        ],
+        "limitations": [
+          "README 标明为实验项目，格式和命令会变化，不建议直接用于真实客户"
+        ],
+        "comparison": "与 a2ui 不同，Answr 关注对话回复的生成方式；与 open-cascade 这类完全依赖模型的实时语音系统相比，它尽量复用预先计算的内容。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
       "id": "anymodelbot",
       "name": "AnyModelBot",
       "summary": "开源本地个人 AI Bot 框架，一钥接 70+ 模型，可进微信/飞书。",
@@ -8303,6 +10323,47 @@
         ],
         "comparison": "和 understand-anything（理解代码库）、lieflat-diagrams（出图技能）同类；understand-anything 偏代码理解问答，lieflat-diagrams 偏中文图表样式，Archify 胜在交互式 HTML、源码溯源和一页式图解。",
         "researched_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "arego",
+      "name": "Arego",
+      "summary": "可与 AI Agent 共同使用真实 HTML 和 CSS 进行设计的画布工具。",
+      "category": "agent-eng",
+      "subcategory": "dev-efficiency",
+      "tags": [
+        "设计",
+        "html",
+        "css",
+        "mcp"
+      ],
+      "source_url": "https://arego.design/",
+      "preview_url": "https://arego.design/",
+      "post_url": "https://x.com/lassejlv/status/2135150633015824672",
+      "author": "lassejlv",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "补漏：X 书签。 未在本地运行。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "作者称使用纯 Rust 和 Rune 编写；通过 MCP 连接 Agent。",
+        "method": "设计内容直接采用 HTML 和 CSS，用户和 Agent 在同一画布上编辑，并可生成不同尺寸的设计版本。",
+        "features": [
+          "可视化设计画布",
+          "MCP 接入 Codex、Claude Code 等",
+          "生成多种格式的设计"
+        ],
+        "highlights": [
+          "设计结果本身就是网页代码"
+        ],
+        "limitations": [
+          "官网提供付费方案",
+          "当前官网页面未确认源码获取方式"
+        ],
+        "comparison": "与 uiui 提供原生编程框架不同，Arego 是面向设计师和 Agent 的可视化应用。",
+        "researched_at": "2027-01-01"
       }
     },
     {
@@ -8430,6 +10491,47 @@
           "功能跨度大，具体兼容性未在本次逐项验证"
         ],
         "comparison": "与 onlook、opendesigner、dessn 都支持 AI 参与界面设计；Bleed 把照片编辑和着色器也纳入同一本地画布。unslop-dashboard 只提供改造仪表盘的技能规则，不是编辑器。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
+      "id": "bottega",
+      "name": "Bottega",
+      "summary": "把笔记、计划和日志分别保存在应用中的 AI Agent，模型每次看到的是这些应用窗口组成的画面。",
+      "category": "agent-eng",
+      "subcategory": "dev-efficiency",
+      "tags": [
+        "开源",
+        "agent",
+        "上下文"
+      ],
+      "source_url": "https://github.com/botiverse/bottega",
+      "preview_url": "https://www.npmjs.com/package/@botiverse/bottega",
+      "post_url": "https://x.com/istdrc/status/2127073104988156288",
+      "author": "botiverse",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 240,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：240 星，许可证 Apache-2.0。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "TypeScript、npm 包和桌面界面。Apache-2.0。",
+        "method": "Agent 的状态保存在各自的应用中，模型上下文由当前窗口重新生成，因此不需要压缩不断增长的对话历史。",
+        "features": [
+          "读写文件",
+          "运行命令",
+          "在项目文件夹或团队聊天中工作",
+          "维护笔记、计划和日志"
+        ],
+        "highlights": [
+          "用户可以直接看到 Agent 正在查看的内容"
+        ],
+        "limitations": [
+          "Agent 会执行 shell 命令，使用时需要限制访问范围",
+          "是早期且不同寻常的交互方式"
+        ],
+        "comparison": "与 brainmaxxing 用 Markdown 保存编码 Agent 长期记忆相似，但 Bottega 是完整的独立 Agent，并把所有状态都放在外部应用中。",
         "researched_at": "2027-01-01"
       }
     },
@@ -8563,6 +10665,48 @@
         ],
         "comparison": "和 norman-skill（科研技能包）互补：一个是写论文的工作台，一个是科研技能。和 perch 一样是「原生 App 加本地 Agent CLI」路线，perch 面向 PR 审查。",
         "researched_at": "2026-12-20"
+      }
+    },
+    {
+      "id": "chatvault-mcp",
+      "name": "ChatVault MCP",
+      "summary": "在本机归档和搜索用户自己的桌面聊天记录，并通过 MCP 提供给 Claude、Codex 或 Cursor。",
+      "category": "agent-eng",
+      "subcategory": "dev-efficiency",
+      "tags": [
+        "开源",
+        "mcp",
+        "聊天记录",
+        "本地"
+      ],
+      "source_url": "https://github.com/Popcornnnnnnnn/chatvault-mcp",
+      "preview_url": "",
+      "post_url": "https://x.com/du6liu/status/2137506848593027266",
+      "author": "Popcornnnnnnnn",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 582,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：582 星，许可证 GPL-3.0。 相关书签帖：https://x.com/hodu382759/status/2137200980299264210。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Python、MCP。GPL-3.0。",
+        "method": "读取本机已有聊天数据并在本地搜索；首次接入可能需要取得本机数据库密钥，或导入聊天 ZIP。",
+        "features": [
+          "搜索聊天原话",
+          "整理群聊",
+          "列出待办",
+          "使用演示数据试用"
+        ],
+        "highlights": [
+          "搜索在本机完成，不改动原始聊天记录"
+        ],
+        "limitations": [
+          "以 macOS 为主要平台",
+          "涉及隐私数据，使用云端模型时检索内容可能离开本机"
+        ],
+        "comparison": "与 reed 都查询本地个人消息；Reed 覆盖更多消息和邮件来源，但商业使用受限。",
+        "researched_at": "2027-01-01"
       }
     },
     {
@@ -8840,6 +10984,46 @@
         ],
         "comparison": "和 windows-terminal 一样给 Agent 一个「可观察的运行环境」，但 Exact 面向应用开发。在研发效率类里，它是唯一改造应用框架本身的项目，其余多为技能或外挂工具。",
         "researched_at": "2026-12-27"
+      }
+    },
+    {
+      "id": "ftlc",
+      "name": "FTLC",
+      "summary": "强调编译速度的 C23 和 C++23 编译器，自带运行时和标准库。",
+      "category": "agent-eng",
+      "subcategory": "dev-efficiency",
+      "tags": [
+        "开源",
+        "编译器",
+        "c++"
+      ],
+      "source_url": "https://github.com/rysana-os/ftlc",
+      "preview_url": "https://rysana.com/ftlc",
+      "post_url": "https://x.com/transitive_bs/status/2136815000882962758",
+      "author": "rysana-os",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 2265,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：2265 星，许可证 NOASSERTION。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "C++；直接生成机器码。GitHub 未识别标准许可证类型。",
+        "method": "不依赖外部组件，利用多个 CPU 核心并行编译，默认开启优化。",
+        "features": [
+          "编译 C 和 C++",
+          "清晰的诊断和自动修复",
+          "内置静态检查"
+        ],
+        "highlights": [
+          "可生成静态可执行文件"
+        ],
+        "limitations": [
+          "x86-64 Linux 支持最完善",
+          "许可证需核对"
+        ],
+        "comparison": "库内大多数开发工具面向 Agent 编码流程，FTLC 是底层编译器。",
+        "researched_at": "2027-01-01"
       }
     },
     {
@@ -9208,6 +11392,48 @@
       }
     },
     {
+      "id": "deepmind-robotics-antigravity",
+      "name": "Google DeepMind Robotics Antigravity Plugins",
+      "summary": "Google DeepMind 为 Antigravity 提供的机器人插件，帮助 Agent 在仿真中测试任务并部署到硬件。",
+      "category": "agent-eng",
+      "subcategory": "dev-efficiency",
+      "tags": [
+        "开源",
+        "机器人",
+        "agent",
+        "mujoco"
+      ],
+      "source_url": "https://github.com/google-deepmind/robotics-antigravity-plugin",
+      "preview_url": "https://deepmind.google/models/gemini-robotics/",
+      "post_url": "https://x.com/eliza_huang/status/2134357112637833509",
+      "author": "google-deepmind",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 659,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：659 星，许可证 Apache-2.0。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Python、MuJoCo。Apache-2.0。",
+        "method": "通过五个插件向 Agent 提供创建仿真场景、编写机器人控制器和设计 3D 打印零件所需的技能与脚本。",
+        "features": [
+          "创建 MuJoCo 场景",
+          "编写机器人控制器",
+          "设计 CAD 零件",
+          "从仿真到真实硬件"
+        ],
+        "highlights": [
+          "没有真实机器人也可以先在仿真中开始"
+        ],
+        "limitations": [
+          "主要面向 Antigravity",
+          "实时 MuJoCo Studio 需要 Python 3.11+"
+        ],
+        "comparison": "与 litchicore、unitree-dex5s-pen-spin 相比，这是连接 Agent 与机器人工具链的插件，而不是单独的仿真器或训练任务。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
       "id": "habit",
       "name": "Habit（Retriever AI）",
       "summary": "Retriever AI 于 12 月 14 日开源的 Python 工具：把生产环境里 Agent 的运行轨迹和人工纠正编译成不含个人信息、可复制的离线沙箱，用分段验证器打分，用来训练更便宜的小模型习惯。",
@@ -9305,6 +11531,127 @@
         ],
         "comparison": "和 Popcorn、Ratchet、agentest 都在解决「Agent 自称做完但其实没有」。Popcorn 强制通用阶段和人的批准，不规定必须红灯先行；Ratchet 强制的是技能里的命令规则，不负责把一个目标做成带证据的 PR。agentest 是事后对着轨迹做离线规则审计。Herd 更像自动驾驶的 TDD 加攻击加收工闸门，流程更死、也更窄。若已经在 Claude Code 里把目标和检查写清楚、希望它自己跑到能证明为止，用 Herd；若只是不想让它跳过你们的工作流，用 Popcorn。",
         "researched_at": "2026-11-30"
+      }
+    },
+    {
+      "id": "ichor",
+      "name": "Ichor",
+      "summary": "完全自举、不使用垃圾回收和 LLVM 的系统编程语言，带有静态能力控制和内置数据库、HTTP 及界面库。",
+      "category": "agent-eng",
+      "subcategory": "dev-efficiency",
+      "tags": [
+        "开源",
+        "编程语言",
+        "编译器"
+      ],
+      "source_url": "https://github.com/yetone/ichor",
+      "preview_url": "https://ichorlang.org",
+      "post_url": "https://x.com/yetone/status/2138001161890476321",
+      "author": "yetone",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 266,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：266 星，许可证 MIT。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Ichor 自举编译器，原生支持 ARM64、x86-64 和 Wasm32。MIT。",
+        "method": "编译器直接生成多种后端代码，使用八边形差分约束证明和静态能力机制检查程序。",
+        "features": [
+          "编译到原生平台和 WebAssembly",
+          "静态能力检查",
+          "内置数据库、HTTP 和 UI 标准库"
+        ],
+        "highlights": [
+          "不需要庞大的 LLVM 工具链"
+        ],
+        "limitations": [
+          "新语言生态较小",
+          "需要从引导种子开始构建"
+        ],
+        "comparison": "与 quickjs-oxide、jillclimb 这类语言运行时不同，Ichor 是一门完整的新编程语言。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
+      "id": "kiseki-terminal",
+      "name": "Kiseki Terminal",
+      "summary": "用 Rust 编写的终端主题管理器，统一配置多种终端和编码 Agent 的外观并支持回滚。",
+      "category": "agent-eng",
+      "subcategory": "dev-efficiency",
+      "tags": [
+        "开源",
+        "终端",
+        "主题",
+        "rust"
+      ],
+      "source_url": "https://github.com/nerv-base/kiseki-terminal",
+      "preview_url": "",
+      "post_url": "https://x.com/zzstar101/status/2134389255149592994",
+      "author": "nerv-base",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 19,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：19 星，许可证 MIT。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Rust 单二进制，内置 naga 校验着色器。MIT。",
+        "method": "通过 include、标记块或局部配置补丁挂载主题，每次修改记录为事务，便于撤销。",
+        "features": [
+          "支持 Windows Terminal、Ghostty、iTerm2 等",
+          "混合分层主题",
+          "动态着色器",
+          "中英文 CLI 和 TUI"
+        ],
+        "highlights": [
+          "卸载和回滚时尽量不破坏原有配置"
+        ],
+        "limitations": [
+          "项目较新，GitHub 关注度较低"
+        ],
+        "comparison": "与 stencil-tern 本身是一个新终端不同，Kiseki Terminal 为主流现有终端更换主题。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
+      "id": "liquiddroid",
+      "name": "LiquidDroid",
+      "summary": "为 Android Jetpack Compose 应用提供类似 Apple Liquid Glass 效果的界面组件库。",
+      "category": "agent-eng",
+      "subcategory": "dev-efficiency",
+      "tags": [
+        "开源",
+        "android",
+        "ui",
+        "compose"
+      ],
+      "source_url": "https://github.com/NiladriHazra/LiquidDroid",
+      "preview_url": "https://liquiddroid.runable.tech",
+      "post_url": "https://x.com/byteHumi/status/2136846514479841611",
+      "author": "NiladriHazra",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 283,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：283 星，许可证 Apache-2.0。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Kotlin、Jetpack Compose、Rust、Rune。Apache-2.0。",
+        "method": "提供一组实现液态玻璃视觉效果的界面控件，并提供可交给编码 Agent 的集成说明。",
+        "features": [
+          "液态玻璃组件",
+          "交互展示应用",
+          "供编码 Agent 使用的集成指南"
+        ],
+        "highlights": [
+          "可直接集成到 Compose 应用"
+        ],
+        "limitations": [
+          "主要展示环境为 Android 15，旧系统兼容性未查到"
+        ],
+        "comparison": "与 uiui 内置玻璃材质的跨平台 C++ 框架相比，LiquidDroid 专注 Android Compose 的视觉效果。",
+        "researched_at": "2027-01-01"
       }
     },
     {
@@ -9555,6 +11902,48 @@
         ],
         "comparison": "与库内 superpowers、pstack（通用方法论技能）不同，它是领域知识型技能，并且带评测闭环；与 unslop、stageshow 同属「纠正 Agent 默认坏习惯」，但对象是过时 Web API 而非文风/UI 风格。和 godotprompter 一样是「领域专家知识包」路线，在 Web 领域权威性最高。",
         "researched_at": "2026-12-31"
+      }
+    },
+    {
+      "id": "pydantic-monty",
+      "name": "Monty",
+      "summary": "Pydantic 用 Rust 编写的 Python 沙箱解释器，用于低延迟运行 AI 生成的代码。",
+      "category": "agent-eng",
+      "subcategory": "dev-efficiency",
+      "tags": [
+        "开源",
+        "沙箱",
+        "python",
+        "rust",
+        "agent"
+      ],
+      "source_url": "https://github.com/pydantic/monty",
+      "preview_url": "https://pydantic.dev/docs/monty/",
+      "post_url": "https://x.com/CrazyShyyt/status/2135056980343734579",
+      "author": "pydantic",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 10550,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：10550 星，许可证 MIT。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Rust；开源版提供 Python 3.15 沙箱。MIT。",
+        "method": "通过独立解释器执行模型生成的 Python 代码，避免启动容器沙箱的延迟和复杂度。",
+        "features": [
+          "运行 AI 生成的代码",
+          "作为 Python 包集成",
+          "开源自托管"
+        ],
+        "highlights": [
+          "启动和集成比容器更轻"
+        ],
+        "limitations": [
+          "轻量解释器与完整 CPython 的兼容范围需要核对",
+          "另有独立的托管 Agent Sandboxes 产品"
+        ],
+        "comparison": "与 quickjs-oxide 类似，都是用 Rust 实现的轻量解释器；Monty 面向 Python。",
+        "researched_at": "2027-01-01"
       }
     },
     {
@@ -10266,6 +12655,47 @@
       }
     },
     {
+      "id": "pocketnt",
+      "name": "PocketNT",
+      "summary": "不使用虚拟机、在 Android 上运行 Windows 程序的用户态兼容层。",
+      "category": "agent-eng",
+      "subcategory": "dev-efficiency",
+      "tags": [
+        "开源",
+        "android",
+        "windows",
+        "兼容层"
+      ],
+      "source_url": "https://github.com/everettjf/PocketNT",
+      "preview_url": "https://pocketnt.com",
+      "post_url": "https://x.com/everettjf/status/2136653311554306506",
+      "author": "everettjf",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 4368,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：4368 星，许可证 GPL-3.0。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "C++、Java；用户态 NT 内核实现。GPL-3.0。",
+        "method": "把未修改的 Windows 程序和微软 DLL 加载到普通进程中，并由兼容层响应其系统调用；ARM64 程序直接运行。",
+        "features": [
+          "运行 ARM64、x64 和 32 位 x86 Windows 程序",
+          "Linux 和 macOS 测试版"
+        ],
+        "highlights": [
+          "无需完整虚拟机"
+        ],
+        "limitations": [
+          "尚不支持 Microsoft Store 等打包应用",
+          "部分平台仍为测试版",
+          "GPL-3.0"
+        ],
+        "comparison": "与 tinydroid 运行 Android 应用的思路相近，PocketNT 的目标是 Windows 程序。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
       "id": "popcorn",
       "name": "Popcorn",
       "summary": "用一份 YAML 工作流强制编码 Agent 走完 Plan → Build → Test → Review 等阶段：靠 hook 卡住跳步、未通过门禁或未经你批准的推送，而不是再写一成长提示词。",
@@ -10352,6 +12782,130 @@
           "在线预览托管在 testnet 子域名，仓库星标较少"
         ],
         "comparison": "与 product-demo-agent-toolkit、bloodshot、hyperframes、stageshow 都用代码制作演示视频；Product Demo 专门围绕网页应用的真实界面生成发布片。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
+      "id": "product-engineering-skills",
+      "name": "Product Engineering Skills",
+      "summary": "包含 39 个产品工程技能的工具包，覆盖决定做什么、实现、由第二个模型审查和发布。",
+      "category": "agent-eng",
+      "subcategory": "dev-efficiency",
+      "tags": [
+        "开源",
+        "agent-skill",
+        "产品开发",
+        "代码审查"
+      ],
+      "source_url": "https://github.com/phuryn/product-engineering",
+      "preview_url": "https://www.productcompass.pm/p/product-engineering-skills",
+      "post_url": "https://x.com/PawelHuryn/status/2128979530056392893",
+      "author": "phuryn",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 1332,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：1332 星，许可证 MIT。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Python；支持 Claude Code、Codex、Cursor、Gemini CLI 等。MIT。",
+        "method": "将产品判断、编码、交叉审查和发布拆成一组技能，入口技能根据当前情况告诉用户下一步。",
+        "features": [
+          "产品决策",
+          "编码实现",
+          "第二模型审查",
+          "发布"
+        ],
+        "highlights": [
+          "技能总结自作者发布的四个实际产品"
+        ],
+        "limitations": [
+          "作为单一项目收录，其中各技能不再拆分"
+        ],
+        "comparison": "与 pstack 类似，都是编码 Agent 的工作流技能集合；该项目更强调产品决策和发布。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
+      "id": "quickjs-oxide",
+      "name": "QuickJS Oxide",
+      "summary": "用安全 Rust 重写、以兼容 QuickJS 行为为目标的 JavaScript 引擎。",
+      "category": "agent-eng",
+      "subcategory": "dev-efficiency",
+      "tags": [
+        "开源",
+        "javascript",
+        "rust",
+        "引擎"
+      ],
+      "source_url": "https://github.com/pocket-nexus/quickjs-oxide",
+      "preview_url": "https://quickjs-oxide.pocket.nexus/",
+      "post_url": "https://x.com/pocket_js/status/2135159965799301255",
+      "author": "pocket-nexus",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 215,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：215 星，许可证 MIT。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Rust；核心将函数编译为寄存器字节码。MIT。",
+        "method": "使用 NaN 装箱值、内联缓存和单一执行循环运行字节码，目标是与 QuickJS 2026-06-04 行为一致。",
+        "features": [
+          "原生和网页适配层",
+          "命令行运行时"
+        ],
+        "highlights": [
+          "项目声明不使用 unsafe",
+          "自报通过相应范围内 97.462% 的 Test262 变体"
+        ],
+        "limitations": [
+          "仍有部分测试未通过",
+          "独立实现，兼容性需按实际代码验证"
+        ],
+        "comparison": "与 jillclimb 都是 Rust 编写的 JavaScript 运行时；QuickJS Oxide 侧重兼容 QuickJS，jillclimb 侧重安全运行不可信代码。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
+      "id": "pi-rich",
+      "name": "RICH（pi-rich）",
+      "summary": "Pi 编码 Agent 的扩展集合，用于使用模型自带搜索、调整响应优先级和查看用量。",
+      "category": "agent-eng",
+      "subcategory": "dev-efficiency",
+      "tags": [
+        "开源",
+        "pi",
+        "skill",
+        "用量"
+      ],
+      "source_url": "https://github.com/oilbeater/pi-rich",
+      "preview_url": "",
+      "post_url": "https://x.com/yetone/status/2135702043256140273",
+      "author": "oilbeater",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 29,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：29 星，许可证 MIT。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "TypeScript，Pi 多扩展包。MIT。",
+        "method": "向 Pi 注入 Grok、Gemini 和 MiniMax 的原生搜索工具，并根据需要切换到更高优先级的推理服务。",
+        "features": [
+          "使用模型原生搜索",
+          "切换 Grok 优先服务档位",
+          "查询 xAI 订阅额度和重置时间"
+        ],
+        "highlights": [
+          "可用模型提供商自带搜索替代第三方搜索 API"
+        ],
+        "limitations": [
+          "仅适用于 Pi",
+          "优先档位会增加费用",
+          "查询额度需要 xAI OAuth"
+        ],
+        "comparison": "与 agymate 相比不只查看用量，还直接改变 Pi 的搜索和推理行为。",
         "researched_at": "2027-01-01"
       }
     },
@@ -10458,6 +13012,46 @@
         ],
         "comparison": "和库内 left-to-solve、pequalnp、axiom-stacks 都涉及形式化证明，但那些项目是让 Agent 在 Lean 里证明数学命题；Rattle 是让程序本身带上可机器检查的正确性证明，面向 AI 写代码后的验证。和 inference-proofs 的可验证推理评测也不同，后者验证的是模型推理过程。",
         "researched_at": "2026-12-19"
+      }
+    },
+    {
+      "id": "reed",
+      "name": "Reed",
+      "summary": "从本地只读快照中查询用户自己的消息、邮件和编码 Agent 对话的工具。",
+      "category": "agent-eng",
+      "subcategory": "dev-efficiency",
+      "tags": [
+        "个人数据",
+        "搜索",
+        "skill",
+        "本地"
+      ],
+      "source_url": "https://github.com/mcncarl/Reed",
+      "preview_url": "",
+      "post_url": "https://x.com/gengdaJ/status/2136683592394916113",
+      "author": "mcncarl",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 113,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：113 星，许可证 NOASSERTION。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Python、Agent Skill。源码可见，仅个人非商业使用免费。",
+        "method": "为微信、企业微信、QQ、飞书、Gmail 和多种编码 Agent 的数据建立本地只读快照，再针对快照回答问题。",
+        "features": [
+          "跨多个消息和邮件来源搜索",
+          "查询 Codex、Claude Code 等对话"
+        ],
+        "highlights": [
+          "不登录在线客户端、不自动同步，也不发送消息"
+        ],
+        "limitations": [
+          "商业使用需要书面授权",
+          "处理的是敏感个人数据"
+        ],
+        "comparison": "与 chatvault-mcp 相比支持更多数据来源，但许可证更严格。",
+        "researched_at": "2027-01-01"
       }
     },
     {
@@ -11245,6 +13839,84 @@
       }
     },
     {
+      "id": "stencil-tern",
+      "name": "Tern",
+      "summary": "用 Rust 原生界面栈编写的多路复用终端，会话在窗口关闭后仍会保留。",
+      "category": "agent-eng",
+      "subcategory": "dev-efficiency",
+      "tags": [
+        "开源",
+        "终端",
+        "rust"
+      ],
+      "source_url": "https://github.com/stencil-hq/tern",
+      "preview_url": "https://stencil.so/tern",
+      "post_url": "https://x.com/MiaAI_lab/status/2134552247467946160",
+      "author": "stencil-hq",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 3665,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：3665 星，许可证 MIT。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Rust；自带保留式 DOM、CSS 引擎、文字排版和 GPU 渲染，不使用 WebView。MIT。",
+        "method": "在原生 GPU 渲染界面中管理多个终端会话，将会话与窗口生命周期分离。",
+        "features": [
+          "多终端会话",
+          "会话跨窗口和屏幕保留",
+          "集成 ACP 聊天"
+        ],
+        "highlights": [
+          "不依赖 Electron 或内置 Chromium"
+        ],
+        "limitations": [
+          "使用团队自研界面栈，迁移和插件生态未查到"
+        ],
+        "comparison": "与 codync 相比，Tern 首先是终端和会话工作区，codync 更专注与多种编码 Agent 对话。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
+      "id": "tinydroid",
+      "name": "Tinydroid",
+      "summary": "不启动完整虚拟手机、在单个进程中运行 Android 11 应用的轻量运行环境。",
+      "category": "agent-eng",
+      "subcategory": "dev-efficiency",
+      "tags": [
+        "android",
+        "运行时",
+        "rust"
+      ],
+      "source_url": "https://github.com/zhinea/tinydroid",
+      "preview_url": "https://tinydroid.biome.id",
+      "post_url": "https://x.com/fishjar/status/2137737568888520708",
+      "author": "zhinea",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 4423,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：4423 星，许可证 NOASSERTION。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Rust。GitHub 未识别标准许可证。",
+        "method": "直接在一个进程中提供运行 Android 应用所需的环境，不模拟整台计算机，也不启动独立内核。",
+        "features": [
+          "拖入 APK 运行 Android 应用",
+          "低内存占用"
+        ],
+        "highlights": [
+          "项目方自报同一应用在 Tinydroid 中仅用 6 MB 内存"
+        ],
+        "limitations": [
+          "不支持相机、蓝牙、Google Play 和 32 位库",
+          "无显卡时大型 3D 游戏会卡顿"
+        ],
+        "comparison": "与 phone-harness 控制真实手机不同，Tinydroid 用于在电脑上轻量运行 Android 应用。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
       "id": "token-defrag",
       "name": "TokenDefrag",
       "summary": "本地 Go 代理：缩短 Claude Code 和 OpenCode 里重复或冗长的工具输出，并可在 Claude Code 中摘要较早的对话轮次，以减少重复上下文。",
@@ -11333,6 +14005,46 @@
         ],
         "comparison": "和 playbasis-agent-hub（看用量）互补。和 landmine 都在给 Agent 注入外部知识：landmine 注入依赖 bug，本项目注入仓库经验。和 image-context-manager 同属上下文和成本治理。",
         "researched_at": "2026-12-27"
+      }
+    },
+    {
+      "id": "uiui",
+      "name": "UiUi",
+      "summary": "仿照 UIKit 编程模型的跨平台 C++20 界面框架，支持 iOS、macOS、Android 和网页。",
+      "category": "agent-eng",
+      "subcategory": "dev-efficiency",
+      "tags": [
+        "开源",
+        "ui",
+        "c++",
+        "跨平台"
+      ],
+      "source_url": "https://github.com/ktiays/UiUi",
+      "preview_url": "https://uikit.even.how",
+      "post_url": "https://x.com/ktiays/status/2135036069767008352",
+      "author": "ktiays",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 541,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：541 星，许可证 MIT。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "C++20。MIT。",
+        "method": "提供视图、视图控制器、响应链、手势仲裁和弹簧动画，让开发者用类似 UIKit 的方式编写跨平台界面。",
+        "features": [
+          "跨 iOS、macOS、Android 和 Web",
+          "动态字体",
+          "玻璃和 vibrancy 材质"
+        ],
+        "highlights": [
+          "熟悉 UIKit 的开发者可以复用相同架构"
+        ],
+        "limitations": [
+          "不同平台的成熟度未验证"
+        ],
+        "comparison": "与 stencil-tern 自带的 Rust 界面栈相比，UiUi 是供其他应用使用的独立 UI 框架。",
+        "researched_at": "2027-01-01"
       }
     },
     {
@@ -12239,6 +14951,46 @@
         ],
         "comparison": "库内没有同类「征用第三方 AI 评论账号做 PR review」的项目。sessionly、popcorn、ratchet 都是管自己这侧的 Agent 流程或门禁；hard-labor 把审查外包给 X 上的匿名 AI 号，只适合公开仓库上的辅助意见，不能当成正式审查。和 mingle 也不一样：mingle 是把你自己的编码 Agent 接到聊天软件里。",
         "researched_at": "2026-11-30"
+      }
+    },
+    {
+      "id": "jillclimb",
+      "name": "jillclimb",
+      "summary": "OpenAI 发布的实验性 Rust 运行时，用于执行不可信的 JavaScript 和 WebAssembly。",
+      "category": "agent-eng",
+      "subcategory": "dev-efficiency",
+      "tags": [
+        "开源",
+        "javascript",
+        "wasm",
+        "沙箱",
+        "rust"
+      ],
+      "source_url": "https://github.com/openai/jillclimb",
+      "preview_url": "https://jillclimb.openai.chatgpt.site/",
+      "post_url": "https://x.com/studio_yebisu/status/2135024356405514504",
+      "author": "openai",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 948,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：948 星，许可证 Apache-2.0。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Rust，无外部依赖的仓库描述。Apache-2.0。",
+        "method": "以 Rust 实现 JavaScript 和 WebAssembly 的隔离执行环境，并附带基准、一致性测试和覆盖率检查技能。",
+        "features": [
+          "运行 JavaScript",
+          "运行 WebAssembly"
+        ],
+        "highlights": [
+          "面向不可信代码执行，适合 Agent 沙箱场景"
+        ],
+        "limitations": [
+          "官方说明仍是早期实验项目，可能存在安全问题"
+        ],
+        "comparison": "与 quickjs-oxide 相比更强调隔离；与安卓或其他系统模拟项目无关。",
+        "researched_at": "2027-01-01"
       }
     },
     {
@@ -13150,6 +15902,47 @@
       }
     },
     {
+      "id": "text-to-cad",
+      "name": "text-to-cad",
+      "summary": "让编码 Agent 用 Python 脚本设计零件和装配体的 CAD 工具，并在查看器中显示结果。",
+      "category": "agent-eng",
+      "subcategory": "dev-efficiency",
+      "tags": [
+        "开源",
+        "cad",
+        "agent",
+        "skill"
+      ],
+      "source_url": "https://github.com/earthtojake/text-to-cad",
+      "preview_url": "https://www.texttocad.dev",
+      "post_url": "https://x.com/earthtojake/status/2131102148859691029",
+      "author": "earthtojake",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 29666,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：29666 星，许可证 MIT。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Python、cad 命令行和各编码 Agent 的插件。MIT。",
+        "method": "Agent 把用户描述写成 Python 脚本，运行脚本生成模型，再在查看器中展示。",
+        "features": [
+          "由文字生成零件和装配体",
+          "安装到 Claude Code 等编码 Agent",
+          "查看生成模型"
+        ],
+        "highlights": [
+          "面向可制造的参数化 CAD，星标较多"
+        ],
+        "limitations": [
+          "一键安装会安装多个组件并开启自动更新",
+          "主要面向机械和产品设计"
+        ],
+        "comparison": "与 sand3d 都用 Python 代码建模；text-to-cad 更偏工程 CAD 零件，sand3d 覆盖更多通用 3D 资产格式。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
       "id": "undoodle",
       "name": "undoodle",
       "summary": "让 Claude 避免反复绘制灯塔、飞蛾、蘑菇等常见图案的绘图技能。",
@@ -13413,6 +16206,89 @@
       }
     },
     {
+      "id": "yskills",
+      "name": "yskills",
+      "summary": "作者管理多个并行 Claude Code 会话时使用的技能、钩子和修改工具。",
+      "category": "agent-eng",
+      "subcategory": "dev-efficiency",
+      "tags": [
+        "开源",
+        "agent-skill",
+        "claude-code",
+        "多会话"
+      ],
+      "source_url": "https://github.com/lycfyi/yskills",
+      "preview_url": "",
+      "post_url": "https://x.com/yucheng/status/2130120684542279759",
+      "author": "lycfyi",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 139,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：139 星，许可证 MIT。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "TypeScript Agent Skills、Claude Code hook 和 mod。MIT。",
+        "method": "针对用户离开一段时间后返回多个会话的情况，让 Agent 先检查当前状态和下一步，而不是直接给出泛泛的回复。",
+        "features": [
+          "恢复空闲会话",
+          "显示会话状态",
+          "优化多会话工作流"
+        ],
+        "highlights": [
+          "来自作者同时运行大量编码会话的实际使用"
+        ],
+        "limitations": [
+          "部分功能依赖 Claude Code 的钩子和修改机制"
+        ],
+        "comparison": "与 product-engineering-skills 覆盖完整产品周期不同，yskills 更关注并行会话的日常管理。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
+      "id": "xiaohongshu-minitool-cli",
+      "name": "小红书 MiniTool CLI",
+      "summary": "小红书官方的小工具命令行和技能，让 AI Agent 按照官方规范开发和上传小红书小工具。",
+      "category": "agent-eng",
+      "subcategory": "dev-efficiency",
+      "tags": [
+        "小红书",
+        "cli",
+        "agent",
+        "mcp"
+      ],
+      "source_url": "https://miniapp-sandbox.xiaohongshu.com/minitool/guide/install.md",
+      "preview_url": "https://miniapp-sandbox.xiaohongshu.com/minitool/guide/docs/agent-setup",
+      "post_url": "https://x.com/leaf_sanren/status/2136650708330205466",
+      "author": "小红书",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "补漏：X 书签。 未在本地运行。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "Node.js 20+，通过 npm 包 @skillbuilder/minitool-cli 安装；支持 Claude Code、Codex、Cursor 等。",
+        "method": "CLI 安装并初始化 Agent 技能，可选同时配置 MCP；Agent 按任务读取平台发布的开发规范。",
+        "features": [
+          "安装和检查开发环境",
+          "配置 Agent Skill 或 MCP",
+          "读取官方文档",
+          "检查和更新技能"
+        ],
+        "highlights": [
+          "由平台官方提供给第三方 Agent 使用"
+        ],
+        "limitations": [
+          "依赖小红书创作者平台",
+          "付费等功能描述来自原帖，本次未逐项核实",
+          "源代码许可证未查到"
+        ],
+        "comparison": "与 xiaohongshu-mcp 等第三方读取小红书内容的工具不同，这是官方用于开发小工具的 CLI。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
       "id": "wechatsync",
       "name": "文章同步助手 (Wechatsync)",
       "summary": "开源（GPL-3.0）Chrome 浏览器扩展，复用浏览器本地登录态与各平台官方 Web API，一键将公众号文章同步至知乎、头条、掘金、小红书、CSDN 等 30+ 平台，并已支持 Anthropic MCP 协议。",
@@ -13600,6 +16476,47 @@
           "作者称借助 OpenAI Skydive 反向研究其行为，属于第三方实现"
         ],
         "comparison": "与 voicedive、freefall、stardive、skycua 同为电脑操控工具；BUA Dive 更强调边说边做和中途改指令。skycua 多数点击走一次前向的快路径，并于训练和评测代码一起公开。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
+      "id": "benson",
+      "name": "Benson",
+      "summary": "开源桌面语音助手，查看屏幕后通过点击和输入完成用户交代的任务。",
+      "category": "agent-eng",
+      "subcategory": "phone-computer-use",
+      "tags": [
+        "开源",
+        "电脑操作",
+        "语音"
+      ],
+      "source_url": "https://github.com/kenveroworks/benson",
+      "preview_url": "https://usebenson.com",
+      "post_url": "https://x.com/roszianski/status/2138098982824116412",
+      "author": "kenveroworks",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 435,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：435 星，许可证 MIT。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "C#，支持 macOS、Windows 和 Linux。MIT。",
+        "method": "以本地优先方式识别语音，将屏幕内容和指令交给用户自备的模型，并流式执行桌面操作。",
+        "features": [
+          "语音控制电脑",
+          "屏幕理解",
+          "自带 API 密钥",
+          "浏览器扩展"
+        ],
+        "highlights": [
+          "用户说完之前就可以开始执行动作",
+          "无需订阅"
+        ],
+        "limitations": [
+          "选择云端模型时屏幕内容仍会发送给模型服务商"
+        ],
+        "comparison": "与 flashcua 相比，Benson 是面向普通用户的跨平台桌面应用；flashcua 更侧重低延迟的开源视觉模型控制。",
         "researched_at": "2027-01-01"
       }
     },
@@ -13946,6 +16863,87 @@
         ],
         "comparison": "相比 `NVIDIA/NOCA`（隔离目标机 + 通用 CLI/桌面框架），Echo 更聚焦个人 Windows 桌面的低延迟语音 + 本地视频流实时伴随操控。",
         "researched_at": "2026-12-21"
+      }
+    },
+    {
+      "id": "flashcua",
+      "name": "FlashCUA",
+      "summary": "使用开源视觉语言模型实时操作电脑的项目，强调从截屏到执行点击的低延迟。",
+      "category": "agent-eng",
+      "subcategory": "phone-computer-use",
+      "tags": [
+        "开源",
+        "电脑操作",
+        "视觉语言模型"
+      ],
+      "source_url": "https://github.com/Pranjal2041/FlashCUA",
+      "preview_url": "",
+      "post_url": "https://x.com/PranjalAggarw16/status/2135423674891039100",
+      "author": "Pranjal2041",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 847,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：847 星，许可证 Apache-2.0。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Python 和 Rust 网络组件。Apache-2.0。",
+        "method": "视觉语言模型读取屏幕，将文字或语音指令转换为连续的点击和键盘输入。",
+        "features": [
+          "文字和语音指令",
+          "实时桌面操作",
+          "使用未额外训练的开源模型"
+        ],
+        "highlights": [
+          "自报 Click Grid 测试中从截屏到点击约 100 毫秒"
+        ],
+        "limitations": [
+          "所报告的低延迟使用 B300 GPU 测得"
+        ],
+        "comparison": "与 benson 相比更偏向研究和技术实现；phonedive-minicpm 则把类似能力用于手机操控。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
+      "id": "larrywg-freedive",
+      "name": "Freedive（LarryWg）",
+      "summary": "Android 开源手机助手，可用语音或文字让它操作其他应用，并逐步显示执行过程。",
+      "category": "agent-eng",
+      "subcategory": "phone-computer-use",
+      "tags": [
+        "开源",
+        "android",
+        "computer-use",
+        "phone-use"
+      ],
+      "source_url": "https://github.com/LarryWg/freedive",
+      "preview_url": "https://larrywg.github.io/freedive/",
+      "post_url": "https://x.com/leviackermanft/status/2134161733531193585",
+      "author": "LarryWg",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 426,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：426 星，许可证 MIT。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Kotlin、Android 12+。MIT。",
+        "method": "用户通过语音或文字发出指令，助手在其他 Android 应用中逐步执行，用户可中途修改或停止。",
+        "features": [
+          "语音和文字操控手机应用",
+          "查看每一步",
+          "中途停止",
+          "在副屏打开应用"
+        ],
+        "highlights": [
+          "支持多屏场景，聊天可留在主屏幕"
+        ],
+        "limitations": [
+          "Freedive Control 仍为测试版",
+          "与库内另一个同名或近名项目 freefall 不是同一仓库"
+        ],
+        "comparison": "与 skyphone、phone-harness 都控制手机；Freedive 是直接运行在 Android 上的独立助手。",
+        "researched_at": "2027-01-01"
       }
     },
     {
@@ -15021,6 +18019,49 @@
           "有讨论提到 27B 权重约 57GB，未在模型卡逐项复核该体积"
         ],
         "comparison": "和库内 karpo-browser 都把快决策和慢规划分开。karpo-browser 面向浏览器，规划交给通用模型、点击交给决策模型；SkyCUA 是屏幕级电脑操控模型，在同一冻结骨干上做快慢协作。和 voicedive 相比，SkyCUA 是可部署的研究模型，不是给普通用户直接语音操控 Mac 的应用。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
+      "id": "skydivelight",
+      "name": "SkydiveLight",
+      "summary": "开源全双工电脑操控 Agent 框架，推理过程中持续接收音频和视频。",
+      "category": "agent-eng",
+      "subcategory": "phone-computer-use",
+      "tags": [
+        "开源",
+        "computer-use",
+        "全双工",
+        "语音"
+      ],
+      "source_url": "https://github.com/skydivelight/SkydiveLight",
+      "preview_url": "",
+      "post_url": "https://x.com/lloongx/status/2136848183078863124",
+      "author": "skydivelight",
+      "models": [
+        "DeepSeek",
+        "Qwen4"
+      ],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 301,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：301 星，许可证 Apache-2.0。 相关书签帖：https://x.com/lloongx/status/2136848181136941343。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Python；支持 Windows 和 macOS，以及 DeepSeek 和 Qwen4 等模型。Apache-2.0。",
+        "method": "模型推理时持续输入新画面，使 Agent 能根据屏幕变化调整操作；推荐把实时会话和异步记忆压缩部署在不同推理实例上。",
+        "features": [
+          "实时音视频输入",
+          "持续观察屏幕",
+          "Windows 和 macOS 电脑操控"
+        ],
+        "highlights": [
+          "完整框架开源，可自行部署"
+        ],
+        "limitations": [
+          "推荐部署需要多个推理实例，显存和配置成本较高"
+        ],
+        "comparison": "与 buadive、miniskydive 都做全双工电脑操控；SkydiveLight 主要使用 DeepSeek 和 Qwen4，Miniskydive 等项目的模型选择不同。",
         "researched_at": "2027-01-01"
       }
     },
@@ -16213,6 +19254,46 @@
         ],
         "comparison": "与 hf-agent-manager、t3-code 这类控制台相比，agentrun 的重点不是并排显示多个 CLI，而是「跨运行学习 + 可恢复执行」；与 dev-efficiency 里的 tokeneconomizer（省 token）目标相近，但走的是沉淀技能而非压缩上下文；与 agentes-chat 的预算/审批相比，更偏后台运行平台。",
         "researched_at": "2026-12-31"
+      }
+    },
+    {
+      "id": "agymate",
+      "name": "AgyMate",
+      "summary": "面向 Antigravity 的本地管理工具，只读分析会话和用量，并提供多 Agent 并发。",
+      "category": "agent-eng",
+      "subcategory": "agent-fleet",
+      "tags": [
+        "开源",
+        "agent",
+        "antigravity",
+        "监控"
+      ],
+      "source_url": "https://github.com/realchendahuang/AgyMate",
+      "preview_url": "",
+      "post_url": "https://x.com/realchendahuang/status/2137430653566398546",
+      "author": "realchendahuang",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 53,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：53 星，许可证 MIT。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Go、本地网页服务和 Antigravity 插件；只监听 127.0.0.1。MIT。",
+        "method": "以只读方式读取 Antigravity 本地 SQLite 数据库，整理账单、会话和子代理信息，并通过插件提供并发任务能力。",
+        "features": [
+          "总览、账单、会话和子代理视图",
+          "环境检查和缓存管理",
+          "多 Agent 并发"
+        ],
+        "highlights": [
+          "本地 API 默认需要令牌，项目声明没有远端遥测"
+        ],
+        "limitations": [
+          "非官方工具，依赖 Antigravity 本地数据结构"
+        ],
+        "comparison": "与 codync 相比更专注 Antigravity 的本地观测；codync 用于连接和对话多种编码 Agent。",
+        "researched_at": "2027-01-01"
       }
     },
     {
@@ -19840,6 +22921,48 @@
       }
     },
     {
+      "id": "chjepa",
+      "name": "CH-JEPA",
+      "summary": "不使用预训练视觉权重的联合嵌入预测架构实现，用于物理轨迹预测和机器人规划。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "jepa",
+        "世界模型",
+        "机器人"
+      ],
+      "source_url": "https://github.com/NandhaKishorM/chjepa",
+      "preview_url": "",
+      "post_url": "https://x.com/Nandakishorm1/status/2137374949270757406",
+      "author": "NandhaKishorM",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 63,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：63 星，许可证 NOASSERTION。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Python；项目声明不使用 DINOv2、ImageNet 或 transformers。GitHub 未识别许可证。",
+        "method": "在联合嵌入空间中预测未来表示，并支持不重新训练的在线适应。",
+        "features": [
+          "物理轨迹预测",
+          "多模态未来预测",
+          "多阶段机器人规划",
+          "在线适应"
+        ],
+        "highlights": [
+          "提供从零构建 JEPA 世界模型的完整实现和演示"
+        ],
+        "limitations": [
+          "许可证未明确",
+          "属于研究项目"
+        ],
+        "comparison": "与 seedworld、hy-world-3 等生成画面的世界模型相比，CH-JEPA 预测的是潜在表示，侧重物理和控制。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
       "id": "cinetic",
       "name": "Cinetic",
       "summary": "用编码 Agent 指导、用代码生成的电影感发布片和动效技能，声音也可由代码生成。",
@@ -20284,6 +23407,46 @@
       }
     },
     {
+      "id": "driverender",
+      "name": "DriveRender",
+      "summary": "以几何为约束、用少量步骤生成新相机轨迹下驾驶视频的生成式渲染项目。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "视频",
+        "驾驶",
+        "生成式渲染"
+      ],
+      "source_url": "https://github.com/XUjiayi777/DriveRender",
+      "preview_url": "",
+      "post_url": "https://x.com/YuanLiu41955461/status/2135362188860960785",
+      "author": "XUjiayi777",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 136,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：136 星，许可证 Apache-2.0。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Python、PyTorch。Apache-2.0。",
+        "method": "将 3D 点投影到新相机视角作为几何条件，再用 1 至 4 步去噪生成驾驶视频。",
+        "features": [
+          "沿新相机轨迹生成驾驶视频",
+          "1 至 4 步生成"
+        ],
+        "highlights": [
+          "生成步骤少，并保持与三维几何的对应"
+        ],
+        "limitations": [
+          "需要支持 BF16 的 NVIDIA GPU",
+          "面向驾驶场景"
+        ],
+        "comparison": "与 hy-world-3 从文字或图片生成可探索世界不同，DriveRender 根据已有几何重新渲染新视角。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
       "id": "dust-sandflow",
       "name": "Dust (Sandflow)",
       "summary": "2B/4B/9B 小规模开放权重模型，将文本/图片/图纸转为可编辑 Python 3D 程序与 GLB。",
@@ -20682,6 +23845,47 @@
         ],
         "comparison": "和库内 inference-proofs 直接相关：后者是比较各证明系统成本的可验证推理评测，FlashProve 是 Anthropic 自己的证明系统实现。和 rattle 同为 Anthropic 的可验证方向，但 Rattle 验证程序正确性，FlashProve 验证推理是否来自承诺的模型。",
         "researched_at": "2026-12-19"
+      }
+    },
+    {
+      "id": "formalgen",
+      "name": "FormalGen",
+      "summary": "MIT 实验室的科研工具，将论文中的物理机制转换成数学模型，用 Lean 检查后进行模拟。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "科研",
+        "形式化验证",
+        "lean"
+      ],
+      "source_url": "https://github.com/lamm-mit/FormalGen",
+      "preview_url": "",
+      "post_url": "https://x.com/tyay2015/status/2130286253119803635",
+      "author": "lamm-mit",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 140,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：140 星，许可证 Apache-2.0。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Python、Lean。Apache-2.0。",
+        "method": "把物理机制表示为数学映射的组合，用 Lean 验证，再修改这些结构并通过模拟测试预测。",
+        "features": [
+          "提取机制",
+          "形式化检查",
+          "修改和生成新机制",
+          "模拟验证"
+        ],
+        "highlights": [
+          "将形式化验证与科学模拟结合"
+        ],
+        "limitations": [
+          "主要面向可形式化的物理机制研究"
+        ],
+        "comparison": "库内其他科研或分析工具多处理文本和数据，FormalGen 专门处理可验证的数学机制。",
+        "researched_at": "2027-01-01"
       }
     },
     {
@@ -21613,6 +24817,47 @@
       }
     },
     {
+      "id": "inkling-2-mini-thinkingless",
+      "name": "Inkling 2 Mini Thinkingless",
+      "summary": "不经训练、直接编辑 Inkling 2 Mini 权重而得到的版本，旨在减少推理长度。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源模型",
+        "权重编辑",
+        "推理"
+      ],
+      "source_url": "https://huggingface.co/Ash-Eriga/Inkling-2-Mini-Thinkingless",
+      "preview_url": "",
+      "post_url": "https://x.com/Ash_Eriga/status/2136820864939147516",
+      "author": "Ash_Eriga",
+      "models": [
+        "Inkling 2 Mini"
+      ],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "补漏：X 书签。 未在本地运行。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "对 5 层注意力输出权重进行闭式秩一编辑。Apache-2.0。",
+        "method": "保留量化专家权重，仅修改少量注意力层，提供合并后的检查点和独立适配器。",
+        "features": [
+          "替换原版 Inkling 2 Mini",
+          "使用独立适配器"
+        ],
+        "highlights": [
+          "自报在 GPQA 上减少 35% 的思考内容，同时保持准确率"
+        ],
+        "limitations": [
+          "评测为作者自报",
+          "合并检查点约 20 GB"
+        ],
+        "comparison": "与 inkling-2-mini 是衍生关系；nano-inkling 是运行原模型的推理引擎。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
       "id": "inkworks-skill",
       "name": "Inkworks",
       "summary": "给编码 Agent 用的技能：做出看起来像工程图纸的交互式 3D 原理页，零件是 three.js 图元，运动由一个驱动角的解析运动学决定，没有模型文件，也不生成视频。",
@@ -21705,6 +24950,48 @@
         ],
         "comparison": "和 deeptutor（完整学习平台）、teachable-figures（交互图示）组成学习类三件套：本项目最轻，只管提问方法。",
         "researched_at": "2026-12-27"
+      }
+    },
+    {
+      "id": "kawaii-shorts",
+      "name": "Kawaii Shorts",
+      "summary": "根据角色 PSD 和脚本生成带配音、字幕和动作的竖屏短视频，可仅用 CPU 运行。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "2d",
+        "视频",
+        "psd"
+      ],
+      "source_url": "https://github.com/Fukahi/kawaii-shorts",
+      "preview_url": "",
+      "post_url": "https://x.com/dextune/status/2135359717836812418",
+      "author": "Fukahi",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 18,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：18 星，许可证 MIT。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Python、Style-Bert-VITS2、Agent Skill。代码 MIT，示例角色素材 CC BY-NC-ND 4.0。",
+        "method": "先从 JSON 脚本合成语音，再按语音逐帧移动 PSD 中的头发、脸和身体图层，最后叠加字幕和声音。",
+        "features": [
+          "输出 1080×1920、30 FPS 视频",
+          "CPU 渲染",
+          "自动合成语音和字幕"
+        ],
+        "highlights": [
+          "作者自报四核 CPU 导出 50 秒视频约需两分半"
+        ],
+        "limitations": [
+          "文档主要为日文",
+          "示例角色素材不可商用",
+          "语音模型和字体各有许可"
+        ],
+        "comparison": "与 psd2live、live2d-forge 都使用二维角色；Kawaii Shorts 直接从脚本生成完整短视频。",
+        "researched_at": "2027-01-01"
       }
     },
     {
@@ -22365,6 +25652,123 @@
       }
     },
     {
+      "id": "litchicore",
+      "name": "LitchiCore",
+      "summary": "面向物理 AI 和机器人学习的任务导向物理模拟器，根据任务决定需要模拟哪些交互。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "物理引擎",
+        "机器人",
+        "仿真"
+      ],
+      "source_url": "https://github.com/Litchi-AI/LitchiCore",
+      "preview_url": "",
+      "post_url": "https://x.com/YimingLi9702/status/2137900112089329969",
+      "author": "Litchi-AI",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 326,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：326 星，许可证 Apache-2.0。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Python，包含 LitchiSim 模拟器。Apache-2.0。",
+        "method": "围绕具体任务选择需要建模的相互作用和测量量，例如剥荔枝时跟踪果皮破裂、撕裂扩展和指尖受力。",
+        "features": [
+          "机器人任务仿真",
+          "接触和形变模拟",
+          "从真实到仿真再返回真实的学习流程"
+        ],
+        "highlights": [
+          "不为所有场景统一模拟全部物理细节，而是按任务选取"
+        ],
+        "limitations": [
+          "原帖发布时仓库描述称开源代码即将发布"
+        ],
+        "comparison": "与 chjepa 在潜在空间预测物理轨迹不同，LitchiCore 直接运行物理仿真；unitree-dex5s-pen-spin 是针对单一灵巧手任务的训练项目。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
+      "id": "liteca",
+      "name": "LiteCa",
+      "summary": "通过节省内存的特征缓存加速扩散模型生成的研究项目，支持多种视频模型。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "扩散模型",
+        "推理加速"
+      ],
+      "source_url": "https://github.com/samynhn/LiteCa",
+      "preview_url": "https://samynhn.github.io/LiteCa/",
+      "post_url": "https://x.com/bei351009016/status/2136055144735551768",
+      "author": "samynhn",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 445,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：445 星，许可证 Apache-2.0。 相关书签帖：https://x.com/kabumaru555/status/2135960408800571421。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Python；提供 ComfyUI 等后端适配。Apache-2.0。",
+        "method": "缓存并复用扩散过程中的部分特征，减少重复计算，同时控制缓存占用的内存。",
+        "features": [
+          "支持 MiniMax-H3、HunyuanVideo 1.0 和 Wan 2.1",
+          "ComfyUI 集成"
+        ],
+        "highlights": [
+          "ICLR 2027 接收的研究工作"
+        ],
+        "limitations": [
+          "部分功能需要 CUDA 和访问模型检查点"
+        ],
+        "comparison": "与 sfumato-tela、h3-ncnn-vulkan 等完整推理引擎不同，LiteCa 是附加到现有扩散模型上的加速方法。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
+      "id": "localmaxxer",
+      "name": "LocalMaxxer",
+      "summary": "本地大模型运行工具，可从 SSD 流式读取权重，运行超出显存和内存的模型。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "本地模型",
+        "推理"
+      ],
+      "source_url": "https://github.com/LocalMaxxer/LocalMaxxer",
+      "preview_url": "https://LocalMaxxer.org",
+      "post_url": "https://x.com/qianjinavi6/status/2137824190531088395",
+      "author": "LocalMaxxer",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 1547,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：1547 星，许可证 MIT。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Rust 和应用前端；支持 Windows、Mac 和 Linux。MIT。",
+        "method": "将模型权重按需从 SSD 加载，在有限的显存和内存中运行较大的开放模型。",
+        "features": [
+          "离线本地推理",
+          "运行超过显存的模型",
+          "跨平台安装包"
+        ],
+        "highlights": [
+          "降低个人电脑运行大模型的硬件门槛"
+        ],
+        "limitations": [
+          "项目宣传的速度为自报，SSD 性能会影响实际速度"
+        ],
+        "comparison": "与 muse-inference 等本地推理工具相比，LocalMaxxer 面向更广泛的开放模型并提供完整应用。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
       "id": "longcat-2-5",
       "name": "LongCat-2.5",
       "summary": "美团面向长程 Agent 任务的多模态模型，国产芯片训练。",
@@ -22712,6 +26116,46 @@
       }
     },
     {
+      "id": "minimax-h3-looped",
+      "name": "MiniMax-H3-Looped",
+      "summary": "在 MiniMax-H3 上重复计算扩散 Transformer 深度的视频和立体声音频生成模型。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "视频",
+        "音频",
+        "扩散模型"
+      ],
+      "source_url": "https://github.com/ModelsLab/MiniMax-H3-Looped",
+      "preview_url": "https://huggingface.co/ModelsLab/MiniMax-H3-Looped",
+      "post_url": "https://x.com/wildmindai/status/2136582625846534616",
+      "author": "ModelsLab",
+      "models": [
+        "MiniMax-H3"
+      ],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 17,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：17 星，许可证 NOASSERTION。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Python；包含基础 DiT、细化增量、视频和音频 VAE 及编码器的统一检查点。GitHub 未识别标准许可证类型。",
+        "method": "让视频扩散模型在同一组层上循环计算，并通过后续细化步骤改善手部和物理运动等瑕疵。",
+        "features": [
+          "生成视频和 32 kHz 立体声音频"
+        ],
+        "highlights": [
+          "把生成所需的多个组件打包在一起"
+        ],
+        "limitations": [
+          "需要较大的计算资源",
+          "基础模型和组件可能有各自的许可限制"
+        ],
+        "comparison": "与 sfumato-tela、h3-ncnn-vulkan 相比，这是修改模型本身的生成方式，后两者是推理引擎。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
       "id": "mirobody",
       "name": "Mirobody",
       "summary": "Theta Health 开源的自托管个人健康数据底座：把化验单、可穿戴设备和基因文件统一到 LOINC/UCUM 标准，每个数字可追溯原文件，并内置 MCP 服务器供 AI Agent 查询。",
@@ -23047,6 +26491,46 @@
       }
     },
     {
+      "id": "muse-inference",
+      "name": "Muse Inference",
+      "summary": "Meta 的 Muse 模型本地推理工具，无需 API 密钥即可在自己的电脑上运行。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "推理",
+        "本地模型"
+      ],
+      "source_url": "https://github.com/meta-models/muse-inference",
+      "preview_url": "",
+      "post_url": "https://x.com/slash1sol/status/2134757357926453276",
+      "author": "meta-models",
+      "models": [
+        "Muse Glimmer 1.5 30B"
+      ],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 796,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：796 星，许可证 Apache-2.0。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Python 3.11+；支持 Apple Silicon、NVIDIA CUDA 和 AMD ROCm。Apache-2.0。",
+        "method": "为不同硬件提供本地加载和运行 Muse 模型的环境，例如 Muse Glimmer 1.5 30B。",
+        "features": [
+          "本地运行 Muse 模型",
+          "支持三种硬件平台"
+        ],
+        "highlights": [
+          "模型发布方提供的独立推理工具"
+        ],
+        "limitations": [
+          "对系统和驱动版本要求较高，例如 macOS 26.2+ 或 CUDA 13.2 驱动"
+        ],
+        "comparison": "与 inferrax、llama-blood 等通用推理引擎相比，只面向 Muse 系列模型。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
       "id": "muse-glimmer-1-5-30b-gguf",
       "name": "Muse-Glimmer-1.5-30B-Uncensored-GGUF",
       "summary": "面向低配显卡（如 8GB 显存 RTX 3060）优化的 30B 参数无审查模型 GGUF 量化权重发布，主打端侧低显存可运行与极低拒答率。",
@@ -23086,6 +26570,49 @@
         ],
         "comparison": "与通用 Qwen/Llama GGUF 社区量化类似，差异点在于基于 Muse-Glimmer 1.5 Uncensored 变体并针对 8GB 档位打包。",
         "researched_at": "2026-12-22"
+      }
+    },
+    {
+      "id": "nvidia-dory-2",
+      "name": "NVIDIA Dory 2.0 4B",
+      "summary": "NVIDIA 的 40 亿参数循环语言模型，通过重复运行共享层增加每个 token 的计算量。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开放权重",
+        "语言模型",
+        "循环模型",
+        "gguf"
+      ],
+      "source_url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "preview_url": "",
+      "post_url": "https://x.com/kuk47377341/status/2135596007291584811",
+      "author": "kuk47377341",
+      "models": [
+        "NVIDIA Dory 2.0"
+      ],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "补漏：X 书签。 未在本地运行。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "Gated DeltaProduct 与注意力混合架构，GGUF 格式。OpenMDW 1.1。",
+        "method": "使用弹性潜在循环训练，推理时重复应用同一组共享层，在不增加参数的情况下调整计算量。",
+        "features": [
+          "通用推理",
+          "llama.cpp 运行",
+          "最长 256K 上下文"
+        ],
+        "highlights": [
+          "小参数模型可以按需增加推理计算"
+        ],
+        "limitations": [
+          "模型卡标注支持的语言为英语",
+          "许可证不是标准 Apache 或 MIT"
+        ],
+        "comparison": "与 inkling-2-mini 同样包含循环层，Dory 2.0 参数更少；inkling-2-mini-thinkingless 则通过权重编辑减少推理。",
+        "researched_at": "2027-01-01"
       }
     },
     {
@@ -23320,6 +26847,46 @@
       }
     },
     {
+      "id": "openblocks-ui",
+      "name": "OpenBlocks UI",
+      "summary": "让现有 AI 生成可交互界面的开源框架，例如图表、计算器和模拟实验。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "生成式ui",
+        "界面"
+      ],
+      "source_url": "https://github.com/XiaoDuoYa/openblocks-ui",
+      "preview_url": "",
+      "post_url": "https://x.com/xiaoduoya_/status/2135750931954422209",
+      "author": "XiaoDuoYa",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 136,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：136 星，许可证 NOASSERTION。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "JavaScript。GitHub 未识别标准许可证类型。",
+        "method": "让 AI 按照框架定义输出交互界面，由前端渲染为可操作组件。",
+        "features": [
+          "交互图表",
+          "计算器",
+          "模拟实验",
+          "接入已有 AI"
+        ],
+        "highlights": [
+          "把文字回答转换为用户可以调整参数的界面"
+        ],
+        "limitations": [
+          "使用前需核对具体许可证"
+        ],
+        "comparison": "与 pi-rich 相比，OpenBlocks UI 可用于多种 AI，pi-rich 专门为 Pi 生成回答视图。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
       "id": "opendesign-tv",
       "name": "OpenDesign TV",
       "summary": "开源全栈 AI 短剧/影视工作台（BYOA+BYOK），22 种 Agent 通过 35 个 MCP 工具操控画布。",
@@ -23410,6 +26977,47 @@
         ],
         "comparison": "和 astryx（现成组件库）相比，OpenDesigner 为每个项目定制设计系统。和 unslop（agent-eng）都做 UI 审计，OpenDesigner 更系统化，unslop 更轻、更偏审美。",
         "researched_at": "2026-12-22"
+      }
+    },
+    {
+      "id": "openfrontier-10k",
+      "name": "OpenFrontier-10K",
+      "summary": "面向小型开放模型后训练的多教师推理数据集，包含经过程序验证的解答。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "数据集",
+        "后训练"
+      ],
+      "source_url": "https://huggingface.co/datasets/aimar00/OpenFrontier-10K",
+      "preview_url": "",
+      "post_url": "https://x.com/Xudong07452910/status/2136054313021505706",
+      "author": "Xudong07452910",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "补漏：X 书签。 未在本地运行。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "Parquet 数据集，包含训练集、偏好数据和采样轨迹。MIT。",
+        "method": "用多个前沿模型处理高难度任务，整理为教师解答、偏好对和强化学习数据。",
+        "features": [
+          "监督微调",
+          "偏好优化",
+          "强化学习",
+          "涵盖编程、数学、GPU 内核和拒答校准等主题"
+        ],
+        "highlights": [
+          "主数据集的最终解答经过程序验证"
+        ],
+        "limitations": [
+          "记录的推理文本并非全部来自模型原始内部思维链",
+          "模型生成数据可能继承教师模型的偏差"
+        ],
+        "comparison": "与 gln 提供形式化数学内容不同，OpenFrontier-10K 是通用的小模型后训练数据。",
+        "researched_at": "2027-01-01"
       }
     },
     {
@@ -23811,6 +27419,45 @@
       }
     },
     {
+      "id": "physcast",
+      "name": "PhysCast",
+      "summary": "南洋理工大学的神经模拟研究，用神经网络实时预测刚体物体的物理运动。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "物理",
+        "世界模型",
+        "神经模拟"
+      ],
+      "source_url": "https://physicalvision.github.io/physcast/",
+      "preview_url": "https://physicalvision.github.io/physcast/",
+      "post_url": "https://x.com/ChuanxiaZ/status/2136623262335729769",
+      "author": "ChuanxiaZ",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "补漏：X 书签。 未在本地运行。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "神经物理模拟器，在 MOVi-C 等数据集上评估。",
+        "method": "根据场景中的物体状态学习并预测刚体运动，项目页提供与其他模拟器和真实结果的对比。",
+        "features": [
+          "刚体运动预测",
+          "交互式查看预测与真实结果"
+        ],
+        "highlights": [
+          "自报准确度高于对比的神经模拟器"
+        ],
+        "limitations": [
+          "主要面向刚体",
+          "关联 GitHub 仓库表示论文接收后才上传代码和数据"
+        ],
+        "comparison": "与 litchicore 的传统物理任务仿真不同，PhysCast 学习神经预测；chjepa 也学习预测物理轨迹。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
       "id": "piccolortc",
       "name": "PiccoloRTC",
       "summary": "Stream 开源的纯音频实时传输 SDK：用 Rust 和 QUIC 替代面向语音 Agent 的 WebRTC，面向 iOS 和 Android，体积更小，并按语音识别调整抖动缓冲。",
@@ -23952,6 +27599,48 @@
         ],
         "comparison": "和 Humanoit（浏览器参数化捏人）相比，PoCoRA 侧重从照片快速生成。",
         "researched_at": "2026-12-19"
+      }
+    },
+    {
+      "id": "prism-roleplay-2-mini",
+      "name": "Prism Roleplay 2 Mini",
+      "summary": "基于 Qwen3-4B 微调的小型角色扮演模型，适合配置较低的笔记本电脑。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源模型",
+        "角色扮演",
+        "游戏"
+      ],
+      "source_url": "https://huggingface.co/VertexAGI/prism-roleplay-2-mini",
+      "preview_url": "",
+      "post_url": "https://x.com/alizeh_ai/status/2137238109544927417",
+      "author": "alizeh_ai",
+      "models": [
+        "Qwen3-4B"
+      ],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "补漏：X 书签。 未在本地运行。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "Qwen3-4B LoRA 微调。",
+        "method": "使用角色扮演数据微调基础模型，可选输出角色的内心想法并跟踪情绪。",
+        "features": [
+          "角色扮演对话",
+          "角色内心想法",
+          "情绪跟踪"
+        ],
+        "highlights": [
+          "自报在 76 组盲评中明显优于未微调的 Qwen3-4B"
+        ],
+        "limitations": [
+          "只生成文字对话，不涉及 3D 角色",
+          "自报效果弱于更大的 Prism Roleplay 2 Small"
+        ],
+        "comparison": "与 sparklive 提供完整语音和视频虚拟形象不同，这个项目只提供角色对话所用的语言模型。",
+        "researched_at": "2027-01-01"
       }
     },
     {
@@ -24666,6 +28355,46 @@
       }
     },
     {
+      "id": "xirtus-soma",
+      "name": "Soma",
+      "summary": "不修改基础权重即可适配开放权重模型的打包格式、验证器和本地工具。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "模型适配",
+        "rust"
+      ],
+      "source_url": "https://github.com/xirtus/soma",
+      "preview_url": "",
+      "post_url": "https://x.com/andreasxirtus/status/2137228875688014142",
+      "author": "xirtus",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 228,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：228 星，许可证 NOASSERTION。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Rust，可选 Python 包；支持 Linux、macOS、Windows 和嵌入式环境。GitHub 未识别标准许可证类型。",
+        "method": "把针对模型的适配内容保存为与硬件无关的包，验证后在不改变基础权重的情况下应用到开放模型。",
+        "features": [
+          "打包和验证模型适配",
+          "运行适配配方",
+          "分享适配包"
+        ],
+        "highlights": [
+          "核心工具不依赖 Python 运行时"
+        ],
+        "limitations": [
+          "许可证类型需自行核对",
+          "原帖表述较为夸张"
+        ],
+        "comparison": "与 localmaxxer、muse-inference 等推理工具不同，Soma 关注的是模型适配内容的格式和验证。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
       "id": "songe",
       "name": "Songe",
       "summary": "跑在本机的持续学习引擎：作为 OpenAI 兼容代理挡在本地模型和编码 Agent 之间，空闲时从「行动之后发生了什么」里学，只有通过对照检查的新版本才会被换上。",
@@ -24712,6 +28441,43 @@
       }
     },
     {
+      "id": "stateflow",
+      "name": "StateFlow",
+      "summary": "香港大学与 Adobe Research 的视频世界模型研究，模拟物体离开画面后状态如何继续变化。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "世界模型",
+        "视频",
+        "研究"
+      ],
+      "source_url": "https://github.com/SihuiJi/StateFlow",
+      "preview_url": "https://sihuiji.github.io/StateFlow.github.io/",
+      "post_url": "https://x.com/wildmindai/status/2135387382543495518",
+      "author": "SihuiJi",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 35,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：35 星，许可证 NOASSERTION。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Python；分阶段训练脚本。GitHub 未识别许可证。",
+        "method": "第一阶段进行视频拼接预训练，第二阶段用镜头重新回到原场景的数据微调，使模型学习画面外的状态变化。",
+        "features": [
+          "训练和运行考虑画面外状态的视频世界模型"
+        ],
+        "highlights": [
+          "针对视频世界模型常见的离开视野后状态重置问题"
+        ],
+        "limitations": [
+          "DMD LoRA 权重、数据集和基准尚未发布"
+        ],
+        "comparison": "与 seedworld、magi-2 等通用视频或世界模型相比，StateFlow 专门研究视野外状态演化。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
       "id": "teachable-figures",
       "name": "Teachable Figures",
       "summary": "让 Agent 生成可交互 2D/3D 教学图示的 Skill。",
@@ -24752,6 +28518,93 @@
         ],
         "comparison": "和 lieflat-charts（数据图表）都是可视化技能，但目标是教学。和 deeptutor、janestreet-agent-skills 组成学习工具链。和 other 类的 wedulab、tongjiang-lab（成品教学实验室）相比，它是生成这类内容的工具。",
         "researched_at": "2026-12-24"
+      }
+    },
+    {
+      "id": "sfumato-tela",
+      "name": "Tela",
+      "summary": "用 C++20 和 CUDA 编写的推理引擎，运行 MiniMax-H3 音视频生成、图像编辑和放大。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "推理",
+        "视频",
+        "cuda"
+      ],
+      "source_url": "https://github.com/sfumato-ai/tela",
+      "preview_url": "https://huggingface.co/sfumato-ai/MiniMax-H3-INT4",
+      "post_url": "https://x.com/circlekinakoboo/status/2134138906446573877",
+      "author": "sfumato-ai",
+      "models": [
+        "MiniMax-H3",
+        "Ideogram 4.6"
+      ],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 3535,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：3535 星，许可证 NOASSERTION。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "C++20、CUDA，提供 CLI、服务器和 Agent Skill；支持 INT4 和 NVFP4 权重。GitHub 未识别标准许可证。",
+        "method": "针对 NVIDIA GPU 原生实现扩散推理，并可选使用频谱追踪方法加速扩散。",
+        "features": [
+          "MiniMax-H3 视频和音频生成",
+          "Ideogram 4.6 图像编辑",
+          "2D 和 3D 放大",
+          "ControlNet"
+        ],
+        "highlights": [
+          "把多个生成任务集成到一个原生推理引擎中"
+        ],
+        "limitations": [
+          "仅支持 NVIDIA RTX 20 至 50 系列等指定 GPU",
+          "构建需要 CUDA 12.8+",
+          "另有企业许可"
+        ],
+        "comparison": "与 lastkv 相比是完整推理引擎；h3-ncnn-vulkan 运行同一类 MiniMax-H3 模型，但使用 Vulkan，硬件范围不同。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
+      "id": "the-72nd-chair",
+      "name": "The 72nd Chair（第72席）",
+      "summary": "虚构的 72 位猫咪交响乐团项目，每位乐手都有独立的乐谱、动作和完整音轨。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "音乐",
+        "3d",
+        "agent"
+      ],
+      "source_url": "https://github.com/Cuimao777/the-72nd-chair",
+      "preview_url": "",
+      "post_url": "https://x.com/CuiMao/status/2136184665254060530",
+      "author": "Cuimao777",
+      "models": [
+        "GPT-6.3"
+      ],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 4,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：4 星，许可证 GitHub 未识别。 相关书签帖：https://x.com/CuiMao/status/2136171831342322175。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Python 工具和服务脚本。GitHub 未标注许可证。",
+        "method": "README 称 GPT-6.3 在 Codex 中重新编排《Jingle Bells》，安排 72 位虚拟乐手并分别编写各声部。",
+        "features": [
+          "在线逐个收听每位乐手",
+          "查看全部乐手",
+          "本地启动听音页面"
+        ],
+        "highlights": [
+          "每位演奏者都有独立且完整的音频轨道"
+        ],
+        "limitations": [
+          "重新渲染 3D 舞台需要额外的原始环境",
+          "许可证未明确"
+        ],
+        "comparison": "与 stem-fission 从歌曲分离音轨的方向相反，这个项目从一开始就为每个声部生成独立音轨。",
+        "researched_at": "2027-01-01"
       }
     },
     {
@@ -25020,6 +28873,46 @@
         ],
         "comparison": "相比闭源咨询机构的 AI 就业报告，karpathy/jobs 提供全量原始页面、可审计的逐职业打分理由与可复用管线，适合作为分析基准或教学案例。",
         "researched_at": "2026-12-28"
+      }
+    },
+    {
+      "id": "unlimited-svg",
+      "name": "Unlimited SVG",
+      "summary": "百度开源的图像转 SVG 项目，并附带评估矢量化结果的基准。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "svg",
+        "图像",
+        "基准"
+      ],
+      "source_url": "https://github.com/baidu/Unlimited-SVG",
+      "preview_url": "",
+      "post_url": "https://x.com/chetaslua/status/2127979661296889890",
+      "author": "baidu",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 6368,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：6368 星，许可证 MIT。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Python。MIT。",
+        "method": "把视觉内容转换为 SVG；Unlimited SVG Bench 使用多模态评审检查视觉保真度和语义准确性。",
+        "features": [
+          "图像转 SVG",
+          "基准包含 15 类共 500 张图片和细粒度检查项"
+        ],
+        "highlights": [
+          "同时发布了项目、论文和评测基准"
+        ],
+        "limitations": [
+          "运行所需硬件未查到",
+          "仅处理二维矢量内容"
+        ],
+        "comparison": "与 undoodle 这类指导模型绘图的技能不同，Unlimited SVG 专注把已有图像转换为矢量图形。",
+        "researched_at": "2027-01-01"
       }
     },
     {
@@ -25802,6 +29695,49 @@
       }
     },
     {
+      "id": "h3-ncnn-vulkan",
+      "name": "h3-ncnn-vulkan",
+      "summary": "使用 ncnn 和 Vulkan 运行 MiniMax-H3，从文字、关键帧或多模态参考生成视频和立体声音频。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "视频",
+        "vulkan",
+        "推理"
+      ],
+      "source_url": "https://github.com/nihui/h3-ncnn-vulkan",
+      "preview_url": "",
+      "post_url": "https://x.com/qianjinavi6/status/2135313896315490546",
+      "author": "nihui",
+      "models": [
+        "MiniMax-H3"
+      ],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 3220,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：3220 星，许可证 Apache-2.0。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "C++、ncnn、Vulkan；文本编码器和 DiT 使用 BF16，视觉部分和 VAE 使用 FP32。Apache-2.0。",
+        "method": "将 MiniMax-H3 移植到跨平台推理框架 ncnn，提供不依赖 Python 的独立推理程序。",
+        "features": [
+          "文字生成视频和音频",
+          "关键帧生成",
+          "多模态参考"
+        ],
+        "highlights": [
+          "推理运行不需要 CUDA、PyTorch、Python 或 FFmpeg"
+        ],
+        "limitations": [
+          "仍在开发中",
+          "从源码构建需要多种工具"
+        ],
+        "comparison": "与 sfumato-tela 同样运行 MiniMax-H3，但 sfumato-tela 使用 CUDA，限于 NVIDIA，h3-ncnn-vulkan 使用 Vulkan。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
       "id": "hand-drawn-storybook-animation-skill",
       "name": "hand-drawn storybook animation skill",
       "summary": "开源技能：按教程把提示词、配音和流程串起来，生成手绘风格的故事动画。",
@@ -26296,6 +30232,46 @@
         ],
         "comparison": "和 huashu-motion 都是代码生成动效加配乐：本项目由音乐驱动画面，huashu 由画面驱动配乐。和 claude-make-an-anime（同作者、依赖生成模型）形成对照。",
         "researched_at": "2026-12-22"
+      }
+    },
+    {
+      "id": "nano-inkling",
+      "name": "nano-inkling",
+      "summary": "为循环混合专家模型 Inkling 2 Mini 编写的轻量本地推理引擎，减少显存占用。",
+      "category": "llm-tools",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "推理",
+        "moe"
+      ],
+      "source_url": "https://github.com/brillard1/nano-inkling",
+      "preview_url": "",
+      "post_url": "https://x.com/AbhishekRajora_/status/2137244970923008396",
+      "author": "brillard1",
+      "models": [
+        "Inkling 2 Mini"
+      ],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 36,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：36 星，许可证 MIT。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "PyTorch、Triton、CUDA、C++。MIT。",
+        "method": "针对 Inkling 2 Mini 的结构做专门实现：24 层中每层从 128 个专家选择 8 个，核心层共享权重并重复运行三次。",
+        "features": [
+          "本地运行 Inkling 2 Mini",
+          "降低 GPU 内存使用"
+        ],
+        "highlights": [
+          "从头编写的小型专用引擎"
+        ],
+        "limitations": [
+          "只支持 Inkling 2 Mini，依赖 CUDA"
+        ],
+        "comparison": "与 muse-inference 类似，都是针对特定模型的本地推理；nano-inkling 是第三方项目。",
+        "researched_at": "2027-01-01"
       }
     },
     {
@@ -27282,6 +31258,46 @@
       }
     },
     {
+      "id": "bones-and-muscles",
+      "name": "Bones and Muscles",
+      "summary": "十节免费的交互式课程，以达·芬奇笔记风格讲解骨骼、关节和肌肉如何共同带动人体运动。",
+      "category": "other",
+      "subcategory": null,
+      "tags": [
+        "3d人物",
+        "解剖",
+        "教育"
+      ],
+      "source_url": "https://iamtechartist.com/bones-and-muscles/",
+      "preview_url": "https://iamtechartist.com/bones-and-muscles/",
+      "post_url": "https://x.com/techartist_/status/2137595554398089538",
+      "author": "techartist_",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "补漏：X 书签。 未在本地运行。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "浏览器交互式动画。",
+        "method": "用户在纸面上绘制或涂抹红色粉笔，随后骨骼和肌肉动画展示对应的人体运动。",
+        "features": [
+          "识别主要骨骼",
+          "查看膝关节",
+          "讲解骨骼、关节和肌肉的协作"
+        ],
+        "highlights": [
+          "适合作为 3D 人物建模前的解剖入门"
+        ],
+        "limitations": [
+          "教学课程，不提供可导出的人物模型",
+          "开源情况未查到"
+        ],
+        "comparison": "与 human-muscle-rig 相比，这是教学应用，后者提供可集成的解剖人体资产。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
       "id": "bootvine",
       "name": "Bootvine",
       "summary": "把 Linux 开机时刷屏的日志，画成一棵正在完成的服务树，用来看启动进度和慢任务。",
@@ -27461,6 +31477,47 @@
       }
     },
     {
+      "id": "darkline",
+      "name": "Darkline",
+      "summary": "本地优先的开源 PDF 阅读和编辑器，同时提供命令行和 MCP 服务。",
+      "category": "other",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "pdf",
+        "rust",
+        "mcp"
+      ],
+      "source_url": "https://github.com/anomalyco/darkline",
+      "preview_url": "https://anoma.ly/darkline",
+      "post_url": "https://x.com/AlixMeng1/status/2134201190158385300",
+      "author": "anomalyco",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 2331,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：2331 星，许可证 Apache-2.0。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Rust，基于 Rune；桌面、Android 和 WebAssembly 版本。Apache-2.0。",
+        "method": "所有文档在本地处理，不需要账户，也不上传文件；通过 CLI 和 MCP 让外部工具操作 PDF。",
+        "features": [
+          "阅读和编辑 PDF",
+          "命令行工具",
+          "MCP",
+          "浏览器本地版本"
+        ],
+        "highlights": [
+          "完全本地运行，本身不内置 AI 功能"
+        ],
+        "limitations": [
+          "需要 AI 能力时须连接外部 Agent"
+        ],
+        "comparison": "与 reed 相比，Darkline 专注 PDF，reed 的重点是阅读内容本身。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
       "id": "dessn",
       "name": "Dessn",
       "summary": "把生产代码库变成协作设计画布：自研 Rust 版 HTML 渲染器跑在浏览器 WebGPU 里，可在画布上直接操作真实应用。",
@@ -27586,6 +31643,45 @@
         ],
         "comparison": "库内唯一的机器人硬件项目。和 threepp（C++ 3D 库，可用于机器人可视化）只有间接关联。",
         "researched_at": "2026-12-20"
+      }
+    },
+    {
+      "id": "gln",
+      "name": "GLN",
+      "summary": "用 Lean 形式化一般线性群相关高等数论和自守形式等内容的数学项目。",
+      "category": "other",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "数学",
+        "lean",
+        "形式化"
+      ],
+      "source_url": "https://github.com/constantterm/gln",
+      "preview_url": "",
+      "post_url": "https://x.com/NFT_Chen/status/2138001731304956277",
+      "author": "constantterm",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 2992,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：2992 星，许可证 Apache-2.0。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Lean。Apache-2.0。",
+        "method": "将数域上一般线性群的 Langlands 对应、Maass 形式等数学命题写成可由 Lean 检查的形式化内容。",
+        "features": [
+          "提供高等数学的 Lean 形式化文件",
+          "可在 Challenge.lean 中查看相关命题"
+        ],
+        "highlights": [
+          "覆盖大量专业数论内容，也可作为数学推理训练资料"
+        ],
+        "limitations": [
+          "读者需要熟悉 Lean 和高等数论"
+        ],
+        "comparison": "与 openai-math 主要收录模型产出的数学手稿不同，GLN 集中于 Lean 形式化；formalgen 用 Lean 检查的是物理机制。",
+        "researched_at": "2027-01-01"
       }
     },
     {
@@ -27797,6 +31893,51 @@
       }
     },
     {
+      "id": "handref",
+      "name": "HandRef",
+      "summary": "免费的浏览器 3D 绘画参考工具，可调整手势，并观察衬衫、百褶裙和西裤随动作产生的褶皱。",
+      "category": "other",
+      "subcategory": null,
+      "tags": [
+        "3d",
+        "布料",
+        "服装",
+        "手部",
+        "绘画参考"
+      ],
+      "source_url": "",
+      "preview_url": "https://handref.top/",
+      "post_url": "https://x.com/hiwise_aigc/status/2135370635190878547",
+      "author": "hiwise_aigc",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "补漏：X 书签。 未在本地运行。 源码未查到，预览链接为项目页面。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "Three.js、Draco；手势识别使用 Google MediaPipe Hand Landmarker。下装人体使用 MakeHuman CC0 网格。完整源码未查到。",
+        "method": "手部根据 WebXR 手模调整姿势；衣物通过不同精度的布料网格计算变形，并从法线变化提取线稿；下装动作参考 CMU 动捕数据。",
+        "features": [
+          "调整手势",
+          "摄像头跟踪手部",
+          "拉扯布料和给下装施加风力",
+          "导出线稿、二分明暗或 PNG",
+          "提供 Android APK"
+        ],
+        "highlights": [
+          "摄像头画面在浏览器本地处理，不上传"
+        ],
+        "limitations": [
+          "用于绘画参考，不是服装导出或制作工具",
+          "提高布料网格精度会变慢",
+          "部分手势先验使用了限制用途的数据集"
+        ],
+        "comparison": "与 threadfit、nedo 相比，HandRef 是面向画师的成品交互工具，不提供可嵌入游戏的布料运行时；handcraft 更偏向可导出的手部动画。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
       "id": "harper",
       "name": "Harper",
       "summary": "Automattic 出品的离线英文语法检查器，用 Rust 编写，可在编辑器和浏览器里本地运行。",
@@ -27840,6 +31981,47 @@
         ],
         "comparison": "库内没有同类离线语法检查器。和 wewrite、lieflat-less-ai-tone 都与写作有关，但后两者依赖大模型做改写或去 AI 味，Harper 是本机规则引擎。和 wowtype 同为「本机处理文本」的工具，领域分别是输入法和语法检查。",
         "researched_at": "2026-12-28"
+      }
+    },
+    {
+      "id": "horizon",
+      "name": "Horizon",
+      "summary": "可自行配置的 AI 新闻雷达，汇总多个信息源并生成中英文每日简报。",
+      "category": "other",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "新闻",
+        "信息聚合",
+        "agent"
+      ],
+      "source_url": "https://github.com/Thysrael/Horizon",
+      "preview_url": "https://www.horizon1123.top",
+      "post_url": "https://x.com/jackluos3lpo/status/2136452389053808975",
+      "author": "Thysrael",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 24984,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：24984 星，许可证 MIT。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Python、trafilatura；可选 Playwright 获取社交媒体内容。MIT。",
+        "method": "从订阅源、论坛、Bluesky、GitHub Trending 等收集内容，经 AI 筛选后生成简报并发送到指定渠道。",
+        "features": [
+          "中英文每日简报",
+          "多种信息源",
+          "企业微信等渠道推送"
+        ],
+        "highlights": [
+          "可自行部署和配置关注内容"
+        ],
+        "limitations": [
+          "部分来源需要额外安装 Playwright",
+          "摘要质量取决于所用模型"
+        ],
+        "comparison": "与 webxtract 相比，Horizon 是完整的信息收集和简报系统，webxtract 只负责提取网页正文。",
+        "researched_at": "2027-01-01"
       }
     },
     {
@@ -28748,6 +32930,45 @@
       }
     },
     {
+      "id": "openai-math",
+      "name": "OpenAI Math",
+      "summary": "OpenAI 公开的数学研究手稿及相关证明资料，由内部模型在研究问题上的评估中生成。",
+      "category": "other",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "数学",
+        "研究"
+      ],
+      "source_url": "https://github.com/openai/math",
+      "preview_url": "",
+      "post_url": "https://x.com/danintheory/status/2137083755848438014",
+      "author": "openai",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 22485,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：22485 星，许可证 Apache-2.0。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "数学手稿和证明材料，部分使用 Lean。Apache-2.0。",
+        "method": "收集 OpenAI 内部模型评估开放数学研究问题时产生的手稿，并附上支持性证明材料。",
+        "features": [
+          "阅读生成的数学研究手稿",
+          "查看证明材料"
+        ],
+        "highlights": [
+          "提供可直接查阅的模型数学研究结果"
+        ],
+        "limitations": [
+          "部分结果建立在模型先前输出之上",
+          "模型本身未公开"
+        ],
+        "comparison": "与 gln 相比，openai-math 以数学手稿为主，并非所有内容都对应完整的形式化数学库。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
       "id": "phc-pixel-heat-city",
       "name": "PHC Pixel Heat City",
       "summary": "仍在制作中的等距像素城市美术包，可在 itch.io 下载当前进度，包含建筑、路面、车辆和角色动画。",
@@ -28881,6 +33102,47 @@
       }
     },
     {
+      "id": "popost",
+      "name": "Popost",
+      "summary": "根据社交媒体链接重新制作视频或图文帖子的创作工具。",
+      "category": "other",
+      "subcategory": null,
+      "tags": [
+        "视频",
+        "内容创作",
+        "agent"
+      ],
+      "source_url": "https://github.com/PopostAI/popost",
+      "preview_url": "https://popost.ai",
+      "post_url": "https://x.com/GeekCatX/status/2134607571394896065",
+      "author": "PopostAI",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 14060,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：14060 星，许可证 NOASSERTION。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "TypeScript、画布编辑器；视频制作需要 FFmpeg 和 Chromium。GitHub 未识别标准许可证类型。",
+        "method": "读取多个社交平台的帖子，由 Agent 分析内容并生成新的视频或图片，用户可在画布中继续编辑。",
+        "features": [
+          "读取十多个社交平台链接",
+          "重制视频和图文",
+          "AI 主持人视频",
+          "画布编辑"
+        ],
+        "highlights": [
+          "同时覆盖视频和图文内容"
+        ],
+        "limitations": [
+          "生成模型可能需要自备 API 密钥或使用托管服务",
+          "重制他人作品时需要注意版权"
+        ],
+        "comparison": "与 kawaii-shorts 生成短视频的用途相近，Popost 从已有社交内容出发。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
       "id": "quairone",
       "name": "QuairOne",
       "summary": "个人知识库/笔记产品，作者用来替代卡顿的 Obsidian。",
@@ -29008,6 +33270,47 @@
       }
     },
     {
+      "id": "real-api-pricing",
+      "name": "Real API Pricing",
+      "summary": "把 AI 编程订阅月费换算成实际每百万 token 价格，并结合公开榜单比较性价比的网站。",
+      "category": "other",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "定价",
+        "数据",
+        "cli"
+      ],
+      "source_url": "https://github.com/Fei-Craft/real-api-pricing",
+      "preview_url": "https://real-api-pricing.vercel.app",
+      "post_url": "https://x.com/Fei2411/status/2134636678161801550",
+      "author": "Fei-Craft",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 1380,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：1380 星，许可证 MIT。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "HTML、TypeScript CLI 和 Agent Skill。MIT。",
+        "method": "用订阅月费除以每月实际可用 token 数，计算实际单价，再与公开排行榜分数对照。",
+        "features": [
+          "交互式筛选模型和渠道",
+          "比较价格和额度",
+          "命令行查询"
+        ],
+        "highlights": [
+          "让不同计费方式的订阅可以直接比较"
+        ],
+        "limitations": [
+          "实际可用额度会随使用方式变化，数据需要持续更新",
+          "CLI 需要 Node.js 22.12+"
+        ],
+        "comparison": "与 agymate 分析用户自己的实际用量不同，这个项目比较的是公开订阅方案。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
       "id": "ring-city",
       "name": "Ring City",
       "summary": "AI 生成的巨型环形城市互动规划/探索页。",
@@ -29044,6 +33347,47 @@
         ],
         "comparison": "和 3d-periodic-table 同作者。和 game 类的 portals、solstice 这类 3D 场景接近，但没有玩法。",
         "researched_at": "2026-11-10"
+      }
+    },
+    {
+      "id": "ruview",
+      "name": "RuView",
+      "summary": "利用普通 Wi-Fi 信号检测人员、运动和呼吸等生理信号的开源感知系统。",
+      "category": "other",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "wifi",
+        "感知",
+        "智能家居"
+      ],
+      "source_url": "https://github.com/ruvnet/RuView",
+      "preview_url": "https://cognitum.one",
+      "post_url": "https://x.com/beamnxw/status/2135057924972286377",
+      "author": "ruvnet",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 111007,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：111007 星，许可证 MIT。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Rust、Wi-Fi 信道状态信息（CSI），部分功能需要 ESP32。MIT。",
+        "method": "分析人体活动对 Wi-Fi 信号造成的变化，推断存在、运动、呼吸和心率。",
+        "features": [
+          "人员检测",
+          "呼吸和心率测量",
+          "接入 Home Assistant 和 Apple Home"
+        ],
+        "highlights": [
+          "不需要摄像头或穿戴设备"
+        ],
+        "limitations": [
+          "可以在当事人不易察觉的情况下感知室内人员，存在明显隐私风险",
+          "检测效果未独立验证"
+        ],
+        "comparison": "库内 sam-3d-body 从图像恢复人体，RuView 使用无线信号感知，二者输入完全不同。",
+        "researched_at": "2027-01-01"
       }
     },
     {
@@ -29089,6 +33433,48 @@
       }
     },
     {
+      "id": "rustgis",
+      "name": "RustGIS",
+      "summary": "用纯 Rust 编写的地理信息系统，可在桌面和浏览器中绘制、分析和分享地理数据。",
+      "category": "other",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "gis",
+        "地图",
+        "rust"
+      ],
+      "source_url": "https://github.com/opengeos/RustGIS",
+      "preview_url": "https://rustgis.app",
+      "post_url": "https://x.com/giswqs/status/2137362835793469881",
+      "author": "opengeos",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 3844,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：3844 星，许可证 Apache-2.0。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Rust、GPU 渲染。Apache-2.0。",
+        "method": "所有操作都对应可脚本化的命令；除非用户主动发送给选定的 AI 模型，否则数据保留在本地。",
+        "features": [
+          "地图绘制",
+          "地理空间分析",
+          "分享数据",
+          "脚本自动化",
+          "桌面和网页版本"
+        ],
+        "highlights": [
+          "单个原生程序，不需要另装运行时"
+        ],
+        "limitations": [
+          "与其他成熟 GIS 软件的功能差异未逐项比较"
+        ],
+        "comparison": "与库内其他地图或空间工具相比，RustGIS 是通用的本地 GIS 应用。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
       "id": "rustyard",
       "name": "Rustyard",
       "summary": "面向 Rust 生态的反向开源应用商店，按你当前嫌臃肿的老软件搜索高性能 Rust 平替。",
@@ -29127,6 +33513,46 @@
         ],
         "comparison": "区别于传统 awesome-rust 列表，用「替换需求」而非「库分类」组织。",
         "researched_at": "2026-12-19"
+      }
+    },
+    {
+      "id": "silent-diy-studio",
+      "name": "Silent DIY Studio",
+      "summary": "让 AI Agent 根据一句话生成写实、无对白手工改造竖屏短视频的技能。",
+      "category": "other",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "视频",
+        "agent-skill"
+      ],
+      "source_url": "https://github.com/10291124jcjc-dotcom/silent-diy-studio",
+      "preview_url": "",
+      "post_url": "https://x.com/DDJCXX/status/2135586213306523827",
+      "author": "10291124jcjc-dotcom",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 39,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：39 星，许可证 MIT。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Python Agent Skill，支持 Claude、Codex 和 Antigravity。MIT。",
+        "method": "将选题拆解为连续的手工改造工序，生成 1080×1920 视频，只保留操作过程的拟音效果。",
+        "features": [
+          "从一句话生成选题视频",
+          "保持角色一致",
+          "生成音效"
+        ],
+        "highlights": [
+          "提供完整工序的示例视频"
+        ],
+        "limitations": [
+          "依赖外部生成模型和相应服务",
+          "生成的写实内容应标明为 AI 制作"
+        ],
+        "comparison": "与 kawaii-shorts、popost 相比，专注单一类型的无对白手工视频。",
+        "researched_at": "2027-01-01"
       }
     },
     {
@@ -29251,6 +33677,48 @@
       }
     },
     {
+      "id": "talktofit-3d-exercises",
+      "name": "TalktoFit 3D Exercises",
+      "summary": "浏览器中的 3D 健身动作库，可查看数百个动作的正确和错误示范。",
+      "category": "other",
+      "subcategory": null,
+      "tags": [
+        "3d",
+        "人物",
+        "动作",
+        "健身",
+        "教育"
+      ],
+      "source_url": "",
+      "preview_url": "https://cihataykas.github.io/talktofit-3d-exercises/",
+      "post_url": "https://x.com/ziyouzhixu/status/2136682956005749128",
+      "author": "ziyouzhixu",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "补漏：X 书签。 未在本地运行。 源码未查到，预览链接为项目页面。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "Three.js 浏览器应用。书签称每个动作文件约 160 KB，未使用实拍视频。源码仓库和许可证未查到。",
+        "method": "在网页中加载 3D 人体和预置健身动作，让用户旋转观察并调整播放速度。",
+        "features": [
+          "浏览约 684 个健身动作",
+          "切换男性或女性人体",
+          "对比正确和错误动作",
+          "0.25 倍至 2 倍速播放"
+        ],
+        "highlights": [
+          "不依赖视频即可从任意角度查看动作"
+        ],
+        "limitations": [
+          "未找到源码或导出健身动作用于其他项目的说明"
+        ],
+        "comparison": "与 humanoid-clips 相比是面向学习者的展示应用；与 sam-3d-body 不同，它不从图片或视频恢复动作。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
       "id": "terminus-notes",
       "name": "Terminus Notes",
       "summary": "开源 Notion 替代，可自托管并接自己的 Claude。",
@@ -29361,6 +33829,46 @@
         ],
         "comparison": "和 llm-tools 里的 opendesigner、astryx 等设计规范或技能相比，本项目直接提供组件，后两者提供设计规则。",
         "researched_at": "2026-11-10"
+      }
+    },
+    {
+      "id": "unitree-dex5s-pen-spin",
+      "name": "Unitree Dex5s Pen Spin",
+      "summary": "宇树科技的灵巧手转笔项目，用世界模型和强化学习让 Dex5s 手学会转笔。",
+      "category": "other",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "机器人",
+        "强化学习",
+        "灵巧手"
+      ],
+      "source_url": "https://github.com/unitreerobotics/unitree_dex5s_pen_spin",
+      "preview_url": "",
+      "post_url": "https://x.com/Trinkle23897/status/2137789994047852852",
+      "author": "unitreerobotics",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 117,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：117 星，许可证 BSD-3-Clause。 相关书签帖：https://x.com/deepakpathak/status/2138059091943850204。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Python、SuperMimic、Isaac Lab、Newton。BSD-3-Clause。",
+        "method": "从 GPU 加速的仿真轨迹学习可微世界模型，预测运动和手与笔的接触，用于训练模仿人类动作的策略。",
+        "features": [
+          "训练 Dex5s 转笔策略",
+          "部署到机器人"
+        ],
+        "highlights": [
+          "将可微世界模型用于精细手部接触任务"
+        ],
+        "limitations": [
+          "针对宇树 Dex5s 和转笔任务",
+          "原帖对是否使用奖励或示范的描述与 README 不完全一致"
+        ],
+        "comparison": "与 mimicduo 等人形角色动作工具相比，这个项目面向真实机器人；litchicore 提供通用的机器人物理仿真。",
+        "researched_at": "2027-01-01"
       }
     },
     {
@@ -30613,6 +35121,47 @@
       }
     },
     {
+      "id": "code-to-music",
+      "name": "Code to Music",
+      "summary": "展示用代码生成音乐的网页，其中包含将知名歌曲改编为管弦乐演奏的实验。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "音乐",
+        "代码生成",
+        "可视化"
+      ],
+      "source_url": "https://code-to-music.petergostev.chatgpt.site/",
+      "preview_url": "https://code-to-music.petergostev.chatgpt.site/orchestra",
+      "post_url": "https://x.com/petergostev/status/2137665118691332580",
+      "author": "petergostev",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "补漏：X 书签。 未在本地运行。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "浏览器音乐和演奏可视化。",
+        "method": "用代码描述音乐，并在网页上同步展示乐团演奏、各声部和频谱。",
+        "features": [
+          "音乐曲库",
+          "管弦乐改编",
+          "跟随单个乐手的声部",
+          "查看频谱"
+        ],
+        "highlights": [
+          "可以把播放和各声部的可视化对应起来"
+        ],
+        "limitations": [
+          "作者称部分歌曲的改编效果并不理想",
+          "改编涉及已有歌曲，使用时需注意版权"
+        ],
+        "comparison": "与 dettato 和 opensing 相比，这是一个可浏览的代码音乐作品展示站。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
       "id": "cosyvoice",
       "name": "CosyVoice (QwenAudio)",
       "summary": "阿里/QwenAudio 开源的多语种语音生成大模型：支持零样本克隆、情感/方言控制与流式低延迟合成。",
@@ -30655,6 +35204,129 @@
         ],
         "comparison": "在 Colab T4 上重点测其流式 TTFA 和中文韵律，对照 VoxCPM2 与 IndexTTS v2.5。",
         "researched_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "cuimao-voice-lab",
+      "name": "Cuimao Voice Lab",
+      "summary": "Fish Audio 流式语音合成和双工语音推理的独立部署研究，提供试听、部署和测量记录。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "tts",
+        "双工",
+        "部署"
+      ],
+      "source_url": "https://github.com/Cuimao777/cuimao-voice-lab",
+      "preview_url": "https://cuimao777.github.io/cuimao-voice-lab/",
+      "post_url": "https://x.com/CuiMao/status/2135769698436546564",
+      "author": "Cuimao777",
+      "models": [
+        "Fish Audio Drama 3",
+        "Fish Audio Realtime1-Mini"
+      ],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 41,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：41 星，许可证 GitHub 未识别。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Python；基于 Fish Audio Drama 3 和 Realtime1-Mini，测试环境为 RTX PRO 6000 Blackwell。GitHub 未标注许可证。",
+        "method": "部署并测量单张 GPU 上流式语音合成和双工语音推理的表现。",
+        "features": [
+          "在线试听",
+          "部署说明",
+          "性能测量记录"
+        ],
+        "highlights": [
+          "同时提供中英文材料和可试听样例"
+        ],
+        "limitations": [
+          "测试基于高端 GPU",
+          "许可证未明确"
+        ],
+        "comparison": "与 open-cascade、audio-cpp 等可直接使用的语音系统相比，它更偏向特定硬件上的部署实验报告。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
+      "id": "deformer",
+      "name": "DeFormer",
+      "summary": "Meta 发布的音乐音源分离模型，把立体声音乐分成 12 类乐器音轨。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "音频",
+        "音源分离",
+        "音乐"
+      ],
+      "source_url": "https://github.com/facebookresearch/DeFormer",
+      "preview_url": "",
+      "post_url": "https://x.com/awe0_io/status/2134933716812333414",
+      "author": "facebookresearch",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 1227,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：1227 星，许可证 NOASSERTION。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Python；潜空间音乐分离模型，v1.0.0 论文版本约 155.8M 参数。GitHub 未识别许可证。",
+        "method": "在潜空间中分离混合音乐，输出鼓、贝斯、人声、钢琴、吉他、管乐等 12 类音轨。",
+        "features": [
+          "分离 12 类音轨",
+          "提供检查点、评估和导出脚本"
+        ],
+        "highlights": [
+          "比常见的四轨分离划分更细"
+        ],
+        "limitations": [
+          "许可证未在 GitHub 识别，使用前需核对",
+          "分离质量未独立验证"
+        ],
+        "comparison": "与 stem-fission 同为 Meta 的音乐分离模型；Stem Fission 输出四轨，DeFormer 输出 12 轨。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
+      "id": "dettato",
+      "name": "Dettato",
+      "summary": "把音乐录音转写为 MIDI 的工具，为每种乐器和鼓分别生成音轨。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "音频",
+        "midi",
+        "音乐"
+      ],
+      "source_url": "https://github.com/kobimusic/dettato",
+      "preview_url": "https://huggingface.co/collections/kobimusic/dettato",
+      "post_url": "https://x.com/DidoofficialM/status/2135243455852904743",
+      "author": "kobimusic",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 636,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：636 星，许可证 Apache-2.0。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Python 命令行工具。代码 Apache-2.0。",
+        "method": "分析录音中的多种乐器，分别估计音符并输出多轨 MIDI。",
+        "features": [
+          "音频转 MIDI",
+          "按乐器分轨",
+          "单独鼓轨"
+        ],
+        "highlights": [
+          "项目方自报在九个公开基准上组合 F1 为 59.2"
+        ],
+        "limitations": [
+          "部分训练数据带有非商业条款",
+          "基准结果为自报"
+        ],
+        "comparison": "与 stem-fission、deformer 分离出音频音轨不同，Dettato 输出可编辑的 MIDI 音符。",
+        "researched_at": "2027-01-01"
       }
     },
     {
@@ -30925,6 +35597,46 @@
       }
     },
     {
+      "id": "gpt-sovits",
+      "name": "GPT-SoVITS",
+      "summary": "支持少样本声音克隆的语音合成和声音转换工具，提供网页界面。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "tts",
+        "声音克隆"
+      ],
+      "source_url": "https://github.com/bilibili/GPT-SoVITS",
+      "preview_url": "",
+      "post_url": "https://x.com/wuyi_ai/status/2138144012913500183",
+      "author": "bilibili",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 66059,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：66059 星，许可证 MIT。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Python、GPT 与 SoVITS 组合、WebUI。MIT。",
+        "method": "用几秒参考音频进行零样本合成，也可用约一分钟数据微调以提高相似度。",
+        "features": [
+          "零样本语音合成",
+          "少样本微调",
+          "跨语言合成",
+          "声音转换"
+        ],
+        "highlights": [
+          "使用广泛，所需参考音频很短"
+        ],
+        "limitations": [
+          "声音克隆可能被误用，应只使用获授权的声音"
+        ],
+        "comparison": "与 mili-tts、atlas-tts 等超小型端侧 TTS 相比，GPT-SoVITS 更侧重高质量声音克隆和微调。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
       "id": "hy-simulmt",
       "name": "Hy-SimulMT",
       "summary": "腾讯开源的实时中英同传模型（流式约 3 秒延迟）。",
@@ -31055,6 +35767,46 @@
       }
     },
     {
+      "id": "kirinki",
+      "name": "Kirinki",
+      "summary": "可在手机、桌面和浏览器上运行的小型语音识别及听写整理 SDK。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "asr",
+        "端侧",
+        "sdk"
+      ],
+      "source_url": "https://github.com/Feanor-Labs/kirinki",
+      "preview_url": "https://huggingface.co/FeanorLabs",
+      "post_url": "https://x.com/max_grev/status/2137625597719527784",
+      "author": "Feanor-Labs",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 36,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：36 星，许可证 Apache-2.0。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "C++、Swift、Kotlin；支持 Core ML、ONNX 和 WebAssembly。代码 Apache-2.0。",
+        "method": "在设备端完成语音转文字，并同步删除口头填充词或对听写结果做编辑整理。",
+        "features": [
+          "Kirinki-Global 支持 12 种语言",
+          "iOS 键盘扩展",
+          "Android、macOS、Linux 和 Python SDK"
+        ],
+        "highlights": [
+          "模型体积约 133–135 MB，且各模型允许商业使用"
+        ],
+        "limitations": [
+          "不同模型的语言数量和许可证不同，需按模型核对"
+        ],
+        "comparison": "与 tinyasr 都做端侧语音识别；tinyasr 覆盖 75 种语言且单个模型更小，Kirinki 额外提供听写文本整理。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
       "id": "kittentts",
       "name": "KittenTTS",
       "summary": "KittenML 开源的新兴前沿轻量 TTS & ASR 方案（Apache-2.0，1.7 万+ 星标）。",
@@ -31140,6 +35892,48 @@
         ],
         "comparison": "实时 AI 助手低算力 TTS 首测候选：与 Piper 拼速度和体积，与 CosyVoice/VoxCPM 拼中文自然度。",
         "researched_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "llada3-live",
+      "name": "LLaDA3.0-Live",
+      "summary": "蚂蚁集团 inclusionAI 的开放全双工中英文语音对话模型，可以边听边说并委派后台任务。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "全双工",
+        "语音对话"
+      ],
+      "source_url": "https://github.com/inclusionAI/LLaDA3.0-Live",
+      "preview_url": "",
+      "post_url": "https://x.com/piazzzzzz/status/2137835846044885485",
+      "author": "inclusionAI",
+      "models": [
+        "LLaDA3.0-Live"
+      ],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 220,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：220 星，许可证 Apache-2.0。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Python，提供 SGLang 相关推理代码。Apache-2.0。",
+        "method": "直接进行语音到语音的实时对话，区分短暂的附和和真正的打断，并把复杂任务交给后台 Agent。",
+        "features": [
+          "中英文实时语音对话",
+          "自然打断",
+          "后台任务进行中修改指令"
+        ],
+        "highlights": [
+          "全双工对话与 Agent 委派结合"
+        ],
+        "limitations": [
+          "部署较大模型需要相应 GPU",
+          "具体硬件要求未逐项核实"
+        ],
+        "comparison": "与 open-cascade 相比，LLaDA3.0-Live 是语音到语音的模型；open-cascade 组合多个语音模块。",
+        "researched_at": "2027-01-01"
       }
     },
     {
@@ -31284,6 +36078,51 @@
       }
     },
     {
+      "id": "luokelabs-qwen3-asr-ane",
+      "name": "Luoke Labs 苹果神经网络引擎语音转写",
+      "summary": "在 Mac 和 iPhone 的 Apple 神经网络引擎上运行 Qwen3-ASR，并提供配套文字整理模型和实时转写演示。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "语音识别",
+        "apple",
+        "端侧"
+      ],
+      "source_url": "https://github.com/luokelabs/qwen3-asr-ane",
+      "preview_url": "https://github.com/luokelabs/roundtable-demo",
+      "post_url": "https://x.com/Lovislexus/status/2135306601137414318",
+      "author": "luokelabs",
+      "models": [
+        "Qwen3-ASR-1.7B",
+        "Qwen3.5-0.8B"
+      ],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 33,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：33 星，许可证 Apache-2.0。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Python、Core AI；配套 luokelabs/qwen3.5-0.8b-ane（Apple 神经网络引擎上的 Qwen3.5）和 Swift 演示 roundtable-demo。转录项目 Apache-2.0。",
+        "method": "将音频编码器和文本解码器都转换为 Core AI 程序，由主机管理 KV 缓存，并把前一次的部分转写结果作为草稿进行验证。",
+        "features": [
+          "端侧语音识别",
+          "实时听写演示",
+          "配套小模型整理转写文字"
+        ],
+        "highlights": [
+          "自报在 Mac mini 上的流式听写比 GPU 快约 1.8 倍"
+        ],
+        "limitations": [
+          "研究版本",
+          "演示需要 iOS、iPadOS 或 macOS 27 及以上，不支持 Intel Mac",
+          "模型约 3.3 GB"
+        ],
+        "comparison": "与 qwen3-asr 相比，这是针对 Apple 硬件的专用部署实现；macosasr 同样关注 Mac 上的语音识别。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
       "id": "melotts",
       "name": "MeloTTS",
       "summary": "MyShell 开源的多语种轻量 TTS 库：纯 CPU 即可实时合成中/英/日/韩/法/西语。",
@@ -31325,6 +36164,49 @@
         ],
         "comparison": "可作为轻量 CPU 中文 TTS 历史对照基线。",
         "researched_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "minicpm-o-5-5",
+      "name": "MiniCPM-o 5.5",
+      "summary": "OpenBMB 开源的全模态全双工模型，可在同一时间线上同时听、看、说并调用工具。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "全模态",
+        "全双工",
+        "语音"
+      ],
+      "source_url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+      "preview_url": "https://github.com/OpenBMB/MiniCPM-o",
+      "post_url": "https://x.com/PaulGug/status/2137951430262816793",
+      "author": "PaulGug",
+      "models": [
+        "MiniCPM-o 5.5"
+      ],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "补漏：X 书签。 未在本地运行。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "35B-A3B 混合专家模型；相关代码位于 OpenBMB/MiniCPM-o。Apache-2.0。",
+        "method": "把视觉、听觉、语音输出和工具调用放在共享时间线上处理，用户说话过程中即可开始调用工具。",
+        "features": [
+          "实时视觉和语音理解",
+          "语音对话",
+          "边听边调用工具",
+          "本地部署或使用 API"
+        ],
+        "highlights": [
+          "将全模态感知与 Agent 行动结合"
+        ],
+        "limitations": [
+          "本地运行需要较大的 GPU 资源"
+        ],
+        "comparison": "与 phonedive-minicpm 相比，本条是基础模型，后者是基于它构建的手机操控应用；llada3-live 专注中英文语音对话。",
+        "researched_at": "2027-01-01"
       }
     },
     {
@@ -31372,6 +36254,213 @@
       }
     },
     {
+      "id": "neutts",
+      "name": "NeuTTS",
+      "summary": "Neuphonic 的端侧语音合成模型系列，不用 GPU 即可在手机和电脑上运行。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "tts",
+        "端侧",
+        "声音克隆"
+      ],
+      "source_url": "https://github.com/neuphonic/neutts",
+      "preview_url": "",
+      "post_url": "https://x.com/akshay_pachaar/status/2135386073656131978",
+      "author": "neuphonic",
+      "models": [
+        "NeuTTS Mini 1"
+      ],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 6982,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：6982 星，许可证 NOASSERTION。 相关书签帖：https://x.com/Blackfrost_AI/status/2137921217873191392、https://x.com/vista8/status/2137571187857469549、https://x.com/nicekate8888/status/2138151208544346276。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "C++ 运行时，提供 Python、Swift、Android 和 C 接口。GitHub 未识别出统一的标准许可证。",
+        "method": "使用小型语音模型在本地生成语音，支持流式输出和少量音频的声音克隆。",
+        "features": [
+          "NeuTTS Mini 1 下载约 80 MB，支持九种语言",
+          "流式语音",
+          "几秒音频克隆声音"
+        ],
+        "highlights": [
+          "无需 GPU，覆盖手机、笔记本和服务器"
+        ],
+        "limitations": [
+          "部分模型权重需要在 Hugging Face 接受访问条件",
+          "具体许可证需查看各模型"
+        ],
+        "comparison": "与 mili-tts、ftlc-voice-lab 都做小型本地 TTS；NeuTTS 支持更多语言和声音克隆。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
+      "id": "odelam-tts",
+      "name": "Odelam TTS",
+      "summary": "Zyot Lab 的离线语音合成模型，用两步生成 31 种语言的语音。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "tts",
+        "端侧",
+        "多语言"
+      ],
+      "source_url": "https://github.com/CodekinsTech/odelam-tts",
+      "preview_url": "https://huggingface.co/spaces/hiteshluke/odelam-tts-demo",
+      "post_url": "https://x.com/BenHitesh/status/2137392691008958507",
+      "author": "CodekinsTech",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 15,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：15 星，许可证 NOASSERTION。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Python 及浏览器运行版本；自定义许可证。",
+        "method": "使用两步生成过程合成语音，下载后无需联网。",
+        "features": [
+          "31 种语言、23 种声音",
+          "浏览器本地合成"
+        ],
+        "highlights": [
+          "文本不需要上传到云端"
+        ],
+        "limitations": [
+          "个人和研究免费，商业使用免费上限为 10 万用户，超过需要企业许可"
+        ],
+        "comparison": "与 neutts、mili-tts 都做本地语音合成；Odelam 语言覆盖较广，但商业许可有用户数限制。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
+      "id": "open-cascade",
+      "name": "Open-Cascade",
+      "summary": "完全在本地运行的开源语音对话系统，由语音识别、语言模型和语音合成串联而成。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "语音对话",
+        "本地",
+        "livekit"
+      ],
+      "source_url": "https://github.com/egotv/open-cascade",
+      "preview_url": "https://huggingface.co/ego-ai/Gemma-4-31B-Persona-Voice",
+      "post_url": "https://x.com/crazyMLguy/status/2135211217308586066",
+      "author": "egotv",
+      "models": [
+        "Qwen3-ASR",
+        "Gemma 4 31B"
+      ],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 174,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：174 星，许可证 Apache-2.0。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Python、LiveKit、Qwen3-ASR、Gemma 4 31B 微调模型，以及 Breeze TTS 2 或 Fish Audio Drama 3。代码 Apache-2.0。",
+        "method": "LiveKit 管理通话，Qwen3-ASR 转写语音，语言模型生成回复，本地 TTS 克隆声音并说出回复。",
+        "features": [
+          "本地语音对话",
+          "声音克隆",
+          "通过环境变量替换组件"
+        ],
+        "highlights": [
+          "每个组件都可以在自己的 Mac 或 GPU 上运行"
+        ],
+        "limitations": [
+          "默认 Breeze TTS 2 声音仅限研究和非商业使用",
+          "默认语言模型较大，需要较多硬件资源",
+          "效果对比为项目方自报"
+        ],
+        "comparison": "与 minicpm-o-5-5 这类统一全模态模型不同，Open-Cascade 采用多个独立模块串联。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
+      "id": "openai-live-esp32",
+      "name": "OpenAI Live ESP32",
+      "summary": "在 ESP32 开发板上接入 OpenAI Live API 的实验性语音助手 SDK。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "语音",
+        "esp32",
+        "嵌入式"
+      ],
+      "source_url": "https://github.com/openai/openai-live-esp32",
+      "preview_url": "",
+      "post_url": "https://x.com/bangbuilds/status/2136450391244169533",
+      "author": "openai",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 1352,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：1352 星，许可证 Apache-2.0。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "C、ESP-IDF、WebRTC、Opus。Apache-2.0。",
+        "method": "可移植的 C 协议库连接 Live API，ESP-IDF 适配层负责 WebRTC 和 Opus 音频传输。",
+        "features": [
+          "核心协议 SDK",
+          "Waveshare ESP32-S3 等开发板示例"
+        ],
+        "highlights": [
+          "让小型嵌入式设备直接接入实时语音对话"
+        ],
+        "limitations": [
+          "README 标明为实验项目，不受 OpenAI 官方支持",
+          "需要联网调用云端 API"
+        ],
+        "comparison": "与 piccolortc 等语音传输项目相比，它专门面向 ESP32 和 OpenAI Live API。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
+      "id": "opensing",
+      "name": "OpenSing",
+      "summary": "面向 AI Agent 的开放歌声格式和命令行歌声合成工具。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "歌声",
+        "音乐",
+        "agent"
+      ],
+      "source_url": "https://github.com/JagTheHero/opensing",
+      "preview_url": "",
+      "post_url": "https://x.com/JagTheHero/status/2135789497165938699",
+      "author": "JagTheHero",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 7,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：7 星，许可证 MIT。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Python 命令行；定义 .osing 声音格式和 .oscore 歌曲格式。MIT。",
+        "method": "用户或 Agent 在文本文件中写音符和歌词，工具合成歌声后逐音检查音高。",
+        "features": [
+          "英语和日语歌声",
+          "打包模型和发音数据的单一声音文件",
+          "自动检查音高"
+        ],
+        "highlights": [
+          "纯文本输入，适合让 Agent 创作歌曲"
+        ],
+        "limitations": [
+          "没有图形界面",
+          "示例声音库不包含在仓库中",
+          "仓库较小"
+        ],
+        "comparison": "与 gpt-sovits 等语音合成项目不同，OpenSing 专注按乐谱唱歌。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
       "id": "phonic-1-语音演示",
       "name": "Phonic-1 语音演示",
       "summary": "SwiftUI iOS 语音对话小应用示例，适合参考语音模型接入。",
@@ -31410,6 +36499,49 @@
         ],
         "comparison": "和 cicada-知了、hy-simulmt 相比，这只是演示级别。和 argument-cat 都是移动端语音小样例。",
         "researched_at": "2026-12-23"
+      }
+    },
+    {
+      "id": "infatoshi-phonon",
+      "name": "Phonon",
+      "summary": "开源本地语音输入应用，识别后还会用本地模型修正文字。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "asr",
+        "听写",
+        "端侧"
+      ],
+      "source_url": "https://github.com/Infatoshi/phonon",
+      "preview_url": "https://phonon.sh",
+      "post_url": "https://x.com/elliotarledge/status/2134730355920031997",
+      "author": "Infatoshi",
+      "models": [
+        "Parakeet TDT 0.6B v2"
+      ],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 432,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：432 星，许可证 GPL-3.0。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Swift；使用 Parakeet TDT 0.6B v2 识别语音，Phonon refiner 1.7B 修正文本。GPL-3.0。",
+        "method": "自适应音频门限过滤输入，先识别语音，再由修正模型整理文字。",
+        "features": [
+          "本地语音输入",
+          "文本修正",
+          "macOS 和 iOS 正式版，Windows 测试版，Linux 预览版"
+        ],
+        "highlights": [
+          "支持多个平台的本地听写"
+        ],
+        "limitations": [
+          "首次启动约需下载 4.9 GB 模型",
+          "GPL-3.0"
+        ],
+        "comparison": "与 macosasr 都做本地听写；Phonon 支持更多平台并使用英文为主的 Parakeet，macosAsr 更面向中文和双语开发者。",
+        "researched_at": "2027-01-01"
       }
     },
     {
@@ -31499,6 +36631,47 @@
         ],
         "comparison": "纯本地超低算力极限延迟基线；需注意 GPL-3.0 合规要求。",
         "researched_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "qwen3-asr",
+      "name": "Qwen3-ASR",
+      "summary": "阿里通义千问的开源语音识别模型系列，支持语言识别和多语言转写。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "语音识别",
+        "多语言"
+      ],
+      "source_url": "https://github.com/QwenLM/Qwen3-ASR",
+      "preview_url": "https://huggingface.co/Qwen/Qwen3-ASR-1.7B",
+      "post_url": "https://x.com/realchendahuang/status/2136460007843733696",
+      "author": "QwenLM",
+      "models": [
+        "Qwen3-ASR"
+      ],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 4112,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：4112 星，许可证 Apache-2.0。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Python；Hugging Face 和 ModelScope 发布权重。Apache-2.0。",
+        "method": "使用统一语音模型识别音频中的语言并转成文字，可本地运行。",
+        "features": [
+          "语音转文字",
+          "语言识别",
+          "本地部署"
+        ],
+        "highlights": [
+          "可与声纹分离和行业热词结合，搭建本地录音转写流程"
+        ],
+        "limitations": [
+          "区分说话人和保存声纹需要额外组合其他工具"
+        ],
+        "comparison": "与 tinyasr 相比模型更大；luokelabs-qwen3-asr-ane 针对 Apple 神经网络引擎运行该模型。",
+        "researched_at": "2027-01-01"
       }
     },
     {
@@ -31793,6 +36966,48 @@
       }
     },
     {
+      "id": "sparklive",
+      "name": "SparkLive",
+      "summary": "可在单台 NVIDIA DGX Spark 上本地运行的实时 AI 虚拟形象，提供可打断的语音对话和口型同步视频。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "语音",
+        "虚拟形象",
+        "数字人"
+      ],
+      "source_url": "https://github.com/Enntity/sparklive",
+      "preview_url": "",
+      "post_url": "https://x.com/jmacftw/status/2137797724481462551",
+      "author": "Enntity",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 129,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：129 星，许可证 Apache-2.0。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Python、Glitter 引擎，提供 MCP 服务和 Mac 参考客户端。代码 Apache-2.0；部分语音模型使用独立许可证。",
+        "method": "将语音识别、对话判断、语音合成和 25 fps 口型同步视频组合成本地通话；用户说话结束前即可开始准备回复。",
+        "features": [
+          "从一句话或照片创建虚拟形象",
+          "网页通话",
+          "接入本地模型、云端模型或自己的 Agent",
+          "摄像头视觉输入"
+        ],
+        "highlights": [
+          "完整对话可以在本地硬件上运行"
+        ],
+        "limitations": [
+          "针对 NVIDIA DGX Spark",
+          "生成的是视频头像，不是可编辑的 3D 人物网格"
+        ],
+        "comparison": "与 llada3-live 相比，SparkLive 增加了视频虚拟形象；portrait-orbit 渲染真正的 3D 头部，SparkLive 输出生成视频。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
       "id": "stem-fission",
       "name": "Stem Fission",
       "summary": "Meta 开源的音乐音源分离模型，把歌曲拆成人声、鼓、贝斯和其他乐器。",
@@ -31928,6 +37143,46 @@
       }
     },
     {
+      "id": "tinyasr",
+      "name": "TinyASR",
+      "summary": "Telegram 发布的轻量语音识别库和 INT4 量化模型，可在手机、桌面和浏览器运行。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "asr",
+        "端侧",
+        "rust"
+      ],
+      "source_url": "https://github.com/dkaraush/tinyasr",
+      "preview_url": "https://dkaraush.github.io/tinyasr/web/",
+      "post_url": "https://x.com/crazyMLguy/status/2137075478574035081",
+      "author": "dkaraush",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 14670,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：14670 星，许可证 Apache-2.0。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Rust 核心，支持 WebAssembly；使用 INT4 量化 Zipformer 模型。Apache-2.0。",
+        "method": "将 Zipformer 语音识别模型量化为 INT4，用轻量运行时在本地设备上识别语音。",
+        "features": [
+          "75 种语言",
+          "每个模型约 30–38 MiB",
+          "移动端、桌面端和浏览器"
+        ],
+        "highlights": [
+          "模型下载体积小，语言覆盖广"
+        ],
+        "limitations": [
+          "项目方的准确率和速度数据未独立验证"
+        ],
+        "comparison": "与 kirinki、qwen3-asr 都做语音识别；TinyASR 更强调小体积和跨设备。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
       "id": "voxcpm",
       "name": "VoxCPM (VoxCPM2)",
       "summary": "OpenBMB 开源的无分词器（Tokenizer-Free）多语种 TTS（2.0.3）：高拟真克隆与创意声线设计。",
@@ -32060,6 +37315,48 @@
         ],
         "comparison": "与库内 cicada-知了（会议纪要 + 同声传译客户端）定位最接近：Yogurt 强调全本地模型和 MCP 接入，知了侧重实时同传和多平台；与 smitline（让 Agent 自己进会议打电话）方向相反，Yogurt 只做人类会议的本地记录。",
         "researched_at": "2026-11-16"
+      }
+    },
+    {
+      "id": "anytts-zh",
+      "name": "anytts-zh",
+      "summary": "最小 351 KB 的中文神经语音合成引擎，用纯 C99 实现，可离线运行在浏览器中。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "语音合成",
+        "中文",
+        "c",
+        "wasm"
+      ],
+      "source_url": "https://github.com/rgrluo/anytts-zh",
+      "preview_url": "https://rgrluo.github.io/anytts-zh/",
+      "post_url": "https://x.com/rgrluo/status/2138293656549577093",
+      "author": "rgrluo",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 118,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：118 星，许可证 Apache-2.0。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "C99，无运行时内存分配；另含训练、量化、微调和 WASM。代码 Apache-2.0；全部预训练 BZNSYP 女声权重仅限非商业科研使用。",
+        "method": "将推理引擎、中文发音转换和压缩权重打包为极小的单文件，输出 24 kHz 单声道音频。",
+        "features": [
+          "中文语音合成",
+          "浏览器离线运行",
+          "训练和微调流程",
+          "多档模型大小"
+        ],
+        "highlights": [
+          "体积很小，自报在 ARM64、x86-64 和 WASM 上输出采样逐点一致"
+        ],
+        "limitations": [
+          "预训练权重有非商业限制",
+          "极小模型的自然度有限"
+        ],
+        "comparison": "与 odelam-tts、infatoshi-phonon 一样面向极小型设备，专门针对中文；neutts 的模型更大。",
+        "researched_at": "2027-01-01"
       }
     },
     {
@@ -32355,6 +37652,90 @@
       }
     },
     {
+      "id": "isocue-turn-adapt",
+      "name": "isocue-turn-adapt",
+      "summary": "极小的对话轮次检测模型，同时分析用户和语音 Agent 两侧音频，判断何时应该接话。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "语音",
+        "对话轮次",
+        "onnx"
+      ],
+      "source_url": "https://huggingface.co/isocue/isocue-turn-adapt",
+      "preview_url": "",
+      "post_url": "https://x.com/isocue/status/2137844203983950223",
+      "author": "isocue",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": null,
+      "notes": "补漏：X 书签。 未在本地运行。",
+      "analysis": {
+        "depth": "light",
+        "core_tech": "ONNX，INT8 量化为 1.61 MB；支持 LiveKit 和 Pipecat。Apache-2.0。",
+        "method": "每 10 毫秒输出用户是否说完、附和、用户正在说话和 Agent 正在说话四种概率，并在临时内存中适应当前说话者的节奏。",
+        "features": [
+          "实时检测对话轮次",
+          "区分附和和完整发言",
+          "重置说话状态"
+        ],
+        "highlights": [
+          "自报单 CPU 线程推理约 1 毫秒，不需要前瞻音频，也不保存生物特征档案"
+        ],
+        "limitations": [
+          "只判断对话状态，不负责语音识别或生成回复"
+        ],
+        "comparison": "与 smart-turn 一样用于语音对话轮次检测，但额外使用 Agent 一侧的音频；llada3-live 则把全双工对话内置到完整模型中。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
+      "id": "macosasr",
+      "name": "macosAsr",
+      "summary": "Apple Silicon 上的本地流式听写工具，可把中文语音直接输出为中文、英文或法文。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "asr",
+        "macos",
+        "mlx"
+      ],
+      "source_url": "https://github.com/JackweiStud/macosAsr",
+      "preview_url": "",
+      "post_url": "https://x.com/jackaiwison/status/2136310454733414470",
+      "author": "JackweiStud",
+      "models": [
+        "Qwen3-ASR",
+        "Qwen3-1.7B"
+      ],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 8,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：8 星，许可证 MIT。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "Python、Apple MLX、Qwen3-ASR 和 Qwen3-1.7B。MIT。",
+        "method": "按快捷键后持续识别语音，根据语义判断停顿，并把文字实时输入到光标位置。",
+        "features": [
+          "连续流式听写",
+          "中文转自然英文或法文",
+          "完全离线"
+        ],
+        "highlights": [
+          "无需 Xcode 即可安装"
+        ],
+        "limitations": [
+          "仅支持 Apple Silicon Mac",
+          "仓库较新，星标较少"
+        ],
+        "comparison": "与 qwen3-asr 相比是基于该模型的成品听写应用；与 infatoshi-phonon 等听写工具类似。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
       "id": "mili-tts",
       "name": "mili-tts",
       "summary": "纯中文极小端侧 Rust + GGUF 神经 TTS（零 C/ONNX 依赖，Apache-2.0）：Mac-Studio M1 Ultra 实测 Q8_0 模型共 7.7 MiB、二进制 3.7 MiB、加载 2.53–7.30 ms、负载下 >9.7× RT（官方空载 27.9–29.5× RT）。",
@@ -32406,6 +37787,87 @@
         ],
         "comparison": "与 atlas-tts（纯英文、8 MB、Blood+C）正好形成互补：mili-tts 主攻纯中文端侧纯 Rust/GGUF 极速冷启动（~7.7 MiB 模型、ms 级加载），非常适合对体积、零依赖与启动延迟极敏感的实时 AI 助手中文播报场景。",
         "researched_at": "2026-12-31"
+      }
+    },
+    {
+      "id": "muse-talk",
+      "name": "muse-talk",
+      "summary": "非官方的 Muse 模板，创建可与用户对话、并逐句改变表情的角色空间。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "语音",
+        "角色",
+        "对话"
+      ],
+      "source_url": "https://github.com/nyosegawa/muse-talk",
+      "preview_url": "https://nyosegawa.com/en/posts/muse-talk/",
+      "post_url": "https://x.com/gyakuse/status/2135356529390027237",
+      "author": "nyosegawa",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 481,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：481 星，许可证 Apache-2.0。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "TypeScript。Apache-2.0。",
+        "method": "把角色性格、说话方式和记忆交给 Muse 生成回复，每个句子附带情绪，用于驱动角色表情。",
+        "features": [
+          "自定义角色对话",
+          "逐句表情变化",
+          "角色记忆"
+        ],
+        "highlights": [
+          "提供可供 Muse Agent 直接构建的模板和说明"
+        ],
+        "limitations": [
+          "非官方项目，依赖 Muse"
+        ],
+        "comparison": "与 sparklive 相比不需要本地 DGX Spark；它是基于托管服务的角色交互模板，而非 3D 人物建模工具。",
+        "researched_at": "2027-01-01"
+      }
+    },
+    {
+      "id": "sanotts",
+      "name": "sanoTTS",
+      "summary": "覆盖多种语言的超小型神经语音合成模型系列，可在浏览器和 ESP32 等设备上运行。",
+      "category": "voice",
+      "subcategory": null,
+      "tags": [
+        "开源",
+        "语音合成",
+        "多语言",
+        "嵌入式"
+      ],
+      "source_url": "https://github.com/Ampixa/sanoTTS",
+      "preview_url": "https://ampixa.com/sanotts/",
+      "post_url": "https://x.com/__ampixa__/status/2138231686727139637",
+      "author": "Ampixa",
+      "models": [],
+      "first_seen": "2026-12-31",
+      "origin": "bookmark",
+      "stars": 1302,
+      "notes": "补漏：X 书签。 2027-01-01（上海）查询 GitHub：1302 星，许可证 GPL-3.0。 相关书签帖：https://x.com/rifeash/status/2134390640184304127、https://x.com/__ampixa__/status/2134359135651274918。 未在本地运行。",
+      "analysis": {
+        "depth": "full",
+        "core_tech": "C、WASM、Python。代码 GPL-3.0；不同语言的语音数据许可证不同，部分中文权重仅限非商业使用。",
+        "method": "大幅压缩神经语音模型参数，提供从数千到数百万参数的多种规格，在无云端和无 NPU 的设备上合成语音。",
+        "features": [
+          "多语言语音合成",
+          "浏览器实时运行",
+          "ESP32-S3 本地播放语音"
+        ],
+        "highlights": [
+          "自报最小模型只有 8,979 个参数，可放入一个二维码"
+        ],
+        "limitations": [
+          "极小模型的音质会下降",
+          "各语言授权需要分别核对"
+        ],
+        "comparison": "与 anytts-zh 相比覆盖更多语言，anytts-zh 专注中文；neutts 的模型规模更大。",
+        "researched_at": "2027-01-01"
       }
     },
     {
